@@ -30,10 +30,10 @@ export default async function ContactPage({ params }: Props) {
     <div className="pt-24 pb-16">
       <div className="container mx-auto px-4">
         <div className="text-center mb-12">
-          <h1 className="text-4xl md:text-5xl font-display font-bold mb-4">
+          <h1 className="text-4xl md:text-5xl font-bold mb-4 tracking-[-0.02em]">
             {t("title")}
           </h1>
-          <p className="text-lg text-gray-600 max-w-2xl mx-auto">
+          <p className="text-lg text-ink-600 max-w-2xl mx-auto">
             {t("subtitle")}
           </p>
         </div>

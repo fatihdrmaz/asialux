@@ -38,14 +38,14 @@ export default function ProductCodeSearch({ initialQuery = "", onSubmitSuccess, 
     <form onSubmit={handleSubmit} className="max-w-md mx-auto">
       <div className="flex flex-col sm:flex-row gap-3">
         <div className="relative flex-1">
-          <Search className="absolute start-3.5 top-1/2 -translate-y-1/2 w-5 h-5 text-stone-500" aria-hidden />
+          <Search className="absolute start-3.5 top-1/2 -translate-y-1/2 w-5 h-5 text-ink-500" aria-hidden />
           <input
             type="text"
             value={query}
             onChange={(e) => setQuery(e.target.value)}
             placeholder={t("searchByCodePlaceholder")}
             autoFocus={autoFocus}
-            className="w-full rounded-full border border-stone-300 bg-paper py-3 pe-4 ps-11 text-[15px] outline-none transition-colors placeholder:text-stone-500 focus:border-ink"
+            className="w-full rounded-full border border-ink-300 bg-paper py-3 pe-4 ps-11 text-[15px] outline-none transition-colors placeholder:text-ink-500 focus:border-ink"
             aria-label={t("searchByCode")}
           />
         </div>

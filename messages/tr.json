@@ -7,7 +7,16 @@
     "projects": "Projeler",
     "about": "Hakkımızda",
     "blog": "Blog",
-    "contact": "İletişim"
+    "contact": "İletişim",
+    "skip": "İçeriğe geç",
+    "homeAria": "Asialux ana sayfa",
+    "mainNav": "Ana menü",
+    "searchCode": "Ürün kodu ara",
+    "language": "Dil",
+    "quote": "Teklif alın",
+    "openMenu": "Menüyü aç",
+    "closeMenu": "Menüyü kapat",
+    "close": "Kapat"
   },
   "hero": {
     "title": "Premium Aydınlatma Çözümleri",
@@ -123,7 +132,9 @@
     "addressValue": "Bereketzade Mahallesi Okçumusa Cd.\nYücel İş Merkezi No:13\nKaraköy / Beyoğlu / İstanbul\nPk: 34421",
     "phoneValue1": "+90 212 244 06 05",
     "phoneValue2": "+90 533 781 65 05",
-    "emailValue": "bilgi@asialux.com.tr"
+    "emailValue": "bilgi@asialux.com.tr",
+    "company": "Kurumsal",
+    "follow": "Takip edin"
   },
   "stats": {
     "countries": "Ülkeye ihracat",
@@ -243,37 +254,39 @@
     "sameProductsSubtitle": "Geniş ve sürekli güncellenen ürün gamı"
   },
   "home": {
-    "heroTitle": "Her mekâna, kendi ışığı.",
-    "heroLead": "Ray spottan sarkıta, sıva altından dış mekâna 12 ürün grubunda {count} armatür. Projenize uygun ışığı mekâna göre bulun.",
+    "heroLead": "Ray spottan sarkıta, sıva altından dış mekâna {count} armatür. Projeniz için doğru ışığı teknik ekibimizle birlikte seçin.",
     "heroPrimary": "Ürünleri keşfedin",
-    "heroSecondary": "Mekâna göre gezin",
-    "heroPhotoAlt": "Duvar aplikleri ve abajurlarla aydınlatılmış otel lobisi",
     "statsTitle": "Rakamlarla Asialux",
-    "spacesTitle": "Mekâna göre",
-    "spacesLead": "Bir mekân seçin; fotoğraftaki ışık noktalarından o armatürün ürün grubuna geçin.",
-    "spacesInThisSpace": "Bu mekânda",
     "hotspotAria": "{name}: {count} ürün",
-    "spaceNote": {
-      "residential": "Genel ışığı sarkıt ve sıva altı armatürler, sıcak vurguyu aplik ve abajurlar taşır.",
-      "cafe": "Masanın üstünde karakterli sarkıtlar, tezgâhta yönlendirilebilir spotlar.",
-      "office": "Göz yormayan, eşit dağılan lineer ışık ve gömme armatürler.",
-      "industrial": "Yüksek tavanlar için güçlü, dayanıklı armatürler ve acil yönlendirme.",
-      "outdoor": "Cepheyi çizen duvar armatürleri; suya ve toza dayanıklı gövdeler.",
-      "custom": "Mekâna özel ölçü ve formda tasarlanan avize ve sarkıtlar."
-    },
-    "categoriesTitle": "Ürün grupları",
-    "categoriesLead": "Her biri teknik paftası, renk seçenekleri ve indirilebilir dokümanlarıyla.",
+    "categoriesTitle": "Her mekân için bir ürün grubu.",
     "allProducts": "Tüm ürünler",
-    "projectTitle": "Projelerden",
-    "projectLead": "Restorandan ofise, tamamlanan projelerde ışığın mekânla kurduğu ilişki.",
-    "projectPhotoAlt": "Hasır sarkıtlarla aydınlatılmış restoran",
-    "projectLink": "Uygulamaları inceleyin",
+    "projectPhotoAlt": "{name} uygulaması",
     "referencesTitle": "Birlikte çalıştığımız markalar",
-    "ctaTitle": "Projeniz için doğru ışığı birlikte seçelim.",
+    "ctaTitle": "Projeniz için teklif alın.",
     "ctaLead": "Ürün, adet ve mekân bilgisini paylaşın; teknik ekibimiz size dönüş yapsın.",
     "ctaWhatsApp": "WhatsApp ile yazın",
-    "ctaCall": "Arayın",
-    "ctaForm": "İletişim formu",
-    "blogTitle": "Yazılar"
+    "blogTitle": "Yazılar",
+    "heroLines": [
+      "Işığı mimariyle",
+      "birlikte",
+      "tasarlayın."
+    ],
+    "light": "Işık",
+    "lightOn": "açık",
+    "lightOff": "kapalı",
+    "factProducts": "ürün",
+    "factGroups": "ürün grubu",
+    "factCountries": "ülke",
+    "projectsTitle": "Uygulamalardan",
+    "projectsLead": "Yaşam alanlarından üretim tesislerine, ışığın mekânla kurduğu ilişki. Sürükleyin.",
+    "prev": "Önceki",
+    "next": "Sonraki",
+    "hotspotProductAria": "{code}: {name} ürün sayfası",
+    "statContext": {
+      "projects": "Yaşam alanlarından üretim tesislerine",
+      "years": "2005'ten bu yana",
+      "products": "{groups} ürün grubunda"
+    },
+    "applicationsLink": "Uygulamalarımız"
   }
 }

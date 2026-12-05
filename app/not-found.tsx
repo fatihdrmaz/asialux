@@ -7,8 +7,8 @@ export default function RootNotFound() {
     <html lang="tr">
       <body className="flex min-h-screen items-center justify-center bg-paper px-6 font-sans text-ink">
         <div className="max-w-md text-center">
-          <p className="font-display text-6xl">404</p>
-          <p className="mt-4 text-stone-600">Aradığınız sayfa bulunamadı.</p>
+          <p className=" text-6xl font-semibold tracking-[-0.02em]">404</p>
+          <p className="mt-4 text-ink-600">Aradığınız sayfa bulunamadı.</p>
           <Link href="/" className="mt-8 inline-block underline">
             Ana sayfa
           </Link>

@@ -1,19 +1,23 @@
 import type { Metadata } from "next";
 import { setRequestLocale } from "next-intl/server";
 import { getTranslations } from "next-intl/server";
-import HomeHero from "@/components/home/HomeHero";
-import StatsLedger from "@/components/home/StatsLedger";
-import SpacesExplorer from "@/components/home/SpacesExplorer";
-import CategoryIndex from "@/components/home/CategoryIndex";
-import ProjectFeature from "@/components/home/ProjectFeature";
-import ReferencesRow from "@/components/home/ReferencesRow";
-import ContactBand from "@/components/home/ContactBand";
+import Hero from "@/components/home/Hero";
+import CategoryGrid from "@/components/home/CategoryGrid";
+import ProjectStrip from "@/components/home/ProjectStrip";
+import StatsBand, { type StatsBandVariant } from "@/components/home/StatsBand";
+import ContactCard from "@/components/home/ContactCard";
 import HomeBlogSection from "@/components/HomeBlogSection";
 import { getAlternates, getBaseUrl } from "@/lib/seo";
 import JsonLd from "@/components/JsonLd";
 import { allProducts } from "@/data/products";
 
 type Props = { params: { locale: string } };
+
+/**
+ * Rakam + referans bandı: 1 "Künye" | 2 "Işık altında". Sahibin seçimi gelene kadar 2.
+ * Ayrıntı: components/home/StatsBand.tsx
+ */
+const STATS_BAND_VARIANT: StatsBandVariant = 2;
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { locale } = params;
@@ -60,14 +64,12 @@ export default async function Home({ params }: Props) {
   return (
     <>
       <JsonLd data={[organizationLd, websiteLd]} />
-      <HomeHero />
-      <StatsLedger />
-      <SpacesExplorer />
-      <CategoryIndex />
-      <ProjectFeature />
-      <ReferencesRow />
+      <Hero />
+      <CategoryGrid />
+      <ProjectStrip />
+      <StatsBand variant={STATS_BAND_VARIANT} />
       <HomeBlogSection locale={locale} />
-      <ContactBand />
+      <ContactCard />
     </>
   );
 }

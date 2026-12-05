@@ -156,7 +156,7 @@ export default async function ProductDetailPage({ params }: Props) {
       <SetWhatsAppProductMessage productName={name} categoryName={categoryName} />
 
       <nav aria-label="Breadcrumb" className="mx-auto max-w-page px-5 py-5 md:px-10">
-        <ol className="flex flex-wrap items-center gap-2 text-[13px] text-stone-600">
+        <ol className="flex flex-wrap items-center gap-2 text-[13px] text-ink-600">
           <li>
             <Link href={productsHref} className="transition-colors hover:text-ink">
               {t("productsBreadcrumb")}
@@ -188,21 +188,21 @@ export default async function ProductDetailPage({ params }: Props) {
         </div>
 
         <div className="lg:col-span-5">
-          <h1 className="font-display text-display-md font-medium text-balance">{name}</h1>
+          <h1 className=" text-headline-sm font-semibold text-balance tracking-[-0.02em]">{name}</h1>
           {detail?.subtitle && (
-            <p className="mt-3 text-[17px] leading-relaxed text-stone-700 text-pretty">{detail.subtitle}</p>
+            <p className="mt-3 text-[17px] leading-relaxed text-ink-700 text-pretty">{detail.subtitle}</p>
           )}
           {(detail?.code || detail?.stockCode) && (
             <dl className="mt-5 flex flex-wrap gap-x-8 gap-y-2 text-[14px]">
               {detail?.code && (
                 <div className="flex gap-2">
-                  <dt className="text-stone-600">{t("model")}</dt>
+                  <dt className="text-ink-600">{t("model")}</dt>
                   <dd className="tabular font-medium">{detail.code}</dd>
                 </div>
               )}
               {detail?.stockCode && (
                 <div className="flex gap-2">
-                  <dt className="text-stone-600">{t("stockCode")}</dt>
+                  <dt className="text-ink-600">{t("stockCode")}</dt>
                   <dd className="tabular font-medium">{detail.stockCode}</dd>
                 </div>
               )}
@@ -212,8 +212,8 @@ export default async function ProductDetailPage({ params }: Props) {
           {keySpecs.length > 0 && (
             <dl className="mt-8 grid grid-cols-2 border-t border-ink sm:grid-cols-3">
               {keySpecs.map((k) => (
-                <div key={k.id} className="border-b border-stone-300 py-4 pe-4">
-                  <dt className="text-[12px] text-stone-600">{t(KEY_SPEC_LABEL[k.id] as never)}</dt>
+                <div key={k.id} className="border-b border-ink-300 py-4 pe-4">
+                  <dt className="text-[12px] text-ink-600">{t(KEY_SPEC_LABEL[k.id] as never)}</dt>
                   <dd className="tabular mt-1 text-[17px] font-medium leading-snug">{k.value}</dd>
                 </div>
               ))}
@@ -234,14 +234,14 @@ export default async function ProductDetailPage({ params }: Props) {
               href={waInfo}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2.5 rounded-full bg-ink px-6 py-3.5 text-[15px] font-medium text-paper transition-colors duration-300 hover:bg-stone-800"
+              className="inline-flex items-center gap-2.5 rounded-full bg-ink px-6 py-3.5 text-[15px] font-medium text-paper transition-colors duration-300 hover:bg-ink-800"
             >
               <MessageCircle className="h-4 w-4" aria-hidden />
               {t("ctaRequestQuote")}
             </a>
             <a
               href="tel:+902122440605"
-              className="inline-flex items-center gap-2.5 rounded-full border border-stone-400 px-6 py-3.5 text-[15px] font-medium transition-colors duration-300 hover:border-ink"
+              className="inline-flex items-center gap-2.5 rounded-full border border-ink-400 px-6 py-3.5 text-[15px] font-medium transition-colors duration-300 hover:border-ink"
             >
               <Phone className="h-4 w-4" aria-hidden />
               {t("callUs")}
@@ -258,7 +258,7 @@ export default async function ProductDetailPage({ params }: Props) {
                       href={d.url}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-flex items-center gap-1.5 text-stone-700 underline decoration-stone-300 underline-offset-4 transition-colors hover:text-ink hover:decoration-ink"
+                      className="inline-flex items-center gap-1.5 text-ink-700 underline decoration-ink-300 underline-offset-4 transition-colors hover:text-ink hover:decoration-ink"
                     >
                       <FileDown className="h-4 w-4" aria-hidden />
                       {d.label}
@@ -272,21 +272,21 @@ export default async function ProductDetailPage({ params }: Props) {
 
       {/* Şartname */}
       {hasDetail && (
-        <section aria-labelledby="spec-title" className="border-t border-stone-200 bg-stone-50">
+        <section aria-labelledby="spec-title" className="border-t border-ink-200 bg-ink-50">
           <div className="mx-auto grid max-w-page gap-10 px-5 py-16 md:px-10 lg:grid-cols-12 lg:gap-14 lg:py-24">
             <div className="lg:col-span-4">
-              <h2 id="spec-title" className="font-display text-display-md font-medium">
+              <h2 id="spec-title" className=" text-headline-sm font-semibold tracking-[-0.02em]">
                 {t("specTableTitle")}
               </h2>
               {detail!.description && (
-                <p className="mt-5 max-w-[60ch] text-[16px] leading-relaxed text-stone-700 text-pretty">{detail!.description}</p>
+                <p className="mt-5 max-w-[60ch] text-[16px] leading-relaxed text-ink-700 text-pretty">{detail!.description}</p>
               )}
               {detail!.usageAreas.length > 0 && (
                 <div className="mt-8">
-                  <h3 className="text-[13px] font-medium text-stone-600">{t("usageAreasTitle")}</h3>
+                  <h3 className="text-[13px] font-medium text-ink-600">{t("usageAreasTitle")}</h3>
                   <ul className="mt-3 flex flex-wrap gap-2">
                     {detail!.usageAreas.map((area) => (
-                      <li key={area} className="rounded-full border border-stone-300 px-3.5 py-1.5 text-[13px] text-stone-700">
+                      <li key={area} className="rounded-full border border-ink-300 px-3.5 py-1.5 text-[13px] text-ink-700">
                         {area}
                       </li>
                     ))}
@@ -298,12 +298,12 @@ export default async function ProductDetailPage({ params }: Props) {
             <div className="space-y-12 lg:col-span-8">
               {hasTechnicalSpecs && (
                 <div>
-                  <h3 className="font-display text-2xl">{t("technicalSpecs")}</h3>
+                  <h3 className=" text-2xl font-semibold tracking-[-0.02em]">{t("technicalSpecs")}</h3>
                   <table className="mt-4 w-full border-t border-ink text-[15px]">
                     <tbody>
                       {detail!.technicalSpecs.map((s) => (
-                        <tr key={s.label} className="border-b border-stone-300">
-                          <th scope="row" className="w-2/5 py-3.5 pe-6 text-start align-top font-normal text-stone-600">
+                        <tr key={s.label} className="border-b border-ink-300">
+                          <th scope="row" className="w-2/5 py-3.5 pe-6 text-start align-top font-normal text-ink-600">
                             {s.label}
                           </th>
                           <td className="tabular py-3.5 align-top">{s.value}</td>
@@ -315,12 +315,12 @@ export default async function ProductDetailPage({ params }: Props) {
               )}
               {hasFeatures && (
                 <div>
-                  <h3 className="font-display text-2xl">{t("features")}</h3>
+                  <h3 className=" text-2xl font-semibold tracking-[-0.02em]">{t("features")}</h3>
                   <table className="mt-4 w-full border-t border-ink text-[15px]">
                     <tbody>
                       {detail!.features.map((f) => (
-                        <tr key={f.label} className="border-b border-stone-300">
-                          <th scope="row" className="w-2/5 py-3.5 pe-6 text-start align-top font-normal text-stone-600">
+                        <tr key={f.label} className="border-b border-ink-300">
+                          <th scope="row" className="w-2/5 py-3.5 pe-6 text-start align-top font-normal text-ink-600">
                             {f.label}
                           </th>
                           <td className="py-3.5 align-top">{f.value}</td>
@@ -332,10 +332,10 @@ export default async function ProductDetailPage({ params }: Props) {
               )}
               {detail!.downloads && detail!.downloads.length > 0 && (
                 <div>
-                  <h3 className="font-display text-2xl">{t("downloadableMedia")}</h3>
+                  <h3 className=" text-2xl font-semibold tracking-[-0.02em]">{t("downloadableMedia")}</h3>
                   <ul className="mt-4 border-t border-ink">
                     {detail!.downloads.map((d) => (
-                      <li key={d.label} className="border-b border-stone-300">
+                      <li key={d.label} className="border-b border-ink-300">
                         {d.url ? (
                           <a
                             href={d.url}
@@ -344,13 +344,13 @@ export default async function ProductDetailPage({ params }: Props) {
                             className="group flex items-center justify-between gap-4 py-3.5 text-[15px] transition-colors hover:text-ink"
                           >
                             <span className="flex items-center gap-3">
-                              <FileDown className="h-4 w-4 text-stone-500" aria-hidden />
+                              <FileDown className="h-4 w-4 text-ink-500" aria-hidden />
                               {d.label}
                             </span>
                             <ArrowRight className={arrowCls} aria-hidden />
                           </a>
                         ) : (
-                          <span className="flex items-center gap-3 py-3.5 text-[15px] text-stone-600">
+                          <span className="flex items-center gap-3 py-3.5 text-[15px] text-ink-600">
                             <FileDown className="h-4 w-4" aria-hidden />
                             {d.label}
                           </span>
@@ -389,22 +389,22 @@ export default async function ProductDetailPage({ params }: Props) {
       )}
 
       {/* Teklif bandı */}
-      <section className="bg-stone-100">
+      <section className="bg-ink-100">
         <div className="mx-auto flex max-w-page flex-col gap-6 px-5 py-14 md:flex-row md:items-center md:justify-between md:px-10">
-          <p className="max-w-[40ch] font-display text-2xl leading-snug text-balance md:text-3xl">{t("ctaQuote")}</p>
+          <p className="max-w-[40ch] text-2xl leading-snug text-balance md:text-3xl font-semibold tracking-[-0.02em]">{t("ctaQuote")}</p>
           <div className="flex flex-wrap gap-3">
             <a
               href={waQuote}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2.5 rounded-full bg-ink px-6 py-3.5 text-[15px] font-medium text-paper transition-colors duration-300 hover:bg-stone-800"
+              className="inline-flex items-center gap-2.5 rounded-full bg-ink px-6 py-3.5 text-[15px] font-medium text-paper transition-colors duration-300 hover:bg-ink-800"
             >
               <MessageCircle className="h-4 w-4" aria-hidden />
               {t("ctaWhatsApp")}
             </a>
             <Link
               href={`${base}/contact`}
-              className="group inline-flex items-center gap-2 px-2 py-3.5 text-[15px] font-medium underline decoration-stone-400 underline-offset-[6px] hover:decoration-ink"
+              className="group inline-flex items-center gap-2 px-2 py-3.5 text-[15px] font-medium underline decoration-ink-400 underline-offset-[6px] hover:decoration-ink"
             >
               {t("contactForm")}
               <ArrowRight className={arrowCls} aria-hidden />
@@ -416,14 +416,14 @@ export default async function ProductDetailPage({ params }: Props) {
       {relatedProducts.length > 0 && (
         <section className="py-16 md:py-24" aria-labelledby="similar-products-heading">
           <div className="mx-auto max-w-page px-5 md:px-10">
-            <h2 id="similar-products-heading" className="font-display text-display-md font-medium">
+            <h2 id="similar-products-heading" className=" text-headline-sm font-semibold tracking-[-0.02em]">
               {t("similarProducts")}
             </h2>
             <ul className="mt-10 grid grid-cols-2 gap-x-4 gap-y-10 md:grid-cols-4 md:gap-x-6">
               {relatedProducts.map((p) => (
                 <li key={p.id}>
                   <Link href={`${base}/products/${categorySlug}/${p.id}`} className="group block">
-                    <div className="relative aspect-square overflow-hidden bg-stone-100">
+                    <div className="relative aspect-square overflow-hidden bg-ink-100">
                       {/* eslint-disable-next-line @next/next/no-img-element */}
                       <img
                         src={p.listImagePath ?? FALLBACK_IMAGE}
@@ -435,7 +435,7 @@ export default async function ProductDetailPage({ params }: Props) {
                         className="absolute inset-0 h-full w-full object-cover mix-blend-multiply transition-transform duration-700 ease-out-expo group-hover:scale-[1.04]"
                       />
                     </div>
-                    <h3 className="mt-4 border-t border-stone-300 pt-3 text-[15px] font-medium leading-snug text-balance">
+                    <h3 className="mt-4 border-t border-ink-300 pt-3 text-[15px] font-medium leading-snug text-balance">
                       {p.name}
                     </h3>
                   </Link>

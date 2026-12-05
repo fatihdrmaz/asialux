@@ -52,7 +52,7 @@ export default function ProductCategories() {
   };
 
   return (
-    <section className="py-section md:py-section-lg bg-white">
+    <section className="py-section md:py-section-lg bg-paper">
       <motion.div
         initial={{ opacity: 0, y: 40 }}
         whileInView={{ opacity: 1, y: 0 }}
@@ -67,10 +67,10 @@ export default function ProductCategories() {
           transition={{ duration: 0.6 }}
           className="text-center mb-12"
         >
-          <h2 className="text-4xl md:text-5xl font-display font-bold mb-4 text-dark-950">
+          <h2 className="text-4xl md:text-5xl font-bold mb-4 text-ink-950 tracking-[-0.02em]">
             {t("title")}
           </h2>
-          <p className="text-lg text-gray-600 max-w-2xl mx-auto">
+          <p className="text-lg text-ink-600 max-w-2xl mx-auto">
             {t("subtitle")}
           </p>
         </motion.div>
@@ -92,7 +92,7 @@ export default function ProductCategories() {
               >
                 <Link
                   href={locale === "tr" ? `/products/${category.id}` : `/${locale}/products/${category.id}`}
-                  className="group block overflow-hidden rounded-xl border border-gray-200 hover:border-primary-300 hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2 bg-white card-hover"
+                  className="group block overflow-hidden rounded-xl border border-ink-200 hover:border-ink-300 hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2 bg-paper card-hover"
                 >
                   <div className="relative h-[212px] overflow-hidden">
                     <Image
@@ -103,13 +103,13 @@ export default function ProductCategories() {
                       className="object-cover group-hover:scale-110 transition-transform duration-500"
                       sizes="(max-width: 768px) 50vw, 25vw"
                     />
-                    <div className="absolute inset-0 bg-gradient-to-t from-dark-950/50 via-transparent to-transparent" />
+                    <div className="absolute inset-0 bg-gradient-to-t from-ink-950/50 via-transparent to-transparent" />
                   </div>
                   <div className="p-6">
-                    <h3 className="font-semibold text-dark-900 mb-2 group-hover:text-primary-600 transition-colors">
+                    <h3 className="font-semibold text-ink-900 mb-2 group-hover:text-ink transition-colors">
                       {t(categoryKey as any)}
                     </h3>
-                    <p className="text-sm text-gray-600">
+                    <p className="text-sm text-ink-600">
                       {t("productCount", { count: getProductCountByCategory(category.id) })}
                     </p>
                   </div>

@@ -115,9 +115,9 @@ export default function ProductGrid({ categorySlug, products: productsProp }: Pr
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.5, delay: Math.min(index * 0.05, 0.4) }}
-            className="group bg-white rounded-xl overflow-hidden shadow-md hover:shadow-xl transition-shadow duration-300 card-hover"
+            className="group bg-paper rounded-xl overflow-hidden shadow-md hover:shadow-xl transition-shadow duration-300 card-hover"
           >
-            <div className="relative h-[420px] min-h-[420px] w-full overflow-hidden bg-gray-100">
+            <div className="relative h-[420px] min-h-[420px] w-full overflow-hidden bg-ink-100">
               <Image
                 src={getProductImage(product)}
                 alt={product.name}
@@ -128,32 +128,32 @@ export default function ProductGrid({ categorySlug, products: productsProp }: Pr
               />
               {product.isNew && (
                 <div className="absolute top-4 left-4">
-                  <span className="inline-flex items-center rounded-full bg-primary-600/95 text-white text-xs font-semibold px-3 py-1 shadow-md">
+                  <span className="inline-flex items-center rounded-full bg-ink/95 text-paper text-xs font-semibold px-3 py-1 shadow-md">
                     Yeni
                   </span>
                 </div>
               )}
-              <div className="absolute inset-0 bg-gradient-to-t from-dark-950/25 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
+              <div className="absolute inset-0 bg-gradient-to-t from-ink-950/25 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
             </div>
             <div className="p-6 min-h-[140px] flex flex-col justify-end">
-              <span className="text-sm text-primary-600 font-semibold mb-1 block">
+              <span className="text-sm text-ink font-semibold mb-1 block">
                 {product.category}
               </span>
               {showTwoLineName(product.name) ? (
                 <>
-                  <p className="text-lg font-bold text-dark-950 leading-tight group-hover:text-primary-600 transition-colors">
+                  <p className="text-lg font-bold text-ink-950 leading-tight group-hover:text-ink transition-colors">
                     {splitProductName(product.name).series}
                   </p>
-                  <p className="text-lg font-bold text-dark-950 leading-tight group-hover:text-primary-600 transition-colors">
+                  <p className="text-lg font-bold text-ink-950 leading-tight group-hover:text-ink transition-colors">
                     {splitProductName(product.name).model}
                   </p>
                 </>
               ) : (
-                <h3 className="text-lg font-bold text-dark-950 mb-0 group-hover:text-primary-600 transition-colors line-clamp-2">
+                <h3 className="text-lg font-bold text-ink-950 mb-0 group-hover:text-ink transition-colors line-clamp-2">
                   {product.name}
                 </h3>
               )}
-              <p className="text-gray-600 text-sm mt-2">
+              <p className="text-ink-600 text-sm mt-2">
                 {tProducts("cardTagline")}
               </p>
             </div>

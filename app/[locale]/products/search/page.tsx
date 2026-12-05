@@ -38,11 +38,11 @@ export default async function ProductSearchPage({ params, searchParams }: Props)
   const productsHref = locale === "tr" ? "/products" : `/${locale}/products`;
 
   return (
-    <div className="min-h-screen bg-white pt-24 pb-16">
+    <div className="min-h-screen bg-paper pt-24 pb-16">
       <div className="container mx-auto px-4">
         <Link
           href={productsHref}
-          className="inline-flex items-center gap-2 text-gray-600 hover:text-primary-600 mb-8"
+          className="inline-flex items-center gap-2 text-ink-600 hover:text-ink mb-8"
         >
           <ChevronLeft className="w-5 h-5" /> {tDetail("productsBreadcrumb")}
         </Link>
@@ -54,21 +54,21 @@ export default async function ProductSearchPage({ params, searchParams }: Props)
         {query ? (
           <>
             <div className="text-center mb-10">
-              <h1 className="text-3xl md:text-4xl font-display font-bold mb-2 text-dark-950">
+              <h1 className="text-3xl md:text-4xl font-bold mb-2 text-ink-950 tracking-[-0.02em]">
                 {t("searchResultsTitle", { query })}
               </h1>
-              <p className="text-gray-600">
+              <p className="text-ink-600">
                 {t("searchResultsCount", { count: products.length })}
               </p>
             </div>
             {products.length > 0 ? (
               <ProductGrid products={products} />
             ) : (
-              <p className="text-center text-gray-500 py-12">{t("searchByCodeNotFound")}</p>
+              <p className="text-center text-ink-500 py-12">{t("searchByCodeNotFound")}</p>
             )}
           </>
         ) : (
-          <p className="text-center text-gray-500 py-8">{t("searchHint")}</p>
+          <p className="text-center text-ink-500 py-8">{t("searchHint")}</p>
         )}
       </div>
     </div>

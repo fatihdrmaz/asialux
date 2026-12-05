@@ -1,89 +1,96 @@
 import type { Config } from "tailwindcss";
 
 /**
- * Asialux — "Mekân hikâyesi" görsel dünyası.
- * Açık zemin (kâğıt + taş tonları), mürekkep metin, tek vurgu: logo camgöbeği (#019EE2).
- * Vurgu yalnızca odak halkası, seçim, aktif gezinme çizgisi ve fotoğraf üstü armatür noktalarında.
+ * Asialux — Yön A2 "Işık stüdyosu" tasarım tokenları.
+ * Değerlerin kaynağı app/globals.css içindeki CSS değişkenleri; burada yalnız adlandırılır.
+ * Kural ve gerekçeler: DESIGN.md.
  *
- * `primary` ve `dark` eski sayfalarla uyum için korunur ama artık nötr taş / mürekkep
- * skalasına bağlıdır (eski #1d4ed8 mavisi kaldırıldı).
+ * Renk:
+ *   paper   sayfa zemini (beyaz)
+ *   surface gri bant, footer, menü kapsülü
+ *   ink     metin ve birincil düğme; ink-50…950 nötr gri skala (soğuk grafit)
+ *   accent  logo camgöbeği — yalnız "nokta" (ok halkası, anahtar, odak halkası)
+ *   light   sıcak ışık — yalnız gerçek bir armatürün ışık efektlerinde
  */
-const stone = {
-  50: "#f7f4f0",
-  100: "#efeae3",
-  200: "#e3dcd2",
-  300: "#cfc6b9",
-  400: "#a99e90",
-  500: "#867b6e",
-  600: "#6b6157",
-  700: "#544c44",
-  800: "#3a352f",
-  900: "#272320",
-  950: "#1c1a18",
+/** CSS değişkenleri "R G B" kanalları tutar; böylece `bg-ink/40` gibi opaklık ekleri çalışır. */
+const c = (v: string) => `rgb(var(${v}) / <alpha-value>)`;
+
+const ink = {
+  50: c("--ink-50"),
+  100: c("--ink-100"),
+  200: c("--ink-200"),
+  300: c("--ink-300"),
+  400: c("--ink-400"),
+  500: c("--ink-500"),
+  600: c("--ink-600"),
+  700: c("--ink-700"),
+  800: c("--ink-800"),
+  900: c("--ink-900"),
+  950: c("--ink-950"),
+  DEFAULT: c("--ink-950"),
 };
 
 const config: Config = {
-  content: [
-    "./pages/**/*.{js,ts,jsx,tsx,mdx}",
-    "./components/**/*.{js,ts,jsx,tsx,mdx}",
-    "./app/**/*.{js,ts,jsx,tsx,mdx}",
-  ],
+  content: ["./components/**/*.{js,ts,jsx,tsx,mdx}", "./app/**/*.{js,ts,jsx,tsx,mdx}"],
   theme: {
     extend: {
       colors: {
-        paper: "#faf8f5",
-        ink: "#1c1a18",
-        stone,
+        paper: c("--paper"),
+        surface: c("--surface"),
+        ink,
+        muted: c("--ink-600"),
+        line: {
+          DEFAULT: c("--line"),
+          soft: c("--line-soft"),
+          strong: c("--line-strong"),
+        },
         accent: {
-          DEFAULT: "#019ee2",
-          ink: "#00709f",
-          wash: "#e5f4fb",
+          DEFAULT: c("--accent"),
+          ink: c("--accent-ink"),
         },
-        primary: {
-          50: stone[50],
-          100: stone[100],
-          200: stone[200],
-          300: stone[300],
-          400: stone[400],
-          500: stone[700],
-          600: stone[950],
-          700: stone[800],
-          800: stone[900],
-          900: stone[950],
+        light: {
+          DEFAULT: c("--light"),
+          soft: c("--light-soft"),
         },
-        dark: {
-          50: stone[50],
-          100: stone[100],
-          200: stone[200],
-          300: stone[300],
-          400: stone[400],
-          500: stone[500],
-          600: stone[600],
-          700: stone[700],
-          800: stone[800],
-          900: stone[900],
-          950: stone[950],
-        },
-      },
-      spacing: {
-        section: "5rem",
-        "section-lg": "8rem",
       },
       fontFamily: {
-        sans: ["var(--font-text)", "system-ui", "sans-serif"],
-        display: ["var(--font-display)", "Georgia", "serif"],
+        sans: ["var(--font-sans)"],
       },
       fontSize: {
-        "display-xl": ["clamp(3rem, 7vw, 6rem)", { lineHeight: "0.98", letterSpacing: "-0.02em" }],
-        "display-lg": ["clamp(2.25rem, 4.5vw, 4rem)", { lineHeight: "1.02", letterSpacing: "-0.015em" }],
-        "display-md": ["clamp(1.875rem, 3vw, 2.75rem)", { lineHeight: "1.08", letterSpacing: "-0.01em" }],
+        /* clamp: [boyut, { satır yüksekliği, harf aralığı }] — DESIGN.md › Typography */
+        display: ["clamp(2.75rem, 5.4vw, 5rem)", { lineHeight: "0.98", letterSpacing: "-0.035em" }],
+        headline: ["clamp(2rem, 3.6vw, 3.25rem)", { lineHeight: "1.02", letterSpacing: "-0.03em" }],
+        "headline-sm": ["clamp(1.5rem, 2.4vw, 2.25rem)", { lineHeight: "1.06", letterSpacing: "-0.025em" }],
+        figure: ["clamp(3rem, 5.4vw, 5.25rem)", { lineHeight: "1", letterSpacing: "-0.04em" }],
+        title: ["1.0625rem", { lineHeight: "1.3", letterSpacing: "-0.01em" }],
+        body: ["1.0625rem", { lineHeight: "1.65" }],
+        label: ["0.8125rem", { lineHeight: "1.4" }],
+      },
+      spacing: {
+        gutter: "1.25rem",
+        "gutter-md": "2.5rem",
+        section: "5rem",
+        "section-lg": "7rem",
+        header: "4.75rem",
       },
       maxWidth: {
-        page: "88rem",
+        page: "1440px",
+        prose: "44ch",
+      },
+      borderRadius: {
+        tile: "22px",
+        card: "28px",
+        frame: "32px",
+      },
+      boxShadow: {
+        float: "0 24px 60px -24px rgba(15, 17, 21, 0.35)",
+        chip: "0 6px 16px -8px rgba(15, 17, 21, 0.4)",
+        menu: "0 18px 40px -20px rgba(15, 17, 21, 0.35)",
+        dialog: "0 30px 80px -30px rgba(15, 17, 21, 0.6)",
+        hairline: "0 1px 0 var(--line)",
       },
       transitionTimingFunction: {
         "out-expo": "cubic-bezier(0.16, 1, 0.3, 1)",
-        "out-quart": "cubic-bezier(0.25, 1, 0.5, 1)",
       },
       keyframes: {
         "fade-in": {

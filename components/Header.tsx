@@ -1,316 +1,330 @@
 "use client";
 
-import { useState, useEffect, useRef, useCallback } from "react";
+/**
+ * Site header (DESIGN.md › Navigation): beyaz, 76 px, sabit.
+ * Ortada gri kapsül menü (hover'da beyaz hap, aktif sayfa beyaz hap + camgöbeği nokta),
+ * sağda "Ürün kodu ara" hapı (⌘K / Ctrl+K), dil seçici ve mürekkep "Teklif alın" (WhatsApp).
+ * Mobilde tam ekran menü.
+ */
+import { useCallback, useEffect, useRef, useState } from "react";
 import { createPortal } from "react-dom";
 import Link from "next/link";
 import Image from "next/image";
 import { usePathname } from "next/navigation";
-import { useTranslations, useLocale } from "next-intl";
-import { Menu, X, Search, ChevronDown } from "lucide-react";
+import { useLocale, useTranslations } from "next-intl";
+import { ChevronDown, Menu, Search, X } from "lucide-react";
 import { locales, type Locale } from "@/i18n";
 import ProductCodeSearch from "@/components/ProductCodeSearch";
+import Magnet from "@/components/ui/reactbits/Magnet";
 import { localePath as toLocalePath } from "@/lib/paths";
+import { NAV, whatsappUrl } from "@/data/site";
+import { DEFAULT_MESSAGE, useWhatsAppMessage } from "@/contexts/WhatsAppMessageContext";
+import { setScrollLock, useScrolled } from "@/components/motion/hooks";
 
-const localeNames: Record<Locale, string> = {
+const LOCALE_NAMES: Record<Locale, string> = {
   tr: "Türkçe",
   en: "English",
   ar: "العربية",
 };
 
-type LenisLike = { stop: () => void; start: () => void };
-
-function setScrollLock(locked: boolean) {
-  document.body.style.overflow = locked ? "hidden" : "";
-  const lenis = (window as unknown as { __lenis?: LenisLike }).__lenis;
-  if (lenis) {
-    if (locked) lenis.stop();
-    else lenis.start();
-  }
+function switchLocaleHref(current: Locale, next: Locale): string {
+  const path = window.location.pathname;
+  const withoutLocale = current === "tr" ? path : path.replace(new RegExp(`^/${current}(?=/|$)`), "") || "/";
+  return toLocalePath(next, withoutLocale || "/") + window.location.search;
 }
 
 export default function Header() {
   const t = useTranslations("nav");
-  const locale = useLocale();
+  const locale = useLocale() as Locale;
   const pathname = usePathname();
-  const [isMenuOpen, setIsMenuOpen] = useState(false);
-  const [isScrolled, setIsScrolled] = useState(false);
-  const [isLangMenuOpen, setIsLangMenuOpen] = useState(false);
-  const [isSearchOpen, setIsSearchOpen] = useState(false);
-  const [mounted, setMounted] = useState(false);
+  const scrolled = useScrolled(12);
+  const wa = useWhatsAppMessage();
+  const quoteHref = whatsappUrl(wa?.message ?? DEFAULT_MESSAGE);
 
+  const [menuOpen, setMenuOpen] = useState(false);
+  const [searchOpen, setSearchOpen] = useState(false);
+  const [langOpen, setLangOpen] = useState(false);
+  const [mounted, setMounted] = useState(false);
   const langMenuRef = useRef<HTMLDivElement>(null);
   const langButtonRef = useRef<HTMLButtonElement>(null);
+  const searchTriggerRef = useRef<HTMLElement | null>(null);
 
   useEffect(() => setMounted(true), []);
 
+  // ⌘K / Ctrl+K: ürün kodu araması
   useEffect(() => {
-    const handleKeyDown = (e: KeyboardEvent) => {
-      if ((e.metaKey || e.ctrlKey) && e.key === "k") {
+    const onKey = (e: KeyboardEvent) => {
+      if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === "k") {
         e.preventDefault();
-        setIsSearchOpen(true);
+        searchTriggerRef.current = document.activeElement as HTMLElement;
+        setSearchOpen(true);
       }
     };
-    document.addEventListener("keydown", handleKeyDown);
-    return () => document.removeEventListener("keydown", handleKeyDown);
+    document.addEventListener("keydown", onKey);
+    return () => document.removeEventListener("keydown", onKey);
   }, []);
 
+  // Dil menüsü: dışarı tıklama ve Esc ile kapanır
   useEffect(() => {
-    const handleScroll = () => setIsScrolled(window.scrollY > 12);
-    handleScroll();
-    window.addEventListener("scroll", handleScroll, { passive: true });
-    return () => window.removeEventListener("scroll", handleScroll);
-  }, []);
-
-  useEffect(() => {
-    if (!isLangMenuOpen) return;
-    const handleClickOutside = (e: MouseEvent) => {
-      if (
-        langMenuRef.current &&
-        !langMenuRef.current.contains(e.target as Node) &&
-        langButtonRef.current &&
-        !langButtonRef.current.contains(e.target as Node)
-      ) {
-        setIsLangMenuOpen(false);
-      }
+    if (!langOpen) return;
+    const onDown = (e: MouseEvent) => {
+      const target = e.target as Node;
+      if (!langMenuRef.current?.contains(target) && !langButtonRef.current?.contains(target)) setLangOpen(false);
     };
-    const handleEscape = (e: KeyboardEvent) => {
+    const onKey = (e: KeyboardEvent) => {
       if (e.key === "Escape") {
-        setIsLangMenuOpen(false);
+        setLangOpen(false);
         langButtonRef.current?.focus();
       }
     };
-    document.addEventListener("mousedown", handleClickOutside);
-    document.addEventListener("keydown", handleEscape);
+    document.addEventListener("mousedown", onDown);
+    document.addEventListener("keydown", onKey);
     return () => {
-      document.removeEventListener("mousedown", handleClickOutside);
-      document.removeEventListener("keydown", handleEscape);
+      document.removeEventListener("mousedown", onDown);
+      document.removeEventListener("keydown", onKey);
     };
-  }, [isLangMenuOpen]);
+  }, [langOpen]);
 
+  // Menü veya arama açıkken kaydırma kilidi; Esc kapatır ve odağı geri verir
   useEffect(() => {
-    setScrollLock(isMenuOpen || isSearchOpen);
-    const handleEscape = (e: KeyboardEvent) => {
-      if (e.key === "Escape") {
-        if (isSearchOpen) setIsSearchOpen(false);
-        else if (isMenuOpen) setIsMenuOpen(false);
-      }
+    setScrollLock(menuOpen || searchOpen);
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key !== "Escape") return;
+      if (searchOpen) {
+        setSearchOpen(false);
+        searchTriggerRef.current?.focus();
+      } else if (menuOpen) setMenuOpen(false);
     };
-    document.addEventListener("keydown", handleEscape);
+    document.addEventListener("keydown", onKey);
     return () => {
       setScrollLock(false);
-      document.removeEventListener("keydown", handleEscape);
+      document.removeEventListener("keydown", onKey);
     };
-  }, [isMenuOpen, isSearchOpen]);
+  }, [menuOpen, searchOpen]);
 
-  // Sayfa değişince mobil menüyü kapat
-  useEffect(() => setIsMenuOpen(false), [pathname]);
+  useEffect(() => setMenuOpen(false), [pathname]);
 
-  const closeMobileMenu = useCallback(() => setIsMenuOpen(false), []);
-
-  const toggleLocale = (newLocale: Locale) => {
-    const current = window.location.pathname;
-    let pathWithoutLocale = current;
-    if (locale !== "tr") {
-      pathWithoutLocale = current.replace(new RegExp(`^/${locale}(?=/|$)`), "") || "/";
-    }
-    window.location.href = toLocalePath(newLocale, pathWithoutLocale || "/");
-  };
-
-  const localePath = (path: string) => toLocalePath(locale, path);
-
-  const items = [
-    { href: "/", label: t("home") },
-    { href: "/about", label: t("about") },
-    { href: "/products", label: t("products") },
-    { href: "/applications", label: t("applications") },
-    { href: "/blog", label: t("blog") },
-    { href: "/contact", label: t("contact") },
-  ];
-
+  const lp = useCallback((path: string) => toLocalePath(locale, path), [locale]);
   const isActive = (href: string) => {
-    const full = localePath(href);
-    if (href === "/") return pathname === full;
+    const full = lp(href);
     return pathname === full || pathname.startsWith(`${full}/`);
   };
-
-  // Tasarım önizleme rotaları (/preview/a|b|c) kendi header'ını çizer.
-  if (pathname.includes("/preview/")) return null;
+  const openSearch = (e: React.MouseEvent<HTMLElement>) => {
+    searchTriggerRef.current = e.currentTarget;
+    setMenuOpen(false);
+    setSearchOpen(true);
+  };
+  const closeSearch = () => {
+    setSearchOpen(false);
+    searchTriggerRef.current?.focus();
+  };
 
   return (
-    <header
-      className={`fixed inset-x-0 top-0 z-[100] bg-paper/95 transition-[box-shadow,background-color] duration-500 ease-out-expo supports-[backdrop-filter]:bg-paper/85 supports-[backdrop-filter]:backdrop-blur-md ${
-        isScrolled ? "shadow-[0_1px_0_0_#e3dcd2]" : ""
-      }`}
-    >
-      <nav className="mx-auto flex h-[72px] max-w-page items-center justify-between gap-6 px-5 md:h-20 md:px-10">
-        <Link href={localePath("/")} className="flex shrink-0 items-center" aria-label="Asialux">
-          <Image
-            src="/images/logo-w.webp"
-            alt="Asialux"
-            width={405}
-            height={70}
-            priority
-            className="h-8 w-auto md:h-9"
-          />
-        </Link>
+    <>
+      <a
+        href="#main"
+        className="fixed start-3 top-3 z-[200] -translate-y-24 rounded-full bg-ink px-5 py-3 text-[14px] font-medium text-paper transition-transform focus:translate-y-0"
+      >
+        {t("skip")}
+      </a>
+      <header
+        className={`fixed inset-x-0 top-0 z-[100] bg-paper/90 backdrop-blur-xl transition-shadow duration-500 ${scrolled || menuOpen ? "shadow-hairline" : ""}`}
+      >
+        <div className="mx-auto flex h-header max-w-page items-center gap-6 px-gutter md:px-gutter-md lg:gap-8">
+          <Link href={lp("/")} className="shrink-0" aria-label={t("homeAria")}>
+            <Image src="/images/logo-w.webp" alt="Asialux" width={405} height={70} priority className="h-8 w-auto" />
+          </Link>
 
-        <ul className="hidden items-center gap-8 lg:flex xl:gap-10">
-          {items.map((item) => {
-            const active = isActive(item.href);
-            return (
-              <li key={item.href}>
-                <Link
-                  href={localePath(item.href)}
-                  aria-current={active ? "page" : undefined}
-                  className={`relative py-2 text-[15px] transition-colors duration-300 after:absolute after:inset-x-0 after:-bottom-0.5 after:h-px after:origin-[var(--o)] after:scale-x-0 after:transition-transform after:duration-500 after:ease-out-expo hover:text-ink hover:after:scale-x-100 [--o:left] rtl:[--o:right] ${
-                    active
-                      ? "text-ink after:scale-x-100 after:bg-accent"
-                      : "text-stone-600 after:bg-ink"
-                  }`}
-                >
-                  {item.label}
-                </Link>
-              </li>
-            );
-          })}
-        </ul>
+          <nav className="hidden flex-1 justify-center lg:flex" aria-label={t("mainNav")}>
+            <ul className="flex items-center gap-1 rounded-full bg-surface p-1">
+              {NAV.map((n) => {
+                const active = isActive(n.href);
+                return (
+                  <li key={n.href}>
+                    <Link
+                      href={lp(n.href)}
+                      aria-current={active ? "page" : undefined}
+                      className={`flex items-center gap-2 rounded-full px-4 py-2 text-[14px] font-medium transition-[background-color,color,box-shadow] duration-300 hover:bg-paper hover:text-ink hover:shadow-[0_1px_2px_rgb(var(--ink-950)/0.06)] ${
+                        active ? "bg-paper text-ink shadow-[0_1px_2px_rgb(var(--ink-950)/0.06)]" : "text-ink-700"
+                      }`}
+                    >
+                      {active && <span className="h-1.5 w-1.5 rounded-full bg-accent" aria-hidden />}
+                      {t(n.key)}
+                    </Link>
+                  </li>
+                );
+              })}
+            </ul>
+          </nav>
 
-        <div className="flex items-center gap-1 md:gap-2">
-          <button
-            type="button"
-            onClick={() => setIsSearchOpen(true)}
-            className="rounded-full p-2.5 text-stone-700 transition-colors hover:bg-stone-100 hover:text-ink"
-            aria-label={t("search")}
-          >
-            <Search className="h-5 w-5" />
-          </button>
-
-          <div className="relative hidden lg:block">
+          <div className="ms-auto flex items-center gap-1.5 lg:ms-0">
             <button
-              ref={langButtonRef}
               type="button"
-              onClick={() => setIsLangMenuOpen(!isLangMenuOpen)}
-              className="flex items-center gap-1 rounded-full px-3 py-2 text-[14px] font-medium uppercase text-stone-700 transition-colors hover:bg-stone-100 hover:text-ink"
-              aria-expanded={isLangMenuOpen}
-              aria-haspopup="true"
+              onClick={openSearch}
+              className="hidden min-h-11 items-center gap-2 rounded-full border border-line px-4 text-[14px] text-ink-600 transition-colors hover:border-ink hover:text-ink md:flex"
             >
-              {locale}
-              <ChevronDown className={`h-4 w-4 transition-transform duration-300 ${isLangMenuOpen ? "rotate-180" : ""}`} aria-hidden />
+              <Search className="h-4 w-4" aria-hidden />
+              {t("searchCode")}
             </button>
-            {isLangMenuOpen && (
-              <div
-                ref={langMenuRef}
-                className="absolute end-0 mt-2 w-40 animate-fade-in rounded-xl border border-stone-200 bg-paper py-1.5 shadow-[0_18px_40px_-20px_rgba(28,26,24,0.35)]"
-                role="menu"
-              >
-                {locales.map((loc) => (
-                  <button
-                    key={loc}
-                    type="button"
-                    role="menuitem"
-                    lang={loc}
-                    onClick={() => {
-                      toggleLocale(loc);
-                      setIsLangMenuOpen(false);
-                    }}
-                    className={`flex w-full items-center justify-between px-4 py-2 text-start text-[14px] transition-colors hover:bg-stone-100 ${
-                      locale === loc ? "font-medium text-ink" : "text-stone-600"
-                    }`}
-                  >
-                    {localeNames[loc]}
-                    {locale === loc && <span className="h-1.5 w-1.5 rounded-full bg-accent" aria-hidden />}
-                  </button>
-                ))}
-              </div>
-            )}
-          </div>
-
-          <button
-            type="button"
-            onClick={() => setIsMenuOpen(!isMenuOpen)}
-            className="rounded-full p-2.5 text-ink transition-colors hover:bg-stone-100 lg:hidden"
-            aria-label="Menu"
-            aria-expanded={isMenuOpen}
-          >
-            {isMenuOpen ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
-          </button>
-        </div>
-      </nav>
-
-      {mounted &&
-        isSearchOpen &&
-        createPortal(
-          <div className="fixed inset-0 z-[10000] flex items-start justify-center px-4 pt-24" dir={locale === "ar" ? "rtl" : "ltr"}>
-            <div className="absolute inset-0 bg-ink/40" onClick={() => setIsSearchOpen(false)} aria-hidden />
-            <div
-              className="relative w-full max-w-xl animate-fade-in rounded-2xl bg-paper p-6 shadow-[0_30px_80px_-30px_rgba(28,26,24,0.6)]"
-              role="dialog"
-              aria-modal="true"
-              aria-label={t("search")}
+            <button
+              type="button"
+              onClick={openSearch}
+              className="flex h-11 w-11 items-center justify-center rounded-full text-ink-700 transition-colors hover:bg-surface hover:text-ink md:hidden"
+              aria-label={t("searchCode")}
             >
-              <div className="mb-4 flex items-center justify-between">
-                <h2 className="font-display text-2xl">{t("search")}</h2>
-                <button
-                  type="button"
-                  onClick={() => setIsSearchOpen(false)}
-                  className="rounded-full p-2 text-stone-600 transition-colors hover:bg-stone-100 hover:text-ink"
-                  aria-label="Close"
-                >
-                  <X className="h-5 w-5" />
-                </button>
-              </div>
-              <ProductCodeSearch onSubmitSuccess={() => setIsSearchOpen(false)} autoFocus />
+              <Search className="h-5 w-5" aria-hidden />
+            </button>
+
+            <div className="relative hidden lg:block">
+              <button
+                ref={langButtonRef}
+                type="button"
+                onClick={() => setLangOpen((v) => !v)}
+                className="flex min-h-11 items-center gap-1 rounded-full px-3 text-[14px] font-medium uppercase text-ink-700 transition-colors hover:bg-surface hover:text-ink"
+                aria-expanded={langOpen}
+                aria-haspopup="menu"
+                aria-label={t("language")}
+              >
+                {locale}
+                <ChevronDown className={`h-4 w-4 transition-transform duration-300 ${langOpen ? "rotate-180" : ""}`} aria-hidden />
+              </button>
+              {langOpen && (
+                <div ref={langMenuRef} role="menu" className="absolute end-0 mt-2 w-44 animate-fade-in rounded-2xl border border-line bg-paper p-1.5 shadow-menu">
+                  {locales.map((loc) => (
+                    <a
+                      key={loc}
+                      role="menuitem"
+                      lang={loc}
+                      href={toLocalePath(loc, "/")}
+                      onClick={(e) => {
+                        e.preventDefault();
+                        window.location.href = switchLocaleHref(locale, loc);
+                      }}
+                      aria-current={locale === loc ? "true" : undefined}
+                      className={`flex items-center justify-between rounded-xl px-3.5 py-2.5 text-[14px] transition-colors hover:bg-surface ${
+                        locale === loc ? "font-medium text-ink" : "text-ink-600"
+                      }`}
+                    >
+                      {LOCALE_NAMES[loc]}
+                      {locale === loc && <span className="h-1.5 w-1.5 rounded-full bg-accent" aria-hidden />}
+                    </a>
+                  ))}
+                </div>
+              )}
             </div>
-          </div>,
-          document.body
-        )}
+
+            <div className="hidden sm:block">
+              <Magnet padding={40} magnetStrength={4} maxOffset={8}>
+                <a
+                  href={quoteHref}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="flex min-h-11 items-center whitespace-nowrap rounded-full bg-ink px-5 text-[14px] font-medium text-paper transition-colors hover:bg-ink-800"
+                >
+                  {t("quote")}
+                </a>
+              </Magnet>
+            </div>
+
+            <button
+              type="button"
+              className="flex h-11 w-11 items-center justify-center rounded-full text-ink transition-colors hover:bg-surface lg:hidden"
+              aria-label={menuOpen ? t("closeMenu") : t("openMenu")}
+              aria-expanded={menuOpen}
+              aria-controls="mobile-menu"
+              onClick={() => setMenuOpen((v) => !v)}
+            >
+              {menuOpen ? <X className="h-6 w-6" aria-hidden /> : <Menu className="h-6 w-6" aria-hidden />}
+            </button>
+          </div>
+        </div>
+      </header>
 
       {mounted &&
         createPortal(
           <div
-            className={`fixed inset-x-0 bottom-0 top-[72px] z-[9999] overflow-y-auto bg-paper transition-[opacity,transform] duration-500 ease-out-expo lg:hidden ${
-              isMenuOpen ? "translate-y-0 opacity-100" : "pointer-events-none -translate-y-3 opacity-0"
+            id="mobile-menu"
+            className={`fixed inset-x-0 bottom-0 top-header z-[99] overflow-y-auto bg-paper transition-[opacity,transform,visibility] duration-500 ease-out-expo lg:hidden ${
+              menuOpen ? "visible translate-y-0 opacity-100" : "pointer-events-none invisible -translate-y-3 opacity-0"
             }`}
             dir={locale === "ar" ? "rtl" : "ltr"}
-            aria-hidden={!isMenuOpen}
+            aria-hidden={!menuOpen}
           >
-            <ul className="px-5 pb-10 pt-6">
-              {items.map((item) => (
-                <li key={item.href} className="border-b border-stone-200">
-                  <Link
-                    href={localePath(item.href)}
-                    onClick={closeMobileMenu}
-                    tabIndex={isMenuOpen ? 0 : -1}
-                    aria-current={isActive(item.href) ? "page" : undefined}
-                    className={`block py-4 font-display text-3xl ${isActive(item.href) ? "text-ink" : "text-stone-700"}`}
-                  >
-                    {item.label}
-                  </Link>
-                </li>
-              ))}
-            </ul>
-            <div className="flex flex-wrap gap-2 px-5">
-              {locales.map((loc) => (
-                <button
-                  key={loc}
-                  type="button"
-                  lang={loc}
-                  tabIndex={isMenuOpen ? 0 : -1}
-                  onClick={() => {
-                    toggleLocale(loc);
-                    closeMobileMenu();
-                  }}
-                  className={`rounded-full border px-4 py-2 text-[14px] transition-colors ${
-                    locale === loc ? "border-ink bg-ink text-paper" : "border-stone-300 text-stone-700 hover:border-ink"
-                  }`}
-                >
-                  {localeNames[loc]}
-                </button>
-              ))}
+            <nav aria-label={t("mainNav")} className="px-gutter pt-4">
+              <ul>
+                {NAV.map((n) => (
+                  <li key={n.href} className="border-b border-line-soft">
+                    <Link
+                      href={lp(n.href)}
+                      onClick={() => setMenuOpen(false)}
+                      aria-current={isActive(n.href) ? "page" : undefined}
+                      className="flex items-center justify-between py-4 text-2xl font-semibold tracking-[-0.02em]"
+                    >
+                      {t(n.key)}
+                      {isActive(n.href) && <span className="h-2 w-2 rounded-full bg-accent" aria-hidden />}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </nav>
+            <div className="flex flex-col gap-3 px-gutter pb-10 pt-8">
+              <a
+                href={quoteHref}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex min-h-[52px] items-center justify-center rounded-full bg-ink px-6 text-[15px] font-medium text-paper sm:hidden"
+              >
+                {t("quote")}
+              </a>
+              <ul className="flex flex-wrap gap-2 pt-2" aria-label={t("language")}>
+                {locales.map((loc) => (
+                  <li key={loc}>
+                    <a
+                      lang={loc}
+                      href={toLocalePath(loc, "/")}
+                      onClick={(e) => {
+                        e.preventDefault();
+                        window.location.href = switchLocaleHref(locale, loc);
+                      }}
+                      aria-current={locale === loc ? "true" : undefined}
+                      className={`flex min-h-11 items-center rounded-full border px-4 text-[14px] transition-colors ${
+                        locale === loc ? "border-ink bg-ink text-paper" : "border-line text-ink-700 hover:border-ink"
+                      }`}
+                    >
+                      {LOCALE_NAMES[loc]}
+                    </a>
+                  </li>
+                ))}
+              </ul>
             </div>
           </div>,
           document.body
         )}
-    </header>
+
+      {mounted &&
+        searchOpen &&
+        createPortal(
+          <div className="fixed inset-0 z-[300] flex items-start justify-center px-4 pt-24" dir={locale === "ar" ? "rtl" : "ltr"}>
+            <div className="absolute inset-0 bg-ink/40" onClick={closeSearch} aria-hidden />
+            <div className="relative w-full max-w-xl animate-fade-in rounded-frame bg-paper p-6 shadow-dialog md:p-8" role="dialog" aria-modal="true" aria-labelledby="search-title">
+              <div className="mb-5 flex items-center justify-between gap-4">
+                <h2 id="search-title" className="text-headline-sm font-bold">
+                  {t("searchCode")}
+                </h2>
+                <button
+                  type="button"
+                  onClick={closeSearch}
+                  className="flex h-11 w-11 items-center justify-center rounded-full text-ink-600 transition-colors hover:bg-surface hover:text-ink"
+                  aria-label={t("close")}
+                >
+                  <X className="h-5 w-5" aria-hidden />
+                </button>
+              </div>
+              <ProductCodeSearch onSubmitSuccess={() => setSearchOpen(false)} autoFocus />
+            </div>
+          </div>,
+          document.body
+        )}
+    </>
   );
 }

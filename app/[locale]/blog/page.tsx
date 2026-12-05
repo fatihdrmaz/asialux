@@ -31,13 +31,13 @@ export default async function BlogPage({ params }: Props) {
     locale === "ar" ? "ar-EG" : locale === "en" ? "en-GB" : "tr-TR";
 
   return (
-    <div className="pt-24 pb-16 min-h-screen bg-white">
+    <div className="pt-24 pb-16 min-h-screen bg-paper">
       <div className="container mx-auto px-4">
         <div className="text-center mb-16">
-          <h1 className="text-4xl md:text-5xl font-display font-bold mb-4 text-dark-950">
+          <h1 className="text-4xl md:text-5xl font-bold mb-4 text-ink-950 tracking-[-0.02em]">
             {t("title")}
           </h1>
-          <p className="text-lg text-gray-600 max-w-2xl mx-auto">
+          <p className="text-lg text-ink-600 max-w-2xl mx-auto">
             {t("subtitle")}
           </p>
         </div>
@@ -49,7 +49,7 @@ export default async function BlogPage({ params }: Props) {
             return (
               <article
                 key={post.slug}
-                className="group bg-white rounded-2xl border border-gray-200 overflow-hidden hover:shadow-xl hover:border-primary-200 transition-all duration-300"
+                className="group bg-paper rounded-2xl border border-ink-200 overflow-hidden hover:shadow-xl hover:border-ink-200 transition-all duration-300"
               >
                 <Link
                   href={
@@ -69,16 +69,16 @@ export default async function BlogPage({ params }: Props) {
                     />
                   </div>
                   <div className="p-6">
-                    <time className="text-sm text-gray-500">
+                    <time className="text-sm text-ink-500">
                       {new Date(post.date).toLocaleDateString(dateLocale)}
                     </time>
-                    <h2 className="text-xl font-bold text-dark-950 mt-2 mb-2 group-hover:text-primary-600 transition-colors">
+                    <h2 className="text-xl font-bold text-ink-950 mt-2 mb-2 group-hover:text-ink transition-colors">
                       {content.title}
                     </h2>
-                    <p className="text-gray-600 text-sm leading-relaxed line-clamp-3">
+                    <p className="text-ink-600 text-sm leading-relaxed line-clamp-3">
                       {content.excerpt}
                     </p>
-                    <span className="inline-flex items-center gap-1 mt-4 text-primary-600 font-medium text-sm">
+                    <span className="inline-flex items-center gap-1 mt-4 text-ink font-medium text-sm">
                       {t("readMore")} <ArrowRight className="w-4 h-4" />
                     </span>
                   </div>

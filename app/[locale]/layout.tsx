@@ -1,9 +1,4 @@
-import {
-  Cormorant_Garamond,
-  Commissioner,
-  Noto_Naskh_Arabic,
-  IBM_Plex_Sans_Arabic,
-} from "next/font/google";
+import { Onest, IBM_Plex_Sans_Arabic } from "next/font/google";
 import { Analytics } from "@vercel/analytics/next";
 import { SpeedInsights } from "@vercel/speed-insights/next";
 import { NextIntlClientProvider } from "next-intl";
@@ -18,32 +13,18 @@ import Footer from "@/components/Footer";
 import WhatsAppButton from "@/components/WhatsAppButton";
 import MotionRoot from "@/components/motion/MotionRoot";
 
-// `subsets` yalnız preload edilecekleri belirler; latin-ext (Türkçe ş/ğ/İ) ve Kiril yüzleri
-// CSS'te unicode-range ile yine tanımlıdır, ihtiyaç olunca yüklenir.
-const cormorant = Cormorant_Garamond({
-  subsets: ["latin"],
-  weight: ["400", "500"],
-  variable: "--font-cormorant",
+// `subsets` yalnız preload edilecekleri belirler; latin-ext (Türkçe ş/ğ/İ) yüzü CSS'te
+// unicode-range ile yine tanımlıdır, ihtiyaç olunca yüklenir.
+const onest = Onest({
+  subsets: ["latin", "latin-ext"],
+  weight: ["400", "500", "600", "700"],
+  variable: "--font-onest",
   display: "swap",
-});
-
-const commissioner = Commissioner({
-  subsets: ["latin"],
-  variable: "--font-commissioner",
-  display: "swap",
-});
-
-const naskh = Noto_Naskh_Arabic({
-  subsets: ["arabic"],
-  weight: ["400", "500", "600"],
-  variable: "--font-naskh",
-  display: "swap",
-  preload: false,
 });
 
 const plexArabic = IBM_Plex_Sans_Arabic({
   subsets: ["arabic"],
-  weight: ["400", "500", "600"],
+  weight: ["400", "500", "600", "700"],
   variable: "--font-plex-arabic",
   display: "swap",
   preload: false,
@@ -69,13 +50,11 @@ export default async function LocaleLayout({
   setRequestLocale(locale);
   const messages = await getMessages();
   const isRtl = locale === "ar";
-  const fontVars = [cormorant.variable, commissioner.variable, isRtl ? naskh.variable : "", isRtl ? plexArabic.variable : ""]
-    .filter(Boolean)
-    .join(" ");
+  const fontVars = isRtl ? `${onest.variable} ${plexArabic.variable}` : onest.variable;
 
   return (
     <html lang={locale} dir={isRtl ? "rtl" : "ltr"} className={fontVars} suppressHydrationWarning>
-      <body className="min-h-screen bg-paper font-sans text-ink antialiased">
+      <body className="min-h-screen overflow-x-clip bg-paper font-sans text-ink antialiased">
         <ReCaptchaProvider>
           <GoogleAnalytics />
           <NextIntlClientProvider key={locale} locale={locale} messages={messages}>

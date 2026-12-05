@@ -51,11 +51,11 @@ export default async function BlogPostPage({ params }: Props) {
     locale === "ar" ? "ar-EG" : locale === "en" ? "en-GB" : "tr-TR";
 
   return (
-    <div className="pt-24 pb-16 min-h-screen bg-white">
+    <div className="pt-24 pb-16 min-h-screen bg-paper">
       <article className="container mx-auto px-4 max-w-3xl">
         <Link
           href={locale === "tr" ? "/blog" : `/${locale}/blog`}
-          className="inline-flex items-center gap-2 text-gray-600 hover:text-primary-600 mb-8"
+          className="inline-flex items-center gap-2 text-ink-600 hover:text-ink mb-8"
         >
           <ArrowLeft className="w-4 h-4" /> {t("backToBlog")}
         </Link>
@@ -70,14 +70,14 @@ export default async function BlogPostPage({ params }: Props) {
           />
         </div>
         <div className="rounded-2xl p-8 md:p-12">
-          <time className="text-gray-500 text-sm">
+          <time className="text-ink-500 text-sm">
             {new Date(post.date).toLocaleDateString(dateLocale)}
           </time>
-          <h1 className="text-4xl md:text-5xl font-display font-bold text-dark-950 mt-2 mb-6">
+          <h1 className="text-4xl md:text-5xl font-bold text-ink-950 mt-2 mb-6 tracking-[-0.02em]">
             {content.title}
           </h1>
-          <div className="prose prose-lg text-gray-600 max-w-none">
-            <p className="lead font-medium text-dark-800">{content.excerpt}</p>
+          <div className="prose prose-lg text-ink-600 max-w-none">
+            <p className="lead font-medium text-ink-800">{content.excerpt}</p>
             {content.body.map((paragraph, i) => (
               <p key={i} className="leading-relaxed">
                 {paragraph}

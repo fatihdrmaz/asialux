@@ -7,7 +7,16 @@
     "projects": "Projects",
     "about": "About",
     "blog": "Blog",
-    "contact": "Contact"
+    "contact": "Contact",
+    "skip": "Skip to content",
+    "homeAria": "Asialux home",
+    "mainNav": "Main menu",
+    "searchCode": "Search by code",
+    "language": "Language",
+    "quote": "Get a quote",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "close": "Close"
   },
   "hero": {
     "title": "Premium Lighting Solutions",
@@ -123,7 +132,9 @@
     "addressValue": "Bereketzade Mahallesi Okçumusa Cd.\nYücel İş Merkezi No:13\nKaraköy / Beyoğlu / İstanbul\nPk: 34421",
     "phoneValue1": "+90 212 244 06 05",
     "phoneValue2": "+90 533 781 65 05",
-    "emailValue": "bilgi@asialux.com.tr"
+    "emailValue": "bilgi@asialux.com.tr",
+    "company": "Company",
+    "follow": "Follow us"
   },
   "stats": {
     "countries": "Export countries",
@@ -243,37 +254,39 @@
     "sameProductsSubtitle": "A wide, continually updated product range"
   },
   "home": {
-    "heroTitle": "Every space, its own light.",
-    "heroLead": "From track spots to pendants, recessed to outdoor: {count} luminaires across 12 product groups. Find the right light for your project, space by space.",
+    "heroLead": "From track spots to pendants, recessed to outdoor: {count} luminaires. Choose the right light for your project with our technical team.",
     "heroPrimary": "Explore products",
-    "heroSecondary": "Browse by space",
-    "heroPhotoAlt": "Hotel lobby lit with wall lights and table lamps",
     "statsTitle": "Asialux in numbers",
-    "spacesTitle": "By space",
-    "spacesLead": "Choose a space, then follow the light points in the photo to that luminaire’s product group.",
-    "spacesInThisSpace": "In this space",
     "hotspotAria": "{name}: {count} products",
-    "spaceNote": {
-      "residential": "Pendants and recessed luminaires carry the general light; wall lights and lamps add warm accents.",
-      "cafe": "Characterful pendants over the tables, adjustable spots along the counter.",
-      "office": "Even, glare-free linear light and recessed luminaires.",
-      "industrial": "Powerful, durable luminaires for high ceilings, plus emergency signage.",
-      "outdoor": "Wall luminaires that draw the facade, in water- and dust-resistant bodies.",
-      "custom": "Chandeliers and pendants designed to the size and form of the space."
-    },
-    "categoriesTitle": "Product groups",
-    "categoriesLead": "Each with its technical sheet, colour options and downloadable documents.",
+    "categoriesTitle": "A product group for every space.",
     "allProducts": "All products",
-    "projectTitle": "From our projects",
-    "projectLead": "From restaurants to offices: how light and space work together in completed projects.",
-    "projectPhotoAlt": "Restaurant lit with woven rattan pendants",
-    "projectLink": "See applications",
+    "projectPhotoAlt": "{name} application",
     "referencesTitle": "Brands we work with",
-    "ctaTitle": "Let’s choose the right light for your project together.",
+    "ctaTitle": "Get a quote for your project.",
     "ctaLead": "Share the product, quantity and space; our technical team will get back to you.",
     "ctaWhatsApp": "Message on WhatsApp",
-    "ctaCall": "Call",
-    "ctaForm": "Contact form",
-    "blogTitle": "Articles"
+    "blogTitle": "Articles",
+    "heroLines": [
+      "Design light",
+      "together with",
+      "architecture."
+    ],
+    "light": "Light",
+    "lightOn": "on",
+    "lightOff": "off",
+    "factProducts": "products",
+    "factGroups": "product groups",
+    "factCountries": "countries",
+    "projectsTitle": "From our applications",
+    "projectsLead": "From residential spaces to industrial facilities: how light shapes a space. Drag to explore.",
+    "prev": "Previous",
+    "next": "Next",
+    "hotspotProductAria": "{code}: {name} product page",
+    "statContext": {
+      "projects": "From residential spaces to industrial facilities",
+      "years": "Since 2005",
+      "products": "Across {groups} product groups"
+    },
+    "applicationsLink": "Our applications"
   }
 }

@@ -42,7 +42,7 @@ export default function ProductImageGallery({ images, alt }: ProductImageGallery
 
   return (
     <div>
-      <div className="relative bg-stone-100" aria-roledescription="carousel" aria-label={t("galleryLabel")}>
+      <div className="relative bg-ink-100" aria-roledescription="carousel" aria-label={t("galleryLabel")}>
         <div className="overflow-hidden" ref={emblaRef}>
           <div className="flex touch-pan-y">
             {images.map((src, i) => (
@@ -89,7 +89,7 @@ export default function ProductImageGallery({ images, alt }: ProductImageGallery
                 <ChevronRight className="h-5 w-5 rtl:-scale-x-100" aria-hidden />
               </button>
             </div>
-            <p className="tabular absolute bottom-3 end-4 text-[12px] text-stone-600" aria-live="polite">
+            <p className="tabular absolute bottom-3 end-4 text-[12px] text-ink-600" aria-live="polite">
               {index + 1} / {images.length}
             </p>
           </>
@@ -105,8 +105,8 @@ export default function ProductImageGallery({ images, alt }: ProductImageGallery
                 onClick={() => embla?.scrollTo(i)}
                 aria-label={t("showImage", { n: i + 1 })}
                 aria-current={index === i ? "true" : undefined}
-                className={`relative block aspect-square w-full bg-stone-100 outline outline-1 -outline-offset-1 transition-[outline-color] duration-300 ${
-                  index === i ? "outline-ink" : "outline-transparent hover:outline-stone-300"
+                className={`relative block aspect-square w-full bg-ink-100 outline outline-1 -outline-offset-1 transition-[outline-color] duration-300 ${
+                  index === i ? "outline-ink" : "outline-transparent hover:outline-ink-300"
                 }`}
               >
                 {/* eslint-disable-next-line @next/next/no-img-element */}

@@ -9,37 +9,37 @@ const applications = [
   {
     id: "residential",
     icon: Home,
-    gradient: "from-stone-950 to-stone-800",
+    gradient: "from-ink-950 to-ink-800",
     image: "/images/applications/yasam.jpg",
   },
   {
     id: "cafe",
     icon: Coffee,
-    gradient: "from-stone-950 to-stone-800",
+    gradient: "from-ink-950 to-ink-800",
     image: "/images/applications/cafe.png",
   },
   {
     id: "office",
     icon: Building2,
-    gradient: "from-stone-950 to-stone-800",
+    gradient: "from-ink-950 to-ink-800",
     image: "/images/applications/plaza.png",
   },
   {
     id: "industrial",
     icon: Factory,
-    gradient: "from-stone-950 to-stone-800",
+    gradient: "from-ink-950 to-ink-800",
     image: "/images/applications/uretim.png",
   },
   {
     id: "outdoor",
     icon: TreePine,
-    gradient: "from-stone-950 to-stone-800",
+    gradient: "from-ink-950 to-ink-800",
     image: "/images/applications/dis-mekan.png",
   },
   {
     id: "custom",
     icon: Sparkles,
-    gradient: "from-stone-950 to-stone-800",
+    gradient: "from-ink-950 to-ink-800",
     image: "/images/applications/ozel.png",
   },
 ];
@@ -48,7 +48,7 @@ export default function Applications() {
   const t = useTranslations("applications");
 
   return (
-    <section id="applications" className="py-section md:py-section-lg bg-white">
+    <section id="applications" className="py-section md:py-section-lg bg-paper">
       <motion.div
         initial={{ opacity: 0, y: 40 }}
         whileInView={{ opacity: 1, y: 0 }}
@@ -63,10 +63,10 @@ export default function Applications() {
           transition={{ duration: 0.6 }}
           className="text-center mb-16"
         >
-          <h2 className="text-4xl md:text-5xl font-display font-bold mb-4 text-dark-950">
+          <h2 className="text-4xl md:text-5xl font-bold mb-4 text-ink-950 tracking-[-0.02em]">
             {t("title")}
           </h2>
-          <p className="text-lg text-gray-600 max-w-2xl mx-auto">
+          <p className="text-lg text-ink-600 max-w-2xl mx-auto">
             {t("subtitle")}
           </p>
         </motion.div>
@@ -93,18 +93,18 @@ export default function Applications() {
                     sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
                   />
                   <div className={`absolute inset-0 bg-gradient-to-br ${app.gradient} opacity-50 group-hover:opacity-60 transition-opacity duration-300`} />
-                  <div className="absolute inset-0 bg-gradient-to-t from-dark-950/60 via-dark-900/35 to-transparent" />
+                  <div className="absolute inset-0 bg-gradient-to-t from-ink-950/60 via-ink-900/35 to-transparent" />
                 </div>
                 
                 {/* Content */}
-                <div className="relative z-10 h-full flex flex-col items-center justify-center p-8 text-white">
-                  <div className="w-20 h-20 mb-6 bg-white/20 backdrop-blur-sm rounded-2xl flex items-center justify-center group-hover:scale-110 transition-transform duration-300 border border-white/30">
+                <div className="relative z-10 h-full flex flex-col items-center justify-center p-8 text-paper">
+                  <div className="w-20 h-20 mb-6 bg-paper/20 backdrop-blur-sm rounded-2xl flex items-center justify-center group-hover:scale-110 transition-transform duration-300 border border-paper/30">
                     <Icon className="w-10 h-10" />
                   </div>
                   <h3 className="text-2xl font-bold mb-3 text-center drop-shadow-lg">
                     {t(app.id)}
                   </h3>
-                  <p className="text-center text-white/90 text-sm drop-shadow-md">
+                  <p className="text-center text-paper/90 text-sm drop-shadow-md">
                     {t("tagline")}
                   </p>
                 </div>

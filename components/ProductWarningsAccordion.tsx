@@ -56,23 +56,23 @@ export default function ProductWarningsAccordion({
   if (sections.length === 0) return null;
 
   return (
-    <div className="border-t border-stone-300">
+    <div className="border-t border-ink-300">
       {sections.map(({ id, title, section }) => {
         const isOpen = openId === id;
         const panelId = `warn-panel-${id}`;
         return (
-          <div key={id} className="border-b border-stone-300">
+          <div key={id} className="border-b border-ink-300">
             <h2>
               <button
                 type="button"
                 onClick={() => setOpenId(isOpen ? null : id)}
                 aria-expanded={isOpen}
                 aria-controls={panelId}
-                className="flex w-full items-center justify-between gap-4 py-5 text-start font-display text-xl transition-colors hover:text-stone-700 md:text-2xl"
+                className="flex w-full items-center justify-between gap-4 py-5 text-start text-xl transition-colors hover:text-ink-700 md:text-2xl font-semibold tracking-[-0.02em]"
               >
                 {title}
                 <ChevronDown
-                  className={`h-5 w-5 shrink-0 text-stone-500 transition-transform duration-500 ease-out-expo ${isOpen ? "rotate-180" : ""}`}
+                  className={`h-5 w-5 shrink-0 text-ink-500 transition-transform duration-500 ease-out-expo ${isOpen ? "rotate-180" : ""}`}
                   aria-hidden
                 />
               </button>
@@ -80,12 +80,12 @@ export default function ProductWarningsAccordion({
             <div
               id={panelId}
               hidden={!isOpen}
-              className="pb-8 text-[15px] leading-relaxed text-stone-700"
+              className="pb-8 text-[15px] leading-relaxed text-ink-700"
             >
               {section.intro && <p className="mb-4 max-w-[72ch] font-medium text-ink">{section.intro}</p>}
               <ul className="max-w-[72ch] space-y-2.5">
                 {section.items.map((item, i) => (
-                  <li key={i} className="relative ps-5 before:absolute before:start-0 before:top-[0.7em] before:h-px before:w-2.5 before:bg-stone-400">
+                  <li key={i} className="relative ps-5 before:absolute before:start-0 before:top-[0.7em] before:h-px before:w-2.5 before:bg-ink-400">
                     {item}
                   </li>
                 ))}

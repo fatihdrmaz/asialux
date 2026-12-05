@@ -84,21 +84,21 @@ export default async function CategoryProductsPage({ params }: Props) {
   const productsHref = locale === "tr" ? "/products" : `/${locale}/products`;
 
   return (
-    <div className="min-h-screen bg-white pt-24 pb-16">
+    <div className="min-h-screen bg-paper pt-24 pb-16">
       <SetWhatsAppCategoryMessage categoryName={title} />
       <div className="container mx-auto px-4">
         <Link
           href={productsHref}
-          className="inline-flex items-center gap-2 text-gray-600 hover:text-primary-600 mb-8"
+          className="inline-flex items-center gap-2 text-ink-600 hover:text-ink mb-8"
         >
           <ChevronLeft className="w-5 h-5" /> {t("productsBreadcrumb")}
         </Link>
         <div className="text-center mb-12">
-          <h1 className="text-4xl md:text-5xl font-display font-bold mb-4 text-dark-950">
+          <h1 className="text-4xl md:text-5xl font-bold mb-4 text-ink-950 tracking-[-0.02em]">
             {title}
           </h1>
           {subtitle && (
-            <p className="text-lg text-gray-600 max-w-2xl mx-auto">
+            <p className="text-lg text-ink-600 max-w-2xl mx-auto">
               {subtitle}
             </p>
           )}

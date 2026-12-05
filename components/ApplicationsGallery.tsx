@@ -53,9 +53,9 @@ export default function ApplicationsGallery() {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.4, delay: Math.min(index * 0.05, 0.35) }}
             onClick={() => setLightboxIndex(index)}
-            className="group relative aspect-[4/3] rounded-2xl overflow-hidden bg-white text-left focus:outline-none focus-visible:ring-2 focus-visible:ring-primary-500 focus-visible:ring-offset-2"
+            className="group relative aspect-[4/3] rounded-2xl overflow-hidden bg-paper text-left focus:outline-none focus-visible:ring-2 focus-visible:ring-ink-700 focus-visible:ring-offset-2"
           >
-            <div className="absolute inset-0 rounded-2xl overflow-hidden border border-gray-200/80 shadow-lg shadow-gray-200/50 transition-all duration-300 group-hover:shadow-xl group-hover:shadow-primary-900/10 group-hover:border-primary-200/60 group-hover:scale-[1.02] card-hover">
+            <div className="absolute inset-0 rounded-2xl overflow-hidden border border-ink-200/80 shadow-lg shadow-ink-200/50 transition-all duration-300 group-hover:shadow-xl group-hover:shadow-ink/10 group-hover:border-ink-200/60 group-hover:scale-[1.02] card-hover">
               <Image
                 src={`${IMAGE_BASE}/${filename}`}
                 alt=""
@@ -65,7 +65,7 @@ export default function ApplicationsGallery() {
               />
               {/* Hover overlay + zoom icon */}
               <div className="absolute inset-0 bg-gradient-to-t from-black/50 via-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
-                <span className="inline-flex items-center justify-center w-14 h-14 rounded-full bg-white/90 text-primary-600 shadow-lg scale-90 group-hover:scale-100 transition-transform duration-300">
+                <span className="inline-flex items-center justify-center w-14 h-14 rounded-full bg-paper/90 text-ink shadow-lg scale-90 group-hover:scale-100 transition-transform duration-300">
                   <ZoomIn className="w-7 h-7" />
                 </span>
               </div>
@@ -88,7 +88,7 @@ export default function ApplicationsGallery() {
             <button
               type="button"
               aria-label="Close"
-              className="absolute top-4 right-4 p-2.5 rounded-full bg-white/10 hover:bg-white/20 text-white transition-colors z-10"
+              className="absolute top-4 right-4 p-2.5 rounded-full bg-paper/10 hover:bg-paper/20 text-paper transition-colors z-10"
               onClick={closeLightbox}
             >
               <X className="w-6 h-6" />

@@ -17,29 +17,29 @@ export default function Faq() {
   ];
 
   return (
-    <section className="py-section md:py-section-lg border-t border-gray-200">
+    <section className="py-section md:py-section-lg border-t border-ink-200">
       <motion.div
         initial={{ opacity: 0, y: 40 }}
         whileInView={{ opacity: 1, y: 0 }}
         viewport={{ once: true, margin: "-50px" }}
         transition={{ duration: 0.6 }}
       >
-      <h3 className="text-2xl font-display font-bold text-dark-950 mb-8">
+      <h3 className="text-2xl font-bold text-ink-950 mb-8 tracking-[-0.02em]">
         {t("title")}
       </h3>
       <div className="space-y-2">
         {faqs.map((faq, index) => (
           <div
             key={index}
-            className="border border-gray-200 rounded-xl overflow-hidden card-hover"
+            className="border border-ink-200 rounded-xl overflow-hidden card-hover"
           >
             <button
               onClick={() => setOpenIndex(openIndex === index ? null : index)}
-              className="w-full flex items-center justify-between gap-4 p-5 text-left bg-gray-50 hover:bg-gray-100 transition-colors"
+              className="w-full flex items-center justify-between gap-4 p-5 text-left bg-ink-50 hover:bg-ink-100 transition-colors"
             >
-              <span className="font-semibold text-dark-950">{faq.q}</span>
+              <span className="font-semibold text-ink-950">{faq.q}</span>
               <ChevronDown
-                className={`w-5 h-5 shrink-0 text-gray-500 transition-transform duration-200 ${
+                className={`w-5 h-5 shrink-0 text-ink-500 transition-transform duration-200 ${
                   openIndex === index ? "rotate-180" : ""
                 }`}
               />
@@ -53,7 +53,7 @@ export default function Faq() {
                   transition={{ duration: 0.2 }}
                   className="overflow-hidden"
                 >
-                  <p className="p-5 pt-0 text-gray-600 leading-relaxed border-t border-gray-200">
+                  <p className="p-5 pt-0 text-ink-600 leading-relaxed border-t border-ink-200">
                     {faq.a}
                   </p>
                 </motion.div>

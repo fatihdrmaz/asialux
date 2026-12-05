@@ -27,9 +27,9 @@ export default async function ProductsPage({ params }: Props) {
 
   return (
     <div className="pt-24">
-      <section className="container mx-auto px-4 py-8 md:py-10 border-b border-gray-100">
+      <section className="container mx-auto px-4 py-8 md:py-10 border-b border-ink-100">
         <ProductCodeSearch />
-        <p className="text-center text-gray-500 text-sm mt-3">
+        <p className="text-center text-ink-500 text-sm mt-3">
           {t("searchByCodeHint")}
         </p>
       </section>

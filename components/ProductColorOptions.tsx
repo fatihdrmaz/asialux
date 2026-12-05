@@ -51,11 +51,11 @@ function Swatch({
     <button type="button" onClick={onClick} aria-pressed={selected} className="group flex flex-col items-center gap-2">
       <span
         className={`h-9 w-9 rounded-full ring-1 ring-inset ring-black/10 outline outline-1 outline-offset-[3px] transition-[outline-color] duration-300 ${
-          selected ? "outline-ink" : "outline-transparent group-hover:outline-stone-300"
+          selected ? "outline-ink" : "outline-transparent group-hover:outline-ink-300"
         } ${className}`}
         style={style}
       />
-      <span className={`text-[12px] ${selected ? "text-ink" : "text-stone-600"}`}>{label}</span>
+      <span className={`text-[12px] ${selected ? "text-ink" : "text-ink-600"}`}>{label}</span>
     </button>
   );
 }
@@ -71,7 +71,7 @@ export default function ProductColorOptions({ bodyColorOptions = [], lightColorO
     <div className="grid gap-8 sm:grid-cols-2">
       {bodyColorOptions.length > 0 && (
         <div>
-          <h2 className="text-[13px] font-medium text-stone-600">{t("bodyColorOptionsTitle")}</h2>
+          <h2 className="text-[13px] font-medium text-ink-600">{t("bodyColorOptionsTitle")}</h2>
           <div className="mt-4 flex flex-wrap gap-4">
             {bodyColorOptions.map((opt) => (
               <Swatch
@@ -92,7 +92,7 @@ export default function ProductColorOptions({ bodyColorOptions = [], lightColorO
 
       {lightColorOptions.length > 0 && (
         <div>
-          <h2 className="text-[13px] font-medium text-stone-600">{t("lightColorOptionsTitle")}</h2>
+          <h2 className="text-[13px] font-medium text-ink-600">{t("lightColorOptionsTitle")}</h2>
           <div className="mt-4 flex flex-wrap gap-4">
             {lightColorOptions.map((opt) => (
               <Swatch

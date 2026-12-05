@@ -40,7 +40,7 @@ export default function Certificates() {
   const [lightboxIndex, setLightboxIndex] = useState<number | null>(null);
 
   return (
-    <section className="py-section md:py-section-lg bg-gray-50" id="certificates">
+    <section className="py-section md:py-section-lg bg-ink-50" id="certificates">
       <motion.div
         initial={{ opacity: 0, y: 40 }}
         whileInView={{ opacity: 1, y: 0 }}
@@ -54,10 +54,10 @@ export default function Certificates() {
           viewport={{ once: true }}
           className="text-center mb-12"
         >
-          <h2 className="text-4xl md:text-5xl font-display font-bold text-dark-950 mb-4">
+          <h2 className="text-4xl md:text-5xl font-bold text-ink-950 mb-4 tracking-[-0.02em]">
             {t("title")}
           </h2>
-          <p className="text-gray-600 max-w-2xl mx-auto">{t("subtitle")}</p>
+          <p className="text-ink-600 max-w-2xl mx-auto">{t("subtitle")}</p>
         </motion.div>
 
         <motion.div
@@ -78,7 +78,7 @@ export default function Certificates() {
                 viewport={{ once: true }}
                 transition={{ delay: Math.min(index * 0.05, 0.3) }}
                 onClick={() => setLightboxIndex(index)}
-                className="group relative aspect-[3/4] rounded-xl overflow-hidden border border-gray-200 bg-white shadow-sm hover:shadow-lg hover:border-primary-200 transition-all duration-300 text-left card-hover"
+                className="group relative aspect-[3/4] rounded-xl overflow-hidden border border-ink-200 bg-paper shadow-sm hover:shadow-lg hover:border-ink-200 transition-all duration-300 text-left card-hover"
               >
                 <Image
                   src={src}
@@ -89,7 +89,7 @@ export default function Certificates() {
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity" />
                 <div className="absolute bottom-0 left-0 right-0 p-3 translate-y-full group-hover:translate-y-0 transition-transform duration-200">
-                  <span className="text-white text-sm font-medium drop-shadow-md">{label}</span>
+                  <span className="text-paper text-sm font-medium drop-shadow-md">{label}</span>
                 </div>
               </motion.button>
             );
@@ -110,7 +110,7 @@ export default function Certificates() {
             <button
               type="button"
               aria-label="Close"
-              className="absolute top-4 right-4 p-2 rounded-full bg-white/10 hover:bg-white/20 text-white transition-colors z-10"
+              className="absolute top-4 right-4 p-2 rounded-full bg-paper/10 hover:bg-paper/20 text-paper transition-colors z-10"
               onClick={() => setLightboxIndex(null)}
             >
               <X className="w-6 h-6" />
