@@ -67,7 +67,19 @@
     "ctaDescription": "Mekanınıza özel aydınlatma çözümleri için ekibimizle iletişime geçin. Ücretsiz keşif ve profesyonel danışmanlık hizmeti sunuyoruz.",
     "ctaButton": "Bize Ulaşın",
     "galleryTitle": "Projelerimizden Kareler",
-    "gallerySubtitle": "Tamamladığımız projelerden seçme görseller"
+    "gallerySubtitle": "Tamamladığımız projelerden seçme görseller",
+    "pageLead": "Konuttan üretim tesisine, tamamlanan projelerden seçilmiş mekânlar. Fotoğraftaki noktalardan o armatürün ürününe ya da grubuna geçin.",
+    "spacesTitle": "Mekâna göre uygulamalar",
+    "filterLabel": "Mekâna göre filtrele",
+    "filterAll": "Tümü",
+    "photoAlt": "{name} uygulaması",
+    "seeGroup": "{group} grubunu inceleyin",
+    "galleryLead": "Projelerden seçme kareler. Sürükleyin, büyütmek için dokunun.",
+    "prev": "Önceki",
+    "next": "Sonraki",
+    "openPhoto": "{n}. fotoğrafı büyüt",
+    "photoDialog": "Fotoğraf {n} / {total}",
+    "close": "Kapat"
   },
   "features": {
     "valuesLabel": "Değerlerimiz",
@@ -115,7 +127,8 @@
     "addressValue": "Bereketzade Mahallesi Okçumusa Cd.\nYücel İş Merkezi No:13\nKaraköy / Beyoğlu / İstanbul\nPk: 34421",
     "phoneValue1": "+90 212 244 06 05",
     "phoneValue2": "+90 533 781 65 05",
-    "emailValue": "bilgi@asialux.com.tr"
+    "emailValue": "bilgi@asialux.com.tr",
+    "pageLead": "Ürün, adet ve mekân bilgisini paylaşın; teknik ekibimiz size dönüş yapsın. Acil sorular için WhatsApp ve telefon."
   },
   "footer": {
     "about": "Hakkımızda",
@@ -149,7 +162,8 @@
   },
   "certificates": {
     "title": "Sertifikalarımız",
-    "subtitle": "Kalite ve güvenin belgesi"
+    "subtitle": "Kalite ve güvenin belgesi",
+    "open": "{name} belgesini büyüt"
   },
   "showcase": {
     "title": "Premium Tasarımlarımız",
@@ -176,7 +190,9 @@
     "readMore": "Devamını oku",
     "backToBlog": "Bloga dön",
     "homeSectionTitle": "Son Yazılar",
-    "viewAll": "Tüm yazılar"
+    "viewAll": "Tüm yazılar",
+    "readingTime": "{minutes} dk okuma",
+    "morePosts": "Diğer yazılar"
   },
   "faq": {
     "title": "Sıkça Sorulan Sorular",
@@ -336,5 +352,11 @@
     "productsTitle": "Ürünler",
     "productsLead": "{groups} ürün grubunda {count} armatür. Gruba göre gezin ya da ürün kodunu doğrudan arayın.",
     "groupsLabel": "Ürün grupları"
+  },
+  "notFound": {
+    "title": "Aradığınız sayfa bulunamadı.",
+    "lead": "Adres değişmiş ya da kaldırılmış olabilir. Ürün kodunu arayın ya da ürün gruplarına göz atın.",
+    "products": "Ürünlere göz atın",
+    "home": "Ana sayfa"
   }
 }

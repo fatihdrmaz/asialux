@@ -3,8 +3,7 @@
 import { useState } from "react";
 import { useTranslations, useLocale } from "next-intl";
 import { useGoogleReCaptcha } from "react-google-recaptcha-v3";
-import { motion } from "framer-motion";
-import { Send, Mail, Phone, MapPin } from "lucide-react";
+import { AlertCircle, CheckCircle2, Send } from "lucide-react";
 
 export default function ContactForm() {
   const t = useTranslations("contact");
@@ -54,163 +53,66 @@ export default function ContactForm() {
     }
   };
 
+  const field =
+    "block w-full rounded-2xl border border-line bg-paper px-4 py-3.5 text-ui outline-none transition-colors focus:border-ink";
+
   return (
-    <div className="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-12">
-      {/* Contact Form */}
-      <motion.div
-        initial={{ opacity: 0, x: -20 }}
-        animate={{ opacity: 1, x: 0 }}
-        transition={{ duration: 0.6 }}
-        className="bg-paper rounded-2xl shadow-xl p-8"
-      >
-        <h3 className="text-2xl font-bold mb-6 text-ink-950">{t("formTitle")}</h3>
+    <form onSubmit={handleSubmit} className="space-y-5" noValidate={false} aria-describedby="contact-status">
+      <div className="grid gap-5 sm:grid-cols-2">
+        <div>
+          <label htmlFor="name" className="mb-2 block text-ui-sm font-medium text-ink-700">
+            {t("name")}
+          </label>
+          <input id="name" name="name" type="text" autoComplete="name" required value={formData.name} onChange={(e) => setFormData({ ...formData, name: e.target.value })} className={field} />
+        </div>
+        <div>
+          <label htmlFor="phone" className="mb-2 block text-ui-sm font-medium text-ink-700">
+            {t("phone")}
+          </label>
+          <input id="phone" name="phone" type="tel" autoComplete="tel" dir="ltr" value={formData.phone} onChange={(e) => setFormData({ ...formData, phone: e.target.value })} className={`${field} rtl:text-end`} />
+        </div>
+      </div>
+      <div>
+        <label htmlFor="email" className="mb-2 block text-ui-sm font-medium text-ink-700">
+          {t("email")}
+        </label>
+        <input id="email" name="email" type="email" autoComplete="email" required dir="ltr" value={formData.email} onChange={(e) => setFormData({ ...formData, email: e.target.value })} className={`${field} rtl:text-end`} />
+      </div>
+      <div>
+        <label htmlFor="message" className="mb-2 block text-ui-sm font-medium text-ink-700">
+          {t("message")}
+        </label>
+        <textarea id="message" name="message" required rows={6} value={formData.message} onChange={(e) => setFormData({ ...formData, message: e.target.value })} className={`${field} resize-y`} />
+      </div>
+
+      <div id="contact-status" aria-live="polite">
         {submitStatus === "success" && (
-          <div className="mb-6 p-4 rounded-lg bg-green-50 text-green-800 border border-green-200">
+          <p role="status" className="flex items-start gap-2 rounded-2xl bg-surface p-4 text-ui text-success">
+            <CheckCircle2 className="mt-0.5 h-5 w-5 shrink-0" aria-hidden />
             {t("successMessage")}
-          </div>
+          </p>
         )}
         {submitStatus === "error" && (
-          <div className="mb-6 p-4 rounded-lg bg-red-50 text-red-800 border border-red-200">
+          <p role="alert" className="flex items-start gap-2 rounded-2xl bg-surface p-4 text-ui text-danger">
+            <AlertCircle className="mt-0.5 h-5 w-5 shrink-0" aria-hidden />
             {errorMessage}
-          </div>
+          </p>
         )}
-        <form onSubmit={handleSubmit} className="space-y-6">
-          <div>
-            <label htmlFor="name" className="block text-sm font-medium text-ink-700 mb-2">
-              {t("name")}
-            </label>
-            <input
-              type="text"
-              id="name"
-              required
-              value={formData.name}
-              onChange={(e) => setFormData({ ...formData, name: e.target.value })}
-              className="w-full px-4 py-3 border border-ink-300 rounded-lg focus:ring-2 focus:ring-ink-700 focus:border-transparent transition-all"
-            />
-          </div>
+      </div>
 
-          <div>
-            <label htmlFor="email" className="block text-sm font-medium text-ink-700 mb-2">
-              {t("email")}
-            </label>
-            <input
-              type="email"
-              id="email"
-              required
-              value={formData.email}
-              onChange={(e) => setFormData({ ...formData, email: e.target.value })}
-              className="w-full px-4 py-3 border border-ink-300 rounded-lg focus:ring-2 focus:ring-ink-700 focus:border-transparent transition-all"
-            />
-          </div>
-
-          <div>
-            <label htmlFor="phone" className="block text-sm font-medium text-ink-700 mb-2">
-              {t("phone")}
-            </label>
-            <input
-              type="tel"
-              id="phone"
-              value={formData.phone}
-              onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
-              className="w-full px-4 py-3 border border-ink-300 rounded-lg focus:ring-2 focus:ring-ink-700 focus:border-transparent transition-all"
-            />
-          </div>
-
-          <div>
-            <label htmlFor="message" className="block text-sm font-medium text-ink-700 mb-2">
-              {t("message")}
-            </label>
-            <textarea
-              id="message"
-              required
-              rows={5}
-              value={formData.message}
-              onChange={(e) => setFormData({ ...formData, message: e.target.value })}
-              className="w-full px-4 py-3 border border-ink-300 rounded-lg focus:ring-2 focus:ring-ink-700 focus:border-transparent transition-all resize-none"
-            />
-          </div>
-
-          <button
-            type="submit"
-            disabled={isSubmitting}
-            className="w-full btn-primary disabled:opacity-50 disabled:cursor-not-allowed disabled:transform-none space-x-2"
-          >
-            {isSubmitting ? (
-              <>
-                <div className="w-5 h-5 border-2 border-paper border-t-transparent rounded-full animate-spin" />
-                <span>{t("submitting")}</span>
-              </>
-            ) : (
-              <>
-                <Send className="w-5 h-5" />
-                <span>{t("send")}</span>
-              </>
-            )}
-          </button>
-        </form>
-      </motion.div>
-
-      {/* Contact Info */}
-      <motion.div
-        initial={{ opacity: 0, x: 20 }}
-        animate={{ opacity: 1, x: 0 }}
-        transition={{ duration: 0.6 }}
-        className="space-y-8"
-      >
-        <div className="bg-gradient-to-br from-ink to-ink-800 rounded-2xl shadow-xl p-8 text-paper">
-          <h3 className="text-2xl font-bold mb-6">{t("infoTitle")}</h3>
-          
-          <div className="space-y-6">
-            <div className="flex items-start space-x-4">
-              <div className="w-12 h-12 bg-paper/20 rounded-lg flex items-center justify-center flex-shrink-0">
-                <MapPin className="w-6 h-6" />
-              </div>
-              <div>
-                <h4 className="font-semibold mb-1">{t("address")}</h4>
-                <p className="text-paper/90 whitespace-pre-line">{t("addressValue")}</p>
-              </div>
-            </div>
-
-            <div className="flex items-start space-x-4">
-              <div className="w-12 h-12 bg-paper/20 rounded-lg flex items-center justify-center flex-shrink-0">
-                <Phone className="w-6 h-6" />
-              </div>
-              <div>
-                <h4 className="font-semibold mb-1">{t("phoneLabel")}</h4>
-                <div className="space-y-1">
-                  <a href="tel:+902122440605" className="text-paper/90 hover:text-paper transition-colors block">
-                    {t("phoneValue1")}
-                  </a>
-                  <a href="tel:+905337816505" className="text-paper/90 hover:text-paper transition-colors block">
-                    {t("phoneValue2")}
-                  </a>
-                </div>
-              </div>
-            </div>
-
-            <div className="flex items-start space-x-4">
-              <div className="w-12 h-12 bg-paper/20 rounded-lg flex items-center justify-center flex-shrink-0">
-                <Mail className="w-6 h-6" />
-              </div>
-              <div>
-                <h4 className="font-semibold mb-1">{t("emailLabel")}</h4>
-                <a href="mailto:bilgi@asialux.com.tr" className="text-paper/90 hover:text-paper transition-colors">
-                  {t("emailValue")}
-                </a>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <div className="bg-ink-50 rounded-2xl p-8">
-          <h4 className="font-bold text-lg mb-4 text-ink-950">{t("workingHoursTitle")}</h4>
-          <div className="space-y-2 text-ink-600">
-            <p>{t("workingHoursWeekday")}</p>
-            <p>{t("workingHoursSaturday")}</p>
-            <p>{t("workingHoursSunday")}</p>
-          </div>
-        </div>
-      </motion.div>
-    </div>
+      <button type="submit" disabled={isSubmitting} aria-busy={isSubmitting} className="btn-primary min-h-[52px] w-full sm:w-auto">
+        {isSubmitting ? (
+          <>
+            <span className="h-4 w-4 animate-spin rounded-full border-2 border-paper border-t-transparent" aria-hidden />
+            {t("submitting")}
+          </>
+        ) : (
+          <>
+            <Send className="h-4 w-4 rtl:-scale-x-100" aria-hidden />
+            {t("send")}
+          </>
+        )}
+      </button>
+    </form>
   );
 }

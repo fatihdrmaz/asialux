@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
 import { ButtonOutline } from "@/components/ui/Button";
+import { formatDate, sized, srcSetFor } from "@/lib/images";
 
 export type HomeBlogItem = {
   slug: string;
@@ -9,19 +10,6 @@ export type HomeBlogItem = {
   title: string;
   excerpt: string;
 };
-
-/** Unsplash görselleri için genişliğe göre kaynak (kartta ~420 px; 1200 px'lik özgün dosya gereksiz ağır). */
-function sized(url: string, w: number) {
-  if (!url.includes("images.unsplash.com")) return url;
-  const u = new URL(url);
-  u.searchParams.set("w", String(w));
-  u.searchParams.set("auto", "format");
-  return u.toString();
-}
-function srcSetFor(url: string) {
-  if (!url.includes("images.unsplash.com")) return undefined;
-  return [480, 800, 1200].map((w) => `${sized(url, w)} ${w}w`).join(", ");
-}
 
 type Props = {
   locale: string;
@@ -74,7 +62,7 @@ export default function HomeBlogSectionClient({
                     </span>
                   </div>
                   <time dateTime={post.date} className="tabular mt-5 block text-label text-ink-600">
-                    {new Date(post.date).toLocaleDateString(dateLocale, { year: "numeric", month: "long", day: "numeric" })}
+                    {formatDate(post.date, locale)}
                   </time>
                   <h3 className="mt-2 text-balance text-title-lg font-semibold leading-snug tracking-[-0.02em]">{post.title}</h3>
                 </Link>

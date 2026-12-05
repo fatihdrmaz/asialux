@@ -1,16 +1,16 @@
 import type { Metadata } from "next";
-import { setRequestLocale } from "next-intl/server";
-import { getTranslations } from "next-intl/server";
+import { getTranslations, setRequestLocale } from "next-intl/server";
 import { notFound } from "next/navigation";
-import Link from "next/link";
-import Image from "next/image";
-import { getPost, blogPosts, getPostContent } from "@/data/blog";
-import { ArrowLeft } from "lucide-react";
+import PageHeader from "@/components/site/PageHeader";
+import PostCard from "@/components/blog/PostCard";
+import ContactCard from "@/components/home/ContactCard";
+import JsonLd from "@/components/JsonLd";
+import { blogPosts, getPost, getPostContent } from "@/data/blog";
+import { formatDate, sized, srcSetFor } from "@/lib/images";
 import { getAlternates, getBaseUrl } from "@/lib/seo";
+import { localePath } from "@/lib/paths";
 
-type Props = {
-  params: { locale: string; slug: string };
-};
+type Props = { params: { locale: string; slug: string } };
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { locale, slug } = params;
@@ -18,18 +18,14 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (!post) return { title: "Blog" };
   const content = getPostContent(post, locale);
   if (!content) return { title: "Blog" };
-  const title = content.title;
-  const description = content.excerpt;
-  const path = `blog/${slug}`;
-  const base = getBaseUrl();
   return {
-    title,
-    description,
-    alternates: getAlternates(path, locale),
+    title: content.title,
+    description: content.excerpt,
+    alternates: getAlternates(`blog/${slug}`, locale),
     openGraph: {
-      title,
-      description,
-      images: [{ url: post.image, width: 1200, height: 630, alt: title }],
+      title: content.title,
+      description: content.excerpt,
+      images: [{ url: sized(post.image, 1200), width: 1200, height: 630, alt: content.title }],
       type: "article",
       publishedTime: post.date,
     },
@@ -40,53 +36,91 @@ export default async function BlogPostPage({ params }: Props) {
   const { locale, slug } = params;
   setRequestLocale(locale);
   const t = await getTranslations("blog");
+  const tn = await getTranslations("nav");
 
   const post = getPost(slug);
   if (!post) notFound();
-
   const content = getPostContent(post, locale);
   if (!content) notFound();
 
-  const dateLocale =
-    locale === "ar" ? "ar-EG" : locale === "en" ? "en-GB" : "tr-TR";
+  const words = [content.excerpt, ...content.body].join(" ").split(/\s+/).length;
+  const minutes = Math.max(1, Math.round(words / 200));
+  const others = blogPosts.filter((p) => p.slug !== slug).slice(0, 3);
+  const base = getBaseUrl();
+  const ld = {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    headline: content.title,
+    description: content.excerpt,
+    image: sized(post.image, 1200),
+    datePublished: post.date,
+    inLanguage: locale,
+    url: `${base}${localePath(locale, `/blog/${slug}`)}`,
+    publisher: { "@id": `${base}/#organization` },
+  };
 
   return (
-    <div className="pt-24 pb-16 min-h-screen bg-paper">
-      <article className="container mx-auto px-4 max-w-3xl">
-        <Link
-          href={locale === "tr" ? "/blog" : `/${locale}/blog`}
-          className="inline-flex items-center gap-2 text-ink-600 hover:text-ink mb-8"
-        >
-          <ArrowLeft className="w-4 h-4" /> {t("backToBlog")}
-        </Link>
-        <div className="relative aspect-video rounded-2xl overflow-hidden mb-8">
-          <Image
-            src={post.image}
-            alt={content.title}
-            fill
-            className="object-cover"
-            priority
-            sizes="(max-width: 768px) 100vw, 672px"
-          />
-        </div>
-        <div className="rounded-2xl p-8 md:p-12">
-          <time className="text-ink-500 text-sm">
-            {new Date(post.date).toLocaleDateString(dateLocale)}
+    <>
+      <JsonLd data={ld} />
+      <PageHeader
+        navLabel={tn("breadcrumb")}
+        crumbs={[{ href: localePath(locale, "/blog"), label: t("title") }, { label: content.title }]}
+        title={<span className="block text-headline">{content.title}</span>}
+      >
+        <p className="mt-6 flex flex-wrap gap-x-4 text-ui-sm text-ink-600">
+          <time dateTime={post.date} className="tabular">
+            {formatDate(post.date, locale)}
           </time>
-          <h1 className="text-4xl md:text-5xl font-bold text-ink-950 mt-2 mb-6 tracking-[-0.02em]">
-            {content.title}
-          </h1>
-          <div className="prose prose-lg text-ink-600 max-w-none">
-            <p className="lead font-medium text-ink-800">{content.excerpt}</p>
-            {content.body.map((paragraph, i) => (
-              <p key={i} className="leading-relaxed">
-                {paragraph}
-              </p>
+          <span aria-hidden>·</span>
+          <span>{t("readingTime", { minutes })}</span>
+        </p>
+      </PageHeader>
+
+      <div className="container-page">
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img
+          src={sized(post.image, 1600)}
+          srcSet={srcSetFor(post.image)}
+          sizes="100vw"
+          alt=""
+          width={1600}
+          height={900}
+          fetchPriority="high"
+          className="aspect-[16/9] w-full rounded-frame object-cover md:aspect-[21/9]"
+        />
+      </div>
+
+      <article className="container-page py-section md:py-24">
+        <div className="mx-auto max-w-[68ch]">
+          <p className="text-pretty text-title-lg font-semibold leading-snug">{content.excerpt}</p>
+          <div className="mt-8 space-y-6 text-pretty text-[1.125rem] leading-[1.75] text-ink-800">
+            {content.body.map((p, i) => (
+              <p key={i}>{p}</p>
             ))}
           </div>
         </div>
       </article>
-    </div>
+
+      {others.length > 0 && (
+        <section className="container-page pb-section md:pb-28" aria-labelledby="more-posts">
+          <h2 id="more-posts" className="text-headline-sm font-bold">
+            {t("morePosts")}
+          </h2>
+          <ul className="mt-10 grid gap-x-6 gap-y-12 md:grid-cols-3">
+            {others.map((p) => {
+              const c = getPostContent(p, locale);
+              if (!c) return null;
+              return (
+                <li key={p.slug}>
+                  <PostCard href={localePath(locale, `/blog/${p.slug}`)} image={p.image} date={p.date} title={c.title} locale={locale} />
+                </li>
+              );
+            })}
+          </ul>
+        </section>
+      )}
+      <ContactCard />
+    </>
   );
 }
 

@@ -48,6 +48,8 @@ const config: Config = {
           DEFAULT: c("--accent"),
           ink: c("--accent-ink"),
         },
+        success: c("--success"),
+        danger: c("--danger"),
         light: {
           DEFAULT: c("--light"),
           soft: c("--light-soft"),

@@ -67,7 +67,19 @@
     "ctaDescription": "تواصل مع فريقنا للحصول على حلول إضاءة مخصصة لمساحتك. نقدم معاينة مجانية واستشارات احترافية.",
     "ctaButton": "تواصل معنا",
     "galleryTitle": "لقطات من مشاريعنا",
-    "gallerySubtitle": "صور مختارة من مشاريعنا المنجزة"
+    "gallerySubtitle": "صور مختارة من مشاريعنا المنجزة",
+    "pageLead": "من المساكن إلى منشآت الإنتاج: مساحات مختارة من مشاريع منجزة. انتقل من النقاط على الصورة إلى منتج تلك الوحدة أو مجموعتها.",
+    "spacesTitle": "التطبيقات حسب المساحة",
+    "filterLabel": "التصفية حسب المساحة",
+    "filterAll": "الكل",
+    "photoAlt": "تطبيق {name}",
+    "seeGroup": "استعرض مجموعة {group}",
+    "galleryLead": "لقطات مختارة من مشاريعنا. اسحب، واضغط للتكبير.",
+    "prev": "السابق",
+    "next": "التالي",
+    "openPhoto": "تكبير الصورة {n}",
+    "photoDialog": "الصورة {n} من {total}",
+    "close": "إغلاق"
   },
   "features": {
     "valuesLabel": "قيمنا",
@@ -115,7 +127,8 @@
     "addressValue": "Bereketzade Mahallesi Okçumusa Cd.\nYücel İş Merkezi No:13\nKaraköy / Beyoğlu / İstanbul\nPk: 34421",
     "phoneValue1": "+90 212 244 06 05",
     "phoneValue2": "+90 533 781 65 05",
-    "emailValue": "bilgi@asialux.com.tr"
+    "emailValue": "bilgi@asialux.com.tr",
+    "pageLead": "شاركنا المنتج والكمية والمساحة، وسيتواصل معك فريقنا الفني. واتساب والهاتف للأسئلة العاجلة."
   },
   "footer": {
     "about": "من نحن",
@@ -149,7 +162,8 @@
   },
   "certificates": {
     "title": "شهاداتنا",
-    "subtitle": "دليل الجودة والثقة"
+    "subtitle": "دليل الجودة والثقة",
+    "open": "تكبير شهادة {name}"
   },
   "showcase": {
     "title": "تصاميمنا المميزة",
@@ -176,7 +190,9 @@
     "readMore": "اقرأ المزيد",
     "backToBlog": "العودة إلى المدونة",
     "homeSectionTitle": "أحدث المقالات",
-    "viewAll": "عرض الكل"
+    "viewAll": "عرض الكل",
+    "readingTime": "قراءة {minutes} دقائق",
+    "morePosts": "مقالات أخرى"
   },
   "faq": {
     "title": "الأسئلة الشائعة",
@@ -336,5 +352,11 @@
     "productsTitle": "المنتجات",
     "productsLead": "{count} وحدة إضاءة في {groups} مجموعة. تصفّح حسب المجموعة أو ابحث برمز المنتج مباشرة.",
     "groupsLabel": "مجموعات المنتجات"
+  },
+  "notFound": {
+    "title": "لم نعثر على هذه الصفحة.",
+    "lead": "ربما تغيّر العنوان أو أُزيل. ابحث برمز المنتج أو تصفّح مجموعات المنتجات.",
+    "products": "تصفّح المنتجات",
+    "home": "الرئيسية"
   }
 }

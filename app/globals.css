@@ -33,6 +33,10 @@
   --accent: 1 158 226;
   --accent-ink: 0 112 159;
 
+  /* Durum renkleri (yalnız form geri bildirimi) */
+  --success: 22 101 52;
+  --danger: 161 32 32;
+
   --light: 255 193 104;
   --light-soft: 255 214 160;
 
