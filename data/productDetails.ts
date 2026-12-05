@@ -1086,7 +1086,53 @@ function extractUsageAreasFromIndustrialDescription(merged: ProductDetail): void
 }
 
 /** Tüm metin alanlarına glossary çevirisini uygular (locale en veya ar ise). */
+/**
+ * Sözlükle kelime kelime çeviri bazen yarı Türkçe metin bırakır ("Aydınlatma Çift Yönlü Duvar الخارجي").
+ * EN/AR sayfada Türkçe kalmış ya da (Arapçada) kod / birim dışı Latin kelime içeren alanlar gösterilmez;
+ * ad bu durumda "SERİ KOD" biçiminde kurulur.
+ */
+const TR_CHARS = /[çğışöüÇĞİŞÖÜ]/;
+const TR_WORDS = /(^|[^\p{L}])(ve|ile|için|serisi|aydınlatma|aydinlatma|duvar|çift|yönlü|dış|mekan|mekân|ürün|gövde|tavan|armatür|yüksek|ışık|sıva|üstü|altı|sarkıt|aplik|abajur|lambader|koleksiyon|özel|enjeksiyon|boya|kullanım|şekli|montaj|uyarı)(?=$|[^\p{L}])/iu;
+const LATIN_ALLOW = new Set(["asialux", "led", "cob", "smd", "mid", "power", "high", "driver", "dali", "ral", "lm", "mm", "cm", "hz", "ma", "cri", "ugr", "ip", "pc", "pmma", "abs", "dc", "ac", "datasheet"]);
+
+export function looksMixed(text: string | undefined, locale: LocaleProduct): boolean {
+  if (!text) return false;
+  if (TR_CHARS.test(text) || TR_WORDS.test(text)) return true;
+  if (locale === "ar") {
+    const words = text.match(/[A-Za-z][A-Za-z-]{2,}/g) ?? [];
+    // Büyük harfle başlayan özel adlar (seri, marka) serbest; küçük harfli Latin kelime çevrilmemiş metindir.
+    return words.some((w) => /^[a-z]/.test(w) && !LATIN_ALLOW.has(w.toLowerCase()));
+  }
+  return false;
+}
+
+function sanitizeMixed(detail: ProductDetail, locale: LocaleProduct, original: { name: string; code?: string }): void {
+  if (looksMixed(detail.name, locale)) {
+    const series = original.name.match(/^(.+?)\s+SER(?:\u0130|I\u0307|I)S(?:\u0130|I\u0307|I)\b/i)?.[1]?.replace(/\|/g, "").trim();
+    const upperSeries = series && !/[a-zçğıöşü]/.test(series) ? series.replace(/İ/g, "I").replace(/I\u0307/g, "I") : "";
+    detail.name = [upperSeries, original.code ?? detail.code].filter(Boolean).join(" ") || detail.name;
+  }
+  if (looksMixed(detail.subtitle, locale)) detail.subtitle = undefined;
+  if (looksMixed(detail.description, locale)) detail.description = undefined;
+  if (detail.usageAreas?.length) detail.usageAreas = detail.usageAreas.filter((a) => !looksMixed(a, locale));
+  if (detail.features?.length) detail.features = detail.features.filter((f) => !looksMixed(f.label, locale) && !looksMixed(f.value, locale));
+  if (detail.technicalSpecs?.length) detail.technicalSpecs = detail.technicalSpecs.filter((f) => !looksMixed(f.label, locale));
+  if (detail.mountingSafetyWarnings?.length) {
+    const ok = detail.mountingSafetyWarnings.filter((w) => !looksMixed(w, locale));
+    detail.mountingSafetyWarnings = ok.length > 1 ? ok : undefined;
+  }
+  if (detail.importantWarnings?.length) {
+    const ok = detail.importantWarnings.filter((w) => !looksMixed(w, locale));
+    detail.importantWarnings = ok.length ? ok : undefined;
+  }
+  if (detail.warrantyTerms?.items?.length) {
+    const ok = detail.warrantyTerms.items.filter((w) => !looksMixed(w, locale));
+    detail.warrantyTerms = ok.length ? { title: looksMixed(detail.warrantyTerms.title, locale) ? undefined : detail.warrantyTerms.title, items: ok } : undefined;
+  }
+}
+
 function applyGlossaryToDetail(detail: ProductDetail, locale: LocaleProduct): void {
+  const original = { name: detail.name, code: detail.code };
   if (detail.name) detail.name = translateWithGlossary(detail.name, locale);
   if (detail.category) detail.category = translateWithGlossary(detail.category, locale);
   if (detail.subtitle) detail.subtitle = translateWithGlossary(detail.subtitle, locale);
@@ -1136,6 +1182,7 @@ function applyGlossaryToDetail(detail: ProductDetail, locale: LocaleProduct): vo
       ...o,
       label: translateWithGlossary(o.label, locale),
     }));
+  sanitizeMixed(detail, locale, original);
 }
 
 export function getProductDetail(
@@ -1159,7 +1206,15 @@ export function getProductDetail(
       .slice(0, 6)
       .map((p) => p.id);
 
-    const template = scrapedMap["outdoor/mo-110"];
+    // Ürünün kendi kazınmış kaydı varsa onu, yoksa MO 110 şablonunu baz al. Şablondan gelen metinlerde
+    // şablonun kodu ("MO 110") başka ürüne sızmasın diye ürünün koduyla değiştirilir.
+    const own = scraped;
+    const rawTemplate = own ?? scrapedMap["outdoor/mo-110"];
+    const code = product?.code ?? base.code ?? "";
+    const swapCode = (t?: string) => (t && !own && code ? t.replace(/\bMO\s*110\b/g, code) : t);
+    const template = rawTemplate
+      ? { ...rawTemplate, subtitle: swapCode(rawTemplate.subtitle), description: swapCode(rawTemplate.description) }
+      : undefined;
     const merged: ProductDetail = {
       // Keep template's generic content only when base does not define it.
       ...(template ?? {}),
