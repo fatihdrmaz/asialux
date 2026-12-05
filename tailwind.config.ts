@@ -1,5 +1,26 @@
 import type { Config } from "tailwindcss";
-import plugin from "tailwindcss/plugin";
+
+/**
+ * Asialux — "Mekân hikâyesi" görsel dünyası.
+ * Açık zemin (kâğıt + taş tonları), mürekkep metin, tek vurgu: logo camgöbeği (#019EE2).
+ * Vurgu yalnızca odak halkası, seçim, aktif gezinme çizgisi ve fotoğraf üstü armatür noktalarında.
+ *
+ * `primary` ve `dark` eski sayfalarla uyum için korunur ama artık nötr taş / mürekkep
+ * skalasına bağlıdır (eski #1d4ed8 mavisi kaldırıldı).
+ */
+const stone = {
+  50: "#f7f4f0",
+  100: "#efeae3",
+  200: "#e3dcd2",
+  300: "#cfc6b9",
+  400: "#a99e90",
+  500: "#867b6e",
+  600: "#6b6157",
+  700: "#544c44",
+  800: "#3a352f",
+  900: "#272320",
+  950: "#1c1a18",
+};
 
 const config: Config = {
   content: [
@@ -10,116 +31,76 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
+        paper: "#faf8f5",
+        ink: "#1c1a18",
+        stone,
+        accent: {
+          DEFAULT: "#019ee2",
+          ink: "#00709f",
+          wash: "#e5f4fb",
+        },
         primary: {
-          50: "#eff6ff",
-          100: "#dbeafe",
-          200: "#bfdbfe",
-          300: "#93c5fd",
-          400: "#60a5fa",
-          500: "#3b82f6",
-          600: "#1d4ed8",
-          700: "#1e40af",
-          800: "#1e3a8a",
-          900: "#172554",
+          50: stone[50],
+          100: stone[100],
+          200: stone[200],
+          300: stone[300],
+          400: stone[400],
+          500: stone[700],
+          600: stone[950],
+          700: stone[800],
+          800: stone[900],
+          900: stone[950],
         },
         dark: {
-          50: "#f6f6f6",
-          100: "#e7e7e7",
-          200: "#d1d1d1",
-          300: "#b0b0b0",
-          400: "#888888",
-          500: "#6d6d6d",
-          600: "#5d5d5d",
-          700: "#4f4f4f",
-          800: "#454545",
-          900: "#3d3d3d",
-          950: "#1a1a1a",
+          50: stone[50],
+          100: stone[100],
+          200: stone[200],
+          300: stone[300],
+          400: stone[400],
+          500: stone[500],
+          600: stone[600],
+          700: stone[700],
+          800: stone[800],
+          900: stone[900],
+          950: stone[950],
         },
       },
       spacing: {
         section: "5rem",
-        "section-lg": "6rem",
+        "section-lg": "8rem",
       },
       fontFamily: {
-        sans: ["var(--font-inter)", "system-ui", "sans-serif"],
-        display: ["var(--font-playfair)", "serif"],
+        sans: ["var(--font-text)", "system-ui", "sans-serif"],
+        display: ["var(--font-display)", "Georgia", "serif"],
+      },
+      fontSize: {
+        "display-xl": ["clamp(3rem, 7vw, 6rem)", { lineHeight: "0.98", letterSpacing: "-0.02em" }],
+        "display-lg": ["clamp(2.25rem, 4.5vw, 4rem)", { lineHeight: "1.02", letterSpacing: "-0.015em" }],
+        "display-md": ["clamp(1.875rem, 3vw, 2.75rem)", { lineHeight: "1.08", letterSpacing: "-0.01em" }],
+      },
+      maxWidth: {
+        page: "88rem",
+      },
+      transitionTimingFunction: {
+        "out-expo": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "out-quart": "cubic-bezier(0.25, 1, 0.5, 1)",
       },
       keyframes: {
-        "fade-up": {
-          "0%": { opacity: "0", transform: "translateY(20px)" },
-          "100%": { opacity: "1", transform: "translateY(0)" },
-        },
         "fade-in": {
           "0%": { opacity: "0" },
           "100%": { opacity: "1" },
         },
-        "hero-zoom": {
-          "0%": { transform: "scale(1)" },
-          "100%": { transform: "scale(1.05)" },
+        "hotspot-pulse": {
+          "0%": { transform: "scale(1)", opacity: "0.55" },
+          "70%, 100%": { transform: "scale(2.4)", opacity: "0" },
         },
       },
       animation: {
-        "fade-up": "fade-up 0.6s ease-out forwards",
-        "fade-in": "fade-in 0.5s ease-out forwards",
-        "hero-zoom": "hero-zoom 20s ease-in-out infinite alternate",
+        "fade-in": "fade-in 0.4s cubic-bezier(0.16, 1, 0.3, 1) both",
+        "hotspot-pulse": "hotspot-pulse 2.6s cubic-bezier(0.16, 1, 0.3, 1) infinite",
       },
     },
   },
-  plugins: [
-    plugin(function ({ addComponents }) {
-      addComponents({
-        ".btn-primary": {
-          display: "inline-flex",
-          alignItems: "center",
-          justifyContent: "center",
-          paddingLeft: "2rem",
-          paddingRight: "2rem",
-          paddingTop: "1rem",
-          paddingBottom: "1rem",
-          backgroundColor: "#1d4ed8",
-          color: "#ffffff",
-          borderRadius: "0.5rem",
-          fontWeight: "600",
-          transitionProperty: "all",
-          transitionDuration: "300ms",
-          boxShadow: "0 10px 15px -3px rgba(29, 78, 216, 0.5)",
-          "&:hover": {
-            backgroundColor: "#1e40af",
-            transform: "scale(1.05)",
-            boxShadow: "0 20px 25px -5px rgba(29, 78, 216, 0.4), 0 0 0 1px rgba(255,255,255,0.1)",
-          },
-        },
-        ".btn-ghost": {
-          display: "inline-flex",
-          alignItems: "center",
-          justifyContent: "center",
-          paddingLeft: "2rem",
-          paddingRight: "2rem",
-          paddingTop: "1rem",
-          paddingBottom: "1rem",
-          backgroundColor: "rgba(255, 255, 255, 0.1)",
-          backdropFilter: "blur(4px)",
-          color: "#ffffff",
-          borderRadius: "0.5rem",
-          fontWeight: "600",
-          border: "1px solid rgba(255, 255, 255, 0.2)",
-          transitionProperty: "all",
-          transitionDuration: "300ms",
-          "&:hover": {
-            backgroundColor: "rgba(255, 255, 255, 0.25)",
-            borderColor: "rgba(255, 255, 255, 0.4)",
-            transform: "translateY(-1px)",
-          },
-        },
-        ".card-hover": {
-          transitionProperty: "all",
-          transitionDuration: "300ms",
-          "&:hover": {
-            boxShadow: "0 25px 50px -12px rgba(29, 78, 216, 0.15), 0 0 0 1px rgba(29, 78, 216, 0.08)",
-          },
-        },
-      });
-    }),
-  ],
+  plugins: [],
 };
 export default config;

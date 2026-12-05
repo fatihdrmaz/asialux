@@ -3,7 +3,6 @@ import { setRequestLocale } from "next-intl/server";
 import { getTranslations } from "next-intl/server";
 import Image from "next/image";
 import AboutContent from "./AboutContent";
-import Certificates from "@/components/Certificates";
 import { getAlternates } from "@/lib/seo";
 
 type Props = { params: { locale: string } };
@@ -55,8 +54,8 @@ export default async function AboutPage({ params }: Props) {
 
       <AboutContent />
 
-      {/* Sertifikalar */}
-      <Certificates />
+      {/* Sertifikalar geçici olarak gizli: mevcut belge görselleri önceki firma unvanını taşıyor.
+          Asialux adına belgeler gelince components/Certificates.tsx yeniden eklenecek. */}
     </div>
   );
 }

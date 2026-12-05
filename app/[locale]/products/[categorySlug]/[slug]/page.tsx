@@ -3,10 +3,10 @@ import { setRequestLocale } from "next-intl/server";
 import { getTranslations } from "next-intl/server";
 import { notFound } from "next/navigation";
 import Link from "next/link";
-import Image from "next/image";
 import { getProductDetail } from "@/data/productDetails";
 import { getProductById, getProductsByCategory } from "@/data/products";
-import { ChevronRight, FileDown, MessageCircle } from "lucide-react";
+import { ArrowRight, ChevronRight, FileDown, MessageCircle, Phone } from "lucide-react";
+import { getKeySpecs, KEY_SPEC_LABEL } from "@/lib/specs";
 import ProductImageGallery from "@/components/ProductImageGallery";
 import ProductColorOptions from "@/components/ProductColorOptions";
 import ProductWarningsAccordion from "@/components/ProductWarningsAccordion";
@@ -14,8 +14,7 @@ import SetWhatsAppProductMessage from "@/components/SetWhatsAppProductMessage";
 import JsonLd from "@/components/JsonLd";
 import { getAlternates, getBaseUrl } from "@/lib/seo";
 
-const FALLBACK_IMAGE =
-  "https://images.unsplash.com/photo-1513506003901-1e6a229e2d15?w=800&q=80";
+const FALLBACK_IMAGE = "/images/categories/web/ray-spot.webp";
 
 type Props = { params: { locale: string; categorySlug: string; slug: string } };
 
@@ -139,293 +138,310 @@ export default async function ProductDetailPage({ params }: Props) {
     brand: { "@type": "Brand", name: "Asialux" },
   };
 
+  const keySpecs = getKeySpecs(detail);
+  const waQuote = `https://wa.me/905337816505?text=${encodeURIComponent(t("whatsappQuoteWithName", { categoryName, productName: name }))}`;
+  const waInfo = `https://wa.me/905337816505?text=${encodeURIComponent(t("whatsappProductWithName", { categoryName, productName: name }))}`;
+  const hasColors = !!detail && ((detail.bodyColorOptions?.length ?? 0) > 0 || (detail.lightColorOptions?.length ?? 0) > 0);
+  const hasWarnings =
+    !!detail &&
+    ((detail.mountingSafetyWarnings?.length ?? 0) > 0 ||
+      (detail.importantWarnings?.length ?? 0) > 0 ||
+      (!!detail.warrantyTerms && detail.warrantyTerms.items.length > 0));
+  const arrowCls =
+    "h-4 w-4 rtl:-scale-x-100 transition-transform duration-500 ease-out-expo group-hover:translate-x-1 rtl:group-hover:-translate-x-1";
+
   return (
-    <div className="min-h-screen bg-gray-50">
+    <div className="pt-[72px] md:pt-20">
       <JsonLd data={productLd} />
       <SetWhatsAppProductMessage productName={name} categoryName={categoryName} />
-      {/* Breadcrumb */}
-      <div className="bg-white border-b border-gray-100">
-        <div className="container mx-auto px-4 max-w-6xl py-4">
-          <nav className="flex flex-wrap items-center gap-2 text-sm text-gray-500">
-            <Link href={productsHref} className="hover:text-primary-600 transition-colors">
+
+      <nav aria-label="Breadcrumb" className="mx-auto max-w-page px-5 py-5 md:px-10">
+        <ol className="flex flex-wrap items-center gap-2 text-[13px] text-stone-600">
+          <li>
+            <Link href={productsHref} className="transition-colors hover:text-ink">
               {t("productsBreadcrumb")}
             </Link>
-            <ChevronRight className="w-4 h-4 text-gray-400 shrink-0" />
-            <Link href={categoryHref} className="hover:text-primary-600 transition-colors">
+          </li>
+          <li aria-hidden>
+            <ChevronRight className="h-3.5 w-3.5 rtl:-scale-x-100" />
+          </li>
+          <li>
+            <Link href={categoryHref} className="transition-colors hover:text-ink">
               {categoryName}
             </Link>
-            <ChevronRight className="w-4 h-4 text-gray-400 shrink-0" />
-            <span className="text-dark-800 font-medium truncate max-w-[180px] sm:max-w-none">
-              {name}
-            </span>
-          </nav>
-        </div>
-      </div>
+          </li>
+          <li aria-hidden>
+            <ChevronRight className="h-3.5 w-3.5 rtl:-scale-x-100" />
+          </li>
+          <li aria-current="page" className="max-w-[200px] truncate text-ink sm:max-w-none">
+            {detail?.code ?? name}
+          </li>
+        </ol>
+      </nav>
 
-      {/* Hero: Gallery + Info */}
-      <div className="container mx-auto px-4 max-w-6xl py-10 md:py-14">
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-14">
-          <div className="order-1 lg:sticky lg:top-24 lg:self-start">
+      {/* Pafta başı: galeri + kimlik + anahtar değerler */}
+      <section className="mx-auto grid max-w-page gap-10 px-5 pb-16 md:px-10 lg:grid-cols-12 lg:gap-14 lg:pb-24">
+        <div className="lg:col-span-7 lg:self-start">
+          <div className="lg:sticky lg:top-28">
             <ProductImageGallery images={images} alt={name} />
           </div>
-          <div className="order-2 lg:sticky lg:top-24 lg:self-start">
-            <span className="inline-block text-primary-600 font-semibold text-sm uppercase tracking-wide mb-3">
-              {detail?.category ?? product!.category}
-            </span>
-            <h1 className="text-2xl sm:text-3xl md:text-4xl font-display font-bold text-dark-950 leading-tight mb-3">
-              {name}
-            </h1>
-            {detail?.subtitle && (
-              <p className="text-lg text-gray-600 mb-4">{detail.subtitle}</p>
-            )}
-            {(detail?.code || detail?.stockCode) && (
-              <div className="flex flex-wrap gap-4 text-sm text-gray-500 mb-6">
-                {detail?.code && (
-                  <span>
-                    {t("model")}: <span className="font-semibold text-dark-800">{detail.code}</span>
-                  </span>
-                )}
-                {detail?.stockCode && (
-                  <span>
-                    {t("stockCode")}: <span className="font-semibold text-dark-800">{detail.stockCode}</span>
-                  </span>
-                )}
-              </div>
-            )}
-            {/* Quick specs strip */}
-            {detail?.technicalSpecs && detail.technicalSpecs.length > 0 && (
-              <div className="flex flex-wrap gap-3 mb-8">
-                {detail.technicalSpecs.slice(0, 4).map((s) => (
-                  <span
-                    key={s.label}
-                    className="px-4 py-2 rounded-lg bg-white border border-gray-200 text-sm text-dark-800"
-                  >
-                    <span className="text-gray-500">{s.label}:</span>{" "}
-                    <span className="font-medium">{s.value}</span>
-                  </span>
-                ))}
-              </div>
-            )}
-            {/* Gövde ve Işık renk seçenekleri */}
-            {detail && ((detail.bodyColorOptions?.length ?? 0) > 0 || (detail.lightColorOptions?.length ?? 0) > 0) && (
-              <div className="mb-8 p-6 rounded-2xl bg-white border border-gray-100 shadow-sm">
-                <ProductColorOptions
-                  bodyColorOptions={detail.bodyColorOptions ?? []}
-                  lightColorOptions={detail.lightColorOptions ?? []}
-                />
-              </div>
-            )}
+        </div>
+
+        <div className="lg:col-span-5">
+          <h1 className="font-display text-display-md font-medium text-balance">{name}</h1>
+          {detail?.subtitle && (
+            <p className="mt-3 text-[17px] leading-relaxed text-stone-700 text-pretty">{detail.subtitle}</p>
+          )}
+          {(detail?.code || detail?.stockCode) && (
+            <dl className="mt-5 flex flex-wrap gap-x-8 gap-y-2 text-[14px]">
+              {detail?.code && (
+                <div className="flex gap-2">
+                  <dt className="text-stone-600">{t("model")}</dt>
+                  <dd className="tabular font-medium">{detail.code}</dd>
+                </div>
+              )}
+              {detail?.stockCode && (
+                <div className="flex gap-2">
+                  <dt className="text-stone-600">{t("stockCode")}</dt>
+                  <dd className="tabular font-medium">{detail.stockCode}</dd>
+                </div>
+              )}
+            </dl>
+          )}
+
+          {keySpecs.length > 0 && (
+            <dl className="mt-8 grid grid-cols-2 border-t border-ink sm:grid-cols-3">
+              {keySpecs.map((k) => (
+                <div key={k.id} className="border-b border-stone-300 py-4 pe-4">
+                  <dt className="text-[12px] text-stone-600">{t(KEY_SPEC_LABEL[k.id] as never)}</dt>
+                  <dd className="tabular mt-1 text-[17px] font-medium leading-snug">{k.value}</dd>
+                </div>
+              ))}
+            </dl>
+          )}
+
+          {hasColors && (
+            <div className="mt-8">
+              <ProductColorOptions
+                bodyColorOptions={detail!.bodyColorOptions ?? []}
+                lightColorOptions={detail!.lightColorOptions ?? []}
+              />
+            </div>
+          )}
+
+          <div className="mt-10 flex flex-wrap items-center gap-3">
             <a
-              href={`https://wa.me/905337816505?text=${encodeURIComponent(t("whatsappProductWithName", { categoryName, productName: name }))}`}
+              href={waInfo}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-primary-600 text-white font-semibold hover:bg-primary-700 transition-colors shadow-md hover:shadow-lg"
+              className="inline-flex items-center gap-2.5 rounded-full bg-ink px-6 py-3.5 text-[15px] font-medium text-paper transition-colors duration-300 hover:bg-stone-800"
             >
-              <MessageCircle className="w-5 h-5" />
+              <MessageCircle className="h-4 w-4" aria-hidden />
               {t("ctaRequestQuote")}
             </a>
-          </div>
-        </div>
-      </div>
-
-      {/* Content sections */}
-      {hasDetail && (
-        <div className="container mx-auto px-4 max-w-6xl pb-16 space-y-12">
-          {/* Açıklama */}
-          {detail!.description && (
-            <section className="bg-white rounded-2xl border border-gray-100 p-6 md:p-8 shadow-sm">
-              <h2 className="text-lg font-semibold uppercase tracking-wider text-primary-600 mb-1">{t("about")}</h2>
-              <h3 className="text-xl font-display font-bold text-dark-950 mb-4">{t("description")}</h3>
-              <p className="text-gray-600 leading-relaxed">{detail!.description}</p>
-            </section>
-          )}
-
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 lg:gap-8">
-            {hasFeatures && (
-              <section
-                className={`bg-white rounded-2xl border border-gray-100 p-6 md:p-8 shadow-sm ${
-                  !hasTechnicalSpecs ? "lg:col-span-2" : ""
-                }`}
-              >
-                <h2 className="text-lg font-semibold uppercase tracking-wider text-primary-600 mb-1">{t("product")}</h2>
-                <h3 className="text-xl font-display font-bold text-dark-950 mb-6">{t("features")}</h3>
-                <ul className="space-y-4">
-                  {detail!.features.map((f) => (
-                    <li
-                      key={f.label}
-                      className="grid grid-cols-1 sm:flex sm:justify-between sm:items-center py-3 border-b border-gray-100 last:border-0 gap-1"
-                    >
-                      <span className="text-gray-600 font-medium">{f.label}</span>
-                      <span className="text-dark-950 sm:text-right">{f.value}</span>
-                    </li>
-                  ))}
-                </ul>
-              </section>
-            )}
-            {hasTechnicalSpecs && (
-              <section
-                className={`bg-white rounded-2xl border border-gray-100 p-6 md:p-8 shadow-sm ${
-                  !hasFeatures ? "lg:col-span-2" : ""
-                }`}
-              >
-                <h2 className="text-lg font-semibold uppercase tracking-wider text-primary-600 mb-1">{t("technical")}</h2>
-                <h3 className="text-xl font-display font-bold text-dark-950 mb-6">
-                  {t("technicalSpecs")}
-                </h3>
-                <ul className="grid grid-cols-1 md:grid-cols-2 gap-x-10 gap-y-4">
-                  {detail!.technicalSpecs.map((s) => (
-                    <li
-                      key={s.label}
-                      className="grid grid-cols-1 sm:flex sm:justify-between sm:items-center py-3 border-b border-gray-100 last:border-0 gap-1"
-                    >
-                      <span className="text-gray-600 font-medium">{s.label}</span>
-                      <span className="text-dark-950 sm:text-right">{s.value}</span>
-                    </li>
-                  ))}
-                </ul>
-              </section>
-            )}
+            <a
+              href="tel:+902122440605"
+              className="inline-flex items-center gap-2.5 rounded-full border border-stone-400 px-6 py-3.5 text-[15px] font-medium transition-colors duration-300 hover:border-ink"
+            >
+              <Phone className="h-4 w-4" aria-hidden />
+              {t("callUs")}
+            </a>
           </div>
 
-          {/* Kullanım Alanları */}
-          {detail!.usageAreas.length > 0 && (
-            <section className="bg-white rounded-2xl border border-gray-100 p-6 md:p-8 shadow-sm">
-              <h2 className="text-lg font-semibold uppercase tracking-wider text-primary-600 mb-1">{t("application")}</h2>
-              <h3 className="text-xl font-display font-bold text-dark-950 mb-4">
-                {t("usageAreasTitle")}
-              </h3>
-              <ul className="flex flex-wrap gap-3">
-                {detail!.usageAreas.map((area) => (
-                  <li
-                    key={area}
-                    className="px-4 py-2 rounded-xl bg-primary-50 text-primary-800 font-medium border border-primary-100"
-                  >
-                    {area}
-                  </li>
-                ))}
-              </ul>
-            </section>
-          )}
-
-          {/* İndirilebilir Medya */}
-          {detail!.downloads && detail!.downloads.length > 0 && (
-            <section className="bg-white rounded-2xl border border-gray-100 p-6 md:p-8 shadow-sm">
-              <h2 className="text-lg font-semibold uppercase tracking-wider text-primary-600 mb-1">{t("documents")}</h2>
-              <h3 className="text-xl font-display font-bold text-dark-950 mb-4">
-                {t("downloadableMedia")}
-              </h3>
-              <ul className="flex flex-wrap gap-3">
-                {detail!.downloads.map((d) => (
+          {detail?.downloads && detail.downloads.some((d) => d.url) && (
+            <ul className="mt-8 flex flex-wrap gap-x-6 gap-y-2 text-[14px]">
+              {detail.downloads
+                .filter((d) => d.url)
+                .map((d) => (
                   <li key={d.label}>
-                    {d.url ? (
-                      <a
-                        href={d.url}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="inline-flex items-center gap-2 px-4 py-2 rounded-xl border border-gray-200 text-dark-800 hover:border-primary-300 hover:bg-primary-50 transition-colors"
-                      >
-                        <FileDown className="w-4 h-4" />
-                        {d.label}
-                      </a>
-                    ) : (
-                      <span className="inline-flex items-center gap-2 px-4 py-2 rounded-xl border border-gray-200 text-gray-500 bg-gray-50">
-                        <FileDown className="w-4 h-4" />
-                        {d.label}
-                      </span>
-                    )}
+                    <a
+                      href={d.url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-1.5 text-stone-700 underline decoration-stone-300 underline-offset-4 transition-colors hover:text-ink hover:decoration-ink"
+                    >
+                      <FileDown className="h-4 w-4" aria-hidden />
+                      {d.label}
+                    </a>
                   </li>
                 ))}
-              </ul>
-            </section>
+            </ul>
           )}
+        </div>
+      </section>
 
-          {/* Montaj / Önemli Uyarılar / Garanti — accordion */}
-          {(detail!.mountingSafetyWarnings?.length ?? 0) > 0 ||
-           (detail!.importantWarnings?.length ?? 0) > 0 ||
-           (detail!.warrantyTerms && detail!.warrantyTerms.items.length > 0) ? (
+      {/* Şartname */}
+      {hasDetail && (
+        <section aria-labelledby="spec-title" className="border-t border-stone-200 bg-stone-50">
+          <div className="mx-auto grid max-w-page gap-10 px-5 py-16 md:px-10 lg:grid-cols-12 lg:gap-14 lg:py-24">
+            <div className="lg:col-span-4">
+              <h2 id="spec-title" className="font-display text-display-md font-medium">
+                {t("specTableTitle")}
+              </h2>
+              {detail!.description && (
+                <p className="mt-5 max-w-[60ch] text-[16px] leading-relaxed text-stone-700 text-pretty">{detail!.description}</p>
+              )}
+              {detail!.usageAreas.length > 0 && (
+                <div className="mt-8">
+                  <h3 className="text-[13px] font-medium text-stone-600">{t("usageAreasTitle")}</h3>
+                  <ul className="mt-3 flex flex-wrap gap-2">
+                    {detail!.usageAreas.map((area) => (
+                      <li key={area} className="rounded-full border border-stone-300 px-3.5 py-1.5 text-[13px] text-stone-700">
+                        {area}
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              )}
+            </div>
+
+            <div className="space-y-12 lg:col-span-8">
+              {hasTechnicalSpecs && (
+                <div>
+                  <h3 className="font-display text-2xl">{t("technicalSpecs")}</h3>
+                  <table className="mt-4 w-full border-t border-ink text-[15px]">
+                    <tbody>
+                      {detail!.technicalSpecs.map((s) => (
+                        <tr key={s.label} className="border-b border-stone-300">
+                          <th scope="row" className="w-2/5 py-3.5 pe-6 text-start align-top font-normal text-stone-600">
+                            {s.label}
+                          </th>
+                          <td className="tabular py-3.5 align-top">{s.value}</td>
+                        </tr>
+                      ))}
+                    </tbody>
+                  </table>
+                </div>
+              )}
+              {hasFeatures && (
+                <div>
+                  <h3 className="font-display text-2xl">{t("features")}</h3>
+                  <table className="mt-4 w-full border-t border-ink text-[15px]">
+                    <tbody>
+                      {detail!.features.map((f) => (
+                        <tr key={f.label} className="border-b border-stone-300">
+                          <th scope="row" className="w-2/5 py-3.5 pe-6 text-start align-top font-normal text-stone-600">
+                            {f.label}
+                          </th>
+                          <td className="py-3.5 align-top">{f.value}</td>
+                        </tr>
+                      ))}
+                    </tbody>
+                  </table>
+                </div>
+              )}
+              {detail!.downloads && detail!.downloads.length > 0 && (
+                <div>
+                  <h3 className="font-display text-2xl">{t("downloadableMedia")}</h3>
+                  <ul className="mt-4 border-t border-ink">
+                    {detail!.downloads.map((d) => (
+                      <li key={d.label} className="border-b border-stone-300">
+                        {d.url ? (
+                          <a
+                            href={d.url}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="group flex items-center justify-between gap-4 py-3.5 text-[15px] transition-colors hover:text-ink"
+                          >
+                            <span className="flex items-center gap-3">
+                              <FileDown className="h-4 w-4 text-stone-500" aria-hidden />
+                              {d.label}
+                            </span>
+                            <ArrowRight className={arrowCls} aria-hidden />
+                          </a>
+                        ) : (
+                          <span className="flex items-center gap-3 py-3.5 text-[15px] text-stone-600">
+                            <FileDown className="h-4 w-4" aria-hidden />
+                            {d.label}
+                          </span>
+                        )}
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              )}
+            </div>
+          </div>
+        </section>
+      )}
+
+      {hasWarnings && (
+        <section className="mx-auto max-w-page px-5 py-16 md:px-10 lg:py-20">
+          <div className="lg:ms-[calc(33.333%+1.17rem)]">
             <ProductWarningsAccordion
               mountingTitle={t("mountingWarnings")}
               importantTitle={t("importantWarnings")}
               warrantyTitle={t("warrantyTerms")}
               mounting={
                 detail!.mountingSafetyWarnings?.length
-                  ? {
-                      intro: detail!.mountingSafetyWarnings[0],
-                      items: detail!.mountingSafetyWarnings.slice(1),
-                    }
+                  ? { intro: detail!.mountingSafetyWarnings[0], items: detail!.mountingSafetyWarnings.slice(1) }
                   : undefined
               }
-              important={
-                detail!.importantWarnings?.length
-                  ? { items: detail!.importantWarnings }
-                  : undefined
-              }
+              important={detail!.importantWarnings?.length ? { items: detail!.importantWarnings } : undefined}
               warranty={
                 detail!.warrantyTerms && detail!.warrantyTerms.items.length > 0
-                  ? {
-                      title: detail!.warrantyTerms.title,
-                      items: detail!.warrantyTerms.items,
-                    }
+                  ? { title: detail!.warrantyTerms.title, items: detail!.warrantyTerms.items }
                   : undefined
               }
             />
-          ) : null}
-        </div>
+          </div>
+        </section>
       )}
 
-      {/* CTA strip — WhatsApp */}
-      <div className="bg-dark-950 text-white py-12">
-        <div className="container mx-auto px-4 max-w-6xl text-center">
-          <p className="text-lg font-medium mb-4">
-            {t("ctaQuote")}
-          </p>
-          <a
-            href={`https://wa.me/905337816505?text=${encodeURIComponent(t("whatsappQuoteWithName", { categoryName, productName: name }))}`}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-white text-dark-950 font-semibold hover:bg-gray-100 transition-colors"
-          >
-            <MessageCircle className="w-5 h-5" />
-            {t("ctaWhatsApp")}
-          </a>
+      {/* Teklif bandı */}
+      <section className="bg-stone-100">
+        <div className="mx-auto flex max-w-page flex-col gap-6 px-5 py-14 md:flex-row md:items-center md:justify-between md:px-10">
+          <p className="max-w-[40ch] font-display text-2xl leading-snug text-balance md:text-3xl">{t("ctaQuote")}</p>
+          <div className="flex flex-wrap gap-3">
+            <a
+              href={waQuote}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2.5 rounded-full bg-ink px-6 py-3.5 text-[15px] font-medium text-paper transition-colors duration-300 hover:bg-stone-800"
+            >
+              <MessageCircle className="h-4 w-4" aria-hidden />
+              {t("ctaWhatsApp")}
+            </a>
+            <Link
+              href={`${base}/contact`}
+              className="group inline-flex items-center gap-2 px-2 py-3.5 text-[15px] font-medium underline decoration-stone-400 underline-offset-[6px] hover:decoration-ink"
+            >
+              {t("contactForm")}
+              <ArrowRight className={arrowCls} aria-hidden />
+            </Link>
+          </div>
         </div>
-      </div>
+      </section>
 
-      {/* Benzer ürünler — WhatsApp'ın altındaki beyaz alanda */}
       {relatedProducts.length > 0 && (
-        <section className="bg-white border-t border-gray-100 py-14" aria-labelledby="similar-products-heading">
-          <div className="container mx-auto px-4 max-w-6xl">
-            <p className="text-sm font-semibold uppercase tracking-wider text-primary-600 mb-2">{t("suggestions")}</p>
-            <h2 id="similar-products-heading" className="text-2xl font-display font-bold text-dark-950 mb-8">
+        <section className="py-16 md:py-24" aria-labelledby="similar-products-heading">
+          <div className="mx-auto max-w-page px-5 md:px-10">
+            <h2 id="similar-products-heading" className="font-display text-display-md font-medium">
               {t("similarProducts")}
             </h2>
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+            <ul className="mt-10 grid grid-cols-2 gap-x-4 gap-y-10 md:grid-cols-4 md:gap-x-6">
               {relatedProducts.map((p) => (
-                <Link
-                  key={p!.id}
-                  href={`${base}/products/${categorySlug}/${p!.id}`}
-                  className="group block rounded-2xl border border-gray-200 overflow-hidden bg-white hover:border-primary-200 hover:shadow-xl transition-all duration-300"
-                >
-                  <div className="relative aspect-square bg-gray-100">
-                    <Image
-                      src={p!.listImagePath ?? FALLBACK_IMAGE}
-                      alt={p!.name}
-                      fill
-                      className="object-cover object-top group-hover:scale-105 transition-transform duration-500"
-                      sizes="(max-width: 640px) 100vw, 25vw"
-                    />
-                  </div>
-                  <div className="p-5">
-                    <span className="text-xs font-semibold text-primary-600 uppercase tracking-wide">
-                      {p!.category}
-                    </span>
-                    <h3 className="font-semibold text-dark-950 mt-1 group-hover:text-primary-600 line-clamp-2 transition-colors">
-                      {p!.name}
+                <li key={p.id}>
+                  <Link href={`${base}/products/${categorySlug}/${p.id}`} className="group block">
+                    <div className="relative aspect-square overflow-hidden bg-stone-100">
+                      {/* eslint-disable-next-line @next/next/no-img-element */}
+                      <img
+                        src={p.listImagePath ?? FALLBACK_IMAGE}
+                        alt=""
+                        width={600}
+                        height={600}
+                        loading="lazy"
+                        decoding="async"
+                        className="absolute inset-0 h-full w-full object-cover mix-blend-multiply transition-transform duration-700 ease-out-expo group-hover:scale-[1.04]"
+                      />
+                    </div>
+                    <h3 className="mt-4 border-t border-stone-300 pt-3 text-[15px] font-medium leading-snug text-balance">
+                      {p.name}
                     </h3>
-                  </div>
-                </Link>
+                  </Link>
+                </li>
               ))}
-            </div>
+            </ul>
           </div>
         </section>
       )}

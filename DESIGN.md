@@ -1,206 +1,218 @@
 ---
 name: Asialux
-description: Çok dilli premium aydınlatma ürün kataloğu (mevcut / "önce" durumu)
+description: Premium aydınlatma kataloğu — Yön A "Stüdyo" (beyaz, kalın grotesk, ürün kesitleri, ışık açılışı)
 colors:
-  brand-blue: "#1d4ed8"
-  brand-blue-deep: "#1e40af"
-  brand-blue-light: "#60a5fa"
-  brand-blue-tint: "#eff6ff"
-  ink: "#1a1a1a"
-  ink-soft: "#3d3d3d"
-  body-text: "#4b5563"
-  muted-text: "#6b7280"
-  border: "#e5e7eb"
-  surface: "#ffffff"
-  surface-alt: "#f9fafb"
-  night: "#1a1a1a"
-  logo-cyan: "#019ee2"
+  white: "#ffffff"
+  surface: "#f4f5f7"
+  ink: "#0f1115"
+  ink-soft: "#3b404a"
+  muted: "#5b616e"
+  line: "#e6e8ec"
+  line-strong: "#cfd3da"
+  cutout-top: "#f1eef2"
+  cutout-bottom: "#faf8fa"
+  accent: "#019ee2"
+  light-warm: "#ffc168"
+  light-off-text: "#868c96"
 typography:
-  display-hero:
-    fontFamily: "Playfair Display, serif"
-    fontSize: "6rem"
+  display:
+    fontFamily: "Onest, system-ui, sans-serif"
+    fontSize: "clamp(2.75rem, 5.4vw, 5rem)"
     fontWeight: 700
-    lineHeight: 1.1
-    letterSpacing: "-0.025em"
+    lineHeight: 0.98
+    letterSpacing: "-0.035em"
   headline:
-    fontFamily: "Playfair Display, serif"
-    fontSize: "3rem"
+    fontFamily: "Onest, system-ui, sans-serif"
+    fontSize: "clamp(2rem, 3.6vw, 3.25rem)"
+    fontWeight: 700
+    lineHeight: 1.02
+    letterSpacing: "-0.03em"
+  figure:
+    fontFamily: "Onest, system-ui, sans-serif"
+    fontSize: "clamp(2.75rem, 5vw, 4.5rem)"
     fontWeight: 700
     lineHeight: 1
+    letterSpacing: "-0.04em"
   title:
-    fontFamily: "Inter, system-ui, sans-serif"
-    fontSize: "1.25rem"
-    fontWeight: 700
-    lineHeight: 1.4
-  body:
-    fontFamily: "Inter, system-ui, sans-serif"
-    fontSize: "1.125rem"
-    fontWeight: 400
-    lineHeight: 1.75
-  label:
-    fontFamily: "Inter, system-ui, sans-serif"
-    fontSize: "0.75rem"
+    fontFamily: "Onest, system-ui, sans-serif"
+    fontSize: "1.0625rem"
     fontWeight: 600
-    letterSpacing: "0.1em"
+    lineHeight: 1.3
+  body:
+    fontFamily: "Onest, system-ui, sans-serif"
+    fontSize: "1.0625rem"
+    fontWeight: 400
+    lineHeight: 1.65
+  label:
+    fontFamily: "Onest, system-ui, sans-serif"
+    fontSize: "0.8125rem"
+    fontWeight: 400
 rounded:
-  md: "0.5rem"
-  lg: "0.75rem"
-  xl: "1rem"
-  full: "9999px"
+  tile: "22px"
+  card: "28px"
+  frame: "32px"
+  pill: "9999px"
 spacing:
-  gutter: "1rem"
-  grid-gap: "1.5rem"
+  gutter: "1.25rem"
+  gutter-md: "2.5rem"
   section: "5rem"
-  section-lg: "6rem"
+  section-lg: "7rem"
+  page-max: "1440px"
 components:
   button-primary:
-    backgroundColor: "{colors.brand-blue}"
-    textColor: "{colors.surface}"
-    rounded: "{rounded.md}"
-    padding: "1rem 2rem"
+    backgroundColor: "{colors.ink}"
+    textColor: "{colors.white}"
+    rounded: "{rounded.pill}"
+    padding: "0.5rem 0.5rem 0.5rem 1.5rem"
   button-primary-hover:
-    backgroundColor: "{colors.brand-blue-deep}"
-  button-hero-light:
+    backgroundColor: "#2a2f38"
+  button-icon-dot:
+    backgroundColor: "{colors.accent}"
+    textColor: "{colors.white}"
+    size: "36px"
+    rounded: "{rounded.pill}"
+  button-outline:
+    backgroundColor: "{colors.white}"
+    textColor: "{colors.ink}"
+    rounded: "{rounded.pill}"
+    padding: "0.75rem 1.25rem"
+  nav-capsule:
     backgroundColor: "{colors.surface}"
-    textColor: "{colors.ink-soft}"
-    rounded: "{rounded.md}"
-    padding: "1rem 2rem"
-  card-category:
-    backgroundColor: "{colors.surface}"
-    rounded: "{rounded.lg}"
-  card-feature:
-    backgroundColor: "{colors.surface}"
-    rounded: "{rounded.xl}"
-    padding: "2rem"
-  chip-eyebrow:
-    backgroundColor: "{colors.brand-blue-tint}"
-    textColor: "{colors.brand-blue}"
-    rounded: "{rounded.full}"
-    padding: "0.375rem 1rem"
+    rounded: "{rounded.pill}"
+    padding: "4px"
+  product-tile:
+    backgroundColor: "{colors.cutout-top}"
+    rounded: "{rounded.tile}"
+  media-frame:
+    backgroundColor: "#e9ebee"
+    rounded: "{rounded.frame}"
+  project-card:
+    rounded: "{rounded.card}"
 ---
 
-# Design System: Asialux (mevcut durum)
+# Design System: Asialux — Yön A "Stüdyo"
 
-> **Bu belge sitenin bugünkü halini kayıt altına alır.** Sitenin yeniden tasarımı planlanıyor ve yön henüz seçilmedi. Yeni tasarım seçildiğinde bu dosya, Impeccable `new-work` akışıyla **değiştirilecek**. O zamana kadar burası referans ve "anti-referans" olarak okunmalı, yeni ekranlar için kural kaynağı olarak okunmamalı. Değerler kaynak koddan (`tailwind.config.ts`, `app/globals.css`, `components/*`) ve render edilmiş sayfadan çıkarıldı. Normalde sahibe sorulan nitel kararlar (Creative North Star, renk adları vb.) **Açık soru** olarak bırakıldı. `.impeccable/design.json` sidecar dosyası bu tur yazılmadı.
+> 2026-12-05'te sahip **Yön A "Stüdyo"**yu seçti. Bu belge o yönü tanımlıyor; önizlemeleri `/preview/a`, `/preview/a1` ve `/preview/a2`. Önceki "Mekân hikâyesi" sistemi reddedildi. Onun kaydı git geçmişinde ve `docs/design/redesign-preview.md` dosyasında.
 
 ## Overview
 
-**Creative North Star:** Açık soru. Mevcut sistemin bilinçli bir metaforu yok.
+**Creative North Star: "Işık stüdyosu"**
 
-Gözlemlenen karakter "genel premium şablon" diye özetlenebilir. Tam ekran fotoğraflı hero'nun üstünde serif gradyan başlık ve iki CTA var. Ardından her biri ortalanmış Playfair başlık, gri alt başlık, kart ızgarası ve scroll'da yukarı kayarak beliren içerikten oluşan dokuz bölüm geliyor. Açık zemin (beyaz / `gray-50`) ile iki koyu bant (Stats, CTA) dönüşümlü kullanılıyor. Vurgu rengi Tailwind mavisi (`#1d4ed8`). Logonun kendi rengi camgöbeği-mavi (`#019ee2`). Sayfanın en üstünde logo CSS `invert` ile turuncuya dönüyor.
+Beyaz, net, ürün kataloğu gibi okunan bir sayfa. Kalın ve sıkı bir grotesk konuşuyor. Ürünler açık zeminde kesit olarak duruyor. Mekân, yuvarlak köşeli çerçevelerde akan proje videosuyla geliyor.
+
+Markanın imza anı **ışığın açılması**: hero'da bir ray spot yanıyor, huzmesi mekâna ve başlığa düşüyor. Ziyaretçi anahtarla açıp kapatabiliyor. Ürün karolarının üstüne gelindiğinde de ürünün arkasında ışık yanıyor.
+
+Koyu renk yalnız teklif kartında ve video içinde var. Gövde her zaman beyaz.
 
 **Key Characteristics:**
-- Serif display (Playfair Display 700) ile sans gövde (Inter) eşleşmesi.
-- Tek vurgu rengi mavi (`#1d4ed8`). Bu renk, logonun camgöbeği-mavisiyle (`#019ee2`) aynı değil.
-- Yuvarlatılmış kartlar (12–16px), ince gri çerçeve, hover'da yukarı kalkma ve mavi gölge.
-- Her bölüm ve her kart framer-motion `whileInView` ile fade-up yapıyor.
-- Görsel yoğun. Görseller hover'da `scale-110` ile büyüyor.
+- Beyaz zemin, `surface` gri bantlar, mürekkep metin.
+- Tek vurgu **#019EE2**: düğmedeki ok noktası, anahtar düğmesi, hover'daki ok halkası.
+- Onest 700, sıkı harf aralığı. Satır yüksekliği 0.98–1.02.
+- Hap düğmeler, 22/28/32 px köşeli karolar ve çerçeveler.
+- Sıcak ışık (`light-warm`) yalnız ışık efektlerinde kullanılır; arayüz rengi değildir.
 
 ## Colors
 
-Sistemde nötr beyaz-gri zemin ve tek mavi vurgu var. Logo rengi bu sisteme bağlı değil.
-
 ### Primary
-- **Brand Blue** (#1d4ed8, Tailwind `primary-600`): birincil düğmeler (`.btn-primary`, "Daha fazlasını gör", "Tüm yazılar"), hover'daki metin rengi, odak halkası, `::selection`.
-- **Brand Blue Deep** (#1e40af): düğme hover rengi.
-- **Brand Blue Light** (#60a5fa / `primary-400`): koyu zemindeki istatistik rakamları, hero vurgu çizgisi.
-- **Brand Blue Tint** (#eff6ff / `primary-50`): eyebrow pill'leri ve ikon karoları.
-
-> Not: `tailwind.config.ts` dosyasında `primary` paleti Tailwind'in `blue` paletinin birebir kopyası. README ise "altın/turuncu" diyor. Bu çelişki bilinçli bir karar değil.
+- **Logo Cyan** (#019EE2): Birincil düğmenin ok noktası, ışık anahtarı ve hover'daki ok halkası. Metin rengi olarak kullanılmaz.
 
 ### Neutral
-- **Ink** (#1a1a1a, `dark-950`): başlıklar, koyu bantlar (Stats, CTA, Footer).
-- **Ink Soft** (#3d3d3d, `dark-900`): kart başlıkları, hero'daki açık düğmenin metni.
-- **Body Text** (#4b5563, `gray-600`): alt başlıklar ve gövde metni.
-- **Muted** (#6b7280, `gray-500`): tarih, breadcrumb.
-- **Border** (#e5e7eb, `gray-200`) ve `gray-100`: kart çerçeveleri.
-- **Surface Alt** (#f9fafb, `gray-50`): Features, References ve Blog bölümlerinin zemini.
+- **White** (#FFFFFF): sayfa zemini.
+- **Surface** (#F4F5F7): proje bandı, footer ve menü kapsülü.
+- **Ink** (#0F1115): başlıklar, birincil düğme, koyu teklif kartı.
+- **Muted** (#5B616E): gövde ve etiket metni (AA).
+- **Line** (#E6E8EC) / **Line strong** (#CFD3DA): ayırıcılar, çerçeveli düğmeler, alt çizgiler.
+- **Cutout** (#F1EEF2 → #FAF8FA): ürün kesiti karolarının zemini. Kesit görsellerinin kendi zeminiyle aynı gradyan olduğu için ürün dikişsiz oturur.
 
-### Logo
-- **Logo Cyan** (#019ee2): `public/images/logo-w.webp` dosyasındaki pikselden örneklendi.
-  - Sayfanın en üstünde, şeffaf header'da logoya `invert` filtresi uygulanıyor (`components/Header.tsx:143`). Bu durumda logo turuncu (#fe611d) ve beyaz görünüyor.
-  - Böylece aynı logo iki farklı renkte görünüyor (`docs/design/baseline/header-top-logo-inverted-1440.webp` ve `header-scrolled-logo-1440.webp`).
-  - **Açık soru:** Marka rengi hangisi?
+### Light
+- **Warm light** (#FFC168 civarı): Işık huzmesi, mercek parlaması ve karolardaki ışık. Yalnız ışık efektlerinde kullanılır.
+- **Light-off text** (#868C96): A2'de ışık kapalıyken başlık rengi (büyük metin için 3.38:1).
+
+### Named Rules
+**The One Dot Rule.** Camgöbeği bir "nokta"dır: düğme içindeki ok halkası, anahtar düğmesi. Geniş alan dolgusu olmaz.
+
+**The Real Light Rule.** Sıcak ışık yalnız gerçek bir armatürden gelir: spot huzmesi veya ürün karosunun arkası. Dekoratif hale kullanılmaz.
 
 ## Typography
 
-**Display Font:** Playfair Display (`next/font/google`, `--font-playfair`)
-**Body Font:** Inter (`--font-inter`), yedek `system-ui`
-**Arapça:** Ayrı bir font tanımlı değil. Her iki ailede de Arapça glif olmadığından `ar` dilinde sistem fontuna düşülüyor.
-
-**Character:** Klasik "lüks" kısayolu: yüksek kontrastlı didone serif ile nötr grotesk.
+**Font:** Onest (`next/font`; latin, latin-ext, cyrillic). Arapça sayfalarda IBM Plex Sans Arabic'e düşer.
 
 ### Hierarchy
-- **Display / Hero** (700, `text-5xl` → `md:text-7xl` → `lg:text-8xl`, yani 3/4.5/6rem, line-height 1.1, `tracking-tight`): yalnızca hero H1'de kullanılıyor. `.text-gradient` sınıfıyla beyazdan maviye gradyan metin.
-- **Headline** (700, `text-4xl` → `md:text-5xl`, Features'ta `lg:text-6xl`): her bölümün ortalanmış H2'si.
-- **Title** (600–700, 1–1.25rem, Inter): kart başlıkları.
-- **Body** (400, 1.125rem alt başlıklar; 15px Features; 1rem genel): `gray-600`.
-- **Label** (600, 0.75rem, uppercase, `tracking-widest`): eyebrow pill ("Değerlerimiz"), ürün detayındaki bölüm üst etiketleri.
+- **Display** (700, `clamp(2.75rem,5.4vw,5rem)`, 0.98, -0.035em): Hero başlığı. Satırlar elle bölünür: "Işığı mimariyle / birlikte / tasarlayın."
+- **Headline** (700, `clamp(2rem,3.6vw,3.25rem)`, -0.03em): bölüm başlıkları, `text-balance`.
+- **Figure** (700, `clamp(2.75rem,5vw,4.5rem)`, -0.04em, tabular): istatistikler.
+- **Title** (600, 17px): karo ve kart başlıkları.
+- **Body** (400, 17px / 1.65, `#5B616E`): en fazla 44–48ch.
+- **Label** (400, 13px): sayaç ve ünite etiketleri.
 
 ## Layout
-
-- **Konteyner:** Tailwind `container mx-auto px-4`. Container için özel max-width tanımlı değil. Ürün detayında `max-w-6xl` kullanılıyor.
-- **Bölüm ritmi:** Her bölümde `py-section` (5rem), `md:py-section-lg` (6rem) var. Tüm bölümlerin ritmi eşit; aralarında öncelik farkı yok.
-- **Ana sayfa sırası:** Hero (tam ekran) → Ürün Grupları (2/4 sütun) → Neden Asialux (1/2/4) → Stats (koyu, 2/4) → Referanslar (2/3/4/7) → Premium Tasarımlar (1/3) → Uygulama Alanları (1/2/3) → CTA (koyu) → Son Yazılar (1/2/3) → Footer (koyu).
-- **Header:** Sabit, 72px. Hero üstünde şeffaf; scroll'da beyaz zemin. Mobilde hamburger açılınca tam ekran panel geliyor.
-- **Kesme noktaları:** Tailwind varsayılanları (sm 640, md 768, lg 1024, xl 1280).
+- **Konteyner:** 1440 px. Yan boşluk 20 px (mobil) / 40 px.
+- **Hero ızgarası:** 12 kolon, 5 + 7. Solda metin alta hizalı; sağda 4:3.2 video çerçevesi ve sol alt köşesinden taşan ürün kartı.
+- **Ürün grupları:** 2 / 3 / 4 kolon.
+- **Projeler:** Kenara kadar akan sürüklenebilir şerit (82 / 56 / 40 %) ve altında ilerleme çizgisi.
+- **Bölüm boşluğu:** 80 / 112 px.
 
 ## Elevation & Depth
+Düz bir sistem. Gölge yalnız şu üç yerde:
+- **Süzülen ürün kartı:** `0 24px 60px -24px rgba(15,17,21,.35)`.
+- **Karo hover okları:** `0 6px 16px -8px`.
+- **SpotlightCard:** açık tema gölgesi.
 
-Hibrit bir sistem: kartlar `shadow-sm` ile durur, hover'da mavi tonlu büyük gölgeye geçer. Koyu bantlarda bulanık mavi "glow" lekeleri var.
-
-### Shadow Vocabulary
-- **Card rest** (`shadow-sm`): Features, References ve ürün detay kartları.
-- **Card hover** (`0 25px 50px -12px rgba(29,78,216,.15), 0 0 0 1px rgba(29,78,216,.08)`, `.card-hover`): tüm kartlar.
-- **Primary glow** (`0 10px 15px -3px rgba(29,78,216,.5)`, hover'da daha da büyüyor, `.btn-primary`): CTA düğmesi.
-- **Ambient blobs** (`bg-primary-500/20 blur-3xl`, 384px daireler): CTA bölümünün arka planı.
+Derinlik çerçeve-kart üst üste binmesiyle ve ışıkla kuruluyor.
 
 ## Shapes
-
-- Düğmeler `rounded-lg` (8px); ürün detay CTA'sı `rounded-xl` (12px).
-- Kategori ve referans kartları `rounded-xl` (12px).
-- Features, Showcase, Applications, Blog ve ürün detay bölümleri `rounded-2xl` (16px).
-- Eyebrow, hero rozeti ve kaydırma göstergesi `rounded-full`.
-- Görseller kart içinde `object-cover` ile kırpılıyor. Kategori görsellerinin altında koyu gradyan var.
+- Hap (9999 px): düğmeler, menü kapsülü, anahtar.
+- Karolar 22 px, proje kartları 28 px, video çerçevesi ve teklif kartı 32 px.
 
 ## Components
-
 ### Buttons
-Birincil düğme için dört farklı tarif var:
-1. `.btn-primary`: mavi, 1rem/2rem padding, glow, hover'da `scale(1.05)`.
-2. Hero açık düğmesi: `bg-white/95`, `shadow-xl`, hover'da `scale(1.02)`.
-3. Showcase ve Blog düğmeleri: mavi, `px-6 py-3` / `px-5 py-2.5`, `shadow-md`.
-4. Ürün detay düğmesi: mavi, `rounded-xl`.
+- **Birincil:** Mürekkep hap, sağda 36 px camgöbeği ok noktası. Hover'da nokta 0.5 px kayıp -8° döner. Etrafında React Bits **Magnet** (hafif manyetik çekim) var.
+- **Çerçeveli:** `line` çerçeve, hover'da mürekkep çerçeve.
 
-Ghost düğme (`.btn-ghost` / hero ikincil düğmesi): `bg-white/10`, `backdrop-blur`, beyaz çerçeve.
+### Işık anahtarı (Signature)
+- `role="switch"`, 56×32 px. Açıkken mürekkep ray ve camgöbeği düğme (hafif hale).
+- Etiket genişliği iki durumda da sabit (CLS yok).
 
-### Chips
-- **Eyebrow pill:** `bg-primary-50`, `text-primary-600`, uppercase.
-- **Ürün özellik çipi:** beyaz zemin, gri çerçeve, `rounded-lg`.
-- **Kullanım alanı çipi:** `bg-primary-50`, `rounded-xl`.
+### Işık düzeneği (Signature)
+- LUCA MR 1001 kesiti (`ray-spot-white-1200.webp`, zemini beyaza çekilmiş), `mix-blend-multiply` ile oturtuluyor.
+- Mercekten 44° açılı, bulanık sıcak huzme ve mercek parlaması.
+- Açılış: sayfa yüklendikten 0.9 sn sonra 1.2 sn içinde yanıyor. Kaydırınca huzme uzuyor.
+- **A1:** Spot video çerçevesinin üst kenarındaki rayda; huzme sola, çerçeveye ve başlığa düşüyor. Kapalıyken video `brightness(.55)`.
+- **A2:** Spot başlığın üstündeki rayda; huzme başlığın üstünden geçiyor. Kapalıyken başlık `#868C96`.
 
-### Cards / Containers
-- Beyaz zemin, `border-gray-100/200`, 12–16px köşe, 24–32px iç boşluk.
-- Hover'da `-translate-y-1/-2`, mavi gölge, görselde `scale-110`.
+### Ürün karosu
+- Kesit zemini üzerinde iki aşamalı ışık:
+  1. Önce çekirdek parlama (0.5 sn, ölçek 0.75 → 1).
+  2. Sonra ortam ışığı (1.3 sn, 100 ms gecikmeli).
+- Aynı anda görsel 1.045 ölçekleniyor ve sağ altta beyaz ok halkası beliriyor.
+
+### Süzülen ürün kartı
+- React Bits **SpotlightCard** (açık tema, sıcak spot) ve **Magnet** (eğim 5°).
+- Kaydırınca yukarı süzülüyor.
 
 ### Navigation
-- Masaüstü: 6 metin bağlantısı, arama ikonu ve dil menüsü (Globe + kod). Aktif sayfa göstergesi yok.
-- Mobil: hamburger ile açılan tam ekran liste ve dil düğmeleri.
+- Beyaz, 76 px header. Ortada gri kapsül menü; hover'da beyaz hap.
+- Sağda "Ürün kodu ara" hapı ve mürekkep "Teklif alın" (Magnet).
 
-### Signature: WhatsApp düğmesi
-- Sağ altta kalıcı, yeşil, yuvarlak.
-- Sayfa bağlamına göre (kategori veya ürün) hazır mesajla açılıyor (`contexts/WhatsAppMessageContext.tsx`).
+## Motion
+- **Lenis** yumuşak kaydırma.
+- **Başlık:** React Bits **BlurText**, kelime kelime bulanıktan nete.
+- **Rakamlar:** React Bits **CountUp**.
+- **Bölüm girişleri:** `data-reveal="soft"` (bulanıklık + yükselme). Yalnız `html.motion-ok` varken çalışıyor; içerik varsayılan olarak görünür.
+- **Referanslar:** React Bits **LogoLoop** (hover'da duruyor, kenarlar soluyor).
+- **Easing:** out-expo `cubic-bezier(0.16,1,0.3,1)`.
+- **`prefers-reduced-motion`:** Video oynamıyor (poster gösteriliyor). Işık baştan açık. BlurText, CountUp, Magnet ve LogoLoop kendi reduce dallarına geçiyor. Parallax kapalı.
 
 ## Do's and Don'ts
-
-Bu bölüm mevcut sistemin kurallarını değil, **yeniden tasarımda tekrarlanmaması gereken** ve `docs/design/baseline-critique.md` raporuyla kanıtlanmış kalıpları listeler.
-
 ### Do:
-- **Do** ürün kodunu, teknik tabloyu ve indirilebilir dokümanları ürün sayfasında birinci sınıf tutun. Mevcut sitenin en güçlü yanı bunlar.
-- **Do** bağlama göre WhatsApp mesajını koruyun.
+- **Do** ürünü kesit olarak `cutout` gradyanı üzerinde gösterin.
+- **Do** ışığı gerçek bir armatüre bağlayın (spot, karo).
+- **Do** sayılarda `tabular-nums` kullanın ve sayan rakamların yüksekliğini sabitleyin.
+- **Do** satırları sabit olan başlıklarda satırı elle bölün; font değişiminde satır kırılmasın.
 
 ### Don't:
-- **Don't** gradyan metin (`.text-gradient`) ve koyu zeminde renkli glow kullanmayın.
-- **Don't** tıklanamayan kartlara `cursor-pointer` ve hover-zoom vermeyin (Applications, Showcase).
-- **Don't** RTL'de `space-x-*`, `ml-*`, `left-*` ve sağı gösteren ok ikonlarını yönsüz bırakmayın. Bunların yerine mantıksal (`ms-`/`me-`, `gap-`) özellikler ve `rtl:` varyantları kullanın.
-- **Don't** her bölümü aynı "ortalanmış başlık + alt başlık + ızgara + fade-up" kalıbıyla kurmayın.
+- **Don't** krem zemin ve ince serif kullanmayın (reddedilen yön).
+- **Don't** camgöbeğini metin ya da geniş dolgu olarak kullanmayın.
+- **Don't** imleci izleyen dekoratif hale, gradyan metin ya da gökkuşağı overlay kullanmayın.
+- **Don't** three.js/ogl tabanlı arka plan efektleri (LightRays, Prism) eklemeyin.
+- **Don't** doğrulanmamış iddia yazmayın ("aynı gün dönüş" gibi).

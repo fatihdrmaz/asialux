@@ -189,13 +189,13 @@ export const productDetailGlossary: Record<string, { en: string; ar: string }> =
     en: "Keep out of reach of children and store in the product box.",
     ar: "احفظه بعيداً عن متناول الأطفال وفي صندوق المنتج.",
   },
-  "Masialux Polikarbon Etanj Armatür": {
-    en: "Masialux polycarbonate enclosure luminaire",
-    ar: "ثريا ماسيالوكس بغلاف بولي كربونات",
+  "Asialux Polikarbon Etanj Armatür": {
+    en: "Asialux polycarbonate enclosure luminaire",
+    ar: "ثريا أسيا لوكس بغلاف بولي كربونات",
   },
-  "Masialux Alüminyum Etanj Armatür": {
-    en: "Masialux aluminium enclosure luminaire",
-    ar: "ثريا ماسيالوكس بغلاف ألومنيوم",
+  "Asialux Alüminyum Etanj Armatür": {
+    en: "Asialux aluminium enclosure luminaire",
+    ar: "ثريا أسيا لوكس بغلاف ألومنيوم",
   },
 
   // Lambader / Masa Lambası (Özel Koleksiyon)
@@ -203,9 +203,9 @@ export const productDetailGlossary: Record<string, { en: string; ar: string }> =
     en: "Special Collection Table Lamp and Lamp Shade;",
     ar: "المجموعة الخاصة مصباح الطاولة والثريا؛",
   },
-  "Masialux Özel Koleksiyon Masa Lambası ve Lambader": {
-    en: "Masialux Special Collection Table Lamp and Lamp Shade",
-    ar: "ماسيالوكس المجموعة الخاصة مصباح الطاولة والثريا",
+  "Asialux Özel Koleksiyon Masa Lambası ve Lambader": {
+    en: "Asialux Special Collection Table Lamp and Lamp Shade",
+    ar: "أسيا لوكس المجموعة الخاصة مصباح الطاولة والثريا",
   },
   "Özel koleksiyon masa lambası ve lambaderinizi teslim alırken, fiziksel bir hasar olup olmadığını kontrol ediniz. Nakliye hasarlı ürünlerin değişimini kargodan yada ambardan talep ediniz ve ürün ile birlikte gelmesi gereken aksesuarlar varsa tam olup olmadığını kontrol ediniz.": {
     en: "When receiving your special collection table lamp and lamp shade, check for any physical damage. Request replacement of transport-damaged products from the carrier or warehouse and verify that any accessories that should come with the product are complete.",
@@ -265,9 +265,9 @@ export const productDetailGlossary: Record<string, { en: string; ar: string }> =
   },
 
   // Sarkıt (Özel Koleksiyon)
-  "Masialux Özel Koleksiyon Sarkıt Aydınlatma Armatür": {
-    en: "Masialux Special Collection Pendant Lighting Luminaire",
-    ar: "ماسيالوكس ثريا معلقة إضاءة من المجموعة الخاصة",
+  "Asialux Özel Koleksiyon Sarkıt Aydınlatma Armatür": {
+    en: "Asialux Special Collection Pendant Lighting Luminaire",
+    ar: "أسيا لوكس ثريا معلقة إضاءة من المجموعة الخاصة",
   },
   "Özel Koleksiyon sarkıt ARMATÜRÜNÜZÜ;": {
     en: "Your Special Collection pendant luminaire;",

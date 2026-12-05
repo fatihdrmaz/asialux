@@ -1,8 +1,4 @@
-"use client";
-
 import Link from "next/link";
-import Image from "next/image";
-import { motion } from "framer-motion";
 import { ArrowRight } from "lucide-react";
 
 export type HomeBlogItem = {
@@ -18,9 +14,7 @@ type Props = {
   blogHref: string;
   items: HomeBlogItem[];
   sectionTitle: string;
-  sectionSubtitle: string;
   viewAllLabel: string;
-  readMoreLabel: string;
   dateLocale: string;
 };
 
@@ -29,83 +23,58 @@ export default function HomeBlogSectionClient({
   blogHref,
   items,
   sectionTitle,
-  sectionSubtitle,
   viewAllLabel,
-  readMoreLabel,
   dateLocale,
 }: Props) {
+  if (!items.length) return null;
   return (
-    <section className="py-section md:py-section-lg bg-gray-50">
-      <motion.div
-        initial={{ opacity: 0, y: 40 }}
-        whileInView={{ opacity: 1, y: 0 }}
-        viewport={{ once: true, margin: "-50px" }}
-        transition={{ duration: 0.6 }}
-        className="container mx-auto px-4"
-      >
-        <div className="mb-10">
-          <h2 className="text-3xl md:text-4xl font-display font-bold text-dark-950">
+    <section aria-labelledby="home-blog-title" className="py-20 md:py-section-lg">
+      <div className="mx-auto max-w-page px-5 md:px-10">
+        <div className="flex flex-wrap items-end justify-between gap-6">
+          <h2 id="home-blog-title" className="font-display text-display-md font-medium">
             {sectionTitle}
           </h2>
-          <p className="text-gray-600 mt-2 max-w-xl">
-            {sectionSubtitle}
-          </p>
-        </div>
-
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
-          {items.map((post, index) => {
-            const href =
-              locale === "tr"
-                ? `/blog/${post.slug}`
-                : `/${locale}/blog/${post.slug}`;
-            return (
-              <motion.article
-                key={post.slug}
-                initial={{ opacity: 0, y: 24 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
-                transition={{ duration: 0.5, delay: index * 0.08 }}
-                className="group bg-white rounded-2xl border border-gray-200 overflow-hidden hover:border-primary-200 transition-all duration-300 card-hover"
-              >
-                <Link href={href} className="block flex flex-col h-full">
-                  <div className="relative aspect-[16/10] overflow-hidden">
-                    <Image
-                      src={post.image}
-                      alt={post.title}
-                      fill
-                      className="object-cover group-hover:scale-110 transition-transform duration-500"
-                      sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
-                    />
-                    <div className="absolute inset-0 bg-gradient-to-t from-dark-950/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
-                  </div>
-                  <div className="p-5 flex flex-col flex-1">
-                    <time className="text-sm text-gray-500">
-                      {new Date(post.date).toLocaleDateString(dateLocale)}
-                    </time>
-                    <h3 className="text-lg font-bold text-dark-950 mt-2 mb-3 group-hover:text-primary-600 transition-colors line-clamp-2">
-                      {post.title}
-                    </h3>
-                    <span className="inline-flex items-center gap-1.5 mt-auto text-primary-600 font-semibold text-sm group-hover:gap-2.5 transition-all">
-                      {readMoreLabel}
-                      <ArrowRight className="w-4 h-4" />
-                    </span>
-                  </div>
-                </Link>
-              </motion.article>
-            );
-          })}
-        </div>
-
-        <div className="mt-10 text-center">
           <Link
             href={blogHref}
-            className="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-lg bg-primary-600 text-white font-semibold hover:bg-primary-700 transition-all duration-300 shadow-md hover:shadow-lg hover:shadow-primary-500/30"
+            className="group inline-flex items-center gap-2 text-[15px] font-medium underline decoration-stone-300 underline-offset-[6px] hover:decoration-ink"
           >
             {viewAllLabel}
-            <ArrowRight className="w-4 h-4" />
+            <ArrowRight className="h-4 w-4 rtl:-scale-x-100 transition-transform duration-500 ease-out-expo group-hover:translate-x-1 rtl:group-hover:-translate-x-1" aria-hidden />
           </Link>
         </div>
-      </motion.div>
+
+        <ul className="mt-10 grid gap-x-6 gap-y-12 md:grid-cols-3">
+          {items.map((post, i) => {
+            const href = locale === "tr" ? `/blog/${post.slug}` : `/${locale}/blog/${post.slug}`;
+            return (
+              <li key={post.slug} data-reveal="rise" style={{ transitionDelay: `${i * 80}ms` }}>
+                <Link href={href} className="group block">
+                  <div className="relative aspect-[4/3] overflow-hidden bg-stone-100">
+                    {/* eslint-disable-next-line @next/next/no-img-element */}
+                    <img
+                      src={post.image}
+                      alt=""
+                      loading="lazy"
+                      decoding="async"
+                      width={800}
+                      height={600}
+                      className="absolute inset-0 h-full w-full object-cover transition-transform duration-700 ease-out-expo group-hover:scale-[1.03]"
+                    />
+                  </div>
+                  <time dateTime={post.date} className="tabular mt-5 block text-[13px] text-stone-600">
+                    {new Date(post.date).toLocaleDateString(dateLocale, { year: "numeric", month: "long", day: "numeric" })}
+                  </time>
+                  <h3 className="mt-2 font-display text-[1.6rem] leading-snug text-balance">
+                    <span className="bg-[linear-gradient(currentColor,currentColor)] bg-[length:0%_1px] bg-left-bottom bg-no-repeat transition-[background-size] duration-500 ease-out-expo group-hover:bg-[length:100%_1px] rtl:bg-right-bottom">
+                      {post.title}
+                    </span>
+                  </h3>
+                </Link>
+              </li>
+            );
+          })}
+        </ul>
+      </div>
     </section>
   );
 }
