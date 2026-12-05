@@ -28,14 +28,14 @@ export default function ProductWarningsAccordion({
   warranty,
 }: ProductWarningsAccordionProps) {
   const t = useTranslations("productDetail");
-  const [openId, setOpenId] = useState<string | null>("montaj");
+  const [openId, setOpenId] = useState<string | null>(null);
 
   const sections: { id: string; title: string; section: AccordionSection }[] = [];
   if (mounting && mounting.items.length > 0) {
     sections.push({
       id: "montaj",
       title: mountingTitle ?? t("mountingWarnings"),
-      section: { intro: mounting.items[0], items: mounting.items.slice(1) },
+      section: { intro: mounting.intro, items: mounting.items },
     });
   }
   if (important && important.items.length > 0) {
@@ -56,47 +56,44 @@ export default function ProductWarningsAccordion({
   if (sections.length === 0) return null;
 
   return (
-    <section className="bg-white rounded-2xl border border-gray-100 overflow-hidden shadow-sm">
-      <div className="divide-y divide-gray-100">
-        {sections.map(({ id, title, section }) => {
-          const isOpen = openId === id;
-          return (
-            <div key={id}>
+    <div className="border-t border-stone-300">
+      {sections.map(({ id, title, section }) => {
+        const isOpen = openId === id;
+        const panelId = `warn-panel-${id}`;
+        return (
+          <div key={id} className="border-b border-stone-300">
+            <h2>
               <button
                 type="button"
                 onClick={() => setOpenId(isOpen ? null : id)}
-                className="w-full flex items-center justify-between gap-4 py-5 px-6 md:px-8 text-left hover:bg-gray-50/80 transition-colors"
                 aria-expanded={isOpen}
+                aria-controls={panelId}
+                className="flex w-full items-center justify-between gap-4 py-5 text-start font-display text-xl transition-colors hover:text-stone-700 md:text-2xl"
               >
-                <h2 className="text-lg font-display font-bold text-dark-950">
-                  {title}
-                </h2>
+                {title}
                 <ChevronDown
-                  className={`w-5 h-5 text-gray-400 shrink-0 transition-transform duration-200 ${
-                    isOpen ? "rotate-180" : ""
-                  }`}
+                  className={`h-5 w-5 shrink-0 text-stone-500 transition-transform duration-500 ease-out-expo ${isOpen ? "rotate-180" : ""}`}
+                  aria-hidden
                 />
               </button>
-              <div
-                className={`overflow-hidden transition-all duration-200 ${
-                  isOpen ? "max-h-[2000px]" : "max-h-0"
-                }`}
-              >
-                <div className="px-6 pb-6 md:px-8 md:pb-8 pt-0 text-gray-700 text-sm leading-relaxed">
-                  {section.intro && (
-                    <p className="mb-3 font-medium text-dark-800">{section.intro}</p>
-                  )}
-                  <ul className="space-y-2 list-disc list-inside">
-                    {section.items.map((item, i) => (
-                      <li key={i}>{item}</li>
-                    ))}
-                  </ul>
-                </div>
-              </div>
+            </h2>
+            <div
+              id={panelId}
+              hidden={!isOpen}
+              className="pb-8 text-[15px] leading-relaxed text-stone-700"
+            >
+              {section.intro && <p className="mb-4 max-w-[72ch] font-medium text-ink">{section.intro}</p>}
+              <ul className="max-w-[72ch] space-y-2.5">
+                {section.items.map((item, i) => (
+                  <li key={i} className="relative ps-5 before:absolute before:start-0 before:top-[0.7em] before:h-px before:w-2.5 before:bg-stone-400">
+                    {item}
+                  </li>
+                ))}
+              </ul>
             </div>
-          );
-        })}
-      </div>
-    </section>
+          </div>
+        );
+      })}
+    </div>
   );
 }

@@ -206,7 +206,21 @@
     "ctaWhatsApp": "WhatsApp ile İletişim",
     "ctaRequestQuote": "Teklif / Bilgi Al",
     "bodyColorOptionsTitle": "Gövde Renk Seçenekleri",
-    "lightColorOptionsTitle": "Işık Renk Seçenekleri"
+    "lightColorOptionsTitle": "Işık Renk Seçenekleri",
+    "keyPower": "Güç",
+    "keyFlux": "Işık akısı",
+    "keyCct": "Renk sıcaklığı",
+    "keyCri": "Renk sunumu",
+    "keyIp": "Koruma",
+    "keySize": "Ölçüler",
+    "specSheetTitle": "Teknik pafta",
+    "specTableTitle": "Şartname",
+    "callUs": "Telefonla arayın",
+    "contactForm": "İletişim formu",
+    "galleryLabel": "Ürün görselleri",
+    "showImage": "{n}. görseli göster",
+    "prevImage": "Önceki görsel",
+    "nextImage": "Sonraki görsel"
   },
   "aboutPage": {
     "title": "Hakkımızda",
@@ -227,5 +241,39 @@
     "sameQuality": "Aynı kalite anlayışı",
     "sameProducts": "Aynı ürün portföyü",
     "sameProductsSubtitle": "Geniş ve sürekli güncellenen ürün gamı"
+  },
+  "home": {
+    "heroTitle": "Her mekâna, kendi ışığı.",
+    "heroLead": "Ray spottan sarkıta, sıva altından dış mekâna 12 ürün grubunda {count} armatür. Projenize uygun ışığı mekâna göre bulun.",
+    "heroPrimary": "Ürünleri keşfedin",
+    "heroSecondary": "Mekâna göre gezin",
+    "heroPhotoAlt": "Duvar aplikleri ve abajurlarla aydınlatılmış otel lobisi",
+    "statsTitle": "Rakamlarla Asialux",
+    "spacesTitle": "Mekâna göre",
+    "spacesLead": "Bir mekân seçin; fotoğraftaki ışık noktalarından o armatürün ürün grubuna geçin.",
+    "spacesInThisSpace": "Bu mekânda",
+    "hotspotAria": "{name}: {count} ürün",
+    "spaceNote": {
+      "residential": "Genel ışığı sarkıt ve sıva altı armatürler, sıcak vurguyu aplik ve abajurlar taşır.",
+      "cafe": "Masanın üstünde karakterli sarkıtlar, tezgâhta yönlendirilebilir spotlar.",
+      "office": "Göz yormayan, eşit dağılan lineer ışık ve gömme armatürler.",
+      "industrial": "Yüksek tavanlar için güçlü, dayanıklı armatürler ve acil yönlendirme.",
+      "outdoor": "Cepheyi çizen duvar armatürleri; suya ve toza dayanıklı gövdeler.",
+      "custom": "Mekâna özel ölçü ve formda tasarlanan avize ve sarkıtlar."
+    },
+    "categoriesTitle": "Ürün grupları",
+    "categoriesLead": "Her biri teknik paftası, renk seçenekleri ve indirilebilir dokümanlarıyla.",
+    "allProducts": "Tüm ürünler",
+    "projectTitle": "Projelerden",
+    "projectLead": "Restorandan ofise, tamamlanan projelerde ışığın mekânla kurduğu ilişki.",
+    "projectPhotoAlt": "Hasır sarkıtlarla aydınlatılmış restoran",
+    "projectLink": "Uygulamaları inceleyin",
+    "referencesTitle": "Birlikte çalıştığımız markalar",
+    "ctaTitle": "Projeniz için doğru ışığı birlikte seçelim.",
+    "ctaLead": "Ürün, adet ve mekân bilgisini paylaşın; teknik ekibimiz size dönüş yapsın.",
+    "ctaWhatsApp": "WhatsApp ile yazın",
+    "ctaCall": "Arayın",
+    "ctaForm": "İletişim formu",
+    "blogTitle": "Yazılar"
   }
 }

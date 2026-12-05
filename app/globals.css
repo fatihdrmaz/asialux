@@ -2,51 +2,139 @@
 @tailwind components;
 @tailwind utilities;
 
-body {
-  color: #000000;
-  background-color: #ffffff;
+/* ------------------------------------------------------------------
+   Asialux — "Mekân hikâyesi"
+   Kâğıt zemin, taş tonları, mürekkep metin. Tek vurgu: #019EE2.
+------------------------------------------------------------------- */
+
+:root {
+  --paper: #faf8f5;
+  --ink: #1c1a18;
+  --stone-100: #efeae3;
+  --stone-200: #e3dcd2;
+  --stone-600: #6b6157;
+  --accent: #019ee2;
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --font-display: var(--font-cormorant), Georgia, serif;
+  --font-text: var(--font-commissioner), system-ui, sans-serif;
 }
 
-/* Modern selection & focus */
+/* Arapça: Naskh başlık + Plex Sans Arabic metin; Latin rakamlar ve kodlar için Latin aile yedekte. */
+html[lang="ar"] {
+  --font-display: var(--font-naskh), var(--font-cormorant), serif;
+  --font-text: var(--font-plex-arabic), var(--font-commissioner), system-ui, sans-serif;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  text-rendering: optimizeLegibility;
+}
+
+body {
+  color: var(--ink);
+  background-color: var(--paper);
+  font-feature-settings: "kern" 1;
+}
+
 ::selection {
-  background-color: rgba(29, 78, 216, 0.25);
-  color: inherit;
+  background-color: rgba(1, 158, 226, 0.22);
+  color: var(--ink);
 }
 
 :focus-visible {
-  outline: 2px solid rgba(29, 78, 216, 0.6);
-  outline-offset: 2px;
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+a {
+  text-underline-offset: 0.22em;
+  text-decoration-thickness: 1px;
+}
+
+/* Lenis */
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+.lenis.lenis-stopped {
+  overflow: hidden;
+}
+
+/* Scrollbar: taş tonlarında, ince */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #cfc6b9 transparent;
+}
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #cfc6b9;
+  border-radius: 999px;
+  border: 3px solid var(--paper);
+}
+
+@layer components {
+  /* Eski sayfalarda (iletişim formu, ürün arama) kullanılan birincil düğme */
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-full bg-ink px-7 py-3.5 font-medium text-paper transition-colors duration-300 ease-out-expo hover:bg-stone-800;
+  }
 }
 
 @layer utilities {
   .text-balance {
     text-wrap: balance;
   }
-  /* Gradient text for headlines */
-  .text-gradient {
-    @apply bg-clip-text text-transparent bg-gradient-to-r from-white via-gray-100 to-primary-200;
+  .text-pretty {
+    text-wrap: pretty;
+  }
+  .tabular {
+    font-variant-numeric: tabular-nums lining-nums;
+  }
+  /* RTL'de yön belirten ikonları çevir */
+  .flip-rtl:where([dir="rtl"] *) {
+    transform: scaleX(-1);
   }
 }
 
-/* Smooth scrolling */
-html {
-  scroll-behavior: smooth;
+/* ------------------------------------------------------------------
+   Scroll reveal: içerik varsayılan olarak GÖRÜNÜR.
+   Yalnız JS çalıştığında ve hareket azaltma istenmediğinde
+   `html.motion-ok` ile animasyonlu giriş devreye girer.
+------------------------------------------------------------------- */
+html.motion-ok [data-reveal] {
+  transition:
+    opacity 0.9s var(--ease-out-expo),
+    transform 0.9s var(--ease-out-expo),
+    clip-path 1.2s var(--ease-out-expo);
+}
+html.motion-ok [data-reveal="rise"]:not([data-inview]) {
+  opacity: 0;
+  transform: translate3d(0, 1.5rem, 0);
+}
+html.motion-ok [data-reveal="clip"]:not([data-inview]) {
+  clip-path: inset(12% 0 0 0);
+}
+html.motion-ok [data-reveal="clip"][data-inview] {
+  clip-path: inset(0 0 0 0);
 }
 
-/* Custom scrollbar */
-::-webkit-scrollbar {
-  width: 10px;
-}
-
-::-webkit-scrollbar-track {
-  background: #f1f1f1;
-}
-
-::-webkit-scrollbar-thumb {
-  background: #888;
-  border-radius: 5px;
-}
-
-::-webkit-scrollbar-thumb:hover {
-  background: #555;
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
 }

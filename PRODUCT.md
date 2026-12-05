@@ -2,7 +2,7 @@
 
 <!-- impeccable:product-schema 1 -->
 
-> **Durum:** Bu dosya Impeccable `init` adımının karşılığıdır, ancak `init` normalde sahiple yapılan bir görüşmeyle doldurulur. Bu tur görüşme yapılmadı: aşağıdaki her şey **depodaki koddan ve metinlerden çıkarıldı**. Kanıtı olmayan noktalar **Açık soru** olarak işaretlendi. Sahip onaylayana kadar bu dosya bir taslaktır.
+> **Durum:** İlk sürüm koddan çıkarıldı. 2026-12-05'te sahibin cevaplarıyla güncellendi: hedef kitle, marka rengi, istatistikler ve Masialux kararı artık **onaylı**. Hâlâ açık kalan noktalar **Açık soru** olarak işaretli.
 
 ## Platform
 
@@ -10,14 +10,20 @@ web
 
 ## Users
 
-**Açık soru (doğrulanmadı):** Birincil kullanıcılar ve önem sırası. Çalışma hipotezi:
+**Onaylı (sahip, 2026-12-05):** Premium segment.
 
-- Mimarlar ve iç mimarlar: proje için armatür seçen, teknik veri (watt, lümen, ışık rengi, gövde rengi) ve indirilebilir doküman (datasheet, 2D/3D) arayan kişiler.
-- Müteahhitler ve proje firmaları: toplu teklif isteyen, uygulama referansı görmek isteyen kişiler.
-- Bayiler ve satıcılar: model/stok koduyla ürün bulan, kataloğu tarayan kişiler.
-- Son kullanıcılar: evi ya da işyeri için ürün seçen kişiler.
+Bu segmentte kimlerin olduğu repo kanıtlarından çıkarıldı:
+- mimar ve iç mimarlar
+- proje firmaları
+- bayiler
+- üst segment son kullanıcılar
 
-Koddaki ipuçları: ürün kodu ile arama (`components/ProductCodeSearch.tsx`, "Kod veya isim (örn. MR 10, LUCA)"), ürün detayında teknik tablo + indirilebilir dokümanlar + "Teklif / Bilgi Al" (`app/[locale]/products/[categorySlug]/[slug]/page.tsx`), WhatsApp ile ürün/kategori bazlı hazır mesaj (`contexts/WhatsAppMessageContext.tsx`). Bunlar mimar, bayi ve proje kullanıcısına işaret ediyor; hangisinin öncelikli olduğu bilinmiyor.
+Kanıtlar:
+- ürün kodu ile arama
+- teknik tablolar ve indirilebilir dokümanlar
+- bağlama göre hazırlanan WhatsApp teklif mesajı
+
+Bu grupların kendi aralarındaki öncelik sırası belirtilmedi.
 
 ## Product Purpose
 
@@ -29,13 +35,12 @@ Asialux'un aydınlatma ürün kataloğu ve kurumsal sitesi. Ziyaretçi 12 katego
 
 Kaynak: `messages/tr.json` → `aboutPage`.
 
-- Asialux, **2022'de Masialux'tan ayrılarak kurulmuş kardeş marka**dır; "aynı deneyim, aynı ürün portföyü, aynı kalite anlayışı".
-- Masialux'un aydınlatma ailesi 2005'ten beri faaliyette.
+- Asialux, 2022'de İstanbul'da kurulmuş bir aydınlatma markasıdır. Arkasında 2005'ten bu yana sektörde biriken deneyim vardır.
 - Kendini "premium", "ihracat odaklı", "Avrupa standartları", "üretimden satışa" olarak tanımlıyor.
 
 **Açık soru:** Rakip bir aydınlatma markasının doğru olarak söyleyemeyeceği ayırt edici iddia hangisi? (Kendi üretim mi? Özel tasarım/proje desteği mi? Teslim süresi mi? Bronz koleksiyon gibi bir imza seri mi?) Şu anki metinler ("Üstün Kalite", "Modern Tasarım") herhangi bir markaya uyuyor.
 
-**Açık soru:** Masialux adı sitede nasıl yer almalı? Ürün açıklamalarında "Masialux" geçiyor (örn. "Masialux Ledli Ray Spot Armatür MR 1001"; `data/productDetailsScraped.json`), sertifika dosyaları da Masialux adına (`public/images/certificates/`).
+Önceki firma adı sitede gösterilmez (bkz. Brand Commitments). Hakkımızda metni 2022'deki kuruluşu ve 2005'ten bu yana biriken deneyimi, başka bir marka adı anmadan anlatır.
 
 ## Operating Context
 
@@ -58,7 +63,7 @@ Kaynak: `messages/tr.json` → `aboutPage`.
 
 ## Capabilities and Constraints
 
-- **Diller:** tr (varsayılan, önek yok), en, de, ru, ar. Arapça RTL. `localePrefix: 'as-needed'`, tarayıcı dili ile otomatik yönlendirme yok (`middleware.ts`, `i18n.ts`). Çeviri metinleri `messages/*.json` dosyalarında, ürün detay çevirileri `data/productDetailTranslations.ts` dosyasında.
+- **Diller:** `messages/` klasöründe tr, en, de, ru, ar var, ancak `i18n.ts` içinde **aktif olanlar yalnız tr (varsayılan, önek yok), en ve ar**. de ve ru mesaj dosyalarında 117 anahtar eksik, ürün verisi çevirisi de yok. Arapça RTL. `localePrefix: 'as-needed'`, tarayıcı dili ile otomatik yönlendirme yok (`middleware.ts`, `i18n.ts`). Çeviri metinleri `messages/*.json` dosyalarında, ürün detay çevirileri `data/productDetailTranslations.ts` dosyasında.
 - **Stack:** Next.js 14 App Router, next-intl 3, Tailwind 3, framer-motion, lucide-react. Vercel'de yayında (Analytics, Speed Insights) ve GA kullanılıyor.
 - **Ürün verisi** statik TypeScript ve JSON dosyalarında (`data/`). CMS yok. Görseller `public/images/products/` altında.
 - **Blog** statik (`data/blog.ts`).
@@ -67,21 +72,20 @@ Kaynak: `messages/tr.json` → `aboutPage`.
 
 ## Brand Commitments
 
-- Ad: **ASIALUX**, logo alt yazısı "LIGHTING DESIGN" (`public/images/logo-w.webp`).
-- Logo dosyası siyah yazı ve **camgöbeği-mavi (#019EE2)** işaretten oluşuyor.
-- Header, sayfanın en üstünde logoya CSS `invert` uyguluyor (`components/Header.tsx:143`). Bu yüzden ziyaretçi her sayfanın ilk ekranında logoyu **turuncu (#FE611D) + beyaz** görüyor. Scroll edince logo mavi + siyah oluyor.
-- **Açık soru:** Marka rengi ne? Üç aday var:
-  - logo dosyasının camgöbeği-mavisi (#019EE2)
-  - invert sonucu oluşan turuncu
-  - arayüzün vurgu rengi olan Tailwind mavisi (#1d4ed8)
-
-  README ise "altın/turuncu" diyor. Hangisinin bağlayıcı olduğu belli değil. Logonun beyaz zemin dışında kullanılacak (negatif) resmi bir versiyonu var mı?
-- **Açık soru:** Ses tonu. Mevcut metinlerde "premium", "zarafet", "mekânın ruhu" gibi ifadeler var. Bunun korunacak bir marka sesi mi yoksa yer tutucu mu olduğu bilinmiyor.
+- **Ad:** ASIALUX. Logo alt yazısı "LIGHTING DESIGN" (`public/images/logo-w.webp`).
+- **Marka rengi (onaylı):** Logodaki camgöbeği-mavi **#019EE2**.
+  - Arayüzdeki tek vurgu rengi budur ve az kullanılır.
+  - Eski `#1d4ed8` mavisi ve logonun CSS `invert` ile turuncu görünmesi kaldırıldı.
+- **Masialux (onaylı karar):** Masialux adı sitede **hiçbir yerde görünmez**: görünür metin, alt metin, link, meta ve JSON-LD dahil. Uygulama ayrıntıları `docs/design/redesign-preview.md` dosyasında.
+- **Tasarım beklentisi (sahip):** "Premium, ucuz/sıradan görünmeyen" bir site. Hareket zengin ama ölçülü olmalı.
+- **Açık soru:** Ses tonu. Mevcut metinlerdeki "premium", "zarafet" gibi ifadeler korunacak bir marka sesi mi?
 
 ## Evidence on Hand
 
 - **Referans logoları (7):** Avec, Bambi, Bluemint, Chamada Hotels, Giovanni Gentile, Gratis, Kronotrop (`public/images/references/`). Hangi projede hangi ürünün kullanıldığı bilgisi yok.
-- **Sertifikalar:** ISO 9001 ve CE belgeleri ile kategori bazlı belgeler (`public/images/certificates/`). Belgelerin çoğu Masialux adına.
+- **Sertifikalar:** ISO 9001 ve CE belgeleri ile kategori bazlı belgeler (`public/images/certificates/`).
+  - Belge görsellerinin hepsinde önceki firma unvanı yazıyor. Bu yüzden Hakkımızda sayfasında **gizlendi**.
+  - **Açık soru:** Asialux adına düzenlenmiş belgeler var mı?
 - **Proje ve uygulama görselleri:**
   - `public/images/premium/` (3 adet)
   - `public/images/applications/`
@@ -89,10 +93,7 @@ Kaynak: `messages/tr.json` → `aboutPage`.
   - `public/images/ozel tasarım/`
 
   **Açık soru:** Bunlar gerçek tamamlanmış projeler mi, render/temsili görseller mi? Proje adı ve konum bilgisi var mı?
-- **İstatistikler:** Ana sayfada "50+ ülkeye ihracat, 1000+ tamamlanan proje, 20+ yıllık tecrübe, 500+ ürün çeşidi" yazıyor (`components/Stats.tsx`, değerler sabit kodlu).
-  - **Açık soru:** Bu sayıların kaynağı ne?
-  - Katalogda 603 ürün var.
-  - "20+ yıl" ancak Masialux'un 2005'i sayılırsa doğru.
+- **İstatistikler (onaylı):** 50+ ülkeye ihracat, 1000+ tamamlanan proje, 20+ yıllık tecrübe, 500+ ürün çeşidi. Sahip bu rakamların doğru olduğunu teyit etti; aynen korunur (`components/home/StatsLedger.tsx`).
 - **Bulunmayanlar:** Gerçek müşteri yorumu, vaka çalışması ve basın içeriği yok. Gelecekteki tasarım işi bunları **uydurmamalı**.
 
 ## Product Principles
@@ -106,4 +107,6 @@ Taslak; sahip onayı bekliyor.
 
 ## Accessibility & Inclusion
 
-Projeye özgü bir standart belirlenmedi. **Açık soru:** WCAG 2.2 AA hedefleniyor mu? Mevcut durumdaki bilinen boşluklar `docs/design/baseline-critique.md` dosyasında: `<html>` öğesinde `lang`/`dir` yok, RTL'de yön hataları var, ürün sayfasında başlık seviyeleri atlanıyor.
+Projeye özgü bir standart belirlenmedi. **Açık soru:** WCAG 2.2 AA resmi hedef mi?
+
+Yeniden tasarım AA kontrastını ve `prefers-reduced-motion` tercihini esas alır. `<html lang dir>` artık dile göre ayarlanıyor. Başlık sırası düzeltildi.

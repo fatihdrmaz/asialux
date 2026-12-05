@@ -9,37 +9,37 @@ const applications = [
   {
     id: "residential",
     icon: Home,
-    gradient: "from-blue-500 to-cyan-500",
+    gradient: "from-stone-950 to-stone-800",
     image: "/images/applications/yasam.jpg",
   },
   {
     id: "cafe",
     icon: Coffee,
-    gradient: "from-blue-600 to-indigo-700",
+    gradient: "from-stone-950 to-stone-800",
     image: "/images/applications/cafe.png",
   },
   {
     id: "office",
     icon: Building2,
-    gradient: "from-indigo-500 to-purple-500",
+    gradient: "from-stone-950 to-stone-800",
     image: "/images/applications/plaza.png",
   },
   {
     id: "industrial",
     icon: Factory,
-    gradient: "from-gray-600 to-gray-800",
+    gradient: "from-stone-950 to-stone-800",
     image: "/images/applications/uretim.png",
   },
   {
     id: "outdoor",
     icon: TreePine,
-    gradient: "from-green-500 to-emerald-500",
+    gradient: "from-stone-950 to-stone-800",
     image: "/images/applications/dis-mekan.png",
   },
   {
     id: "custom",
     icon: Sparkles,
-    gradient: "from-rose-500 to-pink-500",
+    gradient: "from-stone-950 to-stone-800",
     image: "/images/applications/ozel.png",
   },
 ];

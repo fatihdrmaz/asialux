@@ -1,25 +1,26 @@
 import type { Metadata } from "next";
 import { setRequestLocale } from "next-intl/server";
 import { getTranslations } from "next-intl/server";
-import Hero from "@/components/Hero";
-import ProductCategories from "@/components/ProductCategories";
-import Features from "@/components/Features";
-import Stats from "@/components/Stats";
-import References from "@/components/References";
-import Showcase from "@/components/Showcase";
-import Applications from "@/components/Applications";
-import CTA from "@/components/CTA";
+import HomeHero from "@/components/home/HomeHero";
+import StatsLedger from "@/components/home/StatsLedger";
+import SpacesExplorer from "@/components/home/SpacesExplorer";
+import CategoryIndex from "@/components/home/CategoryIndex";
+import ProjectFeature from "@/components/home/ProjectFeature";
+import ReferencesRow from "@/components/home/ReferencesRow";
+import ContactBand from "@/components/home/ContactBand";
 import HomeBlogSection from "@/components/HomeBlogSection";
 import { getAlternates, getBaseUrl } from "@/lib/seo";
 import JsonLd from "@/components/JsonLd";
+import { allProducts } from "@/data/products";
 
 type Props = { params: { locale: string } };
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { locale } = params;
   const t = await getTranslations({ locale, namespace: "hero" });
+  const th = await getTranslations({ locale, namespace: "home" });
   const title = t("title");
-  const description = t("subtitle");
+  const description = th("heroLead", { count: allProducts.length });
   return {
     title,
     description,
@@ -59,15 +60,14 @@ export default async function Home({ params }: Props) {
   return (
     <>
       <JsonLd data={[organizationLd, websiteLd]} />
-      <Hero />
-      <ProductCategories />
-      <Features />
-      <Stats />
-      <References />
-      <Showcase />
-      <Applications />
-      <CTA />
+      <HomeHero />
+      <StatsLedger />
+      <SpacesExplorer />
+      <CategoryIndex />
+      <ProjectFeature />
+      <ReferencesRow />
       <HomeBlogSection locale={locale} />
+      <ContactBand />
     </>
   );
 }
