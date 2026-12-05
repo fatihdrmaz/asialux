@@ -24,6 +24,7 @@ export const metadata: Metadata = {
     siteName,
     title: defaultTitle,
     description: defaultDescription,
+    images: [{ url: "/images/spaces/lobby-1400.webp", width: 1400, height: 934, alt: "Asialux" }],
   },
   twitter: {
     card: "summary_large_image",

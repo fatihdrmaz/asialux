@@ -21,14 +21,14 @@
   },
   "hero": {
     "title": "Premium Aydınlatma Çözümleri",
-    "subtitle": "Modern tasarım ve üstün kalite ile mekanlarınızı aydınlatın",
+    "subtitle": "Modern tasarım ve üstün kalite ile mekânlarınızı aydınlatın",
     "cta": "Ürünleri Keşfet",
     "ctaSecondary": "Uygulamalarımız",
-    "imageAlt": "Premium aydınlatma iç mekan"
+    "imageAlt": "Premium aydınlatma iç mekân"
   },
   "products": {
     "title": "Ürün Gruplarımız",
-    "subtitle": "Her mekan için özel çözümler",
+    "subtitle": "Her mekân için özel çözümler",
     "productCount": "{count} ürün",
     "cardTagline": "Premium LED aydınlatma çözümü",
     "raySpot": "Ray Spot",
@@ -36,7 +36,7 @@
     "recessed": "Sıva Altı",
     "wallLight": "Aplik",
     "pendant": "Sarkıt",
-    "outdoor": "Dış Mekan",
+    "outdoor": "Dış Mekân",
     "linear": "Lineer",
     "magnet": "Magnet",
     "lampShade": "Abajur ve Lambader",
@@ -61,10 +61,10 @@
     "cafe": "Kafe ve Bistro",
     "office": "Plaza ve Ofis",
     "industrial": "Üretim Tesisleri",
-    "outdoor": "Dış Mekan",
+    "outdoor": "Dış Mekân",
     "custom": "Özel Tasarım",
     "ctaTitle": "Projeniz İçin Doğru Aydınlatma",
-    "ctaDescription": "Mekanınıza özel aydınlatma çözümleri için ekibimizle iletişime geçin. Ücretsiz keşif ve profesyonel danışmanlık hizmeti sunuyoruz.",
+    "ctaDescription": "Mekânınıza özel aydınlatma çözümleri için ekibimizle iletişime geçin. Ücretsiz keşif ve profesyonel danışmanlık hizmeti sunuyoruz.",
     "ctaButton": "Bize Ulaşın",
     "galleryTitle": "Projelerimizden Kareler",
     "gallerySubtitle": "Tamamladığımız projelerden seçme görseller",
@@ -90,7 +90,7 @@
     },
     "design": {
       "title": "Modern Tasarım",
-      "description": "Zamansız ve şık tasarımlarla mekanlarınızı dönüştürün"
+      "description": "Zamansız ve şık tasarımlarla mekânlarınızı dönüştürün"
     },
     "export": {
       "title": "İhracat Odaklı",
@@ -142,7 +142,7 @@
     "subscribe": "Abone Ol",
     "newsletterPlaceholder": "E-posta adresiniz",
     "newsletterSuccess": "Teşekkürler, kaydınız alındı.",
-    "description": "Premium aydınlatma çözümleri ile mekanlarınızı dönüştürün. Modern tasarım ve üstün kalite ile ihracat odaklı hizmet.",
+    "description": "Premium aydınlatma çözümleri ile mekânlarınızı dönüştürün. Modern tasarım ve üstün kalite ile ihracat odaklı hizmet.",
     "addressValue": "Bereketzade Mahallesi Okçumusa Cd.\nYücel İş Merkezi No:13\nKaraköy / Beyoğlu / İstanbul\nPk: 34421",
     "phoneValue1": "+90 212 244 06 05",
     "phoneValue2": "+90 533 781 65 05",
@@ -167,7 +167,7 @@
   },
   "showcase": {
     "title": "Premium Tasarımlarımız",
-    "subtitle": "Modern mekanlarda hayat bulan aydınlatma çözümlerimiz",
+    "subtitle": "Modern mekânlarda hayat bulan aydınlatma çözümlerimiz",
     "image1Alt": "Özel tasarım portföy 1",
     "image2Alt": "Özel tasarım portföy 2",
     "image3Alt": "Özel tasarım portföy 3",

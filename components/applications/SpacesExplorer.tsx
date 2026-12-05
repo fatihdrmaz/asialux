@@ -53,7 +53,7 @@ export default function SpacesExplorer() {
           return (
             <li key={p.id} className={list.length > 1 && i === 0 ? "md:col-span-2" : ""}>
               <div className="group relative overflow-hidden rounded-card">
-                <div className={`relative overflow-hidden ${list.length > 1 && i === 0 ? "aspect-[3/2] md:aspect-[16/9]" : "aspect-[3/2]"}`}>
+                <div className={`relative overflow-hidden ${list.length > 1 && i === 0 ? "aspect-[16/9]" : "aspect-[3/2]"}`}>
                   {/* eslint-disable-next-line @next/next/no-img-element */}
                   <img
                     src={`/images/spaces/${p.image}-1400.webp`}
