@@ -6,6 +6,13 @@
 - Diğer sayfalar yeni Header/Footer ve tokenlarla çalışıyor. Tasarımları 2. ve 3. aşamada.
 - Diller: tr, en, ar açık. de ve ru kapalı.
 
+## Tüm sayfalar gözden geçirme
+
+- **Liste:** [`review.md`](review.md). 24 rota × 3 dil = 72 sayfa; her biri için önizleme bağlantısı, durum ve sorunlar.
+- **Galeri:** [`review.html`](review.html). Dosyayı tarayıcıda açın; sayfa adı, bağlantı, masaüstü + mobil görüntü ve durum etiketi var.
+- **Ekran görüntüleri:** `pages/<rota>-<dil>-{desktop,mobile}.webp`.
+- **Sonuç:** 1 rota yeni tasarım, 23 rota kısmi, 0 eski. Otomatik kontrollerde 0 bulgu (HTTP, konsol, kırık görsel, yatay taşma); gözle 8 sorun.
+
 ## Kararlar (sahip, 2026-12-05)
 
 | Konu | Karar | Kodda |
