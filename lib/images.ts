@@ -12,7 +12,7 @@ export function srcSetFor(url: string, widths = [480, 800, 1200, 1600]) {
   return widths.map((w) => `${sized(url, w)} ${w}w`).join(", ");
 }
 
-const DATE_LOCALES: Record<string, string> = { tr: "tr-TR", en: "en-GB", ar: "ar-EG" };
+const DATE_LOCALES: Record<string, string> = { tr: "tr-TR", en: "en-GB", ar: "ar-EG-u-nu-latn" };
 
 /** Tüm sitede tek tarih biçimi: "1 Şubat 2025" */
 export function formatDate(iso: string, locale: string) {

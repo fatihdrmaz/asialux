@@ -164,7 +164,7 @@ Koyu renk yalnız teklif kartında ve video içinde var. Gövde her zaman beyaz.
 
 ## Typography
 
-**Font:** Onest (`next/font`; latin, latin-ext). Arapça sayfalarda IBM Plex Sans Arabic (400–700), Latin rakamlar ve ürün kodları Onest'e düşer.
+**Font:** Onest (`next/font`; latin, latin-ext). Arapça sayfalarda IBM Plex Sans Arabic (400–700, OFL, `public/fonts`, yalnız ar sayfalarında 400/700 preload, `font-display: optional`); Latin rakamlar ve ürün kodları Onest'e düşer.
 
 ### Hierarchy
 - **Display** (700, `clamp(2.75rem,5.4vw,5rem)`, 0.98, -0.035em): Hero başlığı. Satırlar elle bölünür: "Işığı mimariyle / birlikte / tasarlayın."
@@ -228,6 +228,23 @@ Derinlik çerçeve-kart üst üste binmesiyle ve ışıkla kuruluyor.
 - Beyaz, 76 px sabit header. Ortada gri kapsül menü; hover'da beyaz hap, aktif sayfa beyaz hap + camgöbeği nokta.
 - Sağda "Ürün kodu ara" hapı (⌘K / Ctrl+K diyaloğu), dil seçici (TR / EN / AR) ve mürekkep "Teklif alın" (WhatsApp, sayfaya göre mesaj; Magnet).
 - Mobilde tam ekran menü: büyük başlıklar, teklif düğmesi, dil hapları. "İçeriğe geç" bağlantısı klavyede ilk odak.
+
+### İç sayfa başlığı (PageHeader)
+- Ekmek kırıntısı, solda büyük başlık (Display) + giriş metni, sağda isteğe bağlı görsel. Tüm iç sayfalar bununla açılır (`components/site/PageHeader.tsx`).
+
+### Ürün kartı ve katalog
+- **Ürün kartı:** 4:5 karo, hover / odakta sıcak ışık (fotoğraf opak olduğu için `multiply` ile üstte), görsel 1.045, ok halkası. Metin veriden: kod, seri, `W · K · IP` (`components/products/ProductCard.tsx`, veri `lib/catalog.ts`; istemciye yalnız hafif kart listesi gider).
+- **Kategori tarayıcı:** kod / seri araması, yalnız veride en az iki değeri olan filtreler (güç kovaları, renk sıcaklığı, IP, gövde rengi), sıralama, canlı sayı (`aria-live`), boş durum. Mobilde filtreler "Filtrele" düğmesinin arkasında.
+- **Teknik pafta:** kod büyük başlık + adın geri kalanı; anahtar değer şeridi (W, lm, K, CRI, IP, ölçü); renk numuneleri (`lib/swatches.ts`, arayüz rengi değil); dokümanlar hap bağlantı; şartname tabloları; uyarılar akordeonu; koyu teklif kartı; benzer ürünler.
+
+### Görüntüleyici (diyalog)
+- Proje fotoğrafları ve sertifikalar: tam ekran koyu zemin, Esc / kapat, önceki / sonraki (ok tuşları RTL'de yer değiştirir), odak tuzağı, kaydırma kilidi.
+
+### Durum renkleri
+- `success` (#166534) ve `danger` (#A12020): yalnız form geri bildirimi; açık zeminde AA.
+
+### Yazı kartı ve makale
+- Kart: 22 px görsel karo, tarih (`formatDate`, tek biçim; Arapçada Latin rakam), başlık. Makale: 68ch ölçü, 18 px / 1.75 gövde, giriş paragrafı Title lg.
 
 ### Armatür noktası (Hotspot)
 - Proje fotoğrafının üstünde 16 px camgöbeği nokta + nabız; hover / odakta etiket (dokunmatikte daima açık).
