@@ -120,7 +120,9 @@ textarea {
   caret-color: rgb(var(--accent));
 }
 
-::placeholder {
+/* Tailwind preflight'ın input::placeholder (#9CA3AF, 2.5:1) kuralını geçecek özgüllükte: 4.5:1 üstü */
+input::placeholder,
+textarea::placeholder {
   color: rgb(var(--ink-600));
   opacity: 1;
 }

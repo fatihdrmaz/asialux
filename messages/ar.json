@@ -352,7 +352,8 @@
     "productsTitle": "المنتجات",
     "productsLead": "{count} وحدة إضاءة في {groups} مجموعة. تصفّح حسب المجموعة أو ابحث برمز المنتج مباشرة.",
     "groupsLabel": "مجموعات المنتجات",
-    "filters": "الفلاتر"
+    "filters": "الفلاتر",
+    "resultsHeading": "المنتجات"
   },
   "notFound": {
     "title": "لم نعثر على هذه الصفحة.",

@@ -202,16 +202,14 @@ export default async function ProductDetailPage({ params }: Props) {
         </div>
 
         <div className="lg:col-span-5">
-          <h1 className="text-balance">
-            {code && name.includes(code) ? (
-              <>
-                <bdi className="block text-headline font-bold tabular">{code}</bdi>
-                <span className="mt-2 block text-title-lg font-semibold text-ink-600">{restOfName}</span>
-              </>
-            ) : (
-              <span className="block text-headline-sm font-bold">{name}</span>
-            )}
-          </h1>
+          {code && name.includes(code) ? (
+            <h1 className="text-balance text-headline font-bold">
+              <bdi className="block tabular">{code}</bdi>
+              <span className="mt-2 block text-title-lg font-semibold tracking-[-0.02em] text-ink-600">{restOfName}</span>
+            </h1>
+          ) : (
+            <h1 className="text-balance text-headline-sm font-bold">{name}</h1>
+          )}
           {detail?.subtitle && <p className="mt-4 max-w-prose text-pretty text-body text-ink-600">{detail.subtitle}</p>}
           {(detail?.code || detail?.stockCode) && (
             <dl className="mt-5 flex flex-wrap gap-x-8 gap-y-2 text-ui-sm">
@@ -264,8 +262,10 @@ export default async function ProductDetailPage({ params }: Props) {
 
           {docs.length > 0 && (
             <div className="mt-10">
-              <h2 className="text-label font-medium text-ink-600">{t("downloadableMedia")}</h2>
-              <ul className="mt-3 flex flex-wrap gap-2">
+              <p id="docs-label" className="text-label font-medium text-ink-600">
+                {t("downloadableMedia")}
+              </p>
+              <ul className="mt-3 flex flex-wrap gap-2" aria-labelledby="docs-label">
                 {docs.map((d) => (
                   <li key={d.label}>
                     <a

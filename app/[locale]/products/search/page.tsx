@@ -56,6 +56,7 @@ export default async function ProductSearchPage({ params, searchParams }: Props)
             <p className="mx-auto mt-2 max-w-prose text-body text-ink-600">{t("searchByCodeHint")}</p>
           </div>
         )}
+        <h2 className="sr-only">{t("searchTitle")}</h2>
         {cards.length > 0 && (
           <ul className="grid grid-cols-2 gap-x-4 gap-y-10 border-t border-line pt-10 md:grid-cols-3 md:gap-x-6 lg:grid-cols-4">
             {cards.map((c, i) => (

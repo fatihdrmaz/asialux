@@ -190,6 +190,7 @@ export default function CategoryBrowser({ cards, groupName }: { cards: ProductCa
         </div>
       )}
 
+      <h2 className="sr-only">{t("resultsHeading")}</h2>
       {list.length > 0 ? (
         <ul className="mt-10 grid grid-cols-2 gap-x-4 gap-y-10 md:grid-cols-3 md:gap-x-6 lg:grid-cols-4">
           {list.map((c, i) => (
