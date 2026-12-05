@@ -1,0 +1,145 @@
+[
+  {
+    "antipattern": "gradient-text",
+    "name": "Gradient text",
+    "description": "Gradient text is decorative rather than meaningful — a common AI tell, especially on headings and metrics. Use solid colors for text.",
+    "severity": "warning",
+    "category": "slop",
+    "file": "http://localhost:3100/",
+    "line": 0,
+    "snippet": "background-clip: text + gradient",
+    "selector": "span.text-gradient"
+  },
+  {
+    "antipattern": "low-contrast",
+    "name": "Low contrast text",
+    "description": "Text does not meet WCAG AA contrast requirements (4.5:1 for body, 3:1 for large text). Increase the contrast between text and background.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "http://localhost:3100/",
+    "line": 0,
+    "snippet": "1.1:1 (need 3:1) — text #f3f4f6 on #ffffff (and 3 more)",
+    "selector": "div.group.relative:nth-of-type(1) > div.h-full.p-8 > div.flex.items-start > span.text-3xl.font-display"
+  },
+  {
+    "antipattern": "ai-color-palette",
+    "name": "AI color palette",
+    "description": "Purple/violet gradients and cyan-on-dark are the most recognizable tells of AI-generated UIs. A gradient in one of those hues is the tell on its own; flat neon ink on a dark ground is charged once a second tell hue joins it. Choose a distinctive, intentional palette.",
+    "severity": "warning",
+    "category": "slop",
+    "file": "http://localhost:3100/",
+    "line": 0,
+    "snippet": "Cyan gradient background",
+    "selector": "div.group.relative:nth-of-type(1) > div.absolute.inset-0:nth-of-type(1) > div.absolute.inset-0:nth-of-type(1)"
+  },
+  {
+    "antipattern": "icon-tile-stack",
+    "name": "Icon tile stacked above heading",
+    "description": "A small rounded-square icon container above a heading is the universal AI feature-card template — every generator outputs this exact shape. Try a side-by-side icon and heading, or let the icon sit in flow without its own container.",
+    "severity": "warning",
+    "category": "slop",
+    "file": "http://localhost:3100/",
+    "line": 0,
+    "snippet": "80x80px icon tile above h3 \"Yaşam Alanları\"",
+    "selector": "div.group.relative:nth-of-type(1) > div.relative.z-10 > h3.text-2xl.font-bold"
+  },
+  {
+    "antipattern": "icon-tile-stack",
+    "name": "Icon tile stacked above heading",
+    "description": "A small rounded-square icon container above a heading is the universal AI feature-card template — every generator outputs this exact shape. Try a side-by-side icon and heading, or let the icon sit in flow without its own container.",
+    "severity": "warning",
+    "category": "slop",
+    "file": "http://localhost:3100/",
+    "line": 0,
+    "snippet": "80x80px icon tile above h3 \"Kafe ve Bistro\"",
+    "selector": "div.group.relative:nth-of-type(2) > div.relative.z-10 > h3.text-2xl.font-bold"
+  },
+  {
+    "antipattern": "ai-color-palette",
+    "name": "AI color palette",
+    "description": "Purple/violet gradients and cyan-on-dark are the most recognizable tells of AI-generated UIs. A gradient in one of those hues is the tell on its own; flat neon ink on a dark ground is charged once a second tell hue joins it. Choose a distinctive, intentional palette.",
+    "severity": "warning",
+    "category": "slop",
+    "file": "http://localhost:3100/",
+    "line": 0,
+    "snippet": "Purple/violet gradient background",
+    "selector": "div.group.relative:nth-of-type(3) > div.absolute.inset-0:nth-of-type(1) > div.absolute.inset-0:nth-of-type(1)"
+  },
+  {
+    "antipattern": "icon-tile-stack",
+    "name": "Icon tile stacked above heading",
+    "description": "A small rounded-square icon container above a heading is the universal AI feature-card template — every generator outputs this exact shape. Try a side-by-side icon and heading, or let the icon sit in flow without its own container.",
+    "severity": "warning",
+    "category": "slop",
+    "file": "http://localhost:3100/",
+    "line": 0,
+    "snippet": "80x80px icon tile above h3 \"Plaza ve Ofis\"",
+    "selector": "div.group.relative:nth-of-type(3) > div.relative.z-10 > h3.text-2xl.font-bold"
+  },
+  {
+    "antipattern": "icon-tile-stack",
+    "name": "Icon tile stacked above heading",
+    "description": "A small rounded-square icon container above a heading is the universal AI feature-card template — every generator outputs this exact shape. Try a side-by-side icon and heading, or let the icon sit in flow without its own container.",
+    "severity": "warning",
+    "category": "slop",
+    "file": "http://localhost:3100/",
+    "line": 0,
+    "snippet": "80x80px icon tile above h3 \"Üretim Tesisleri\"",
+    "selector": "div.group.relative:nth-of-type(4) > div.relative.z-10 > h3.text-2xl.font-bold"
+  },
+  {
+    "antipattern": "icon-tile-stack",
+    "name": "Icon tile stacked above heading",
+    "description": "A small rounded-square icon container above a heading is the universal AI feature-card template — every generator outputs this exact shape. Try a side-by-side icon and heading, or let the icon sit in flow without its own container.",
+    "severity": "warning",
+    "category": "slop",
+    "file": "http://localhost:3100/",
+    "line": 0,
+    "snippet": "80x80px icon tile above h3 \"Dış Mekan\"",
+    "selector": "div.group.relative:nth-of-type(5) > div.relative.z-10 > h3.text-2xl.font-bold"
+  },
+  {
+    "antipattern": "icon-tile-stack",
+    "name": "Icon tile stacked above heading",
+    "description": "A small rounded-square icon container above a heading is the universal AI feature-card template — every generator outputs this exact shape. Try a side-by-side icon and heading, or let the icon sit in flow without its own container.",
+    "severity": "warning",
+    "category": "slop",
+    "file": "http://localhost:3100/",
+    "line": 0,
+    "snippet": "79x79px icon tile above h3 \"Özel Tasarım\"",
+    "selector": "div.group.relative:nth-of-type(6) > div.relative.z-10 > h3.text-2xl.font-bold"
+  },
+  {
+    "antipattern": "dark-glow",
+    "name": "Glowing shadow accents",
+    "description": "Colored glow shadows — a zero-offset chromatic halo (box- or text-shadow) on any background, or any colored blurred shadow on a dark background — are the default \"cool\" look of AI-generated UIs. Use neutral elevation shadows and subtle, purposeful lighting instead.",
+    "severity": "warning",
+    "category": "slop",
+    "file": "http://localhost:3100/",
+    "line": 0,
+    "snippet": "Colored box-shadow glow (#1d4ed8) on dark background",
+    "selector": "a.group.btn-primary"
+  },
+  {
+    "antipattern": "kicker-above-heading",
+    "name": "Kicker / eyebrow label above heading",
+    "description": "A tiny tracked uppercase or small-caps label sitting as its own block directly above a heading is banned outright, repeated or not. Generated kickers never earn their place: the heading carries its own weight. Delete the label and let the heading speak; if the words matter, work them into the heading or the body.",
+    "severity": "warning",
+    "category": "slop",
+    "file": "http://localhost:3100/",
+    "line": 0,
+    "snippet": "kicker \"Değerlerimiz\" above h2 \"Neden Asialux?\"",
+    "selector": "span.inline-block.px-4"
+  },
+  {
+    "antipattern": "ai-color-palette",
+    "name": "AI color palette",
+    "description": "Purple/violet gradients and cyan-on-dark are the most recognizable tells of AI-generated UIs. A gradient in one of those hues is the tell on its own; flat neon ink on a dark ground is charged once a second tell hue joins it. Choose a distinctive, intentional palette.",
+    "severity": "warning",
+    "category": "slop",
+    "file": "http://localhost:3100/",
+    "line": 0,
+    "snippet": "Purple/violet accent colors detected",
+    "selector": "body"
+  }
+]
