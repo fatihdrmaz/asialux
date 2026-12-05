@@ -89,7 +89,7 @@ export default function ProductImageGallery({ images, alt }: ProductImageGallery
                 <ChevronRight className="h-5 w-5 rtl:-scale-x-100" aria-hidden />
               </button>
             </div>
-            <p className="tabular absolute bottom-3 end-4 text-[12px] text-ink-600" aria-live="polite">
+            <p className="tabular absolute bottom-3 end-4 text-label text-ink-600" aria-live="polite">
               {index + 1} / {images.length}
             </p>
           </>

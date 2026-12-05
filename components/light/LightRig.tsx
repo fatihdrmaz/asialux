@@ -94,7 +94,7 @@ export function LightSwitch({ on, onChange, dark = false }: { on: boolean; onCha
       role="switch"
       aria-checked={on}
       onClick={() => onChange(!on)}
-      className={`group inline-flex min-h-11 items-center gap-3 text-[14px] font-medium ${dark ? "text-paper" : "text-ink"}`}
+      className={`group inline-flex min-h-11 items-center gap-3 text-ui-sm font-medium ${dark ? "text-paper" : "text-ink"}`}
     >
       <span className={`relative h-8 w-14 shrink-0 rounded-full transition-colors duration-500 ${on ? "bg-ink" : "bg-ink-300"}`}>
         <span

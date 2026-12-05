@@ -50,7 +50,7 @@ export default function Hotspot({ spot, left, top }: { spot: HotspotData; left: 
         <span className="relative h-4 w-4 rounded-full border-2 border-paper bg-accent shadow-[0_2px_10px_rgb(0_0_0/0.35)] transition-transform duration-500 ease-out-expo group-hover/spot:scale-125 group-focus-visible/spot:scale-125 group-focus-visible/spot:ring-2 group-focus-visible/spot:ring-paper group-focus-visible/spot:ring-offset-2 group-focus-visible/spot:ring-offset-accent" />
       </span>
       <span
-        className={`pointer-events-none absolute top-1/2 flex -translate-y-1/2 items-center gap-1.5 whitespace-nowrap rounded-full bg-paper/95 px-3.5 py-1.5 text-[13px] font-medium text-ink shadow-chip transition-opacity duration-500 ease-out-expo [@media(hover:hover)]:opacity-0 [@media(hover:hover)]:group-hover/spot:opacity-100 [@media(hover:hover)]:group-focus-visible/spot:opacity-100 ${
+        className={`pointer-events-none absolute top-1/2 flex -translate-y-1/2 items-center gap-1.5 whitespace-nowrap rounded-full bg-paper/95 px-3.5 py-1.5 text-label font-medium text-ink shadow-chip transition-opacity duration-500 ease-out-expo [@media(hover:hover)]:opacity-0 [@media(hover:hover)]:group-hover/spot:opacity-100 [@media(hover:hover)]:group-focus-visible/spot:opacity-100 ${
           labelOnLeft ? "right-full mr-1" : "left-full ml-1"
         }`}
         aria-hidden

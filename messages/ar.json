@@ -36,7 +36,7 @@
     "wallLight": "إضاءة الحائط",
     "pendant": "معلقة",
     "outdoor": "خارجي",
-    "linear": "خطي",
+    "linear": "إضاءة خطية",
     "magnet": "مغناطيسي",
     "lampShade": "أباجور ومصابيح أرضية",
     "bronzeCollection": "مجموعة برونزية",
@@ -287,6 +287,8 @@
       "years": "منذ عام 2005",
       "products": "ضمن {groups} مجموعة منتجات"
     },
-    "applicationsLink": "تطبيقاتنا"
+    "videoPause": "إيقاف الفيديو مؤقتًا",
+    "videoPlay": "تشغيل الفيديو",
+    "seeGroup": "استعرض المجموعة"
   }
 }

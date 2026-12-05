@@ -45,7 +45,7 @@ export default function ProductCodeSearch({ initialQuery = "", onSubmitSuccess, 
             onChange={(e) => setQuery(e.target.value)}
             placeholder={t("searchByCodePlaceholder")}
             autoFocus={autoFocus}
-            className="w-full rounded-full border border-ink-300 bg-paper py-3 pe-4 ps-11 text-[15px] outline-none transition-colors placeholder:text-ink-500 focus:border-ink"
+            className="w-full rounded-full border border-ink-300 bg-paper py-3 pe-4 ps-11 text-ui outline-none transition-colors placeholder:text-ink-500 focus:border-ink"
             aria-label={t("searchByCode")}
           />
         </div>

@@ -54,14 +54,14 @@ export default async function LocaleLayout({
 
   return (
     <html lang={locale} dir={isRtl ? "rtl" : "ltr"} className={fontVars} suppressHydrationWarning>
-      <body className="min-h-screen overflow-x-clip bg-paper font-sans text-ink antialiased">
+      <body className="min-h-screen bg-paper font-sans text-ink antialiased">
         <ReCaptchaProvider>
           <GoogleAnalytics />
           <NextIntlClientProvider key={locale} locale={locale} messages={messages}>
             <WhatsAppMessageProvider>
               <MotionRoot />
               <Header />
-              <main id="main" className="min-h-screen">
+              <main id="main" className="min-h-screen overflow-x-clip">
                 {children}
               </main>
               <Footer />

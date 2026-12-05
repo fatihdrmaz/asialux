@@ -36,7 +36,7 @@
     "wallLight": "Aplik",
     "pendant": "Sarkıt",
     "outdoor": "Dış Mekan",
-    "linear": "Linear",
+    "linear": "Lineer",
     "magnet": "Magnet",
     "lampShade": "Abajur ve Lambader",
     "bronzeCollection": "Bronz Koleksiyon",
@@ -287,6 +287,8 @@
       "years": "2005'ten bu yana",
       "products": "{groups} ürün grubunda"
     },
-    "applicationsLink": "Uygulamalarımız"
+    "videoPause": "Videoyu duraklat",
+    "videoPlay": "Videoyu oynat",
+    "seeGroup": "Grubu inceleyin"
   }
 }

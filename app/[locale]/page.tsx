@@ -2,9 +2,10 @@ import type { Metadata } from "next";
 import { setRequestLocale } from "next-intl/server";
 import { getTranslations } from "next-intl/server";
 import Hero from "@/components/home/Hero";
-import CategoryGrid from "@/components/home/CategoryGrid";
+import { Suspense } from "react";
+import ProductGroups, { GroupsBento, ProductGroupsVariant } from "@/components/home/ProductGroups";
 import ProjectStrip from "@/components/home/ProjectStrip";
-import StatsBand, { type StatsBandVariant } from "@/components/home/StatsBand";
+import StatsBand from "@/components/home/StatsBand";
 import ContactCard from "@/components/home/ContactCard";
 import HomeBlogSection from "@/components/HomeBlogSection";
 import { getAlternates, getBaseUrl } from "@/lib/seo";
@@ -13,11 +14,6 @@ import { allProducts } from "@/data/products";
 
 type Props = { params: { locale: string } };
 
-/**
- * Rakam + referans bandı: 1 "Künye" | 2 "Işık altında". Sahibin seçimi gelene kadar 2.
- * Ayrıntı: components/home/StatsBand.tsx
- */
-const STATS_BAND_VARIANT: StatsBandVariant = 2;
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { locale } = params;
@@ -65,9 +61,14 @@ export default async function Home({ params }: Props) {
     <>
       <JsonLd data={[organizationLd, websiteLd]} />
       <Hero />
-      <CategoryGrid />
+      {/* Ürün grupları: ?groups=1 (Bento, varsayılan) | ?groups=2 (Liste + sahne). Sahip seçince tek varyant kalır. */}
+      <ProductGroups>
+        <Suspense fallback={<GroupsBento />}>
+          <ProductGroupsVariant />
+        </Suspense>
+      </ProductGroups>
       <ProjectStrip />
-      <StatsBand variant={STATS_BAND_VARIANT} />
+      <StatsBand />
       <HomeBlogSection locale={locale} />
       <ContactCard />
     </>

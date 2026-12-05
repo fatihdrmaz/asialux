@@ -36,8 +36,8 @@
   --light: 255 193 104;
   --light-soft: 255 214 160;
 
-  /* Ürün kesitlerinin kendi zemin gradyanı: kesit görseli zemine dikişsiz oturur. */
-  --cutout: linear-gradient(180deg, #f1eef2 0%, #faf8fa 100%);
+  /* Ürün kesitlerinin zemini: kesit görselleri bu tek tona çekildi, karoya dikişsiz oturur. */
+  --cutout: 244 243 245;
 
   --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
   --header-h: 4.75rem;
@@ -125,7 +125,7 @@ html.lenis body {
 
   /* Formlar ve eski sayfalar için düz birincil düğme (ok noktasız). Ok noktalı sürüm: components/ui/Button.tsx */
   .btn-primary {
-    @apply inline-flex items-center justify-center gap-2 rounded-full bg-ink px-6 py-3.5 text-[15px] font-medium text-paper transition-colors duration-300 ease-out-expo hover:bg-ink-800 disabled:cursor-not-allowed disabled:bg-ink-400;
+    @apply inline-flex items-center justify-center gap-2 rounded-full bg-ink px-6 py-3.5 text-ui font-medium text-paper transition-colors duration-300 ease-out-expo hover:bg-ink-800 disabled:cursor-not-allowed disabled:bg-ink-400;
   }
 }
 
@@ -140,7 +140,7 @@ html.lenis body {
     font-variant-numeric: tabular-nums lining-nums;
   }
   .bg-cutout {
-    background: var(--cutout);
+    background-color: rgb(var(--cutout));
   }
 }
 

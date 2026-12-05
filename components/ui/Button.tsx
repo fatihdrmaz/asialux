@@ -56,7 +56,7 @@ export function ButtonPrimary({ href, children, className = "", magnet = true, i
     <Anchor
       href={href}
       onClick={onClick}
-      className={`group inline-flex min-h-[52px] items-center gap-3 rounded-full py-2 pe-2 ps-6 text-[15px] font-medium transition-colors duration-300 ${toneCls} ${className}`}
+      className={`group inline-flex min-h-[52px] items-center gap-3 rounded-full py-2 pe-2 ps-6 text-ui font-medium transition-colors duration-300 ${toneCls} ${className}`}
     >
       {children}
       <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-accent text-paper transition-transform duration-500 ease-out-expo group-hover:translate-x-0.5 group-hover:rotate-[-8deg] rtl:group-hover:-translate-x-0.5 rtl:group-hover:rotate-[8deg]">
@@ -73,7 +73,7 @@ export function ButtonOutline({ href, children, className = "", magnet = true, i
     <Anchor
       href={href}
       onClick={onClick}
-      className={`group inline-flex min-h-[48px] items-center gap-2 rounded-full border px-5 py-3 text-[14px] font-medium transition-colors duration-300 ${toneCls} ${className}`}
+      className={`group inline-flex min-h-[48px] items-center gap-2 rounded-full border px-5 py-3 text-ui-sm font-medium transition-colors duration-300 ${toneCls} ${className}`}
     >
       {children}
       {icon === undefined ? (

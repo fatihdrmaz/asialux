@@ -46,7 +46,7 @@ export default function ProjectStrip() {
           <h2 id="home-projects" className="text-headline font-bold">
             {t("projectsTitle")}
           </h2>
-          <p className="mt-3 max-w-[48ch] text-body text-ink-600">{t("projectsLead")}</p>
+          <p className="mt-3 max-w-[48ch] text-pretty text-body text-ink-600">{t("projectsLead")}</p>
         </div>
         <div className="flex gap-2">
           {arrows.map(({ label, Icon, fn }) => (
@@ -98,7 +98,7 @@ export default function ProjectStrip() {
                   draggable={false}
                   className="absolute inset-x-6 bottom-5 z-10 flex items-end justify-between gap-4 rounded-2xl text-paper"
                 >
-                  <span className="text-[22px] font-semibold tracking-[-0.02em] transition-transform duration-700 ease-out-expo group-hover:-translate-y-1">{name}</span>
+                  <span className="text-title-lg font-semibold tracking-[-0.02em] transition-transform duration-700 ease-out-expo group-hover:-translate-y-1">{name}</span>
                   <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-paper/15 backdrop-blur transition-colors duration-500 group-hover:bg-accent">
                     <ArrowUpRight className="h-5 w-5 rtl:-scale-x-100" aria-hidden />
                   </span>

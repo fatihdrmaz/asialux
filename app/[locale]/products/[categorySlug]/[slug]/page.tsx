@@ -14,7 +14,7 @@ import SetWhatsAppProductMessage from "@/components/SetWhatsAppProductMessage";
 import JsonLd from "@/components/JsonLd";
 import { getAlternates, getBaseUrl } from "@/lib/seo";
 
-const FALLBACK_IMAGE = "/images/categories/web/ray-spot.webp";
+const FALLBACK_IMAGE = "/images/categories/web/ray-spot-640.webp";
 
 type Props = { params: { locale: string; categorySlug: string; slug: string } };
 
@@ -156,7 +156,7 @@ export default async function ProductDetailPage({ params }: Props) {
       <SetWhatsAppProductMessage productName={name} categoryName={categoryName} />
 
       <nav aria-label="Breadcrumb" className="mx-auto max-w-page px-5 py-5 md:px-10">
-        <ol className="flex flex-wrap items-center gap-2 text-[13px] text-ink-600">
+        <ol className="flex flex-wrap items-center gap-2 text-label text-ink-600">
           <li>
             <Link href={productsHref} className="transition-colors hover:text-ink">
               {t("productsBreadcrumb")}
@@ -190,10 +190,10 @@ export default async function ProductDetailPage({ params }: Props) {
         <div className="lg:col-span-5">
           <h1 className=" text-headline-sm font-semibold text-balance tracking-[-0.02em]">{name}</h1>
           {detail?.subtitle && (
-            <p className="mt-3 text-[17px] leading-relaxed text-ink-700 text-pretty">{detail.subtitle}</p>
+            <p className="mt-3 text-body leading-relaxed text-ink-700 text-pretty">{detail.subtitle}</p>
           )}
           {(detail?.code || detail?.stockCode) && (
-            <dl className="mt-5 flex flex-wrap gap-x-8 gap-y-2 text-[14px]">
+            <dl className="mt-5 flex flex-wrap gap-x-8 gap-y-2 text-ui-sm">
               {detail?.code && (
                 <div className="flex gap-2">
                   <dt className="text-ink-600">{t("model")}</dt>
@@ -213,8 +213,8 @@ export default async function ProductDetailPage({ params }: Props) {
             <dl className="mt-8 grid grid-cols-2 border-t border-ink sm:grid-cols-3">
               {keySpecs.map((k) => (
                 <div key={k.id} className="border-b border-ink-300 py-4 pe-4">
-                  <dt className="text-[12px] text-ink-600">{t(KEY_SPEC_LABEL[k.id] as never)}</dt>
-                  <dd className="tabular mt-1 text-[17px] font-medium leading-snug">{k.value}</dd>
+                  <dt className="text-label text-ink-600">{t(KEY_SPEC_LABEL[k.id] as never)}</dt>
+                  <dd className="tabular mt-1 text-body font-medium leading-snug">{k.value}</dd>
                 </div>
               ))}
             </dl>
@@ -234,14 +234,14 @@ export default async function ProductDetailPage({ params }: Props) {
               href={waInfo}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2.5 rounded-full bg-ink px-6 py-3.5 text-[15px] font-medium text-paper transition-colors duration-300 hover:bg-ink-800"
+              className="inline-flex items-center gap-2.5 rounded-full bg-ink px-6 py-3.5 text-ui font-medium text-paper transition-colors duration-300 hover:bg-ink-800"
             >
               <MessageCircle className="h-4 w-4" aria-hidden />
               {t("ctaRequestQuote")}
             </a>
             <a
               href="tel:+902122440605"
-              className="inline-flex items-center gap-2.5 rounded-full border border-ink-400 px-6 py-3.5 text-[15px] font-medium transition-colors duration-300 hover:border-ink"
+              className="inline-flex items-center gap-2.5 rounded-full border border-ink-400 px-6 py-3.5 text-ui font-medium transition-colors duration-300 hover:border-ink"
             >
               <Phone className="h-4 w-4" aria-hidden />
               {t("callUs")}
@@ -249,7 +249,7 @@ export default async function ProductDetailPage({ params }: Props) {
           </div>
 
           {detail?.downloads && detail.downloads.some((d) => d.url) && (
-            <ul className="mt-8 flex flex-wrap gap-x-6 gap-y-2 text-[14px]">
+            <ul className="mt-8 flex flex-wrap gap-x-6 gap-y-2 text-ui-sm">
               {detail.downloads
                 .filter((d) => d.url)
                 .map((d) => (
@@ -279,14 +279,14 @@ export default async function ProductDetailPage({ params }: Props) {
                 {t("specTableTitle")}
               </h2>
               {detail!.description && (
-                <p className="mt-5 max-w-[60ch] text-[16px] leading-relaxed text-ink-700 text-pretty">{detail!.description}</p>
+                <p className="mt-5 max-w-[60ch] text-body text-ink-700 text-pretty">{detail!.description}</p>
               )}
               {detail!.usageAreas.length > 0 && (
                 <div className="mt-8">
-                  <h3 className="text-[13px] font-medium text-ink-600">{t("usageAreasTitle")}</h3>
+                  <h3 className="text-label font-medium text-ink-600">{t("usageAreasTitle")}</h3>
                   <ul className="mt-3 flex flex-wrap gap-2">
                     {detail!.usageAreas.map((area) => (
-                      <li key={area} className="rounded-full border border-ink-300 px-3.5 py-1.5 text-[13px] text-ink-700">
+                      <li key={area} className="rounded-full border border-ink-300 px-3.5 py-1.5 text-label text-ink-700">
                         {area}
                       </li>
                     ))}
@@ -299,7 +299,7 @@ export default async function ProductDetailPage({ params }: Props) {
               {hasTechnicalSpecs && (
                 <div>
                   <h3 className=" text-2xl font-semibold tracking-[-0.02em]">{t("technicalSpecs")}</h3>
-                  <table className="mt-4 w-full border-t border-ink text-[15px]">
+                  <table className="mt-4 w-full border-t border-ink text-ui">
                     <tbody>
                       {detail!.technicalSpecs.map((s) => (
                         <tr key={s.label} className="border-b border-ink-300">
@@ -316,7 +316,7 @@ export default async function ProductDetailPage({ params }: Props) {
               {hasFeatures && (
                 <div>
                   <h3 className=" text-2xl font-semibold tracking-[-0.02em]">{t("features")}</h3>
-                  <table className="mt-4 w-full border-t border-ink text-[15px]">
+                  <table className="mt-4 w-full border-t border-ink text-ui">
                     <tbody>
                       {detail!.features.map((f) => (
                         <tr key={f.label} className="border-b border-ink-300">
@@ -341,7 +341,7 @@ export default async function ProductDetailPage({ params }: Props) {
                             href={d.url}
                             target="_blank"
                             rel="noopener noreferrer"
-                            className="group flex items-center justify-between gap-4 py-3.5 text-[15px] transition-colors hover:text-ink"
+                            className="group flex items-center justify-between gap-4 py-3.5 text-ui transition-colors hover:text-ink"
                           >
                             <span className="flex items-center gap-3">
                               <FileDown className="h-4 w-4 text-ink-500" aria-hidden />
@@ -350,7 +350,7 @@ export default async function ProductDetailPage({ params }: Props) {
                             <ArrowRight className={arrowCls} aria-hidden />
                           </a>
                         ) : (
-                          <span className="flex items-center gap-3 py-3.5 text-[15px] text-ink-600">
+                          <span className="flex items-center gap-3 py-3.5 text-ui text-ink-600">
                             <FileDown className="h-4 w-4" aria-hidden />
                             {d.label}
                           </span>
@@ -397,14 +397,14 @@ export default async function ProductDetailPage({ params }: Props) {
               href={waQuote}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2.5 rounded-full bg-ink px-6 py-3.5 text-[15px] font-medium text-paper transition-colors duration-300 hover:bg-ink-800"
+              className="inline-flex items-center gap-2.5 rounded-full bg-ink px-6 py-3.5 text-ui font-medium text-paper transition-colors duration-300 hover:bg-ink-800"
             >
               <MessageCircle className="h-4 w-4" aria-hidden />
               {t("ctaWhatsApp")}
             </a>
             <Link
               href={`${base}/contact`}
-              className="group inline-flex items-center gap-2 px-2 py-3.5 text-[15px] font-medium underline decoration-ink-400 underline-offset-[6px] hover:decoration-ink"
+              className="group inline-flex items-center gap-2 px-2 py-3.5 text-ui font-medium underline decoration-ink-400 underline-offset-[6px] hover:decoration-ink"
             >
               {t("contactForm")}
               <ArrowRight className={arrowCls} aria-hidden />
@@ -435,7 +435,7 @@ export default async function ProductDetailPage({ params }: Props) {
                         className="absolute inset-0 h-full w-full object-cover mix-blend-multiply transition-transform duration-700 ease-out-expo group-hover:scale-[1.04]"
                       />
                     </div>
-                    <h3 className="mt-4 border-t border-ink-300 pt-3 text-[15px] font-medium leading-snug text-balance">
+                    <h3 className="mt-4 border-t border-ink-300 pt-3 text-ui font-medium leading-snug text-balance">
                       {p.name}
                     </h3>
                   </Link>

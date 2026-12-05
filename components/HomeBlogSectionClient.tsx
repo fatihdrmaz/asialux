@@ -61,7 +61,7 @@ export default function HomeBlogSectionClient({
                   <time dateTime={post.date} className="tabular mt-5 block text-label text-ink-600">
                     {new Date(post.date).toLocaleDateString(dateLocale, { year: "numeric", month: "long", day: "numeric" })}
                   </time>
-                  <h3 className="mt-2 text-balance text-[1.375rem] font-semibold leading-snug tracking-[-0.02em]">{post.title}</h3>
+                  <h3 className="mt-2 text-balance text-title-lg font-semibold leading-snug tracking-[-0.02em]">{post.title}</h3>
                 </Link>
               </li>
             );

@@ -62,8 +62,12 @@ const config: Config = {
         headline: ["clamp(2rem, 3.6vw, 3.25rem)", { lineHeight: "1.02", letterSpacing: "-0.03em" }],
         "headline-sm": ["clamp(1.5rem, 2.4vw, 2.25rem)", { lineHeight: "1.06", letterSpacing: "-0.025em" }],
         figure: ["clamp(3rem, 5.4vw, 5.25rem)", { lineHeight: "1", letterSpacing: "-0.04em" }],
+        "title-lg": ["1.375rem", { lineHeight: "1.25", letterSpacing: "-0.02em" }],
+        fact: ["1.75rem", { lineHeight: "1.2", letterSpacing: "-0.02em" }],
         title: ["1.0625rem", { lineHeight: "1.3", letterSpacing: "-0.01em" }],
         body: ["1.0625rem", { lineHeight: "1.65" }],
+        ui: ["0.9375rem", { lineHeight: "1.45" }],
+        "ui-sm": ["0.875rem", { lineHeight: "1.45" }],
         label: ["0.8125rem", { lineHeight: "1.4" }],
       },
       spacing: {

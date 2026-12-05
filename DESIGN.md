@@ -9,8 +9,7 @@ colors:
   muted: "#5b616e"
   line: "#e6e8ec"
   line-strong: "#cfd3da"
-  cutout-top: "#f1eef2"
-  cutout-bottom: "#faf8fa"
+  cutout: "#f4f3f5"
   accent: "#019ee2"
   light-warm: "#ffc168"
   light-off-text: "#868c96"
@@ -43,6 +42,34 @@ typography:
     fontSize: "1.0625rem"
     fontWeight: 400
     lineHeight: 1.65
+  headline-sm:
+    fontFamily: "Onest, system-ui, sans-serif"
+    fontSize: "clamp(1.5rem, 2.4vw, 2.25rem)"
+    fontWeight: 700
+    lineHeight: 1.06
+    letterSpacing: "-0.025em"
+  title-lg:
+    fontFamily: "Onest, system-ui, sans-serif"
+    fontSize: "1.375rem"
+    fontWeight: 600
+    lineHeight: 1.25
+    letterSpacing: "-0.02em"
+  fact:
+    fontFamily: "Onest, system-ui, sans-serif"
+    fontSize: "1.75rem"
+    fontWeight: 600
+    lineHeight: 1.2
+    letterSpacing: "-0.02em"
+  ui:
+    fontFamily: "Onest, system-ui, sans-serif"
+    fontSize: "0.9375rem"
+    fontWeight: 500
+    lineHeight: 1.45
+  ui-sm:
+    fontFamily: "Onest, system-ui, sans-serif"
+    fontSize: "0.875rem"
+    fontWeight: 500
+    lineHeight: 1.45
   label:
     fontFamily: "Onest, system-ui, sans-serif"
     fontSize: "0.8125rem"
@@ -81,7 +108,7 @@ components:
     rounded: "{rounded.pill}"
     padding: "4px"
   product-tile:
-    backgroundColor: "{colors.cutout-top}"
+    backgroundColor: "{colors.cutout}"
     rounded: "{rounded.tile}"
   media-frame:
     backgroundColor: "#e9ebee"
@@ -92,7 +119,9 @@ components:
 
 # Design System: Asialux — Yön A "Stüdyo"
 
-> 2026-12-05'te sahip **Yön A "Stüdyo"**yu seçti. Bu belge o yönü tanımlıyor; önizlemeleri `/preview/a`, `/preview/a1` ve `/preview/a2`. Önceki "Mekân hikâyesi" sistemi reddedildi. Onun kaydı git geçmişinde ve `docs/design/redesign-preview.md` dosyasında.
+> 2026-12-05'te sahip **Yön A "Stüdyo"**yu, varyant olarak **A2**'yi seçti. Bu belge o yönü tanımlıyor. 1. aşamada (temel + ana sayfa) A2 sitenin gerçek ana sayfası oldu; önizleme rotaları kaldırıldı. Önceki "Mekân hikâyesi" sistemi reddedildi; kaydı git geçmişinde ve `docs/design/redesign-preview.md` dosyasında.
+>
+> **Kodda:** renkler `app/globals.css` içinde "R G B" kanallı CSS değişkenleri (`--ink-950`, `--accent` …), Tailwind adları `tailwind.config.ts` içinde (`ink-50…950`, `paper`, `surface`, `line`, `accent`, `light`, tip ölçeği `display … label`, `rounded-tile/card/frame`, `shadow-float/chip/menu/dialog`). Ortak bileşenler: `components/Header.tsx`, `components/Footer.tsx`, `components/ui/Button.tsx`, `components/light/LightRig.tsx`, `components/motion/*`, `components/ui/reactbits/*`.
 
 ## Overview
 
@@ -122,7 +151,7 @@ Koyu renk yalnız teklif kartında ve video içinde var. Gövde her zaman beyaz.
 - **Ink** (#0F1115): başlıklar, birincil düğme, koyu teklif kartı.
 - **Muted** (#5B616E): gövde ve etiket metni (AA).
 - **Line** (#E6E8EC) / **Line strong** (#CFD3DA): ayırıcılar, çerçeveli düğmeler, alt çizgiler.
-- **Cutout** (#F1EEF2 → #FAF8FA): ürün kesiti karolarının zemini. Kesit görsellerinin kendi zeminiyle aynı gradyan olduğu için ürün dikişsiz oturur.
+- **Cutout** (#F4F3F5): ürün kesiti karolarının zemini. Kesit görsellerinin zemini aynı tek tona çekildi (gren ve vinyet temizlendi), ürün dikişsiz oturur.
 
 ### Light
 - **Warm light** (#FFC168 civarı): Işık huzmesi, mercek parlaması ve karolardaki ışık. Yalnız ışık efektlerinde kullanılır.
@@ -135,7 +164,7 @@ Koyu renk yalnız teklif kartında ve video içinde var. Gövde her zaman beyaz.
 
 ## Typography
 
-**Font:** Onest (`next/font`; latin, latin-ext, cyrillic). Arapça sayfalarda IBM Plex Sans Arabic'e düşer.
+**Font:** Onest (`next/font`; latin, latin-ext). Arapça sayfalarda IBM Plex Sans Arabic (400–700), Latin rakamlar ve ürün kodları Onest'e düşer.
 
 ### Hierarchy
 - **Display** (700, `clamp(2.75rem,5.4vw,5rem)`, 0.98, -0.035em): Hero başlığı. Satırlar elle bölünür: "Işığı mimariyle / birlikte / tasarlayın."
@@ -143,10 +172,15 @@ Koyu renk yalnız teklif kartında ve video içinde var. Gövde her zaman beyaz.
 - **Figure** (700, `clamp(2.75rem,5vw,4.5rem)`, -0.04em, tabular): istatistikler.
 - **Title** (600, 17px): karo ve kart başlıkları.
 - **Body** (400, 17px / 1.65, `#5B616E`): en fazla 44–48ch.
+- **Headline sm** (700, `clamp(1.5rem,2.4vw,2.25rem)`): ikincil bölüm başlıkları (referanslar, arama diyaloğu).
+- **Title lg** (600, 22px): proje kartı ve yazı başlıkları.
+- **Fact** (600, 28px, tabular): hero'daki küçük rakamlar.
+- **UI** (15px) / **UI sm** (14px): düğme, menü, form ve footer metni.
 - **Label** (400, 13px): sayaç ve ünite etiketleri.
 
 ## Layout
-- **Konteyner:** 1440 px. Yan boşluk 20 px (mobil) / 40 px.
+- **Konteyner:** 1440 px. Yan boşluk 20 px (mobil) / 40 px (`.container-page`).
+- **Arapça (RTL):** düzen mantıksal özelliklerle aynalanır; ışık düzeneği `flip` ile sağa geçer, huzme sola düşer. Fotoğraf üstündeki noktalar fiziksel konumda kalır (fotoğraf aynalanmaz).
 - **Hero ızgarası:** 12 kolon, 5 + 7. Solda metin alta hizalı; sağda 4:3.2 video çerçevesi ve sol alt köşesinden taşan ürün kartı.
 - **Ürün grupları:** 2 / 3 / 4 kolon.
 - **Projeler:** Kenara kadar akan sürüklenebilir şerit (82 / 56 / 40 %) ve altında ilerleme çizgisi.
@@ -191,8 +225,17 @@ Derinlik çerçeve-kart üst üste binmesiyle ve ışıkla kuruluyor.
 - Kaydırınca yukarı süzülüyor.
 
 ### Navigation
-- Beyaz, 76 px header. Ortada gri kapsül menü; hover'da beyaz hap.
-- Sağda "Ürün kodu ara" hapı ve mürekkep "Teklif alın" (Magnet).
+- Beyaz, 76 px sabit header. Ortada gri kapsül menü; hover'da beyaz hap, aktif sayfa beyaz hap + camgöbeği nokta.
+- Sağda "Ürün kodu ara" hapı (⌘K / Ctrl+K diyaloğu), dil seçici (TR / EN / AR) ve mürekkep "Teklif alın" (WhatsApp, sayfaya göre mesaj; Magnet).
+- Mobilde tam ekran menü: büyük başlıklar, teklif düğmesi, dil hapları. "İçeriğe geç" bağlantısı klavyede ilk odak.
+
+### Armatür noktası (Hotspot)
+- Proje fotoğrafının üstünde 16 px camgöbeği nokta + nabız; hover / odakta etiket (dokunmatikte daima açık).
+- Katalogla eşleşen armatür ürün sayfasına, emin olunmayan kategoriye gider. Eşleşme tablosu: `docs/design/hotspot-map.md`.
+
+### Rakam bandı
+- "Işık altında" (sahibin seçimi): koyu bant, raydaki spot bant görünür olunca yanar ve huzmesi sayan rakamlara düşer; altında etiket + tek renk logo döngüsü. "Künye" varyantı kaldırıldı.
+- Bağlam satırları yalnız sitede yazan bilgiye dayanır.
 
 ## Motion
 - **Lenis** yumuşak kaydırma.
@@ -201,11 +244,12 @@ Derinlik çerçeve-kart üst üste binmesiyle ve ışıkla kuruluyor.
 - **Bölüm girişleri:** `data-reveal="soft"` (bulanıklık + yükselme). Yalnız `html.motion-ok` varken çalışıyor; içerik varsayılan olarak görünür.
 - **Referanslar:** React Bits **LogoLoop** (hover'da duruyor, kenarlar soluyor).
 - **Easing:** out-expo `cubic-bezier(0.16,1,0.3,1)`.
+- **Video:** hero videosunun sağ üstünde duraklat / oynat düğmesi (WCAG 2.2.2).
 - **`prefers-reduced-motion`:** Video oynamıyor (poster gösteriliyor). Işık baştan açık. BlurText, CountUp, Magnet ve LogoLoop kendi reduce dallarına geçiyor. Parallax kapalı.
 
 ## Do's and Don'ts
 ### Do:
-- **Do** ürünü kesit olarak `cutout` gradyanı üzerinde gösterin.
+- **Do** ürünü kesit olarak tek ton `cutout` zemin (#F4F3F5) üzerinde gösterin; kesit görselinin zemini de bu tona çekilmiş olmalı (gren ve vinyet yok).
 - **Do** ışığı gerçek bir armatüre bağlayın (spot, karo).
 - **Do** sayılarda `tabular-nums` kullanın ve sayan rakamların yüksekliğini sabitleyin.
 - **Do** satırları sabit olan başlıklarda satırı elle bölün; font değişiminde satır kırılmasın.

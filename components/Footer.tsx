@@ -23,8 +23,8 @@ export default function Footer() {
       <div className="container-page grid gap-12 pb-12 pt-16 md:grid-cols-12 md:pt-20">
         <div className="md:col-span-4">
           <Image src="/images/logo-w.webp" alt="Asialux" width={405} height={70} className="h-8 w-auto" />
-          <p className="mt-5 max-w-xs text-[15px] leading-relaxed text-ink-600">{t("description")}</p>
-          <address className="mt-6 space-y-1.5 text-[15px] not-italic">
+          <p className="mt-5 max-w-xs text-ui leading-relaxed text-ink-600">{t("description")}</p>
+          <address className="mt-6 space-y-1.5 text-ui not-italic">
             <a href={CONTACT.phoneHref} className={`tabular block ${linkCls}`}>
               <span dir="ltr">{CONTACT.phone}</span>
             </a>
@@ -39,10 +39,10 @@ export default function Footer() {
         </div>
 
         <nav className="md:col-span-5" aria-labelledby="footer-products">
-          <h2 id="footer-products" className="text-[13px] font-medium text-ink-600">
+          <h2 id="footer-products" className="text-label font-medium text-ink-600">
             {t("products")}
           </h2>
-          <ul className="mt-4 grid grid-cols-2 gap-x-6 gap-y-2.5 text-[15px]">
+          <ul className="mt-4 grid grid-cols-2 gap-x-6 gap-y-2.5 text-ui">
             {CATEGORIES.map((c) => (
               <li key={c.id}>
                 <Link href={lp(`/products/${c.id}`)} className={linkCls}>
@@ -55,10 +55,10 @@ export default function Footer() {
 
         <div className="grid gap-10 sm:grid-cols-2 md:col-span-3 md:grid-cols-1">
           <nav aria-labelledby="footer-company">
-            <h2 id="footer-company" className="text-[13px] font-medium text-ink-600">
+            <h2 id="footer-company" className="text-label font-medium text-ink-600">
               {t("company")}
             </h2>
-            <ul className="mt-4 space-y-2.5 text-[15px]">
+            <ul className="mt-4 space-y-2.5 text-ui">
               {NAV.filter((n) => n.href !== "/products").map((n) => (
                 <li key={n.href}>
                   <Link href={lp(n.href)} className={linkCls}>
@@ -69,8 +69,8 @@ export default function Footer() {
             </ul>
           </nav>
           <div>
-            <h2 className="text-[13px] font-medium text-ink-600">{t("follow")}</h2>
-            <ul className="mt-4 space-y-2.5 text-[15px]">
+            <h2 className="text-label font-medium text-ink-600">{t("follow")}</h2>
+            <ul className="mt-4 space-y-2.5 text-ui">
               {SOCIAL.map((s) => (
                 <li key={s.label}>
                   <a href={s.href} target="_blank" rel="noopener noreferrer" className={`inline-flex items-center gap-1 ${linkCls}`}>
@@ -84,7 +84,7 @@ export default function Footer() {
         </div>
       </div>
       <div className="container-page">
-        <p className="border-t border-line py-6 text-[13px] text-ink-600">
+        <p className="border-t border-line py-6 text-label text-ink-600">
           © {new Date().getFullYear()} Asialux. {t("rights")}
         </p>
       </div>

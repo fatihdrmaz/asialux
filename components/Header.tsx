@@ -105,10 +105,10 @@ export default function Header() {
   useEffect(() => setMenuOpen(false), [pathname]);
 
   const lp = useCallback((path: string) => toLocalePath(locale, path), [locale]);
-  const isActive = (href: string) => {
-    const full = lp(href);
-    return pathname === full || pathname.startsWith(`${full}/`);
-  };
+  // Varsayılan dil (tr) sunucuda /tr/... olarak yeniden yazılır, istemcide öneksizdir.
+  // Karşılaştırma öneksiz yolla yapılır; aksi hâlde aktif menü hydration uyuşmazlığı doğurur.
+  const barePath = pathname.replace(new RegExp(`^/(${locales.join("|")})(?=/|$)`), "") || "/";
+  const isActive = (href: string) => barePath === href || barePath.startsWith(`${href}/`);
   const openSearch = (e: React.MouseEvent<HTMLElement>) => {
     searchTriggerRef.current = e.currentTarget;
     setMenuOpen(false);
@@ -123,7 +123,7 @@ export default function Header() {
     <>
       <a
         href="#main"
-        className="fixed start-3 top-3 z-[200] -translate-y-24 rounded-full bg-ink px-5 py-3 text-[14px] font-medium text-paper transition-transform focus:translate-y-0"
+        className="fixed start-3 top-3 z-[200] -translate-y-24 rounded-full bg-ink px-5 py-3 text-ui-sm font-medium text-paper transition-transform focus:translate-y-0"
       >
         {t("skip")}
       </a>
@@ -144,7 +144,7 @@ export default function Header() {
                     <Link
                       href={lp(n.href)}
                       aria-current={active ? "page" : undefined}
-                      className={`flex items-center gap-2 rounded-full px-4 py-2 text-[14px] font-medium transition-[background-color,color,box-shadow] duration-300 hover:bg-paper hover:text-ink hover:shadow-[0_1px_2px_rgb(var(--ink-950)/0.06)] ${
+                      className={`flex items-center gap-2 rounded-full px-4 py-2 text-ui-sm font-medium transition-[background-color,color,box-shadow] duration-300 hover:bg-paper hover:text-ink hover:shadow-[0_1px_2px_rgb(var(--ink-950)/0.06)] ${
                         active ? "bg-paper text-ink shadow-[0_1px_2px_rgb(var(--ink-950)/0.06)]" : "text-ink-700"
                       }`}
                     >
@@ -161,7 +161,7 @@ export default function Header() {
             <button
               type="button"
               onClick={openSearch}
-              className="hidden min-h-11 items-center gap-2 rounded-full border border-line px-4 text-[14px] text-ink-600 transition-colors hover:border-ink hover:text-ink md:flex"
+              className="hidden min-h-11 items-center gap-2 rounded-full border border-line px-4 text-ui-sm text-ink-600 transition-colors hover:border-ink hover:text-ink md:flex"
             >
               <Search className="h-4 w-4" aria-hidden />
               {t("searchCode")}
@@ -180,7 +180,7 @@ export default function Header() {
                 ref={langButtonRef}
                 type="button"
                 onClick={() => setLangOpen((v) => !v)}
-                className="flex min-h-11 items-center gap-1 rounded-full px-3 text-[14px] font-medium uppercase text-ink-700 transition-colors hover:bg-surface hover:text-ink"
+                className="flex min-h-11 items-center gap-1 rounded-full px-3 text-ui-sm font-medium uppercase text-ink-700 transition-colors hover:bg-surface hover:text-ink"
                 aria-expanded={langOpen}
                 aria-haspopup="menu"
                 aria-label={t("language")}
@@ -201,7 +201,7 @@ export default function Header() {
                         window.location.href = switchLocaleHref(locale, loc);
                       }}
                       aria-current={locale === loc ? "true" : undefined}
-                      className={`flex items-center justify-between rounded-xl px-3.5 py-2.5 text-[14px] transition-colors hover:bg-surface ${
+                      className={`flex items-center justify-between rounded-xl px-3.5 py-2.5 text-ui-sm transition-colors hover:bg-surface ${
                         locale === loc ? "font-medium text-ink" : "text-ink-600"
                       }`}
                     >
@@ -219,7 +219,7 @@ export default function Header() {
                   href={quoteHref}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="flex min-h-11 items-center whitespace-nowrap rounded-full bg-ink px-5 text-[14px] font-medium text-paper transition-colors hover:bg-ink-800"
+                  className="flex min-h-11 items-center whitespace-nowrap rounded-full bg-ink px-5 text-ui-sm font-medium text-paper transition-colors hover:bg-ink-800"
                 >
                   {t("quote")}
                 </a>
@@ -272,7 +272,7 @@ export default function Header() {
                 href={quoteHref}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="flex min-h-[52px] items-center justify-center rounded-full bg-ink px-6 text-[15px] font-medium text-paper sm:hidden"
+                className="flex min-h-[52px] items-center justify-center rounded-full bg-ink px-6 text-ui font-medium text-paper sm:hidden"
               >
                 {t("quote")}
               </a>
@@ -287,7 +287,7 @@ export default function Header() {
                         window.location.href = switchLocaleHref(locale, loc);
                       }}
                       aria-current={locale === loc ? "true" : undefined}
-                      className={`flex min-h-11 items-center rounded-full border px-4 text-[14px] transition-colors ${
+                      className={`flex min-h-11 items-center rounded-full border px-4 text-ui-sm transition-colors ${
                         locale === loc ? "border-ink bg-ink text-paper" : "border-line text-ink-700 hover:border-ink"
                       }`}
                     >

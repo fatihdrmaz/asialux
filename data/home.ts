@@ -32,7 +32,7 @@ export const FEATURED_PRODUCT = {
   id: "mr-1001",
   name: "LUCA · MR 1001",
   power: "20–27 W",
-  image: "/images/categories/web/ray-spot.webp",
+  image: "/images/categories/web/ray-spot-640.webp",
 } as const;
 
 export const PROJECTS: Project[] = [

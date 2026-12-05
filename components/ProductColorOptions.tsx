@@ -3,6 +3,10 @@
 import { useState } from "react";
 import { useTranslations } from "next-intl";
 
+/**
+ * Numune renkleri: arayüz rengi değil, ürünün fiziksel gövde / ışık rengini temsil eden örnekler.
+ * Bu yüzden DESIGN.md paletinin dışında kalmaları bilinçli.
+ */
 /** Işık sıcaklığına göre yaklaşık renk (görsel swatch) */
 const KELVIN_COLORS: Record<number, string> = {
   2700: "#f3d9a6",
@@ -55,7 +59,7 @@ function Swatch({
         } ${className}`}
         style={style}
       />
-      <span className={`text-[12px] ${selected ? "text-ink" : "text-ink-600"}`}>{label}</span>
+      <span className={`text-label ${selected ? "text-ink" : "text-ink-600"}`}>{label}</span>
     </button>
   );
 }
@@ -71,7 +75,7 @@ export default function ProductColorOptions({ bodyColorOptions = [], lightColorO
     <div className="grid gap-8 sm:grid-cols-2">
       {bodyColorOptions.length > 0 && (
         <div>
-          <h2 className="text-[13px] font-medium text-ink-600">{t("bodyColorOptionsTitle")}</h2>
+          <h2 className="text-label font-medium text-ink-600">{t("bodyColorOptionsTitle")}</h2>
           <div className="mt-4 flex flex-wrap gap-4">
             {bodyColorOptions.map((opt) => (
               <Swatch
@@ -92,7 +96,7 @@ export default function ProductColorOptions({ bodyColorOptions = [], lightColorO
 
       {lightColorOptions.length > 0 && (
         <div>
-          <h2 className="text-[13px] font-medium text-ink-600">{t("lightColorOptionsTitle")}</h2>
+          <h2 className="text-label font-medium text-ink-600">{t("lightColorOptionsTitle")}</h2>
           <div className="mt-4 flex flex-wrap gap-4">
             {lightColorOptions.map((opt) => (
               <Swatch

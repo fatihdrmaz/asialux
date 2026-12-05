@@ -80,7 +80,7 @@ export default function ProductWarningsAccordion({
             <div
               id={panelId}
               hidden={!isOpen}
-              className="pb-8 text-[15px] leading-relaxed text-ink-700"
+              className="pb-8 text-ui leading-relaxed text-ink-700"
             >
               {section.intro && <p className="mb-4 max-w-[72ch] font-medium text-ink">{section.intro}</p>}
               <ul className="max-w-[72ch] space-y-2.5">

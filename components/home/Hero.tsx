@@ -6,11 +6,11 @@
  * açılınca mürekkep. Sağda 4:3.2 video çerçevesi ve sol alt köşesinden taşan ürün kartı.
  * Arapçada (RTL) düzen aynalanır: spot sağa geçer, huzme sola düşer, sıcak havuz da yer değiştirir.
  */
-import { useRef } from "react";
+import { useRef, useState } from "react";
 import Link from "next/link";
 import { useLocale, useTranslations } from "next-intl";
 import { motion, useScroll, useTransform } from "framer-motion";
-import { ArrowUpRight } from "lucide-react";
+import { ArrowUpRight, Pause, Play } from "lucide-react";
 import BlurText from "@/components/ui/reactbits/BlurText";
 import CountUp from "@/components/ui/reactbits/CountUp";
 import Magnet from "@/components/ui/reactbits/Magnet";
@@ -35,10 +35,10 @@ function FeaturedCard() {
         <Link href={localePath(locale, `/products/${FEATURED_PRODUCT.category}/${FEATURED_PRODUCT.id}`)} className="group flex items-center gap-4 p-3 pe-6">
           <span className="relative block h-20 w-20 shrink-0 overflow-hidden rounded-2xl bg-cutout">
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src={FEATURED_PRODUCT.image} alt="" width={80} height={80} className="h-full w-full object-cover mix-blend-multiply" />
+            <img src={FEATURED_PRODUCT.image} alt="" width={80} height={80} className="h-full w-full object-cover" />
           </span>
           <span>
-            <span className="block text-[15px] font-semibold" dir="ltr">
+            <span className="block text-ui font-semibold" dir="ltr">
               {FEATURED_PRODUCT.name}
             </span>
             <span className="block text-label text-ink-600">
@@ -61,6 +61,7 @@ export default function Hero() {
   const rtl = locale === "ar";
   const reduce = useReducedMotionSafe();
   const [on, setOn] = useLight();
+  const [playing, setPlaying] = useState(true);
 
   const ref = useRef<HTMLElement>(null);
   const { scrollYProgress } = useScroll({ target: ref, offset: ["start start", "end start"] });
@@ -131,7 +132,7 @@ export default function Hero() {
               {facts.map(([value, suffix, label]) => (
                 <div key={label} className="flex flex-col">
                   <dt className="order-2 text-label text-ink-600">{label}</dt>
-                  <dd className="order-1 block h-[34px] overflow-hidden text-[28px] font-semibold leading-[34px] tracking-[-0.02em] tabular">
+                  <dd className="order-1 block h-[34px] overflow-hidden text-fact font-semibold tabular">
                     <CountUp to={value} suffix={suffix} duration={1.6} delay={0.6} trigger="load" />
                   </dd>
                 </div>
@@ -143,8 +144,18 @@ export default function Hero() {
         <div className="relative lg:col-span-7">
           <div className="stage-in relative aspect-[4/3.2] overflow-hidden rounded-frame bg-ink-100">
             <motion.div className="absolute inset-0" style={reduce ? undefined : { scale: videoScale }}>
-              <LoopVideo src="/media/hero-light.mp4" poster="/media/hero-light-poster.webp" className="h-full w-full object-cover" />
+              <LoopVideo src="/media/hero-light.mp4" poster="/media/hero-light-poster.webp" className="h-full w-full object-cover" playing={playing} />
             </motion.div>
+            {!reduce && (
+              <button
+                type="button"
+                onClick={() => setPlaying((v) => !v)}
+                aria-label={playing ? t("videoPause") : t("videoPlay")}
+                className="absolute end-4 top-4 z-10 flex h-11 w-11 items-center justify-center rounded-full bg-ink/45 text-paper backdrop-blur transition-colors hover:bg-ink/70"
+              >
+                {playing ? <Pause className="h-4 w-4" aria-hidden /> : <Play className="h-4 w-4" aria-hidden />}
+              </button>
+            )}
           </div>
           <motion.div style={reduce ? undefined : { y: cardY }} className="fade-up absolute -bottom-8 start-4 z-30 md:-start-9">
             <FeaturedCard />
