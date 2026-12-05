@@ -56,23 +56,23 @@ export default function ProductWarningsAccordion({
   if (sections.length === 0) return null;
 
   return (
-    <div className="border-t border-ink-300">
+    <div className="border-t border-ink">
       {sections.map(({ id, title, section }) => {
         const isOpen = openId === id;
         const panelId = `warn-panel-${id}`;
         return (
-          <div key={id} className="border-b border-ink-300">
+          <div key={id} className="border-b border-line">
             <h2>
               <button
                 type="button"
                 onClick={() => setOpenId(isOpen ? null : id)}
                 aria-expanded={isOpen}
                 aria-controls={panelId}
-                className="flex w-full items-center justify-between gap-4 py-5 text-start text-xl transition-colors hover:text-ink-700 md:text-2xl font-semibold tracking-[-0.02em]"
+                className="flex min-h-[64px] w-full items-center justify-between gap-4 py-5 text-start text-title-lg font-semibold transition-colors hover:text-ink-700"
               >
                 {title}
                 <ChevronDown
-                  className={`h-5 w-5 shrink-0 text-ink-500 transition-transform duration-500 ease-out-expo ${isOpen ? "rotate-180" : ""}`}
+                  className={`h-5 w-5 shrink-0 text-ink-600 transition-transform duration-500 ease-out-expo ${isOpen ? "rotate-180" : ""}`}
                   aria-hidden
                 />
               </button>
@@ -85,7 +85,7 @@ export default function ProductWarningsAccordion({
               {section.intro && <p className="mb-4 max-w-[72ch] font-medium text-ink">{section.intro}</p>}
               <ul className="max-w-[72ch] space-y-2.5">
                 {section.items.map((item, i) => (
-                  <li key={i} className="relative ps-5 before:absolute before:start-0 before:top-[0.7em] before:h-px before:w-2.5 before:bg-ink-400">
+                  <li key={i} className="relative ps-5 before:absolute before:start-0 before:top-[0.7em] before:h-px before:w-2.5 before:bg-ink-300">
                     {item}
                   </li>
                 ))}

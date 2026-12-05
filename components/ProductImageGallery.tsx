@@ -13,7 +13,7 @@ interface ProductImageGalleryProps {
 
 /**
  * Ürün galerisi: kaydırılabilir (Embla; dokunmatikte parmakla, masaüstünde oklar/küçük resimler).
- * Ürün fotoğrafları beyaz zeminli olduğu için taş zemin üzerinde multiply ile oturtulur.
+ * Çerçeve A2 kesit zemininde, 32 px köşeli; oklar 44 px.
  */
 export default function ProductImageGallery({ images, alt }: ProductImageGalleryProps) {
   const t = useTranslations("productDetail");
@@ -42,7 +42,7 @@ export default function ProductImageGallery({ images, alt }: ProductImageGallery
 
   return (
     <div>
-      <div className="relative bg-ink-100" aria-roledescription="carousel" aria-label={t("galleryLabel")}>
+      <div className="relative overflow-hidden rounded-frame bg-cutout" aria-roledescription="carousel" aria-label={t("galleryLabel")}>
         <div className="overflow-hidden" ref={emblaRef}>
           <div className="flex touch-pan-y">
             {images.map((src, i) => (
@@ -59,7 +59,7 @@ export default function ProductImageGallery({ images, alt }: ProductImageGallery
                   fill
                   sizes="(min-width: 1024px) 55vw, 100vw"
                   priority={i === 0}
-                  className="object-cover mix-blend-multiply"
+                  className="object-cover"
                   draggable={false}
                 />
               </div>
@@ -75,7 +75,7 @@ export default function ProductImageGallery({ images, alt }: ProductImageGallery
                 onClick={() => embla?.scrollPrev()}
                 disabled={index === 0}
                 aria-label={t("prevImage")}
-                className="pointer-events-auto flex h-10 w-10 items-center justify-center rounded-full bg-paper/90 text-ink shadow-[0_6px_18px_-8px_rgba(28,26,24,0.5)] transition-opacity duration-300 disabled:opacity-0"
+                className="pointer-events-auto flex h-11 w-11 items-center justify-center rounded-full bg-paper/90 text-ink shadow-chip transition-[opacity,background-color] duration-300 hover:bg-paper disabled:opacity-0"
               >
                 <ChevronLeft className="h-5 w-5 rtl:-scale-x-100" aria-hidden />
               </button>
@@ -84,12 +84,12 @@ export default function ProductImageGallery({ images, alt }: ProductImageGallery
                 onClick={() => embla?.scrollNext()}
                 disabled={index === images.length - 1}
                 aria-label={t("nextImage")}
-                className="pointer-events-auto flex h-10 w-10 items-center justify-center rounded-full bg-paper/90 text-ink shadow-[0_6px_18px_-8px_rgba(28,26,24,0.5)] transition-opacity duration-300 disabled:opacity-0"
+                className="pointer-events-auto flex h-11 w-11 items-center justify-center rounded-full bg-paper/90 text-ink shadow-chip transition-[opacity,background-color] duration-300 hover:bg-paper disabled:opacity-0"
               >
                 <ChevronRight className="h-5 w-5 rtl:-scale-x-100" aria-hidden />
               </button>
             </div>
-            <p className="tabular absolute bottom-3 end-4 text-label text-ink-600" aria-live="polite">
+            <p className="tabular absolute bottom-4 end-4 rounded-full bg-paper/90 px-3 py-1 text-label text-ink-700" aria-live="polite">
               {index + 1} / {images.length}
             </p>
           </>
@@ -105,12 +105,12 @@ export default function ProductImageGallery({ images, alt }: ProductImageGallery
                 onClick={() => embla?.scrollTo(i)}
                 aria-label={t("showImage", { n: i + 1 })}
                 aria-current={index === i ? "true" : undefined}
-                className={`relative block aspect-square w-full bg-ink-100 outline outline-1 -outline-offset-1 transition-[outline-color] duration-300 ${
-                  index === i ? "outline-ink" : "outline-transparent hover:outline-ink-300"
+                className={`relative block aspect-square w-full overflow-hidden rounded-xl bg-cutout outline outline-2 -outline-offset-2 transition-[outline-color] duration-300 ${
+                  index === i ? "outline-ink" : "outline-transparent hover:outline-line-strong"
                 }`}
               >
                 {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img src={src} alt="" loading="lazy" decoding="async" width={160} height={160} className="absolute inset-0 h-full w-full object-cover mix-blend-multiply" />
+                <img src={src} alt="" loading="lazy" decoding="async" width={160} height={160} className="absolute inset-0 h-full w-full object-cover" />
               </button>
             </li>
           ))}

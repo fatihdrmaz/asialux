@@ -1,12 +1,13 @@
 import type { Metadata } from "next";
-import { setRequestLocale } from "next-intl/server";
-import { getTranslations } from "next-intl/server";
-import Link from "next/link";
-import ProductGrid from "@/components/ProductGrid";
+import { getTranslations, setRequestLocale } from "next-intl/server";
+import PageHeader from "@/components/site/PageHeader";
 import ProductCodeSearch from "@/components/ProductCodeSearch";
+import ProductCard from "@/components/products/ProductCard";
 import { searchProducts } from "@/data/products";
-import { ChevronLeft } from "lucide-react";
+import { categoryMessageKey } from "@/data/categories";
+import { buildCards } from "@/lib/catalog";
 import { getAlternates } from "@/lib/seo";
+import { localePath } from "@/lib/paths";
 
 type Props = {
   params: { locale: string };
@@ -29,48 +30,47 @@ export default async function ProductSearchPage({ params, searchParams }: Props)
   const { locale } = params;
   const { q } = await searchParams;
   setRequestLocale(locale);
-  const t = await getTranslations({ locale, namespace: "products" });
-  const tDetail = await getTranslations({ locale, namespace: "productDetail" });
+  const t = await getTranslations("products");
+  const tn = await getTranslations("nav");
 
   const query = (q ?? "").trim();
-  const products = searchProducts(query);
-
-  const productsHref = locale === "tr" ? "/products" : `/${locale}/products`;
+  const products = query ? searchProducts(query) : [];
+  const cards = buildCards(products);
 
   return (
-    <div className="min-h-screen bg-paper pt-24 pb-16">
-      <div className="container mx-auto px-4">
-        <Link
-          href={productsHref}
-          className="inline-flex items-center gap-2 text-ink-600 hover:text-ink mb-8"
-        >
-          <ChevronLeft className="w-5 h-5" /> {tDetail("productsBreadcrumb")}
-        </Link>
-
-        <section className="mb-10">
+    <>
+      <PageHeader
+        navLabel={tn("breadcrumb")}
+        crumbs={[{ href: localePath(locale, "/products"), label: tn("products") }, { label: t("searchTitle") }]}
+        title={query ? t("searchResultsTitle", { query }) : t("searchTitle")}
+        lead={query ? t("searchResultsCount", { count: products.length }) : t("searchHint")}
+      >
+        <div className="mt-8 max-w-xl">
           <ProductCodeSearch initialQuery={query} />
-        </section>
-
-        {query ? (
-          <>
-            <div className="text-center mb-10">
-              <h1 className="text-3xl md:text-4xl font-bold mb-2 text-ink-950 tracking-[-0.02em]">
-                {t("searchResultsTitle", { query })}
-              </h1>
-              <p className="text-ink-600">
-                {t("searchResultsCount", { count: products.length })}
-              </p>
-            </div>
-            {products.length > 0 ? (
-              <ProductGrid products={products} />
-            ) : (
-              <p className="text-center text-ink-500 py-12">{t("searchByCodeNotFound")}</p>
-            )}
-          </>
-        ) : (
-          <p className="text-center text-ink-500 py-8">{t("searchHint")}</p>
+        </div>
+      </PageHeader>
+      <section className="container-page pb-section md:pb-28" aria-label={t("searchTitle")}>
+        {query && cards.length === 0 && (
+          <div className="rounded-frame bg-surface px-6 py-16 text-center">
+            <p className="text-title-lg font-semibold">{t("searchByCodeNotFound")}</p>
+            <p className="mx-auto mt-2 max-w-prose text-body text-ink-600">{t("searchByCodeHint")}</p>
+          </div>
         )}
-      </div>
-    </div>
+        {cards.length > 0 && (
+          <ul className="grid grid-cols-2 gap-x-4 gap-y-10 border-t border-line pt-10 md:grid-cols-3 md:gap-x-6 lg:grid-cols-4">
+            {cards.map((c, i) => (
+              <li key={`${c.categorySlug}-${c.id}`}>
+                <ProductCard
+                  card={c}
+                  href={localePath(locale, `/products/${c.categorySlug}/${c.id}`)}
+                  groupName={t(categoryMessageKey(c.categorySlug) as never)}
+                  priority={i < 4}
+                />
+              </li>
+            ))}
+          </ul>
+        )}
+      </section>
+    </>
   );
 }

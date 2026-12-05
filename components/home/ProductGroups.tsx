@@ -285,10 +285,18 @@ function Variant() {
   return v === "2" ? <GroupsListStage /> : <GroupsBento />;
 }
 
-export default function ProductGroups() {
+/**
+ * `heading=false`: /products sayfasında başlık sayfanın kendi H1'i olduğundan bölüm başlığı ve
+ * "Tüm ürünler" bağlantısı gösterilmez; erişilebilir ad `label` ile verilir.
+ */
+export default function ProductGroups({ heading = true, label }: { heading?: boolean; label?: string }) {
   return (
-    <section className="container-page py-section md:py-28" aria-labelledby="home-categories">
-      <Heading />
+    <section
+      className={heading ? "container-page py-section md:py-28" : "container-page pb-section md:pb-28"}
+      {...(heading ? { "aria-labelledby": "home-categories" } : { "aria-label": label })}
+      data-groups
+    >
+      {heading && <Heading />}
       <Variant />
     </section>
   );

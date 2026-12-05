@@ -12,9 +12,10 @@ interface ProductCodeSearchProps {
   onSubmitSuccess?: () => void;
   /** Input'a otomatik odaklan (popup açıldığında) */
   autoFocus?: boolean;
+  className?: string;
 }
 
-export default function ProductCodeSearch({ initialQuery = "", onSubmitSuccess, autoFocus }: ProductCodeSearchProps) {
+export default function ProductCodeSearch({ initialQuery = "", onSubmitSuccess, autoFocus, className = "" }: ProductCodeSearchProps) {
   const t = useTranslations("products");
   const locale = useLocale();
   const router = useRouter();
@@ -35,25 +36,24 @@ export default function ProductCodeSearch({ initialQuery = "", onSubmitSuccess, 
   };
 
   return (
-    <form onSubmit={handleSubmit} className="max-w-md mx-auto">
-      <div className="flex flex-col sm:flex-row gap-3">
+    <form onSubmit={handleSubmit} role="search" className={`w-full ${className}`}>
+      <div className="flex gap-2">
         <div className="relative flex-1">
-          <Search className="absolute start-3.5 top-1/2 -translate-y-1/2 w-5 h-5 text-ink-500" aria-hidden />
+          <Search className="pointer-events-none absolute start-4 top-1/2 h-4 w-4 -translate-y-1/2 text-ink-600" aria-hidden />
           <input
-            type="text"
+            type="search"
             value={query}
             onChange={(e) => setQuery(e.target.value)}
             placeholder={t("searchByCodePlaceholder")}
             autoFocus={autoFocus}
-            className="w-full rounded-full border border-ink-300 bg-paper py-3 pe-4 ps-11 text-ui outline-none transition-colors placeholder:text-ink-500 focus:border-ink"
+            className="h-[52px] w-full rounded-full border border-line bg-paper pe-4 ps-11 text-ui outline-none transition-colors focus:border-ink"
             aria-label={t("searchByCode")}
           />
         </div>
         <button
           type="submit"
-          className="btn-primary shrink-0"
+          className="btn-primary h-[52px] shrink-0 px-6"
         >
-          <Search className="w-5 h-5" aria-hidden />
           {t("searchByCodeButton")}
         </button>
       </div>

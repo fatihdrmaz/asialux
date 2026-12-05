@@ -16,7 +16,8 @@
     "quote": "Get a quote",
     "openMenu": "Open menu",
     "closeMenu": "Close menu",
-    "close": "Close"
+    "close": "Close",
+    "breadcrumb": "Breadcrumb"
   },
   "hero": {
     "title": "Premium Lighting Solutions",
@@ -292,5 +293,48 @@
     "seeGroup": "View the group",
     "logosPause": "Pause logo strip",
     "logosPlay": "Play logo strip"
+  },
+  "catalog": {
+    "searchLabel": "Search this group by product code or series",
+    "searchPlaceholder": "Code or series (e.g. MR 10, LUCA)",
+    "count": "{count} products",
+    "sortLabel": "Sort",
+    "sortCatalog": "Catalogue order",
+    "sortCode": "By product code",
+    "sortPowerAsc": "Power: low to high",
+    "sortPowerDesc": "Power: high to low",
+    "filterPower": "Power",
+    "filterCct": "Colour temperature",
+    "filterIp": "Protection rating",
+    "filterBody": "Body colour",
+    "color": {
+      "black": "Black",
+      "white": "White",
+      "copper": "Copper",
+      "gold": "Gold",
+      "silver": "Silver",
+      "ral": "RAL / custom colour"
+    },
+    "clear": "Clear filters",
+    "emptyTitle": "No products match these filters.",
+    "emptyLead": "Remove a filter or try writing the code differently.",
+    "listLabel": "{name} products",
+    "lead": {
+      "raySpot": "{count} track spots for directional accent light in retail, office and residential projects.",
+      "surfaceMounted": "{count} surface-mounted luminaires fixed straight to the ceiling where there is no suspended ceiling.",
+      "recessed": "{count} recessed spots and downlights that sit flush with the ceiling.",
+      "wallLight": "{count} wall lights that wash the wall and give the space character.",
+      "pendant": "{count} pendants for over tables, counters and voids, including the special collection.",
+      "outdoor": "{count} weather- and dust-resistant luminaires for façades, gardens and paths.",
+      "linear": "{count} linear luminaires with even light for offices and large areas.",
+      "magnet": "{count} magnetic track luminaires you can move anywhere along the track.",
+      "lampShade": "{count} table and floor lamps.",
+      "bronzeCollection": "{count} special-collection luminaires with bronze bodies: track, surface and recessed.",
+      "industrialLighting": "{count} industrial luminaires for production facilities, warehouses and car parks.",
+      "emergencyLighting": "{count} emergency and exit-sign luminaires: surface, pendant and recessed."
+    },
+    "productsTitle": "Products",
+    "productsLead": "{count} luminaires in {groups} product groups. Browse by group or search a product code directly.",
+    "groupsLabel": "Product groups"
   }
 }

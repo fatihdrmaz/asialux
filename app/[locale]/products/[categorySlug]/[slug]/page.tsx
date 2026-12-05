@@ -6,6 +6,11 @@ import Link from "next/link";
 import { getProductDetail } from "@/data/productDetails";
 import { getProductById, getProductsByCategory } from "@/data/products";
 import { ArrowRight, ChevronRight, FileDown, MessageCircle, Phone } from "lucide-react";
+import ProductCard from "@/components/products/ProductCard";
+import { ButtonOutline, ButtonPrimary } from "@/components/ui/Button";
+import { buildCards } from "@/lib/catalog";
+import { categoryMessageKey } from "@/data/categories";
+import { CONTACT } from "@/data/site";
 import { getKeySpecs, KEY_SPEC_LABEL } from "@/lib/specs";
 import ProductImageGallery from "@/components/ProductImageGallery";
 import ProductColorOptions from "@/components/ProductColorOptions";
@@ -61,6 +66,8 @@ export default async function ProductDetailPage({ params }: Props) {
   const { locale, categorySlug, slug } = params;
   setRequestLocale(locale);
   const t = await getTranslations("productDetail");
+  const tn = await getTranslations("nav");
+  const tp = await getTranslations("products");
 
   const detail = getProductDetail(categorySlug, slug, locale);
   const product = getProductById(categorySlug, slug);
@@ -69,13 +76,14 @@ export default async function ProductDetailPage({ params }: Props) {
   const base = locale === "tr" ? "" : `/${locale}`;
   const productsHref = `${base}/products`;
   const categoryHref = `${base}/products/${categorySlug}`;
-  const categoryName = detail?.category ?? product!.category;
+  const categoryName = tp(categoryMessageKey(categorySlug) as never);
 
   const name = detail?.name ?? product!.name;
   const images = detail?.images ?? (product!.listImagePath ? [product!.listImagePath] : [FALLBACK_IMAGE]);
   const relatedIds = detail?.relatedIds ?? [];
   const categoryProducts = getProductsByCategory(categorySlug);
   const MAX_SUGGESTIONS = 8;
+
 
   const relatedFromIds = relatedIds
     .map((id) => {
@@ -150,12 +158,18 @@ export default async function ProductDetailPage({ params }: Props) {
   const arrowCls =
     "h-4 w-4 rtl:-scale-x-100 transition-transform duration-500 ease-out-expo group-hover:translate-x-1 rtl:group-hover:-translate-x-1";
 
+  const relatedCards = buildCards(relatedProducts);
+  // Başlık: kod büyük, adın geri kalanı (seri, grup) altında. "LUCA SERİSİ | MR 1001 RAY SPOT" → "MR 1001" + "LUCA SERİSİ RAY SPOT"
+  const code = detail?.code ?? product?.code ?? "";
+  const restOfName = name.replace(code, " ").replace(/\|/g, " ").replace(/\s+/g, " ").trim();
+  const docs = (detail?.downloads ?? []).filter((d) => d.url);
+
   return (
-    <div className="pt-[72px] md:pt-20">
+    <div className="pt-header">
       <JsonLd data={productLd} />
       <SetWhatsAppProductMessage productName={name} categoryName={categoryName} />
 
-      <nav aria-label="Breadcrumb" className="mx-auto max-w-page px-5 py-5 md:px-10">
+      <nav aria-label={tn("breadcrumb")} className="container-page py-6">
         <ol className="flex flex-wrap items-center gap-2 text-label text-ink-600">
           <li>
             <Link href={productsHref} className="transition-colors hover:text-ink">
@@ -174,47 +188,60 @@ export default async function ProductDetailPage({ params }: Props) {
             <ChevronRight className="h-3.5 w-3.5 rtl:-scale-x-100" />
           </li>
           <li aria-current="page" className="max-w-[200px] truncate text-ink sm:max-w-none">
-            {detail?.code ?? name}
+            <bdi>{detail?.code ?? product?.code ?? name}</bdi>
           </li>
         </ol>
       </nav>
 
       {/* Pafta başı: galeri + kimlik + anahtar değerler */}
-      <section className="mx-auto grid max-w-page gap-10 px-5 pb-16 md:px-10 lg:grid-cols-12 lg:gap-14 lg:pb-24">
+      <section className="container-page grid gap-10 pb-section lg:grid-cols-12 lg:gap-14 lg:pb-28">
         <div className="lg:col-span-7 lg:self-start">
-          <div className="lg:sticky lg:top-28">
+          <div className="lg:sticky lg:top-[calc(var(--header-h)+1.5rem)]">
             <ProductImageGallery images={images} alt={name} />
           </div>
         </div>
 
         <div className="lg:col-span-5">
-          <h1 className=" text-headline-sm font-semibold text-balance tracking-[-0.02em]">{name}</h1>
-          {detail?.subtitle && (
-            <p className="mt-3 text-body leading-relaxed text-ink-700 text-pretty">{detail.subtitle}</p>
-          )}
+          <h1 className="text-balance">
+            {code && name.includes(code) ? (
+              <>
+                <bdi className="block text-headline font-bold tabular">{code}</bdi>
+                <span className="mt-2 block text-title-lg font-semibold text-ink-600">{restOfName}</span>
+              </>
+            ) : (
+              <span className="block text-headline-sm font-bold">{name}</span>
+            )}
+          </h1>
+          {detail?.subtitle && <p className="mt-4 max-w-prose text-pretty text-body text-ink-600">{detail.subtitle}</p>}
           {(detail?.code || detail?.stockCode) && (
             <dl className="mt-5 flex flex-wrap gap-x-8 gap-y-2 text-ui-sm">
               {detail?.code && (
                 <div className="flex gap-2">
                   <dt className="text-ink-600">{t("model")}</dt>
-                  <dd className="tabular font-medium">{detail.code}</dd>
+                  <dd className="tabular font-semibold">
+                    <bdi>{detail.code}</bdi>
+                  </dd>
                 </div>
               )}
               {detail?.stockCode && (
                 <div className="flex gap-2">
                   <dt className="text-ink-600">{t("stockCode")}</dt>
-                  <dd className="tabular font-medium">{detail.stockCode}</dd>
+                  <dd className="tabular font-semibold">
+                    <bdi>{detail.stockCode}</bdi>
+                  </dd>
                 </div>
               )}
             </dl>
           )}
 
           {keySpecs.length > 0 && (
-            <dl className="mt-8 grid grid-cols-2 border-t border-ink sm:grid-cols-3">
+            <dl className="mt-8 grid grid-cols-2 sm:grid-cols-3">
               {keySpecs.map((k) => (
-                <div key={k.id} className="border-b border-ink-300 py-4 pe-4">
-                  <dt className="text-label text-ink-600">{t(KEY_SPEC_LABEL[k.id] as never)}</dt>
-                  <dd className="tabular mt-1 text-body font-medium leading-snug">{k.value}</dd>
+                <div key={k.id} className="flex flex-col border-t border-ink pb-5 pe-4 pt-4">
+                  <dt className="order-2 mt-1 text-label text-ink-600">{t(KEY_SPEC_LABEL[k.id] as never)}</dt>
+                  <dd className="order-1 text-title font-semibold leading-snug tabular">
+                    <bdi>{k.value}</bdi>
+                  </dd>
                 </div>
               ))}
             </dl>
@@ -222,71 +249,57 @@ export default async function ProductDetailPage({ params }: Props) {
 
           {hasColors && (
             <div className="mt-8">
-              <ProductColorOptions
-                bodyColorOptions={detail!.bodyColorOptions ?? []}
-                lightColorOptions={detail!.lightColorOptions ?? []}
-              />
+              <ProductColorOptions bodyColorOptions={detail!.bodyColorOptions ?? []} lightColorOptions={detail!.lightColorOptions ?? []} />
             </div>
           )}
 
           <div className="mt-10 flex flex-wrap items-center gap-3">
-            <a
-              href={waInfo}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center gap-2.5 rounded-full bg-ink px-6 py-3.5 text-ui font-medium text-paper transition-colors duration-300 hover:bg-ink-800"
-            >
-              <MessageCircle className="h-4 w-4" aria-hidden />
+            <ButtonPrimary href={waInfo} icon={<MessageCircle className="h-4 w-4" aria-hidden />}>
               {t("ctaRequestQuote")}
-            </a>
-            <a
-              href="tel:+902122440605"
-              className="inline-flex items-center gap-2.5 rounded-full border border-ink-400 px-6 py-3.5 text-ui font-medium transition-colors duration-300 hover:border-ink"
-            >
-              <Phone className="h-4 w-4" aria-hidden />
+            </ButtonPrimary>
+            <ButtonOutline href={CONTACT.phoneHref} magnet={false} icon={<Phone className="h-4 w-4" aria-hidden />}>
               {t("callUs")}
-            </a>
+            </ButtonOutline>
           </div>
 
-          {detail?.downloads && detail.downloads.some((d) => d.url) && (
-            <ul className="mt-8 flex flex-wrap gap-x-6 gap-y-2 text-ui-sm">
-              {detail.downloads
-                .filter((d) => d.url)
-                .map((d) => (
+          {docs.length > 0 && (
+            <div className="mt-10">
+              <h2 className="text-label font-medium text-ink-600">{t("downloadableMedia")}</h2>
+              <ul className="mt-3 flex flex-wrap gap-2">
+                {docs.map((d) => (
                   <li key={d.label}>
                     <a
                       href={d.url}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-flex items-center gap-1.5 text-ink-700 underline decoration-ink-300 underline-offset-4 transition-colors hover:text-ink hover:decoration-ink"
+                      className="inline-flex min-h-10 items-center gap-2 rounded-full border border-line px-4 text-ui-sm font-medium text-ink-700 transition-colors hover:border-ink hover:text-ink"
                     >
                       <FileDown className="h-4 w-4" aria-hidden />
                       {d.label}
                     </a>
                   </li>
                 ))}
-            </ul>
+              </ul>
+            </div>
           )}
         </div>
       </section>
 
       {/* Şartname */}
       {hasDetail && (
-        <section aria-labelledby="spec-title" className="border-t border-ink-200 bg-ink-50">
-          <div className="mx-auto grid max-w-page gap-10 px-5 py-16 md:px-10 lg:grid-cols-12 lg:gap-14 lg:py-24">
+        <section aria-labelledby="spec-title" className="bg-surface">
+          <div className="container-page grid gap-10 py-section lg:grid-cols-12 lg:gap-14 lg:py-28">
             <div className="lg:col-span-4">
-              <h2 id="spec-title" className=" text-headline-sm font-semibold tracking-[-0.02em]">
+              <h2 id="spec-title" className="text-headline-sm font-bold">
                 {t("specTableTitle")}
               </h2>
-              {detail!.description && (
-                <p className="mt-5 max-w-[60ch] text-body text-ink-700 text-pretty">{detail!.description}</p>
-              )}
+              {detail!.description && <p className="mt-5 max-w-[60ch] text-pretty text-body text-ink-700">{detail!.description}</p>}
               {detail!.usageAreas.length > 0 && (
                 <div className="mt-8">
                   <h3 className="text-label font-medium text-ink-600">{t("usageAreasTitle")}</h3>
                   <ul className="mt-3 flex flex-wrap gap-2">
                     {detail!.usageAreas.map((area) => (
-                      <li key={area} className="rounded-full border border-ink-300 px-3.5 py-1.5 text-label text-ink-700">
+                      <li key={area} className="rounded-full bg-paper px-3.5 py-1.5 text-label text-ink-700">
                         {area}
                       </li>
                     ))}
@@ -298,15 +311,17 @@ export default async function ProductDetailPage({ params }: Props) {
             <div className="space-y-12 lg:col-span-8">
               {hasTechnicalSpecs && (
                 <div>
-                  <h3 className=" text-2xl font-semibold tracking-[-0.02em]">{t("technicalSpecs")}</h3>
+                  <h3 className="text-title-lg font-semibold">{t("technicalSpecs")}</h3>
                   <table className="mt-4 w-full border-t border-ink text-ui">
                     <tbody>
                       {detail!.technicalSpecs.map((s) => (
-                        <tr key={s.label} className="border-b border-ink-300">
+                        <tr key={s.label} className="border-b border-line-strong">
                           <th scope="row" className="w-2/5 py-3.5 pe-6 text-start align-top font-normal text-ink-600">
                             {s.label}
                           </th>
-                          <td className="tabular py-3.5 align-top">{s.value}</td>
+                          <td className="py-3.5 align-top tabular">
+                            <bdi>{s.value}</bdi>
+                          </td>
                         </tr>
                       ))}
                     </tbody>
@@ -315,11 +330,11 @@ export default async function ProductDetailPage({ params }: Props) {
               )}
               {hasFeatures && (
                 <div>
-                  <h3 className=" text-2xl font-semibold tracking-[-0.02em]">{t("features")}</h3>
+                  <h3 className="text-title-lg font-semibold">{t("features")}</h3>
                   <table className="mt-4 w-full border-t border-ink text-ui">
                     <tbody>
                       {detail!.features.map((f) => (
-                        <tr key={f.label} className="border-b border-ink-300">
+                        <tr key={f.label} className="border-b border-line-strong">
                           <th scope="row" className="w-2/5 py-3.5 pe-6 text-start align-top font-normal text-ink-600">
                             {f.label}
                           </th>
@@ -330,31 +345,24 @@ export default async function ProductDetailPage({ params }: Props) {
                   </table>
                 </div>
               )}
-              {detail!.downloads && detail!.downloads.length > 0 && (
+              {docs.length > 0 && (
                 <div>
-                  <h3 className=" text-2xl font-semibold tracking-[-0.02em]">{t("downloadableMedia")}</h3>
+                  <h3 className="text-title-lg font-semibold">{t("downloadableMedia")}</h3>
                   <ul className="mt-4 border-t border-ink">
-                    {detail!.downloads.map((d) => (
-                      <li key={d.label} className="border-b border-ink-300">
-                        {d.url ? (
-                          <a
-                            href={d.url}
-                            target="_blank"
-                            rel="noopener noreferrer"
-                            className="group flex items-center justify-between gap-4 py-3.5 text-ui transition-colors hover:text-ink"
-                          >
-                            <span className="flex items-center gap-3">
-                              <FileDown className="h-4 w-4 text-ink-500" aria-hidden />
-                              {d.label}
-                            </span>
-                            <ArrowRight className={arrowCls} aria-hidden />
-                          </a>
-                        ) : (
-                          <span className="flex items-center gap-3 py-3.5 text-ui text-ink-600">
-                            <FileDown className="h-4 w-4" aria-hidden />
+                    {docs.map((d) => (
+                      <li key={d.label} className="border-b border-line-strong">
+                        <a
+                          href={d.url}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="group flex min-h-[52px] items-center justify-between gap-4 py-3 text-ui transition-colors hover:text-ink"
+                        >
+                          <span className="flex items-center gap-3">
+                            <FileDown className="h-4 w-4 text-ink-600" aria-hidden />
                             {d.label}
                           </span>
-                        )}
+                          <ArrowRight className={arrowCls} aria-hidden />
+                        </a>
                       </li>
                     ))}
                   </ul>
@@ -366,7 +374,7 @@ export default async function ProductDetailPage({ params }: Props) {
       )}
 
       {hasWarnings && (
-        <section className="mx-auto max-w-page px-5 py-16 md:px-10 lg:py-20">
+        <section className="container-page py-section lg:py-20">
           <div className="lg:ms-[calc(33.333%+1.17rem)]">
             <ProductWarningsAccordion
               mountingTitle={t("mountingWarnings")}
@@ -388,61 +396,37 @@ export default async function ProductDetailPage({ params }: Props) {
         </section>
       )}
 
-      {/* Teklif bandı */}
-      <section className="bg-ink-100">
-        <div className="mx-auto flex max-w-page flex-col gap-6 px-5 py-14 md:flex-row md:items-center md:justify-between md:px-10">
-          <p className="max-w-[40ch] text-2xl leading-snug text-balance md:text-3xl font-semibold tracking-[-0.02em]">{t("ctaQuote")}</p>
-          <div className="flex flex-wrap gap-3">
-            <a
-              href={waQuote}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center gap-2.5 rounded-full bg-ink px-6 py-3.5 text-ui font-medium text-paper transition-colors duration-300 hover:bg-ink-800"
-            >
-              <MessageCircle className="h-4 w-4" aria-hidden />
-              {t("ctaWhatsApp")}
-            </a>
-            <Link
-              href={`${base}/contact`}
-              className="group inline-flex items-center gap-2 px-2 py-3.5 text-ui font-medium underline decoration-ink-400 underline-offset-[6px] hover:decoration-ink"
-            >
-              {t("contactForm")}
-              <ArrowRight className={arrowCls} aria-hidden />
-            </Link>
+      {/* Teklif kartı */}
+      <section className="px-gutter pb-section pt-6 md:px-gutter-md" aria-labelledby="product-quote">
+        <div className="relative mx-auto max-w-page overflow-hidden rounded-frame bg-ink px-6 py-14 text-paper md:px-16 md:py-16">
+          <div className="flex flex-col gap-8 md:flex-row md:items-end md:justify-between">
+            <h2 id="product-quote" className="max-w-[24ch] text-balance text-headline-sm font-bold">
+              {t("ctaQuote")}
+            </h2>
+            <div className="flex flex-wrap gap-3">
+              <ButtonPrimary href={waQuote} tone="paper" icon={<MessageCircle className="h-4 w-4" aria-hidden />}>
+                {t("ctaWhatsApp")}
+              </ButtonPrimary>
+              <ButtonOutline href={`${base}/contact`} tone="paper" magnet={false}>
+                {t("contactForm")}
+              </ButtonOutline>
+            </div>
           </div>
         </div>
       </section>
 
-      {relatedProducts.length > 0 && (
-        <section className="py-16 md:py-24" aria-labelledby="similar-products-heading">
-          <div className="mx-auto max-w-page px-5 md:px-10">
-            <h2 id="similar-products-heading" className=" text-headline-sm font-semibold tracking-[-0.02em]">
-              {t("similarProducts")}
-            </h2>
-            <ul className="mt-10 grid grid-cols-2 gap-x-4 gap-y-10 md:grid-cols-4 md:gap-x-6">
-              {relatedProducts.map((p) => (
-                <li key={p.id}>
-                  <Link href={`${base}/products/${categorySlug}/${p.id}`} className="group block">
-                    <div className="relative aspect-square overflow-hidden bg-ink-100">
-                      {/* eslint-disable-next-line @next/next/no-img-element */}
-                      <img
-                        src={p.listImagePath ?? FALLBACK_IMAGE}
-                        alt=""
-                        width={600}
-                        height={600}
-                        loading="lazy"
-                        decoding="async"
-                        className="absolute inset-0 h-full w-full object-cover mix-blend-multiply transition-transform duration-700 ease-out-expo group-hover:scale-[1.04]"
-                      />
-                    </div>
-                    <h3 className="mt-4 border-t border-ink-300 pt-3 text-ui font-medium leading-snug text-balance">
-                      {p.name}
-                    </h3>
-                  </Link>
-                </li>
-              ))}
-            </ul>
-          </div>
+      {relatedCards.length > 0 && (
+        <section className="container-page pb-section md:pb-28" aria-labelledby="similar-products-heading">
+          <h2 id="similar-products-heading" className="text-headline-sm font-bold">
+            {t("similarProducts")}
+          </h2>
+          <ul className="mt-10 grid grid-cols-2 gap-x-4 gap-y-10 md:grid-cols-4 md:gap-x-6">
+            {relatedCards.map((c) => (
+              <li key={c.id}>
+                <ProductCard card={c} href={`${base}/products/${categorySlug}/${c.id}`} groupName={categoryName} />
+              </li>
+            ))}
+          </ul>
         </section>
       )}
     </div>

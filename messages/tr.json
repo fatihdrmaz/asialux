@@ -16,7 +16,8 @@
     "quote": "Teklif alın",
     "openMenu": "Menüyü aç",
     "closeMenu": "Menüyü kapat",
-    "close": "Kapat"
+    "close": "Kapat",
+    "breadcrumb": "Sayfa konumu"
   },
   "hero": {
     "title": "Premium Aydınlatma Çözümleri",
@@ -292,5 +293,48 @@
     "seeGroup": "Grubu inceleyin",
     "logosPause": "Logo şeridini durdur",
     "logosPlay": "Logo şeridini oynat"
+  },
+  "catalog": {
+    "searchLabel": "Bu grupta ürün kodu veya seri ara",
+    "searchPlaceholder": "Kod veya seri (örn. MR 10, LUCA)",
+    "count": "{count} ürün",
+    "sortLabel": "Sırala",
+    "sortCatalog": "Katalog sırası",
+    "sortCode": "Ürün koduna göre",
+    "sortPowerAsc": "Güç: düşükten yükseğe",
+    "sortPowerDesc": "Güç: yüksekten düşüğe",
+    "filterPower": "Güç",
+    "filterCct": "Renk sıcaklığı",
+    "filterIp": "Koruma sınıfı",
+    "filterBody": "Gövde rengi",
+    "color": {
+      "black": "Siyah",
+      "white": "Beyaz",
+      "copper": "Bakır",
+      "gold": "Altın",
+      "silver": "Gümüş",
+      "ral": "RAL / özel renk"
+    },
+    "clear": "Filtreleri temizle",
+    "emptyTitle": "Bu filtrelere uyan ürün yok.",
+    "emptyLead": "Bir filtreyi kaldırın ya da kodu farklı yazmayı deneyin.",
+    "listLabel": "{name} ürünleri",
+    "lead": {
+      "raySpot": "Mağaza, ofis ve konut projelerinde yönlendirilebilir vurgu ışığı için {count} ray spot.",
+      "surfaceMounted": "Asma tavan gerektirmeyen yerlerde tavana doğrudan monte edilen {count} sıva üstü armatür.",
+      "recessed": "Tavanın içine gömülen, yüzeyle aynı hizada kalan {count} sıva altı spot ve downlight.",
+      "wallLight": "Duvarı aydınlatan, mekâna karakter katan {count} aplik.",
+      "pendant": "Masanın, tezgâhın ve boşluğun üstünde duran {count} sarkıt; özel koleksiyon dahil.",
+      "outdoor": "Cephe, bahçe ve yol için suya ve toza dayanıklı {count} dış mekân armatürü.",
+      "linear": "Ofis ve geniş alanlar için eşit dağılan ışık veren {count} lineer armatür.",
+      "magnet": "Mıknatıslı ray üzerinde istenen yere taşınabilen {count} magnet ray armatürü.",
+      "lampShade": "Masa ve zemin için {count} abajur ve lambader.",
+      "bronzeCollection": "Bronz gövdeli ray spot, sıva üstü ve sıva altı {count} özel koleksiyon armatürü.",
+      "industrialLighting": "Üretim tesisi, depo ve otopark için {count} endüstriyel armatür.",
+      "emergencyLighting": "Sıva üstü, sarkıt ve sıva altı {count} acil aydınlatma ve yönlendirme armatürü."
+    },
+    "productsTitle": "Ürünler",
+    "productsLead": "{groups} ürün grubunda {count} armatür. Gruba göre gezin ya da ürün kodunu doğrudan arayın.",
+    "groupsLabel": "Ürün grupları"
   }
 }
