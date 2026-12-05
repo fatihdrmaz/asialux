@@ -8,7 +8,9 @@ export const metadata: Metadata = {
   robots: { index: false, follow: false },
 };
 
-export default function Preview({ params }: { params: { locale: string } }) {
+/** ?band=1 (varsayılan) | ?band=2 — rakamlar + referans markalar bandının varyantları */
+export default function Preview({ params, searchParams }: { params: { locale: string }; searchParams: { band?: string } }) {
   setRequestLocale(params.locale);
-  return <DirectionAPlus fontClass={fontA.variable} variant="a2" />;
+  const band = searchParams?.band === "2" ? 2 : 1;
+  return <DirectionAPlus fontClass={fontA.variable} variant="a2" band={band} />;
 }

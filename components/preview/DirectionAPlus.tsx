@@ -12,7 +12,7 @@
  * ürün kartı, CountUp rakamlar, LogoLoop referans şeridi. Kendi yazdıklarımız: iki aşamalı ışık yanması
  * (kategori karoları), yumuşak reveal (bulanıklıktan netliğe), ataletli proje şeridi.
  */
-import { useCallback, useEffect, useRef, useState } from "react";
+import { useCallback, useEffect, useRef, useState, type Key } from "react";
 import Link from "next/link";
 import Image from "next/image";
 import { useLocale, useTranslations } from "next-intl";
@@ -24,11 +24,12 @@ import BlurText from "@/components/ui/reactbits/BlurText";
 import CountUp from "@/components/ui/reactbits/CountUp";
 import Magnet from "@/components/ui/reactbits/Magnet";
 import SpotlightCard from "@/components/ui/reactbits/SpotlightCard";
-import LogoLoop from "@/components/ui/reactbits/LogoLoop";
+import LogoLoop, { type LogoItem } from "@/components/ui/reactbits/LogoLoop";
 import { CATEGORIES, CONTACT, CUTOUT_BG, NAV, PROJECTS, STATS, TOTAL_PRODUCTS } from "./data";
 import { LoopVideo, useReducedMotionSafe, useScrolled } from "./shared";
 import { LightRig, LightSwitch } from "./LightRig";
 import { FooterA } from "./DirectionA";
+import { BandOne, BandTwo } from "./StatsBand";
 
 export type AVariant = "a1" | "a2";
 
@@ -440,6 +441,23 @@ const REFERENCES = [
   { name: "Kronotrop", logo: "/images/references/kronotrop.jpeg" },
 ];
 
+// LogoLoop için sabit referanslar (efekt bağımlılığı; her render'da yeni dizi döngüye sokar).
+const REF_LOOP = REFERENCES.map((r) => ({ src: r.logo, alt: r.name, title: r.name }));
+function renderRefLogo(item: LogoItem, key: Key) {
+  const src = "src" in item ? item.src : "";
+  const alt = "alt" in item ? item.alt ?? "" : "";
+  return (
+    // eslint-disable-next-line @next/next/no-img-element
+    <img
+      key={key}
+      src={src}
+      alt={alt}
+      className="h-11 w-auto max-w-[140px] object-contain mix-blend-multiply opacity-70 grayscale transition-[filter,opacity] duration-500 hover:opacity-100 hover:grayscale-0"
+      loading="lazy"
+    />
+  );
+}
+
 function ReferencesPlus() {
   return (
     <section className="border-y border-[#eef0f3] py-14" aria-labelledby="ap-ref">
@@ -447,7 +465,7 @@ function ReferencesPlus() {
         <h2 id="ap-ref" className="text-[15px] font-medium text-[#5b616e]">Birlikte çalıştığımız markalar</h2>
       </div>
       <LogoLoop
-        logos={REFERENCES.map((r) => ({ src: r.logo, alt: r.name, title: r.name }))}
+        logos={REF_LOOP}
         speed={36}
         gap={72}
         logoHeight={44}
@@ -455,16 +473,7 @@ function ReferencesPlus() {
         fadeOut
         fadeOutColor="#ffffff"
         ariaLabel="Referans markalar"
-        renderItem={(item, key) => (
-          // eslint-disable-next-line @next/next/no-img-element
-          <img
-            key={key}
-            src={"src" in item ? item.src : ""}
-            alt={"alt" in item ? item.alt ?? "" : ""}
-            className="h-11 w-auto max-w-[140px] object-contain mix-blend-multiply opacity-70 grayscale transition-[filter,opacity] duration-500 hover:opacity-100 hover:grayscale-0"
-            loading="lazy"
-          />
-        )}
+        renderItem={renderRefLogo}
       />
     </section>
   );
@@ -498,7 +507,7 @@ function ContactPlus() {
 
 /* ------------------------------------------------------------------- page */
 
-export default function DirectionAPlus({ fontClass, variant }: { fontClass: string; variant: AVariant }) {
+export default function DirectionAPlus({ fontClass, variant, band }: { fontClass: string; variant: AVariant; band?: 1 | 2 }) {
   return (
     <div className={`${fontClass} min-h-screen overflow-x-clip bg-white [font-family:var(--font-pa),system-ui,sans-serif]`} style={{ color: INK }}>
       <HeaderPlus />
@@ -506,8 +515,16 @@ export default function DirectionAPlus({ fontClass, variant }: { fontClass: stri
         <HeroPlus variant={variant} />
         <CategoriesPlus />
         <ProjectsPlus />
-        <StatsPlus />
-        <ReferencesPlus />
+        {band === 1 ? (
+          <BandOne />
+        ) : band === 2 ? (
+          <BandTwo />
+        ) : (
+          <>
+            <StatsPlus />
+            <ReferencesPlus />
+          </>
+        )}
         <ContactPlus />
       </main>
       <FooterA />

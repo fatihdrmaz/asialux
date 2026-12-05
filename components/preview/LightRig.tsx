@@ -14,7 +14,9 @@ export function LightRig({
   beamLength = "120%",
   beamWidth = "62%",
   beamScale,
+  onDark = false,
 }: {
+  onDark?: boolean;
   on: boolean;
   flip?: boolean;
   className?: string;
@@ -50,11 +52,11 @@ export function LightRig({
         </motion.div>
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
-          src="/images/preview/ray-spot-white-1200.webp"
+          src={onDark ? "/images/preview/ray-spot-alpha-1200.webp" : "/images/preview/ray-spot-white-1200.webp"}
           alt=""
           width={1200}
           height={800}
-          className="relative h-full w-full object-contain mix-blend-multiply"
+          className={`relative h-full w-full object-contain ${onDark ? "[filter:drop-shadow(0_0_1px_rgba(255,255,255,0.35))]" : "mix-blend-multiply"}`}
           style={{
             transform: flip ? "scaleX(-1)" : undefined,
             WebkitMaskImage: "radial-gradient(ellipse 50% 50% at 50% 42%, #000 62%, transparent 100%)",
