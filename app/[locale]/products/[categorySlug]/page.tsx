@@ -48,8 +48,8 @@ const CATEGORY_SUBTITLES: Record<string, string> = {
   "industrial-lighting": "Endüstriyel aydınlatma ürünlerimiz.",
   outdoor: "Dış mekan aydınlatma ürünlerimiz.",
   "emergency-lighting": "YAMAS serisi acil aydınlatma ve yönlendirme armatürleri; sıva üstü, sarkıt ve sıva altı seçenekleri.",
-  "wall-light": "Özel Koleksiyon ve Aplik duvar armatürleri; Masialux ozel-koleksiyon/aplik ile eşleşir.",
-  "bronze-collection": "Özel Koleksiyon bronz ray spot, sıva üstü ve sıva altı armatürler; Masialux ozel-koleksiyon/bronz ile eşleşir.",
+  "wall-light": "Özel Koleksiyon ve Aplik duvar armatürleri.",
+  "bronze-collection": "Özel Koleksiyon bronz ray spot, sıva üstü ve sıva altı armatürler.",
   pendant: "Sarkıt aydınlatma serisi ürünlerimiz; tavan sarkıt armatürleri.",
   "lamp-shade": "Abajur ve masa lambası (lambader) serisi ürünlerimiz.",
 };

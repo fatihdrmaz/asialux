@@ -210,10 +210,10 @@
   },
   "aboutPage": {
     "title": "About Us",
-    "subtitle": "Same experience, same quality, sister brand assurance",
+    "subtitle": "Experience, quality and a wide product portfolio",
     "storyTitle": "Our Story",
-    "storyIntro": "Asialux is a sister company established in 2022 after separating from Masialux, offering the same experience and the same product portfolio.",
-    "storyP1": "The lighting family that Masialux brought to professional identity in 2005 has over the years offered designs where light meets aesthetics. Born from the same roots, Asialux has made the same quality approach and European standards a core principle from production to sales. We support our wide product portfolio with strong technical infrastructure and product warranty.",
+    "storyIntro": "Asialux is a lighting brand founded in Istanbul in 2022, backed by experience built up in the industry since 2005.",
+    "storyP1": "Lighting experience gathered since 2005 has grown over the years into bespoke designs where light meets aesthetics. Building on it, Asialux makes the same quality approach and European standards a core principle from production to sales. We support our wide product portfolio with strong technical infrastructure and product warranty.",
     "storyP2": "Every detail is guided by a balance of flawless design, functionality and longevity. This approach is not just lighting; it creates light experiences that touch the soul of the space and transform living environments. Our team, which closely follows global trends and technological developments, offers sector-leading solutions by combining energy efficiency with aesthetics.",
     "qualityTitle": "Our Quality Policy",
     "qualityIntro": "For Asialux, quality is not just a standard; it is a value where light, design and engineering meet in perfect balance.",
@@ -222,10 +222,10 @@
     "productionTitle": "Production and Our Vision",
     "productionP1": "Our goal is not only to manufacture products but to develop sector-leading solutions by combining the quality, aesthetics and efficiency of light with advanced technology. We strengthen our integrated production approach with innovative engineering and an evolving design vision.",
     "productionP2": "Each product brings together durability, elegance and functionality, representing the quality philosophy of the same family. As Asialux, we are moving forward with confident steps towards being a trusted sister brand in the lighting sector, advancing on the axis of design, technology and sustainability.",
-    "sisterBrand": "Sister brand",
+    "sisterBrand": "Experience",
     "since": "Established",
     "sameQuality": "Same quality approach",
     "sameProducts": "Same product portfolio",
-    "sameProductsSubtitle": "Same product range as Masialux"
+    "sameProductsSubtitle": "A wide, continually updated product range"
   }
 }
