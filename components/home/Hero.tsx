@@ -11,7 +11,6 @@ import Link from "next/link";
 import { useLocale, useTranslations } from "next-intl";
 import { motion, useScroll, useTransform } from "framer-motion";
 import { ArrowUpRight, Pause, Play } from "lucide-react";
-import BlurText from "@/components/ui/reactbits/BlurText";
 import CountUp from "@/components/ui/reactbits/CountUp";
 import Magnet from "@/components/ui/reactbits/Magnet";
 import SpotlightCard from "@/components/ui/reactbits/SpotlightCard";
@@ -70,7 +69,6 @@ export default function Hero() {
   const beamScale = useTransform(scrollYProgress, [0, 1], [1, 1.25]);
 
   const lines = t.raw("heroLines") as string[];
-  const headline = lines.join(" ");
   const facts: [number, string, string][] = [
     [TOTAL_PRODUCTS, "", t("factProducts")],
     [TOTAL_GROUPS, "", t("factGroups")],
@@ -104,22 +102,22 @@ export default function Hero() {
               className="text-display font-bold transition-colors duration-[1200ms] ease-out"
               style={{ color: on ? "rgb(var(--ink-950))" : "rgb(var(--ink-500))" }}
             >
-              {reduce ? (
-                lines.map((l) => (
+              {/* Kelime kelime bulanıktan nete: saf CSS (JS'siz de görünür, ilk çizimde başlar; reduce'da animasyon yok). */}
+              {lines.map((l, li) => {
+                const before = lines.slice(0, li).reduce((n, x) => n + x.split(" ").length, 0);
+                return (
                   <span key={l} className="block">
-                    {l}
+                    {l.split(" ").map((w, wi) => (
+                      <span key={`${w}-${wi}`}>
+                        {wi > 0 && " "}
+                        <span className="hero-word inline-block" style={{ animationDelay: `${(before + wi) * 90}ms` }}>
+                          {w}
+                        </span>
+                      </span>
+                    ))}
                   </span>
-                ))
-              ) : (
-                <>
-                  <span className="sr-only">{headline}</span>
-                  {lines.map((l, i) => (
-                    <span key={l} className="block" aria-hidden>
-                      <BlurText text={l} animateBy="words" direction="bottom" trigger="load" delay={90} stepDuration={0.45 + i * 0.08} blur={12} distance={22} />
-                    </span>
-                  ))}
-                </>
-              )}
+                );
+              })}
             </h1>
             <p className="fade-up mt-7 max-w-prose text-pretty text-body text-ink-600" style={{ animationDelay: "0.45s" }}>
               {t("heroLead", { count: TOTAL_PRODUCTS })}

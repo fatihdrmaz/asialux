@@ -2,8 +2,7 @@ import type { Metadata } from "next";
 import { setRequestLocale } from "next-intl/server";
 import { getTranslations } from "next-intl/server";
 import Hero from "@/components/home/Hero";
-import { Suspense } from "react";
-import ProductGroups, { GroupsBento, ProductGroupsVariant } from "@/components/home/ProductGroups";
+import ProductGroups from "@/components/home/ProductGroups";
 import ProjectStrip from "@/components/home/ProjectStrip";
 import StatsBand from "@/components/home/StatsBand";
 import ContactCard from "@/components/home/ContactCard";
@@ -62,11 +61,7 @@ export default async function Home({ params }: Props) {
       <JsonLd data={[organizationLd, websiteLd]} />
       <Hero />
       {/* Ürün grupları: ?groups=1 (Bento, varsayılan) | ?groups=2 (Liste + sahne). Sahip seçince tek varyant kalır. */}
-      <ProductGroups>
-        <Suspense fallback={<GroupsBento />}>
-          <ProductGroupsVariant />
-        </Suspense>
-      </ProductGroups>
+      <ProductGroups />
       <ProjectStrip />
       <StatsBand />
       <HomeBlogSection locale={locale} />

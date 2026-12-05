@@ -10,11 +10,11 @@
  *   hangi gruptaysa o grubun kesiti büyük görünür ve ışığı ürünün kendisinden yanar (tek ray / spot: kesitin kendisi).
  *   Mobilde yatay kaydırmalı karolar.
  *
- * Varyant istemcide okunur (useSearchParams + Suspense): ana sayfa statik kalır, sunucu çıktısı Bento'dur.
+ * Varyant istemcide, mount sonrası okunur: ana sayfa statik kalır; sunucu çıktısı Bento'dur ve hydration'da
+ * yeniden kurulmaz (Suspense ile değiştirmek karoları ayrı bir commit'te yeniden mount ediyordu).
  */
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import Link from "next/link";
-import { useSearchParams } from "next/navigation";
 import { useLocale, useTranslations } from "next-intl";
 import { ArrowUpRight } from "lucide-react";
 import { ButtonOutline, ButtonPrimary } from "@/components/ui/Button";
@@ -117,6 +117,7 @@ function BentoTile({ c, name, countLabel, big }: { c: Category; name: string; co
         srcSet={`${c.img} 640w, ${c.img2x} 1200w`}
         sizes={big ? "(min-width:1024px) 50vw, 100vw" : "(min-width:1024px) 25vw, 50vw"}
         alt=""
+        // lazy: ölçümde "eager + düşük öncelik" ilk yükte hero videosunun arkasında kuyrukta kalıp daha geç geldi.
         loading="lazy"
         decoding="async"
         width={640}
@@ -279,19 +280,16 @@ function GroupsListStage() {
 /* ------------------------------------------------------------------ bölüm */
 
 function Variant() {
-  const v = useSearchParams()?.get("groups");
+  const [v, setV] = useState<string | null>(null);
+  useEffect(() => setV(new URLSearchParams(window.location.search).get("groups")), []);
   return v === "2" ? <GroupsListStage /> : <GroupsBento />;
 }
 
-export { GroupsBento };
-
-export default function ProductGroups({ children }: { children?: React.ReactNode }) {
+export default function ProductGroups() {
   return (
     <section className="container-page py-section md:py-28" aria-labelledby="home-categories">
       <Heading />
-      {children ?? <Variant />}
+      <Variant />
     </section>
   );
 }
-
-export { Variant as ProductGroupsVariant };

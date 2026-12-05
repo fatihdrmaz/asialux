@@ -239,13 +239,14 @@ Derinlik çerçeve-kart üst üste binmesiyle ve ışıkla kuruluyor.
 
 ## Motion
 - **Lenis** yumuşak kaydırma.
-- **Başlık:** React Bits **BlurText**, kelime kelime bulanıktan nete.
+- **Başlık:** kelime kelime bulanıktan nete (saf CSS `hero-word`, 0.55 sn, 90 ms aralık; JS beklemez).
+- **Reveal (`data-reveal="soft"`):** 400 ms, en fazla 300 ms toplam gecikme. Fail-open: yalnız `MotionRoot`'un izlemeye aldığı öğe gizlenir; sonradan eklenenleri MutationObserver yakalar.
 - **Rakamlar:** React Bits **CountUp**.
 - **Bölüm girişleri:** `data-reveal="soft"` (bulanıklık + yükselme). Yalnız `html.motion-ok` varken çalışıyor; içerik varsayılan olarak görünür.
 - **Referanslar:** React Bits **LogoLoop** (hover'da duruyor, kenarlar soluyor).
 - **Easing:** out-expo `cubic-bezier(0.16,1,0.3,1)`.
 - **Video:** hero videosunun sağ üstünde duraklat / oynat düğmesi (WCAG 2.2.2).
-- **`prefers-reduced-motion`:** Video oynamıyor (poster gösteriliyor). Işık baştan açık. BlurText, CountUp, Magnet ve LogoLoop kendi reduce dallarına geçiyor. Parallax kapalı.
+- **`prefers-reduced-motion`:** Video oynamıyor (poster gösteriliyor). Işık baştan açık. CountUp, Magnet ve LogoLoop kendi reduce dallarına geçiyor. Parallax kapalı.
 
 ## Do's and Don'ts
 ### Do:

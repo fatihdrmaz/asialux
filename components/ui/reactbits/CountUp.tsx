@@ -231,7 +231,10 @@ export default function CountUp({
     return buildRoll(a, b, !!play?.spin, { compact, decimals, places, separator });
   }, [mode, play, startValue, endValue, compact, decimals, places, separator]);
 
-  const [initialText] = useState(() => formatValue(startValue));
+  // Asialux uyarlaması: sunucu çıktısı ve ilk çizim son değeri gösterir (JS gelmeden "0" görünmesin).
+  // Mount'ta öğe ekran dışındaysa görünmeden başlangıç değerine alınır ve görünür olunca sayar;
+  // zaten görünürse son değerde kalır (0'a geri sıçrama yok).
+  const [initialText] = useState(() => formatValue(endValue));
   const latestRef = useRef<Live | null>(null);
 
   useIsoLayoutEffect(() => {
@@ -248,11 +251,15 @@ export default function CountUp({
   });
 
   useIsoLayoutEffect(() => {
-    if (!startedRef.current) valueRef.current = startValue;
+    if (!startedRef.current) {
+      const r = ref.current?.getBoundingClientRect();
+      const offscreen = !!r && (r.top > window.innerHeight || r.bottom < 0);
+      valueRef.current = offscreen ? startValue : endValue;
+    }
     if (mode === 'count' && !runningRef.current && textRef.current) {
       textRef.current.textContent = formatValue(valueRef.current);
     }
-  }, [mode, startValue, formatValue]);
+  }, [mode, startValue, endValue, formatValue]);
 
   useEffect(() => {
     if (!active || !startWhen) return;

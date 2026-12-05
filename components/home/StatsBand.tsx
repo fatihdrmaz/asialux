@@ -158,6 +158,7 @@ export default function StatsBand() {
             logoHeight={56}
             direction={locale === "ar" ? "right" : "left"}
             pauseOnHover
+            intro={false}
             fadeOut
             fadeOutColor="#ffffff"
             ariaLabel={t("referencesTitle")}

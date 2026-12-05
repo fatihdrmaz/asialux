@@ -150,17 +150,18 @@ html.lenis body {
    (`html.motion-ok`, components/motion/MotionRoot.tsx) devreye girer.
 ------------------------------------------------------------------- */
 
-/* Yumuşak reveal: bulanıklıktan netliğe yükselme */
+/* Yumuşak reveal: bulanıklıktan netliğe yükselme (≤ 400 ms).
+   Yalnız MotionRoot'un izlemeye aldığı (`data-armed`) öğe gizlenir: izlenmeyen öğe asla görünmez kalmaz. */
 html.motion-ok [data-reveal="soft"] {
   transition:
-    opacity 1s var(--ease-out-expo),
-    transform 1s var(--ease-out-expo),
-    filter 1s var(--ease-out-expo);
+    opacity 0.4s var(--ease-out-expo),
+    transform 0.4s var(--ease-out-expo),
+    filter 0.4s var(--ease-out-expo);
 }
-html.motion-ok [data-reveal="soft"]:not([data-inview]) {
+html.motion-ok [data-reveal="soft"][data-armed]:not([data-inview]) {
   opacity: 0;
-  transform: translate3d(0, 1.5rem, 0);
-  filter: blur(8px);
+  transform: translate3d(0, 0.75rem, 0);
+  filter: blur(4px);
 }
 
 /* Sahne girişleri (ilk çizimde başlar) */
@@ -200,7 +201,24 @@ html.motion-ok [data-reveal="soft"]:not([data-inview]) {
   animation: light-ambient 1.3s ease-out 0.1s both;
 }
 
+/* Hero başlığı: kelime kelime bulanıktan nete (saf CSS; JS beklemez). */
+@keyframes hero-word {
+  from {
+    opacity: 0;
+    filter: blur(12px);
+    transform: translate3d(0, 22px, 0);
+  }
+  to {
+    opacity: 1;
+    filter: none;
+    transform: none;
+  }
+}
+
 @media (prefers-reduced-motion: no-preference) {
+  .hero-word {
+    animation: hero-word 0.55s var(--ease-out-expo) both;
+  }
   .stage-in {
     animation: stage-in 1.4s var(--ease-out-expo) both;
   }

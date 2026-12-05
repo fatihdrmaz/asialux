@@ -10,6 +10,19 @@ export type HomeBlogItem = {
   excerpt: string;
 };
 
+/** Unsplash görselleri için genişliğe göre kaynak (kartta ~420 px; 1200 px'lik özgün dosya gereksiz ağır). */
+function sized(url: string, w: number) {
+  if (!url.includes("images.unsplash.com")) return url;
+  const u = new URL(url);
+  u.searchParams.set("w", String(w));
+  u.searchParams.set("auto", "format");
+  return u.toString();
+}
+function srcSetFor(url: string) {
+  if (!url.includes("images.unsplash.com")) return undefined;
+  return [480, 800, 1200].map((w) => `${sized(url, w)} ${w}w`).join(", ");
+}
+
 type Props = {
   locale: string;
   blogHref: string;
@@ -46,7 +59,9 @@ export default function HomeBlogSectionClient({
                   <div className="relative aspect-[4/3] overflow-hidden rounded-tile bg-surface">
                     {/* eslint-disable-next-line @next/next/no-img-element */}
                     <img
-                      src={post.image}
+                      src={sized(post.image, 800)}
+                      srcSet={srcSetFor(post.image)}
+                      sizes="(min-width:768px) 33vw, 100vw"
                       alt=""
                       loading="lazy"
                       decoding="async"
