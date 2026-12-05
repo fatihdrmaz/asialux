@@ -76,6 +76,8 @@ components:
 
 # Design System: Asialux
 
+> ⚠️ **2026-12-05: Bu yön sahip tarafından reddedildi.** Krem zemin ve ince serif "klasik/dergi gibi" bulundu. Yerine üç yeni yön hazırlandı: `docs/design/preview-v2/README.md` (`/preview/a|b|c`). Seçim yapılınca bu dosya yeni yöne göre baştan yazılacak; o zamana kadar aşağıdaki sistem canlı ana sayfayı (PR #2) tanımlıyor.
+
 > 2026-12-05 itibarıyla geçerli sistem (`feat/redesign-preview`). Önceki ("önce") sistemin kaydı ve eleştirisi `docs/design/baseline-critique.md` dosyasında.
 
 ## Overview

@@ -1,0 +1,92 @@
+{
+  "desktop": {
+    "title": "Novalux Lighting | Aydınlatma Çözümleri",
+    "bodyBg": "rgb(255, 255, 255)",
+    "htmlBg": "rgba(0, 0, 0, 0)",
+    "h1": {
+      "font": "Montserrat, sans-serif",
+      "size": "32px",
+      "weight": "500",
+      "ls": "normal",
+      "tt": "none",
+      "color": "rgb(30, 30, 30)",
+      "text": "Geleceğin Aydınlatma Çözümleri"
+    },
+    "h2": {
+      "font": "Montserrat, sans-serif",
+      "size": "21px",
+      "weight": "600",
+      "ls": "normal",
+      "tt": "uppercase",
+      "color": "rgb(30, 30, 30)",
+      "text": "İç Aydınlatma\n                                Ürünleri"
+    },
+    "p": null,
+    "navA": {
+      "font": "Montserrat, sans-serif",
+      "size": "0px",
+      "weight": "400",
+      "ls": "normal",
+      "tt": "none",
+      "color": "rgb(51, 122, 183)",
+      "text": ""
+    },
+    "biggest": [
+      {
+        "font": "Montserrat, sans-serif",
+        "size": "50px",
+        "weight": "400",
+        "ls": "normal",
+        "tt": "uppercase",
+        "color": "rgb(255, 255, 255)",
+        "text": "MESA YEŞİLYAKA KORU PROJESİ"
+      },
+      {
+        "font": "Montserrat, sans-serif",
+        "size": "50px",
+        "weight": "400",
+        "ls": "normal",
+        "tt": "uppercase",
+        "color": "rgb(255, 255, 255)",
+        "text": "Tema İstanbul Projesi"
+      },
+      {
+        "font": "Montserrat, sans-serif",
+        "size": "50px",
+        "weight": "400",
+        "ls": "normal",
+        "tt": "uppercase",
+        "color": "rgb(255, 255, 255)",
+        "text": "Tema İstanbul PROJESİ"
+      }
+    ],
+    "fonts": [
+      [
+        "Montserrat",
+        183
+      ],
+      [
+        "-apple-system",
+        2
+      ]
+    ],
+    "videos": 0,
+    "iframes": [
+      "https://www.youtube.com/embed/y5HI0oT1bM8?si=S-rmshIlO1W-hh9"
+    ],
+    "libs": {
+      "gsap": false,
+      "ScrollTrigger": false,
+      "lenis": false,
+      "locomotive": false,
+      "swiper": false,
+      "slick": true,
+      "splide": false,
+      "owl": false,
+      "aos": false,
+      "framer": false
+    },
+    "headerPos": null,
+    "docHeight": 4282
+  }
+}

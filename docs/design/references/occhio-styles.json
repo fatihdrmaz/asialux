@@ -1,0 +1,114 @@
+{
+  "desktop": {
+    "title": "Occhio Official Website | We create a new culture of light",
+    "bodyBg": "rgb(249, 249, 249)",
+    "htmlBg": "rgba(0, 0, 0, 0)",
+    "h1": {
+      "font": "\"Helvetica Now\", Helvetica, Arial, sans-serif",
+      "size": "73.6px",
+      "weight": "200",
+      "ls": "2.944px",
+      "tt": "none",
+      "color": "rgb(249, 249, 249)",
+      "text": "The joy of giving"
+    },
+    "h2": {
+      "font": "\"Helvetica Now\", Helvetica, Arial, sans-serif",
+      "size": "16px",
+      "weight": "500",
+      "ls": "0.3px",
+      "tt": "none",
+      "color": "rgb(22, 22, 22)",
+      "text": "Products"
+    },
+    "p": {
+      "font": "\"Helvetica Now\", Helvetica, Arial, sans-serif",
+      "size": "14px",
+      "weight": "500",
+      "ls": "0.56px",
+      "tt": "none",
+      "color": "rgb(216, 217, 221)",
+      "text": ""
+    },
+    "navA": {
+      "font": "\"Helvetica Now\", Helvetica, Arial, sans-serif",
+      "size": "16px",
+      "weight": "400",
+      "ls": "0.56992px",
+      "tt": "none",
+      "color": "rgb(68, 71, 79)",
+      "text": ""
+    },
+    "biggest": [
+      {
+        "font": "\"Helvetica Now\", Helvetica, Arial, sans-serif",
+        "size": "73.6px",
+        "weight": "200",
+        "ls": "2.944px",
+        "tt": "none",
+        "color": "rgb(249, 249, 249)",
+        "text": "The joy of giving"
+      },
+      {
+        "font": "\"Helvetica Now\", Helvetica, Arial, sans-serif",
+        "size": "73.6px",
+        "weight": "200",
+        "ls": "2.944px",
+        "tt": "none",
+        "color": "rgb(249, 249, 249)",
+        "text": "Era"
+      },
+      {
+        "font": "\"Helvetica Now\", Helvetica, Arial, sans-serif",
+        "size": "73.6px",
+        "weight": "200",
+        "ls": "2.944px",
+        "tt": "none",
+        "color": "rgb(249, 249, 249)",
+        "text": "Villa Quantum"
+      }
+    ],
+    "fonts": [
+      [
+        "\"Helvetica Now\"",
+        573
+      ],
+      [
+        "\"Helvetica Neue\"",
+        13
+      ],
+      [
+        "\"Segoe UI\"",
+        2
+      ],
+      [
+        "sans-serif",
+        1
+      ],
+      [
+        "Arial",
+        1
+      ]
+    ],
+    "videos": 4,
+    "iframes": [
+      "https://www.occhio.com/bcm.html",
+      "",
+      "https://ct.pinterest.com/ct.html"
+    ],
+    "libs": {
+      "gsap": false,
+      "ScrollTrigger": false,
+      "lenis": false,
+      "locomotive": false,
+      "swiper": false,
+      "slick": false,
+      "splide": false,
+      "owl": false,
+      "aos": false,
+      "framer": false
+    },
+    "headerPos": "absolute bg rgba(0, 0, 0, 0) h 124",
+    "docHeight": 7879
+  }
+}

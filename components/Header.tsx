@@ -133,6 +133,9 @@ export default function Header() {
     return pathname === full || pathname.startsWith(`${full}/`);
   };
 
+  // Tasarım önizleme rotaları (/preview/a|b|c) kendi header'ını çizer.
+  if (pathname.includes("/preview/")) return null;
+
   return (
     <header
       className={`fixed inset-x-0 top-0 z-[100] bg-paper/95 transition-[box-shadow,background-color] duration-500 ease-out-expo supports-[backdrop-filter]:bg-paper/85 supports-[backdrop-filter]:backdrop-blur-md ${

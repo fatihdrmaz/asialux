@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import Image from "next/image";
+import { usePathname } from "next/navigation";
 import { useTranslations, useLocale } from "next-intl";
 import { Instagram, Facebook, Linkedin } from "lucide-react";
 import { PRODUCT_CATEGORY_IDS } from "@/data/products";
@@ -20,8 +21,11 @@ export default function Footer() {
   const tProducts = useTranslations("products");
   const locale = useLocale();
   const lp = (p: string) => localePath(locale, p);
+  const pathname = usePathname();
 
   const linkCls = "text-stone-700 transition-colors hover:text-ink hover:underline";
+
+  if (pathname.includes("/preview/")) return null;
 
   return (
     <footer className="border-t border-stone-200 bg-stone-50">
