@@ -289,6 +289,8 @@
     },
     "videoPause": "Videoyu duraklat",
     "videoPlay": "Videoyu oynat",
-    "seeGroup": "Grubu inceleyin"
+    "seeGroup": "Grubu inceleyin",
+    "logosPause": "Logo şeridini durdur",
+    "logosPlay": "Logo şeridini oynat"
   }
 }

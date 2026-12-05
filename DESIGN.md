@@ -234,7 +234,7 @@ Derinlik çerçeve-kart üst üste binmesiyle ve ışıkla kuruluyor.
 - Katalogla eşleşen armatür ürün sayfasına, emin olunmayan kategoriye gider. Eşleşme tablosu: `docs/design/hotspot-map.md`.
 
 ### Rakam bandı
-- "Işık altında" (sahibin seçimi): koyu bant, raydaki spot bant görünür olunca yanar ve huzmesi sayan rakamlara düşer; altında etiket + tek renk logo döngüsü. "Künye" varyantı kaldırıldı.
+- "Işık altında" (sahibin seçimi): koyu bant, raydaki spot bant görünür olunca yanar ve huzmesi sayan rakamlara düşer; altında etiket + tek renk logo döngüsü (hover'da durur; ayrıca erişilebilir durdur / oynat düğmesi). "Künye" varyantı kaldırıldı.
 - Bağlam satırları yalnız sitede yazan bilgiye dayanır.
 
 ## Motion

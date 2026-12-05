@@ -11,6 +11,7 @@
 import { useEffect, useRef, useState, type Key } from "react";
 import { useLocale, useTranslations } from "next-intl";
 import { useInView } from "framer-motion";
+import { Pause, Play } from "lucide-react";
 import CountUp from "@/components/ui/reactbits/CountUp";
 import LogoLoop, { type LogoItem } from "@/components/ui/reactbits/LogoLoop";
 import { LightRig } from "@/components/light/LightRig";
@@ -85,6 +86,8 @@ export default function StatsBand() {
   const ref = useRef<HTMLDivElement>(null);
   const inView = useInView(ref, { once: true, margin: "0px 0px -30% 0px" });
   const [on, setOn] = useState(false);
+  // Logo döngüsü durdurulabilir (WCAG 2.2.2); hover'da durma da sürüyor.
+  const [loopPaused, setLoopPaused] = useState(false);
   useEffect(() => {
     if (reduce) setOn(true);
     else if (inView) {
@@ -133,9 +136,22 @@ export default function StatsBand() {
       </div>
 
       <div className="container-page grid grid-cols-1 items-center gap-8 py-14 lg:grid-cols-12 lg:py-16">
-        <h2 className="text-headline-sm font-bold lg:col-span-3">{t("referencesTitle")}</h2>
+        <div className="flex items-center justify-between gap-4 lg:col-span-3 lg:flex-col lg:items-start">
+          <h2 className="text-headline-sm font-bold">{t("referencesTitle")}</h2>
+          {!reduce && (
+            <button
+              type="button"
+              onClick={() => setLoopPaused((v) => !v)}
+              aria-label={loopPaused ? t("logosPlay") : t("logosPause")}
+              className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full border border-line text-ink-700 transition-colors hover:border-ink hover:text-ink"
+            >
+              {loopPaused ? <Play className="h-4 w-4" aria-hidden /> : <Pause className="h-4 w-4" aria-hidden />}
+            </button>
+          )}
+        </div>
         <div className="min-w-0 overflow-hidden lg:col-span-9">
           <LogoLoop
+            paused={loopPaused}
             logos={LOOP_LOGOS}
             speed={22}
             gap={72}

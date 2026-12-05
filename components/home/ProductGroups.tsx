@@ -7,7 +7,7 @@
  *   (iki aşamalı: çekirdek + ortam), ardından karo yavaşça grubun uygulama fotoğrafına geçer. Fotoğraf yalnız
  *   o ürün tipini gerçekten gösteren gruplarda var (data/categories.ts › APPLICATION_PHOTOS).
  * 2 "Liste + sahne": solda 12 grubun büyük tipografili listesi (ad + ürün sayısı), sağda sahne: fare / odak
- *   hangi gruptaysa o grubun kesiti büyük görünür ve raydaki spot ona ışık düşürür (A2'nin spot dili).
+ *   hangi gruptaysa o grubun kesiti büyük görünür ve ışığı ürünün kendisinden yanar (tek ray / spot: kesitin kendisi).
  *   Mobilde yatay kaydırmalı karolar.
  *
  * Varyant istemcide okunur (useSearchParams + Suspense): ana sayfa statik kalır, sunucu çıktısı Bento'dur.
@@ -18,7 +18,6 @@ import { useSearchParams } from "next/navigation";
 import { useLocale, useTranslations } from "next-intl";
 import { ArrowUpRight } from "lucide-react";
 import { ButtonOutline, ButtonPrimary } from "@/components/ui/Button";
-import { LightRig } from "@/components/light/LightRig";
 import { APPLICATION_PHOTOS, CATEGORIES } from "@/data/categories";
 import { localePath } from "@/lib/paths";
 
@@ -26,6 +25,31 @@ type Category = (typeof CATEGORIES)[number];
 
 const AMBIENT = "radial-gradient(75% 70% at 50% 45%, rgb(var(--light-soft) / 0.55), rgb(var(--light-soft) / 0) 72%)";
 const CORE = "radial-gradient(26% 24% at 50% 45%, rgb(var(--light) / 0.85), rgb(var(--light) / 0) 70%)";
+/**
+ * Sahne: kesit üst kenara oturur (ray tavanda). Işık ürünün kendisinden çıkar: her grubun kesitinde
+ * ışığın çıktığı nokta (mercek, ampul, açıklık), sahneye göre yüzde. Çekirdek orada, ortam ışığı biraz altında.
+ */
+const STAGE_EMITTER: Record<string, [number, number]> = {
+  "ray-spot": [52, 42],
+  "surface-mounted": [50, 34],
+  recessed: [50, 35],
+  "wall-light": [66, 45],
+  pendant: [50, 50],
+  outdoor: [50, 55],
+  linear: [50, 40],
+  magnet: [52, 40],
+  "lamp-shade": [42, 36],
+  "bronze-collection": [64, 45],
+  "industrial-lighting": [50, 40],
+  "emergency-lighting": [50, 36],
+};
+function stageLight(id: string) {
+  const [x, y] = STAGE_EMITTER[id] ?? [50, 40];
+  return {
+    core: `radial-gradient(16% 14% at ${x}% ${y}%, rgb(var(--light) / 0.95), rgb(var(--light) / 0) 70%)`,
+    ambient: `radial-gradient(55% 50% at ${x}% ${y + 8}%, rgb(var(--light-soft) / 0.7), rgb(var(--light-soft) / 0) 72%)`,
+  };
+}
 
 function Heading() {
   const t = useTranslations("home");
@@ -87,12 +111,6 @@ function BentoTile({ c, name, countLabel, big }: { c: Category; name: string; co
       onFocus={() => setArmed(true)}
       className="group relative isolate block h-full min-h-[11rem] overflow-hidden rounded-tile bg-cutout"
     >
-      <span aria-hidden className="pointer-events-none absolute inset-0 opacity-0 transition-opacity delay-100 duration-[1300ms] ease-out group-hover:opacity-100 group-focus-visible:opacity-100" style={{ background: AMBIENT }} />
-      <span
-        aria-hidden
-        className="pointer-events-none absolute inset-0 scale-75 opacity-0 transition-[opacity,transform] duration-500 ease-out-expo group-hover:scale-100 group-hover:opacity-100 group-focus-visible:scale-100 group-focus-visible:opacity-100"
-        style={{ background: CORE }}
-      />
       {/* eslint-disable-next-line @next/next/no-img-element */}
       <img
         src={c.img}
@@ -104,6 +122,13 @@ function BentoTile({ c, name, countLabel, big }: { c: Category; name: string; co
         width={640}
         height={427}
         className={`absolute inset-x-0 mx-auto w-full object-contain transition-transform duration-[1100ms] ease-out-expo group-hover:scale-[1.045] ${big ? "top-[4%] h-[78%]" : "top-0 h-[62%] md:h-[74%]"}`}
+      />
+      {/* Işık ürünün üstünde `multiply` ile: kesit zemini opak olduğu için arkada kalsa görünmezdi. */}
+      <span aria-hidden className="pointer-events-none absolute inset-0 opacity-0 mix-blend-multiply transition-opacity delay-100 duration-[1300ms] ease-out group-hover:opacity-100 group-focus-visible:opacity-100" style={{ background: AMBIENT }} />
+      <span
+        aria-hidden
+        className="pointer-events-none absolute inset-0 scale-75 mix-blend-multiply opacity-0 transition-[opacity,transform] duration-500 ease-out-expo group-hover:scale-100 group-hover:opacity-100 group-focus-visible:scale-100 group-focus-visible:opacity-100"
+        style={{ background: CORE }}
       />
       {photo && armed && (
         <>
@@ -161,7 +186,6 @@ function GroupsListStage() {
   const tp = useTranslations("products");
   const t = useTranslations("home");
   const locale = useLocale();
-  const rtl = locale === "ar";
   const [active, setActive] = useState(CATEGORIES[0].id);
   const current = CATEGORIES.find((c) => c.id === active) ?? CATEGORIES[0];
 
@@ -201,15 +225,6 @@ function GroupsListStage() {
         <div className="lg:col-span-6">
           <div className="sticky top-[calc(var(--header-h)+1.5rem)]">
             <div className="relative aspect-[4/3.4] overflow-hidden rounded-frame bg-cutout">
-              <LightRig
-                on
-                flip={rtl}
-                className="-start-[6%] -top-[4%] w-[46%]"
-                beamLength="190%"
-                beamWidth="120%"
-              />
-              {/* sıcak ışık havuzu: spotun düştüğü ürünün arkasında */}
-              <span aria-hidden className="absolute inset-0" style={{ background: "radial-gradient(42% 40% at 55% 60%, rgb(var(--light-soft) / 0.6), rgb(var(--light-soft) / 0) 72%)" }} />
               {CATEGORIES.map((c) => (
                 // eslint-disable-next-line @next/next/no-img-element
                 <img
@@ -220,11 +235,14 @@ function GroupsListStage() {
                   decoding="async"
                   width={1200}
                   height={800}
-                  className={`absolute inset-x-0 top-[18%] mx-auto h-[78%] w-full object-contain transition-[opacity,transform,filter] duration-700 ease-out-expo ${
+                  className={`absolute inset-x-0 top-0 w-full transition-[opacity,transform,filter] duration-700 ease-out-expo ${
                     c.id === active ? "scale-100 opacity-100 blur-0" : "scale-[0.96] opacity-0 blur-[6px]"
                   }`}
                 />
               ))}
+              {/* Işık ürünün kendisinden: grup değişince önce çekirdek, sonra ortam ışığı yanar. */}
+              <span key={`core-${active}`} aria-hidden className="light-core pointer-events-none absolute inset-0 mix-blend-screen" style={{ background: stageLight(active).core }} />
+              <span key={`amb-${active}`} aria-hidden className="light-ambient pointer-events-none absolute inset-0 mix-blend-multiply" style={{ background: stageLight(active).ambient }} />
             </div>
             <div className="mt-6 flex flex-wrap items-center justify-between gap-4">
               <p className="text-title-lg font-semibold" aria-live="polite">

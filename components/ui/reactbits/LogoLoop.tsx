@@ -31,6 +31,8 @@ export interface LogoLoopProps {
   logoHeight?: number;
   gap?: number;
   pauseOnHover?: boolean;
+  /** Asialux uyarlaması: dışarıdan durdurma (erişilebilir durdur/oynat düğmesi, WCAG 2.2.2). */
+  paused?: boolean;
   hoverSpeed?: number;
   fadeOut?: boolean;
   fadeOutWidth?: number;
@@ -56,6 +58,7 @@ export interface LogoLoopProps {
 
 interface LoopConfig {
   speed: number;
+  paused: boolean;
   dirSign: number;
   hoverValue: number | undefined;
   vertical: boolean;
@@ -736,7 +739,7 @@ const createEngine = (
     const travel = Math.sign(cfg.speed) || 1;
     const paused = st.focused || (st.hovered && cfg.hoverValue !== undefined);
     const pausedSpeed = st.focused ? 0 : (cfg.hoverValue ?? 0);
-    let target = st.reduced ? 0 : paused ? pausedSpeed * travel * cfg.dirSign : cfg.speed * cfg.dirSign;
+    let target = st.reduced || cfg.paused ? 0 : paused ? pausedSpeed * travel * cfg.dirSign : cfg.speed * cfg.dirSign;
     if (cfg.scrollBoost > 0 && !st.reduced) {
       st.scrollVel *= Math.exp(-dt / 0.18);
       if (Math.abs(st.scrollVel) > 1) busy = true;
@@ -1079,6 +1082,7 @@ export const LogoLoop = memo<LogoLoopProps>(
     logoHeight = 28,
     gap = 32,
     pauseOnHover,
+    paused = false,
     hoverSpeed,
     fadeOut = true,
     fadeOutWidth = 0.12,
@@ -1110,6 +1114,7 @@ export const LogoLoop = memo<LogoLoopProps>(
     const config = useRef<LoopConfig>({} as LoopConfig);
     config.current = {
       speed,
+      paused,
       dirSign: (vertical ? direction === 'up' : direction !== 'right') ? 1 : -1,
       hoverValue: hoverSpeed !== undefined ? hoverSpeed : pauseOnHover === false ? undefined : 0,
       vertical,

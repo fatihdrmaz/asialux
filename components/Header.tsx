@@ -48,6 +48,26 @@ export default function Header() {
   const langMenuRef = useRef<HTMLDivElement>(null);
   const langButtonRef = useRef<HTMLButtonElement>(null);
   const searchTriggerRef = useRef<HTMLElement | null>(null);
+  const searchDialogRef = useRef<HTMLDivElement>(null);
+
+  // Arama penceresi açıkken Tab / Shift+Tab pencerenin içinde döner (focus trap).
+  const trapFocus = (e: React.KeyboardEvent<HTMLDivElement>) => {
+    if (e.key !== "Tab" || !searchDialogRef.current) return;
+    const items = Array.from(
+      searchDialogRef.current.querySelectorAll<HTMLElement>('a[href], button:not([disabled]), input:not([disabled]), [tabindex]:not([tabindex="-1"])')
+    ).filter((el) => el.offsetParent !== null);
+    if (!items.length) return;
+    const first = items[0];
+    const last = items[items.length - 1];
+    const active = document.activeElement;
+    if (e.shiftKey && (active === first || !searchDialogRef.current.contains(active))) {
+      e.preventDefault();
+      last.focus();
+    } else if (!e.shiftKey && (active === last || !searchDialogRef.current.contains(active))) {
+      e.preventDefault();
+      first.focus();
+    }
+  };
 
   useEffect(() => setMounted(true), []);
 
@@ -306,7 +326,14 @@ export default function Header() {
         createPortal(
           <div className="fixed inset-0 z-[300] flex items-start justify-center px-4 pt-24" dir={locale === "ar" ? "rtl" : "ltr"}>
             <div className="absolute inset-0 bg-ink/40" onClick={closeSearch} aria-hidden />
-            <div className="relative w-full max-w-xl animate-fade-in rounded-frame bg-paper p-6 shadow-dialog md:p-8" role="dialog" aria-modal="true" aria-labelledby="search-title">
+            <div
+              ref={searchDialogRef}
+              onKeyDown={trapFocus}
+              className="relative w-full max-w-xl animate-fade-in rounded-frame bg-paper p-6 shadow-dialog md:p-8"
+              role="dialog"
+              aria-modal="true"
+              aria-labelledby="search-title"
+            >
               <div className="mb-5 flex items-center justify-between gap-4">
                 <h2 id="search-title" className="text-headline-sm font-bold">
                   {t("searchCode")}

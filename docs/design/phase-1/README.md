@@ -58,7 +58,7 @@ Yalnız sitede zaten yazan bilgiye dayananlar kaldı.
 ![Liste + sahne](groups-2-desktop.webp) ![Liste + sahne hover](groups-2-desktop-hover.webp)
 
 - **Sol:** 12 grubun büyük tipografili listesi (ad + ürün sayısı). Etkin satır mürekkep ve camgöbeği noktalı, diğerleri `ink-500`.
-- **Sağ (yapışkan sahne):** Raydaki spot huzmesini ürüne düşürüyor. Fare / odak hangi gruptaysa o kesit bulanıktan nete geçerek büyüyor. Altta ad, sayı (`aria-live`) ve "Grubu inceleyin".
+- **Sağ (yapışkan sahne):** Fare / odak hangi gruptaysa o kesit bulanıktan nete geçerek büyüyor. Ayrı bir spot düzeneği yok: tek ray / spot kesitin kendisi, ışık ürünün ışık çıkan noktasından (mercek, ampul, açıklık) yanıyor; önce çekirdek, sonra ortam ışığı. Altta ad, sayı (`aria-live`) ve "Grubu inceleyin".
 - **Mobil ve tablet:** Yatay kaydırmalı karolar.
 - **Ekran görüntüleri:** `groups-2-mobile.webp`, `groups-2-ar-desktop.webp`, `groups-2-ar-mobile.webp`.
 
@@ -73,12 +73,12 @@ Yalnız sitede zaten yazan bilgiye dayananlar kaldı.
 | # | Heuristic | Bento | Liste + sahne |
 |---|---|---|---|
 | 1 | Visibility | 3 | **4** (etkin satır + sahne + canlı başlık) |
-| 2 | Real world match | **4** (ürün → gerçek uygulaması) | 3 (Ray Spot ve Bronz'da sahne rayı ile ürünün kendi rayı üst üste) |
+| 2 | Real world match | **4** (ürün → gerçek uygulaması) | 3 → **4** (çift ray giderildi; ışık ürünün kendisinden) |
 | 3 | Control | 3 | 3 |
 | 4 | Consistency | 3 (4 grupta fotoğraf yok, hover ödülü eşit değil) | 3 (masaüstü liste, mobil karusel: iki ayrı kalıp) |
 | 6 | Recognition | **4** (12 ürün aynı anda görünüyor) | 3 (aynı anda tek ürün; diğerlerini görmek için gezinmek gerekiyor) |
 | 8 | Aesthetic | **4** (sayıya göre boyut, temiz zemin) | **4** (güçlü tipografi anı, A2 spot dili) |
-| | **Toplam** | **21/24 (%88)**, Excellent | **20/24 (%83)**, Good |
+| | **Toplam** | **21/24 (%88)**, Excellent | 20 → **21/24 (%88)**, Excellent |
 
 | ID | P | Varyant | Bulgu | Durum |
 |---|---|---|---|---|
@@ -86,9 +86,10 @@ Yalnız sitede zaten yazan bilgiye dayananlar kaldı.
 | G2 | P3 | Bento | Dokunmatikte hover yok; uygulama fotoğrafı mobilde görünmüyor. | Açık (bilinçli; dokunuş kategoriye gider). |
 | G3 | P3 | Bento | Sıva Üstü, Magnet, Bronz ve Acil'de uygulama fotoğrafı yok. | Sahipten fotoğraf bekleniyor. |
 | G4 | P2 | Liste | Ürünler gezinmeden görünmüyor; katalog taraması yavaş. | Açık. |
-| G5 | P3 | Liste | Ray Spot ve Bronz kesitlerinde ürünün kendi rayı sahnedeki spot rayıyla çift görünüyor. | Açık. |
+| G5 | P2 | Liste | Sahnede ray ve spot iki kez çiziliyordu: üstte ayrı spot düzeneği, altta kesitin kendi rayı. | **Düzeltildi:** ayrı düzenek kaldırıldı, kesit üst kenara oturuyor, ışık ürünün ışık çıkan noktasından yanıyor. |
 | G6 | P2 | Liste | Pasif satır ilk denemede `ink-400` (2.4:1). | **Düzeltildi:** `ink-500`, büyük metin için 3.4:1. |
 | G7 | P2 | İkisi | Kesitler `multiply` ile karo zemininde koyu dikdörtgen bırakıyordu. | **Düzeltildi.** |
+| G8 | P2 | Bento | `multiply` kaldırılınca opak kesit, arkasındaki sıcak ışık katmanlarını gizledi (hover'da ışık yanmıyordu). | **Düzeltildi:** ışık katmanları kesitin üstünde, `multiply` ile. |
 
 **Öneri:** Bento.
 - Katalog ziyaretçisi (mimar, proje firması) 12 grubu tek bakışta görüyor; boyut ürün sayısını anlatıyor; uygulama fotoğrafı "bu ürün nerede kullanılır" sorusunu cevaplıyor.
@@ -104,13 +105,13 @@ Yalnız sitede zaten yazan bilgiye dayananlar kaldı.
 |---|---|---|---|---|
 | 1 | Visibility | 3 | **4** | Aktif menü (beyaz hap + nokta), ışık anahtarı durumu, proje şeridi ilerleme çizgisi. TR iç sayfalarda aktif menü hydration uyuşmazlığı düzeltildi. |
 | 2 | Real world match | 3 | 3 | Aynı sayfada "603 armatür" (veri) ve "500+ ürün çeşidi" (sahibin rakamı) birlikte. Sahibe soru. |
-| 3 | Control | 2 | **3** | Hero videosuna duraklat / oynat eklendi (WCAG 2.2.2). Logo döngüsü yalnız hover'da duruyor. |
+| 3 | Control | 2 | **4** | Hero videosu ve logo döngüsü duraklatılabiliyor (WCAG 2.2.2); arama penceresinde odak tuzağı ve Esc. |
 | 4 | Consistency | 3 | 3 | — |
 | 5 | Error prevention | 3 | 3 | — |
 | 6 | Recognition | 3 | 3 | Hotspot etiketleri masaüstünde yalnız hover / odakta. |
 | 8 | Aesthetic | 4 | 4 | — |
 | 9 | Error recovery | 3 | 3 | — |
-| | **Toplam** | **24/32 (%75)** | **26/32 (%81)** | Good |
+| | **Toplam** | **24/32 (%75)** | **27/32 (%84)** | Good |
 
 **Bulgular:**
 
@@ -120,21 +121,21 @@ Yalnız sitede zaten yazan bilgiye dayananlar kaldı.
 | F2 | P1 | 390 px'te yatay kaydırma (189 px): `body`'deki `overflow-x: clip` görünüm alanına `hidden` olarak yayılıyordu. | **Düzeltildi:** kırpma `<main>`'e taşındı. 5 sayfa × 2 genişlikte taşma 0. |
 | F3 | P1 | TR iç sayfalarda React #418: sunucu `/tr/...`, istemci `/...` görüyordu, aktif menü farklı çiziliyordu. | **Düzeltildi:** yol önekten arındırılıp karşılaştırılıyor. |
 | F4 | P2 | "Sürükleyin." tek kelime son satırda kalıyordu. | **Düzeltildi:** `text-pretty`. |
-| F5 | P2 | Logo döngüsü yalnız fareyle duruyor. Klavye ve dokunmatikte duraklatma yok. | Açık. `prefers-reduced-motion`'da duruyor. |
+| F5 | P2 | Logo döngüsü yalnız fareyle duruyordu. Klavye ve dokunmatikte duraklatma yoktu. | **Düzeltildi:** başlığın yanında durdur / oynat düğmesi (44 px, `aria-label` duruma göre); hover'da durma sürüyor. Ölçüm: 22 px/sn → 0 → 22 px/sn. |
 | F6 | P2 | "603 armatür" ve "500+ ürün çeşidi" aynı sayfada. | Sahibe soru. |
-| F7 | P2 | Arama diyaloğunda odak tuzağı yok (Esc kapatıyor, odak geri dönüyor). | Açık. 4. aşamaya. |
+| F7 | P2 | Arama penceresinde odak tuzağı yoktu. | **Düzeltildi:** Tab / Shift+Tab pencerede dönüyor; Esc kapatıyor ve odağı açan düğmeye geri veriyor. Klavyeyle denendi. |
 | F8 | P3 | Yüzen WhatsApp düğmesi header'daki "Teklif alın" ile aynı işi yapıyor ve masaüstünde video köşesine biniyor. | Açık. |
 
 ## Audit (Impeccable)
 
 | # | Boyut | İlk | Son | Ana bulgu |
 |---|---|---|---|---|
-| 1 | Accessibility | 2 | **3** | Atlama bağlantısı, `role=switch`, 44 px hedefler, video duraklatma eklendi. Açık: logo döngüsü duraklatma, diyalog odak tuzağı. |
+| 1 | Accessibility | 2 | **4** | Atlama bağlantısı, `role=switch`, 44 px hedefler, video ve logo döngüsü duraklatma, arama penceresinde odak tuzağı + Esc. |
 | 2 | Performance | 3 | 3 | LCP 0.25–0.52 sn. Bento fotoğrafları ilk hover'da yükleniyor. Açık: hero videosu 1.6 MB (`preload=metadata`). |
 | 3 | Theming | 3 | **4** | Tüm renkler kanal CSS değişkeni ve Tailwind token. Eski mavi / turuncu, Inter / Playfair, Cormorant / Commissioner kodda yok. |
 | 4 | Responsive | 3 | **4** | Taşma 0. RTL aynalı (spot, huzme, ok ikonları, karusel yönü, logo döngüsü yönü). |
 | 5 | Implementation integrity | 3 | **4** | Detector render'da 0. Kaynakta 8 gerekçeli uyarı (aşağıda). |
-| | **Toplam** | **14/20** | **17/20** | Good |
+| | **Toplam** | **14/20** | **18/20** | Excellent |
 
 ## `impeccable detect`
 
