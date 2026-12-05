@@ -130,12 +130,13 @@ html.motion-ok [data-reveal="clip"][data-inview] {
   html {
     scroll-behavior: auto;
   }
+  /* Yalnız anahtar kare animasyonları (döngü, giriş) kapanır; durum geri bildirimi veren
+     renk/opaklık geçişleri korunur. Hareketli bileşenler kendi reduce dalını da uygular. */
   *,
   *::before,
   *::after {
     animation-duration: 0.01ms !important;
     animation-iteration-count: 1 !important;
-    transition-duration: 0.01ms !important;
   }
 }
 
@@ -160,4 +161,17 @@ html.motion-ok [data-reveal="clip"][data-inview] {
 @keyframes scroll-cue {
   0% { transform: translateY(-100%); }
   100% { transform: translateY(220%); }
+}
+
+/* Yumuşak reveal: bulanıklıktan netliğe yükselme (yalnız html.motion-ok) */
+html.motion-ok [data-reveal="soft"] {
+  transition:
+    opacity 1s var(--ease-out-expo),
+    transform 1s var(--ease-out-expo),
+    filter 1s var(--ease-out-expo);
+}
+html.motion-ok [data-reveal="soft"]:not([data-inview]) {
+  opacity: 0;
+  transform: translate3d(0, 1.5rem, 0);
+  filter: blur(8px);
 }

@@ -277,7 +277,7 @@ function StatsA() {
   );
 }
 
-function ContactA() {
+export function ContactA() {
   return (
     <section className="px-5 pb-20 md:px-10" aria-labelledby="a-cta">
       <div className="relative mx-auto max-w-[1440px] overflow-hidden rounded-[32px] bg-[#0f1115] px-6 py-16 text-white md:px-16 md:py-20">
@@ -301,7 +301,7 @@ function ContactA() {
   );
 }
 
-function FooterA() {
+export function FooterA() {
   const t = useTranslations("products");
   const tn = useTranslations("nav");
   const locale = useLocale();
