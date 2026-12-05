@@ -351,7 +351,8 @@
     },
     "productsTitle": "Products",
     "productsLead": "{count} luminaires in {groups} product groups. Browse by group or search a product code directly.",
-    "groupsLabel": "Product groups"
+    "groupsLabel": "Product groups",
+    "filters": "Filters"
   },
   "notFound": {
     "title": "We couldn't find that page.",

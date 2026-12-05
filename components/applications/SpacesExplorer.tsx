@@ -63,6 +63,7 @@ export default function SpacesExplorer() {
                     width={1400}
                     height={934}
                     loading={i < 2 ? "eager" : "lazy"}
+                    fetchPriority={i === 0 ? "high" : "auto"}
                     decoding="async"
                     className="h-full w-full object-cover transition-transform duration-[1400ms] ease-out-expo group-hover:scale-[1.03]"
                   />

@@ -351,7 +351,8 @@
     },
     "productsTitle": "Ürünler",
     "productsLead": "{groups} ürün grubunda {count} armatür. Gruba göre gezin ya da ürün kodunu doğrudan arayın.",
-    "groupsLabel": "Ürün grupları"
+    "groupsLabel": "Ürün grupları",
+    "filters": "Filtrele"
   },
   "notFound": {
     "title": "Aradığınız sayfa bulunamadı.",

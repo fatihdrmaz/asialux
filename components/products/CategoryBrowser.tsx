@@ -7,7 +7,7 @@
  */
 import { useMemo, useState } from "react";
 import { useLocale, useTranslations } from "next-intl";
-import { Search, X } from "lucide-react";
+import { Search, SlidersHorizontal, X } from "lucide-react";
 import ProductCard from "@/components/products/ProductCard";
 import { facetsOf, inBucket, wattBucketLabel, type BodyColor, type ProductCardData } from "@/lib/catalog";
 import { BODY_COLORS, KELVIN_COLORS, RAL_SWATCH } from "@/lib/swatches";
@@ -46,6 +46,8 @@ export default function CategoryBrowser({ cards, groupName }: { cards: ProductCa
   const [ips, setIps] = useState<string[]>([]);
   const [colors, setColors] = useState<BodyColor[]>([]);
   const [sort, setSort] = useState<Sort>("catalog");
+  // Mobilde filtre paneli kapalı başlar (ürünler ilk ekranda görünsün); lg ve üstünde hep açık.
+  const [showFilters, setShowFilters] = useState(false);
 
   const active = q.trim() !== "" || watts.length + kelvins.length + ips.length + colors.length > 0;
   const clear = () => {
@@ -75,6 +77,7 @@ export default function CategoryBrowser({ cards, groupName }: { cards: ProductCa
   }, [cards, q, watts, kelvins, ips, colors, sort]);
 
   const hasFilters = facets.watts.length + facets.kelvins.length + facets.ips.length + facets.bodyColors.length > 0;
+  const activeCount = watts.length + kelvins.length + ips.length + colors.length;
 
   return (
     <div>
@@ -111,7 +114,21 @@ export default function CategoryBrowser({ cards, groupName }: { cards: ProductCa
       </div>
 
       {hasFilters && (
-        <div className="flex flex-col gap-5 border-b border-line py-6 lg:flex-row lg:flex-wrap lg:gap-x-10">
+        <button
+          type="button"
+          onClick={() => setShowFilters((v) => !v)}
+          aria-expanded={showFilters}
+          aria-controls="category-filters"
+          className="mt-4 inline-flex min-h-11 items-center gap-2 rounded-full border border-line px-4 text-ui-sm font-medium transition-colors hover:border-ink lg:hidden"
+        >
+          <SlidersHorizontal className="h-4 w-4" aria-hidden />
+          {t("filters")}
+          {activeCount > 0 && <span className="rounded-full bg-ink px-2 text-label text-paper tabular">{activeCount}</span>}
+        </button>
+      )}
+
+      {hasFilters && (
+        <div id="category-filters" className={`${showFilters ? "flex" : "hidden"} flex-col gap-5 border-b border-line py-6 lg:flex lg:flex-row lg:flex-wrap lg:gap-x-10`}>
           {facets.watts.length > 0 && (
             <fieldset>
               <legend className="mb-2.5 text-label font-medium text-ink-600">{t("filterPower")}</legend>
