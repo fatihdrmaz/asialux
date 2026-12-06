@@ -1,0 +1,93 @@
+{
+  "desktop": {
+    "title": "Vibia | Shaping Atmospheres",
+    "bodyBg": "rgba(0, 0, 0, 0)",
+    "htmlBg": "rgb(252, 251, 252)",
+    "h1": null,
+    "h2": {
+      "font": "Gordita",
+      "size": "35px",
+      "weight": "400",
+      "ls": "normal",
+      "tt": "none",
+      "color": "rgb(1, 1, 1)",
+      "text": "The Latest Collections: The new annex catalogue brings toget"
+    },
+    "p": {
+      "font": "sans-serif",
+      "size": "15px",
+      "weight": "400",
+      "ls": "0.1px",
+      "tt": "none",
+      "color": "rgb(29, 29, 31)",
+      "text": "Some of the data collected by this provider is for the purpo"
+    },
+    "navA": {
+      "font": "Gordita, sans-serif",
+      "size": "10px",
+      "weight": "400",
+      "ls": "normal",
+      "tt": "none",
+      "color": "rgb(1, 1, 1)",
+      "text": "Access exclusive tools and services. Learn more."
+    },
+    "biggest": [
+      {
+        "font": "Gordita",
+        "size": "55px",
+        "weight": "300",
+        "ls": "normal",
+        "tt": "none",
+        "color": "rgb(255, 255, 255)",
+        "text": "Plusminus Essentials"
+      },
+      {
+        "font": "Gordita",
+        "size": "55px",
+        "weight": "300",
+        "ls": "normal",
+        "tt": "none",
+        "color": "rgb(255, 255, 255)",
+        "text": "Closer"
+      },
+      {
+        "font": "Gordita",
+        "size": "55px",
+        "weight": "300",
+        "ls": "normal",
+        "tt": "none",
+        "color": "rgb(255, 255, 255)",
+        "text": "Asia"
+      }
+    ],
+    "fonts": [
+      [
+        "sans-serif",
+        502
+      ],
+      [
+        "Gordita",
+        144
+      ]
+    ],
+    "videos": 2,
+    "iframes": [
+      "",
+      "https://consentcdn.cookiebot.com/sdk/bc-v5.min.html"
+    ],
+    "libs": {
+      "gsap": false,
+      "ScrollTrigger": false,
+      "lenis": false,
+      "locomotive": false,
+      "swiper": true,
+      "slick": false,
+      "splide": false,
+      "owl": false,
+      "aos": false,
+      "framer": false
+    },
+    "headerPos": "static bg rgba(0, 0, 0, 0) h 75",
+    "docHeight": 5854
+  }
+}

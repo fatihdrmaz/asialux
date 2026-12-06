@@ -1,0 +1,94 @@
+{
+  "desktop": {
+    "title": "Artemide - Home",
+    "bodyBg": "rgb(255, 255, 255)",
+    "htmlBg": "rgba(0, 0, 0, 0)",
+    "h1": null,
+    "h2": {
+      "font": "\"Replica Pro\"",
+      "size": "34px",
+      "weight": "500",
+      "ls": "normal",
+      "tt": "none",
+      "color": "rgb(0, 0, 0)",
+      "text": "Amàmi, new shades of light"
+    },
+    "p": {
+      "font": "\"Replica Pro Light\"",
+      "size": "14px",
+      "weight": "400",
+      "ls": "normal",
+      "tt": "none",
+      "color": "rgb(255, 255, 255)",
+      "text": "We use cookies that are strictly necessary for the operation"
+    },
+    "navA": {
+      "font": "\"Replica Pro\"",
+      "size": "20.016px",
+      "weight": "400",
+      "ls": "normal",
+      "tt": "none",
+      "color": "rgb(0, 0, 0)",
+      "text": "Skip to main content"
+    },
+    "biggest": [
+      {
+        "font": "\"Replica Pro\"",
+        "size": "130.104px",
+        "weight": "100",
+        "ls": "normal",
+        "tt": "none",
+        "color": "rgb(33, 37, 41)",
+        "text": "Castore"
+      },
+      {
+        "font": "\"Replica Pro\"",
+        "size": "68px",
+        "weight": "400",
+        "ls": "normal",
+        "tt": "none",
+        "color": "rgb(255, 255, 255)",
+        "text": "Sintesi"
+      },
+      {
+        "font": "\"Replica Pro\"",
+        "size": "68px",
+        "weight": "400",
+        "ls": "normal",
+        "tt": "none",
+        "color": "rgb(255, 255, 255)",
+        "text": "Eclisse"
+      }
+    ],
+    "fonts": [
+      [
+        "\"Replica Pro\"",
+        145
+      ],
+      [
+        "\"Replica Pro Light\"",
+        53
+      ],
+      [
+        "artemide-icons",
+        1
+      ]
+    ],
+    "videos": 11,
+    "iframes": [],
+    "libs": {
+      "gsap": false,
+      "ScrollTrigger": false,
+      "lenis": false,
+      "locomotive": false,
+      "swiper": false,
+      "slick": false,
+      "splide": false,
+      "owl": true,
+      "aos": false,
+      "framer": false
+    },
+    "headerPos": "fixed bg rgba(0, 0, 0, 0) h 0",
+    "docHeight": 5646
+  }
+}

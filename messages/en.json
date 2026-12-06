@@ -7,7 +7,18 @@
     "projects": "Projects",
     "about": "About",
     "blog": "Blog",
-    "contact": "Contact"
+    "contact": "Contact",
+    "skip": "Skip to content",
+    "homeAria": "Asialux home",
+    "mainNav": "Main menu",
+    "searchCode": "Search by code",
+    "language": "Language",
+    "quote": "Get a quote",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "close": "Close",
+    "breadcrumb": "Breadcrumb",
+    "corporate": "Company"
   },
   "hero": {
     "title": "Premium Lighting Solutions",
@@ -57,7 +68,19 @@
     "ctaDescription": "Contact our team for custom lighting solutions tailored to your space. We offer free site surveys and professional consultancy.",
     "ctaButton": "Get in Touch",
     "galleryTitle": "Snapshots from Our Projects",
-    "gallerySubtitle": "Selected visuals from our completed projects"
+    "gallerySubtitle": "Selected visuals from our completed projects",
+    "pageLead": "From homes to production facilities: spaces selected from completed projects. Use the points on each photo to go to that luminaire's product or group.",
+    "spacesTitle": "Applications by space",
+    "filterLabel": "Filter by space",
+    "filterAll": "All",
+    "photoAlt": "{name} application",
+    "seeGroup": "View the {group} group",
+    "galleryLead": "Selected shots from our projects. Drag, and tap to enlarge.",
+    "prev": "Previous",
+    "next": "Next",
+    "openPhoto": "Enlarge photo {n}",
+    "photoDialog": "Photo {n} of {total}",
+    "close": "Close"
   },
   "features": {
     "valuesLabel": "Our Values",
@@ -105,7 +128,20 @@
     "addressValue": "Bereketzade Mahallesi Okçumusa Cd.\nYücel İş Merkezi No:13\nKaraköy / Beyoğlu / İstanbul\nPk: 34421",
     "phoneValue1": "+90 212 244 06 05",
     "phoneValue2": "+90 533 781 65 05",
-    "emailValue": "bilgi@asialux.com.tr"
+    "emailValue": "bilgi@asialux.com.tr",
+    "pageLead": "Share the product, quantity and space; our technical team will get back to you. WhatsApp and phone for urgent questions.",
+    "errors": {
+      "nameRequired": "Enter your name.",
+      "emailRequired": "Enter your email address.",
+      "emailInvalid": "Enter a valid email address (e.g. name@company.com).",
+      "phoneInvalid": "The phone number can only contain digits, spaces, +, ( ) and -.",
+      "messageRequired": "Enter your message.",
+      "messageShort": "Your message must be at least 10 characters.",
+      "tooLong": "This field is too long; please shorten it.",
+      "summary": "Not sent: please correct the marked fields.",
+      "security": "Security check could not be completed. Refresh the page and try again."
+    },
+    "optional": "optional"
   },
   "footer": {
     "about": "About",
@@ -123,7 +159,9 @@
     "addressValue": "Bereketzade Mahallesi Okçumusa Cd.\nYücel İş Merkezi No:13\nKaraköy / Beyoğlu / İstanbul\nPk: 34421",
     "phoneValue1": "+90 212 244 06 05",
     "phoneValue2": "+90 533 781 65 05",
-    "emailValue": "bilgi@asialux.com.tr"
+    "emailValue": "bilgi@asialux.com.tr",
+    "company": "Company",
+    "follow": "Follow us"
   },
   "stats": {
     "countries": "Export countries",
@@ -137,7 +175,8 @@
   },
   "certificates": {
     "title": "Our Certificates",
-    "subtitle": "Quality and trust"
+    "subtitle": "Quality and trust",
+    "open": "Enlarge the {name} certificate"
   },
   "showcase": {
     "title": "Our Premium Designs",
@@ -164,7 +203,9 @@
     "readMore": "Read more",
     "backToBlog": "Back to blog",
     "homeSectionTitle": "Latest Posts",
-    "viewAll": "View all"
+    "viewAll": "View all",
+    "readingTime": "{minutes} min read",
+    "morePosts": "More articles"
   },
   "faq": {
     "title": "Frequently Asked Questions",
@@ -206,14 +247,28 @@
     "ctaWhatsApp": "Contact via WhatsApp",
     "ctaRequestQuote": "Quote / Enquiry",
     "bodyColorOptionsTitle": "Body Colour Options",
-    "lightColorOptionsTitle": "Light Colour Options"
+    "lightColorOptionsTitle": "Light Colour Options",
+    "keyPower": "Power",
+    "keyFlux": "Luminous flux",
+    "keyCct": "Colour temperature",
+    "keyCri": "Colour rendering",
+    "keyIp": "Protection",
+    "keySize": "Dimensions",
+    "specSheetTitle": "Technical sheet",
+    "specTableTitle": "Specification",
+    "callUs": "Call us",
+    "contactForm": "Contact form",
+    "galleryLabel": "Product images",
+    "showImage": "Show image {n}",
+    "prevImage": "Previous image",
+    "nextImage": "Next image"
   },
   "aboutPage": {
     "title": "About Us",
-    "subtitle": "Same experience, same quality, sister brand assurance",
+    "subtitle": "Experience, quality and a wide product portfolio",
     "storyTitle": "Our Story",
-    "storyIntro": "Asialux is a sister company established in 2022 after separating from Masialux, offering the same experience and the same product portfolio.",
-    "storyP1": "The lighting family that Masialux brought to professional identity in 2005 has over the years offered designs where light meets aesthetics. Born from the same roots, Asialux has made the same quality approach and European standards a core principle from production to sales. We support our wide product portfolio with strong technical infrastructure and product warranty.",
+    "storyIntro": "Asialux is a lighting brand founded in Istanbul in 2022, backed by experience built up in the industry since 2005.",
+    "storyP1": "Lighting experience gathered since 2005 has grown over the years into bespoke designs where light meets aesthetics. Building on it, Asialux makes the same quality approach and European standards a core principle from production to sales. We support our wide product portfolio with strong technical infrastructure and product warranty.",
     "storyP2": "Every detail is guided by a balance of flawless design, functionality and longevity. This approach is not just lighting; it creates light experiences that touch the soul of the space and transform living environments. Our team, which closely follows global trends and technological developments, offers sector-leading solutions by combining energy efficiency with aesthetics.",
     "qualityTitle": "Our Quality Policy",
     "qualityIntro": "For Asialux, quality is not just a standard; it is a value where light, design and engineering meet in perfect balance.",
@@ -222,10 +277,169 @@
     "productionTitle": "Production and Our Vision",
     "productionP1": "Our goal is not only to manufacture products but to develop sector-leading solutions by combining the quality, aesthetics and efficiency of light with advanced technology. We strengthen our integrated production approach with innovative engineering and an evolving design vision.",
     "productionP2": "Each product brings together durability, elegance and functionality, representing the quality philosophy of the same family. As Asialux, we are moving forward with confident steps towards being a trusted sister brand in the lighting sector, advancing on the axis of design, technology and sustainability.",
-    "sisterBrand": "Sister brand",
+    "sisterBrand": "Experience",
     "since": "Established",
     "sameQuality": "Same quality approach",
     "sameProducts": "Same product portfolio",
-    "sameProductsSubtitle": "Same product range as Masialux"
+    "sameProductsSubtitle": "A wide, continually updated product range"
+  },
+  "home": {
+    "heroLead": "From track spots to pendants, recessed to outdoor: {count} luminaires. Choose the right light for your project with our technical team.",
+    "heroPrimary": "Explore products",
+    "statsTitle": "Asialux in numbers",
+    "hotspotAria": "{name}: {count} products",
+    "categoriesTitle": "A product group for every space.",
+    "allProducts": "All products",
+    "projectPhotoAlt": "{name} application",
+    "referencesTitle": "Brands we work with",
+    "ctaTitle": "Get a quote for your project.",
+    "ctaLead": "Share the product, quantity and space; our technical team will get back to you.",
+    "ctaWhatsApp": "Message on WhatsApp",
+    "blogTitle": "Articles",
+    "heroLines": [
+      "Design light",
+      "together with",
+      "architecture."
+    ],
+    "light": "Light",
+    "lightOn": "on",
+    "lightOff": "off",
+    "factProducts": "products",
+    "factGroups": "product groups",
+    "factCountries": "countries",
+    "projectsTitle": "From our applications",
+    "projectsLead": "From residential spaces to industrial facilities: how light shapes a space. Drag to explore.",
+    "prev": "Previous",
+    "next": "Next",
+    "hotspotProductAria": "{code}: {name} product page",
+    "statContext": {
+      "projects": "From residential spaces to industrial facilities",
+      "years": "Since 2005",
+      "products": "Across {groups} product groups"
+    },
+    "videoPause": "Pause video",
+    "videoPlay": "Play video",
+    "logosPause": "Pause logo strip",
+    "logosPlay": "Play logo strip"
+  },
+  "catalog": {
+    "searchLabel": "Search this group by product code or series",
+    "searchPlaceholder": "Code or series (e.g. MR 10, LUCA)",
+    "count": "{count} products",
+    "sortLabel": "Sort",
+    "sortCatalog": "Catalogue order",
+    "sortCode": "By product code",
+    "sortPowerAsc": "Power: low to high",
+    "sortPowerDesc": "Power: high to low",
+    "filterPower": "Power",
+    "filterCct": "Colour temperature",
+    "filterIp": "Protection rating",
+    "filterBody": "Body colour",
+    "color": {
+      "black": "Black",
+      "white": "White",
+      "copper": "Copper",
+      "gold": "Gold",
+      "silver": "Silver",
+      "ral": "RAL / custom colour"
+    },
+    "clear": "Clear filters",
+    "emptyTitle": "No products match these filters.",
+    "emptyLead": "Remove a filter or try writing the code differently.",
+    "listLabel": "{name} products",
+    "lead": {
+      "raySpot": "{count} track spots for directional accent light in retail, office and residential projects.",
+      "surfaceMounted": "{count} surface-mounted luminaires fixed straight to the ceiling where there is no suspended ceiling.",
+      "recessed": "{count} recessed spots and downlights that sit flush with the ceiling.",
+      "wallLight": "{count} wall lights that wash the wall and give the space character.",
+      "pendant": "{count} pendants for over tables, counters and voids, including the special collection.",
+      "outdoor": "{count} weather- and dust-resistant luminaires for façades, gardens and paths.",
+      "linear": "{count} linear luminaires with even light for offices and large areas.",
+      "magnet": "{count} magnetic track luminaires you can move anywhere along the track.",
+      "lampShade": "{count} table and floor lamps.",
+      "bronzeCollection": "{count} special-collection luminaires with bronze bodies: track, surface and recessed.",
+      "industrialLighting": "{count} industrial luminaires for production facilities, warehouses and car parks.",
+      "emergencyLighting": "{count} emergency and exit-sign luminaires: surface, pendant and recessed."
+    },
+    "productsTitle": "Products",
+    "productsLead": "{count} luminaires in {groups} product groups. Browse by group or search a product code directly.",
+    "groupsLabel": "Product groups",
+    "filters": "Filters",
+    "resultsHeading": "Products"
+  },
+  "notFound": {
+    "title": "We couldn't find that page.",
+    "lead": "The address may have changed or been removed. Search a product code or browse the product groups.",
+    "products": "Browse products",
+    "home": "Home"
+  },
+  "compare": {
+    "title": "The same space, with the right light.",
+    "lead": "With the luminaires off the space is flat and dim; with the right light it gains depth, warmth and direction. Drag the divider.",
+    "on": "Light on",
+    "off": "Light off",
+    "onAlt": "Restaurant with its pendants lit",
+    "offAlt": "The same restaurant with the lights off (representative)",
+    "handle": "Light on / off comparison",
+    "valueText": "{on} percent showing light on",
+    "note": "Representative comparison: the \"light off\" state was produced from the same photo by image processing."
+  },
+  "production": {
+    "title": "Light quality starts inside the luminaire.",
+    "lead": "Body, optics and LED source are chosen with the same quality approach. Every product's power, luminous flux and colour temperature are on its spec sheet; datasheets and drawings can be downloaded.",
+    "photoAlt": "MS 181 pendants in a café project",
+    "cri": {
+      "title": "{value} optics",
+      "text": "High colour-rendering LED sources that show colours naturally."
+    },
+    "criGeneric": {
+      "title": "Values on the sheet",
+      "text": "Power, luminous flux and colour temperature on every product page; datasheets to download."
+    },
+    "aluminium": {
+      "title": "Aluminium body",
+      "text": "Die-cast aluminium bodies with electrostatic powder coating across many series."
+    },
+    "macadam": {
+      "title": "{value}",
+      "text": "Consistent light tone across the project and comfortable glare control."
+    },
+    "macadamGeneric": {
+      "title": "One light colour",
+      "text": "2700, 3000, 4000 and 6500 K options; every luminaire in a project is specified in the same tone."
+    },
+    "ownProduction": {
+      "title": "Our own production",
+      "text": "One quality approach from production to sale, backed by product warranty."
+    }
+  },
+  "reasons": {
+    "title": "From production to project, one partner.",
+    "export": {
+      "title": "Exports to {value} countries",
+      "text": "Delivered to your project's country, with support on payment and logistics.",
+      "link": "Request a quote"
+    },
+    "project": {
+      "title": "Solutions for your project",
+      "text": "Chandeliers and pendants made to the size and form of the space, together with architects and project teams.",
+      "link": "Custom design projects"
+    },
+    "drawings": {
+      "title": "Documentation ready",
+      "text": "Datasheet, installation guide and 2D / 3D drawing files to download for every product.",
+      "link": "Browse products"
+    },
+    "ownProduction": {
+      "title": "Our own production",
+      "text": "Integrated production, strong technical infrastructure and product warranty, backed by experience built up since 2005.",
+      "link": "Our story"
+    }
+  },
+  "menu": {
+    "allProducts": "All products",
+    "allApplications": "All applications",
+    "certificates": "Certificates",
+    "count": "{count} products"
   }
 }

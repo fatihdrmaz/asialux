@@ -1,125 +1,120 @@
 import type { Config } from "tailwindcss";
-import plugin from "tailwindcss/plugin";
+
+/**
+ * Asialux — Yön A2 "Işık stüdyosu" tasarım tokenları.
+ * Değerlerin kaynağı app/globals.css içindeki CSS değişkenleri; burada yalnız adlandırılır.
+ * Kural ve gerekçeler: DESIGN.md.
+ *
+ * Renk:
+ *   paper   sayfa zemini (beyaz)
+ *   surface gri bant, footer, menü kapsülü
+ *   ink     metin ve birincil düğme; ink-50…950 nötr gri skala (soğuk grafit)
+ *   accent  logo camgöbeği — yalnız "nokta" (ok halkası, anahtar, odak halkası)
+ *   light   sıcak ışık — yalnız gerçek bir armatürün ışık efektlerinde
+ */
+/** CSS değişkenleri "R G B" kanalları tutar; böylece `bg-ink/40` gibi opaklık ekleri çalışır. */
+const c = (v: string) => `rgb(var(${v}) / <alpha-value>)`;
+
+const ink = {
+  50: c("--ink-50"),
+  100: c("--ink-100"),
+  200: c("--ink-200"),
+  300: c("--ink-300"),
+  400: c("--ink-400"),
+  500: c("--ink-500"),
+  600: c("--ink-600"),
+  700: c("--ink-700"),
+  800: c("--ink-800"),
+  900: c("--ink-900"),
+  950: c("--ink-950"),
+  DEFAULT: c("--ink-950"),
+};
 
 const config: Config = {
-  content: [
-    "./pages/**/*.{js,ts,jsx,tsx,mdx}",
-    "./components/**/*.{js,ts,jsx,tsx,mdx}",
-    "./app/**/*.{js,ts,jsx,tsx,mdx}",
-  ],
+  content: ["./components/**/*.{js,ts,jsx,tsx,mdx}", "./app/**/*.{js,ts,jsx,tsx,mdx}"],
   theme: {
     extend: {
       colors: {
-        primary: {
-          50: "#eff6ff",
-          100: "#dbeafe",
-          200: "#bfdbfe",
-          300: "#93c5fd",
-          400: "#60a5fa",
-          500: "#3b82f6",
-          600: "#1d4ed8",
-          700: "#1e40af",
-          800: "#1e3a8a",
-          900: "#172554",
+        paper: c("--paper"),
+        surface: c("--surface"),
+        ink,
+        muted: c("--ink-600"),
+        line: {
+          DEFAULT: c("--line"),
+          soft: c("--line-soft"),
+          strong: c("--line-strong"),
         },
-        dark: {
-          50: "#f6f6f6",
-          100: "#e7e7e7",
-          200: "#d1d1d1",
-          300: "#b0b0b0",
-          400: "#888888",
-          500: "#6d6d6d",
-          600: "#5d5d5d",
-          700: "#4f4f4f",
-          800: "#454545",
-          900: "#3d3d3d",
-          950: "#1a1a1a",
+        accent: {
+          DEFAULT: c("--accent"),
+          ink: c("--accent-ink"),
         },
-      },
-      spacing: {
-        section: "5rem",
-        "section-lg": "6rem",
+        success: c("--success"),
+        danger: c("--danger"),
+        light: {
+          DEFAULT: c("--light"),
+          soft: c("--light-soft"),
+        },
       },
       fontFamily: {
-        sans: ["var(--font-inter)", "system-ui", "sans-serif"],
-        display: ["var(--font-playfair)", "serif"],
+        sans: ["var(--font-sans)"],
+      },
+      fontSize: {
+        /* clamp: [boyut, { satır yüksekliği, harf aralığı }] — DESIGN.md › Typography */
+        display: ["clamp(2.75rem, 5.4vw, 5rem)", { lineHeight: "0.98", letterSpacing: "-0.035em" }],
+        headline: ["clamp(2rem, 3.6vw, 3.25rem)", { lineHeight: "1.02", letterSpacing: "-0.03em" }],
+        "headline-sm": ["clamp(1.5rem, 2.4vw, 2.25rem)", { lineHeight: "1.06", letterSpacing: "-0.025em" }],
+        figure: ["clamp(3rem, 5.4vw, 5.25rem)", { lineHeight: "1", letterSpacing: "-0.04em" }],
+        "title-lg": ["1.375rem", { lineHeight: "1.25", letterSpacing: "-0.02em" }],
+        fact: ["1.75rem", { lineHeight: "1.2", letterSpacing: "-0.02em" }],
+        title: ["1.0625rem", { lineHeight: "1.3", letterSpacing: "-0.01em" }],
+        body: ["1.0625rem", { lineHeight: "1.65" }],
+        article: ["1.125rem", { lineHeight: "1.75" }],
+        ui: ["0.9375rem", { lineHeight: "1.45" }],
+        "ui-sm": ["0.875rem", { lineHeight: "1.45" }],
+        label: ["0.8125rem", { lineHeight: "1.4" }],
+      },
+      spacing: {
+        gutter: "1.25rem",
+        "gutter-md": "2.5rem",
+        section: "5rem",
+        "section-lg": "7rem",
+        header: "4.75rem",
+      },
+      maxWidth: {
+        page: "1440px",
+        prose: "44ch",
+      },
+      borderRadius: {
+        tile: "22px",
+        card: "28px",
+        frame: "32px",
+      },
+      boxShadow: {
+        float: "0 24px 60px -24px rgba(15, 17, 21, 0.35)",
+        chip: "0 6px 16px -8px rgba(15, 17, 21, 0.4)",
+        menu: "0 18px 40px -20px rgba(15, 17, 21, 0.35)",
+        dialog: "0 30px 80px -30px rgba(15, 17, 21, 0.6)",
+        hairline: "0 1px 0 var(--line)",
+      },
+      transitionTimingFunction: {
+        "out-expo": "cubic-bezier(0.16, 1, 0.3, 1)",
       },
       keyframes: {
-        "fade-up": {
-          "0%": { opacity: "0", transform: "translateY(20px)" },
-          "100%": { opacity: "1", transform: "translateY(0)" },
-        },
         "fade-in": {
           "0%": { opacity: "0" },
           "100%": { opacity: "1" },
         },
-        "hero-zoom": {
-          "0%": { transform: "scale(1)" },
-          "100%": { transform: "scale(1.05)" },
+        "hotspot-pulse": {
+          "0%": { transform: "scale(1)", opacity: "0.55" },
+          "70%, 100%": { transform: "scale(2.4)", opacity: "0" },
         },
       },
       animation: {
-        "fade-up": "fade-up 0.6s ease-out forwards",
-        "fade-in": "fade-in 0.5s ease-out forwards",
-        "hero-zoom": "hero-zoom 20s ease-in-out infinite alternate",
+        "fade-in": "fade-in 0.4s cubic-bezier(0.16, 1, 0.3, 1) both",
+        "hotspot-pulse": "hotspot-pulse 2.6s cubic-bezier(0.16, 1, 0.3, 1) infinite",
       },
     },
   },
-  plugins: [
-    plugin(function ({ addComponents }) {
-      addComponents({
-        ".btn-primary": {
-          display: "inline-flex",
-          alignItems: "center",
-          justifyContent: "center",
-          paddingLeft: "2rem",
-          paddingRight: "2rem",
-          paddingTop: "1rem",
-          paddingBottom: "1rem",
-          backgroundColor: "#1d4ed8",
-          color: "#ffffff",
-          borderRadius: "0.5rem",
-          fontWeight: "600",
-          transitionProperty: "all",
-          transitionDuration: "300ms",
-          boxShadow: "0 10px 15px -3px rgba(29, 78, 216, 0.5)",
-          "&:hover": {
-            backgroundColor: "#1e40af",
-            transform: "scale(1.05)",
-            boxShadow: "0 20px 25px -5px rgba(29, 78, 216, 0.4), 0 0 0 1px rgba(255,255,255,0.1)",
-          },
-        },
-        ".btn-ghost": {
-          display: "inline-flex",
-          alignItems: "center",
-          justifyContent: "center",
-          paddingLeft: "2rem",
-          paddingRight: "2rem",
-          paddingTop: "1rem",
-          paddingBottom: "1rem",
-          backgroundColor: "rgba(255, 255, 255, 0.1)",
-          backdropFilter: "blur(4px)",
-          color: "#ffffff",
-          borderRadius: "0.5rem",
-          fontWeight: "600",
-          border: "1px solid rgba(255, 255, 255, 0.2)",
-          transitionProperty: "all",
-          transitionDuration: "300ms",
-          "&:hover": {
-            backgroundColor: "rgba(255, 255, 255, 0.25)",
-            borderColor: "rgba(255, 255, 255, 0.4)",
-            transform: "translateY(-1px)",
-          },
-        },
-        ".card-hover": {
-          transitionProperty: "all",
-          transitionDuration: "300ms",
-          "&:hover": {
-            boxShadow: "0 25px 50px -12px rgba(29, 78, 216, 0.15), 0 0 0 1px rgba(29, 78, 216, 0.08)",
-          },
-        },
-      });
-    }),
-  ],
+  plugins: [],
 };
 export default config;

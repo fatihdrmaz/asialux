@@ -1,0 +1,106 @@
+{
+  "desktop": {
+    "title": "Masialux | Mimari Aydınlatma",
+    "bodyBg": "rgb(250, 249, 246)",
+    "htmlBg": "rgb(250, 249, 246)",
+    "h1": {
+      "font": "\"Plus Jakarta Sans\", sans-serif",
+      "size": "51.12px",
+      "weight": "700",
+      "ls": "-1.7892px",
+      "tt": "none",
+      "color": "rgb(20, 22, 26)",
+      "text": "Işığın KontrolüSizin Elinizde."
+    },
+    "h2": {
+      "font": "\"Plus Jakarta Sans\", sans-serif",
+      "size": "51.12px",
+      "weight": "700",
+      "ls": "-1.7892px",
+      "tt": "none",
+      "color": "rgb(20, 22, 26)",
+      "text": "Çalışma AlanlarınaZarif Geometri."
+    },
+    "p": {
+      "font": "Inter, sans-serif",
+      "size": "16.56px",
+      "weight": "400",
+      "ls": "normal",
+      "tt": "none",
+      "color": "rgb(93, 98, 112)",
+      "text": "3D tasarım aracımızla oda ölçülerinizi girin, tavana magnet "
+    },
+    "navA": {
+      "font": "Inter, sans-serif",
+      "size": "16px",
+      "weight": "400",
+      "ls": "normal",
+      "tt": "none",
+      "color": "rgb(18, 19, 22)",
+      "text": ""
+    },
+    "biggest": [
+      {
+        "font": "Inter, sans-serif",
+        "size": "66.24px",
+        "weight": "800",
+        "ls": "-2.6496px",
+        "tt": "none",
+        "color": "rgb(18, 19, 22)",
+        "text": "2005"
+      },
+      {
+        "font": "Inter, sans-serif",
+        "size": "66.24px",
+        "weight": "800",
+        "ls": "-2.6496px",
+        "tt": "none",
+        "color": "rgb(18, 19, 22)",
+        "text": "430+"
+      },
+      {
+        "font": "\"Plus Jakarta Sans\", sans-serif",
+        "size": "51.12px",
+        "weight": "700",
+        "ls": "-1.7892px",
+        "tt": "none",
+        "color": "rgb(20, 22, 26)",
+        "text": "Işığın Kontrolü"
+      }
+    ],
+    "fonts": [
+      [
+        "Inter",
+        264
+      ],
+      [
+        "Outfit",
+        15
+      ],
+      [
+        "\"Cormorant Garamond\"",
+        12
+      ],
+      [
+        "\"Plus Jakarta Sans\"",
+        4
+      ]
+    ],
+    "videos": 0,
+    "iframes": [],
+    "libs": {
+      "gsap": false,
+      "ScrollTrigger": false,
+      "lenis": false,
+      "locomotive": false,
+      "swiper": false,
+      "slick": false,
+      "splide": false,
+      "owl": false,
+      "aos": false,
+      "framer": false
+    },
+    "headerPos": null,
+    "docHeight": 9901
+  }
+}

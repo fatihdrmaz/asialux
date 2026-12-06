@@ -2,15 +2,8 @@
 
 import { useState } from "react";
 import { useTranslations } from "next-intl";
-import { Palette } from "lucide-react";
 
-/** Işık sıcaklığına göre yaklaşık renk (görsel swatch) */
-const KELVIN_COLORS: Record<number, string> = {
-  2700: "#f0d8a8",
-  3000: "#f5e6c8",
-  4000: "#e8e4d9",
-  6500: "#e0e6f0",
-};
+import { BODY_COLORS, KELVIN_COLORS, RAL_SWATCH } from "@/lib/swatches";
 
 interface BodyOption {
   label: string;
@@ -27,10 +20,33 @@ interface ProductColorOptionsProps {
   lightColorOptions?: LightOption[];
 }
 
-export default function ProductColorOptions({
-  bodyColorOptions = [],
-  lightColorOptions = [],
-}: ProductColorOptionsProps) {
+function Swatch({
+  selected,
+  label,
+  onClick,
+  style,
+  className = "",
+}: {
+  selected: boolean;
+  label: string;
+  onClick: () => void;
+  style?: React.CSSProperties;
+  className?: string;
+}) {
+  return (
+    <button type="button" onClick={onClick} aria-pressed={selected} className="group flex flex-col items-center gap-2">
+      <span
+        className={`h-9 w-9 rounded-full ring-1 ring-inset ring-black/10 outline outline-1 outline-offset-[3px] transition-[outline-color] duration-300 ${
+          selected ? "outline-ink" : "outline-transparent group-hover:outline-ink-300"
+        } ${className}`}
+        style={style}
+      />
+      <span className={`text-label ${selected ? "text-ink" : "text-ink-600"}`}>{label}</span>
+    </button>
+  );
+}
+
+export default function ProductColorOptions({ bodyColorOptions = [], lightColorOptions = [] }: ProductColorOptionsProps) {
   const t = useTranslations("productDetail");
   const [selectedBody, setSelectedBody] = useState<string | null>(null);
   const [selectedLight, setSelectedLight] = useState<string | null>(null);
@@ -38,83 +54,43 @@ export default function ProductColorOptions({
   if (bodyColorOptions.length === 0 && lightColorOptions.length === 0) return null;
 
   return (
-    <div className="space-y-8">
+    <div className="grid gap-8 sm:grid-cols-2">
       {bodyColorOptions.length > 0 && (
-      <div>
-        <h3 className="text-sm font-semibold text-dark-800 mb-3">
-          {t("bodyColorOptionsTitle")}
-        </h3>
-        <div className="flex flex-wrap gap-4">
-          {bodyColorOptions.map((opt) => (
-            <button
-              key={opt.value}
-              type="button"
-              onClick={() => setSelectedBody(selectedBody === opt.value ? null : opt.value)}
-              className="flex flex-col items-center gap-2 group"
-              aria-pressed={selectedBody === opt.value}
-            >
-              <span
-                className={`w-10 h-10 rounded-full border-2 flex items-center justify-center transition-all ${
-                  selectedBody === opt.value
-                    ? "ring-2 ring-primary-500 ring-offset-2 border-primary-600"
-                    : "border-gray-300 group-hover:border-gray-400"
-                } ${
-                  opt.value === "black"
-                    ? "bg-gray-900"
-                    : opt.value === "white"
-                      ? "bg-white"
-                      : opt.value === "copper"
-                        ? "bg-[#b87333]"
-                        : opt.value === "gold"
-                          ? "bg-[#d4af37]"
-                          : opt.value === "silver"
-                            ? "bg-[#c0c0c0]"
-                            : "bg-gradient-to-br from-red-400 via-yellow-400 to-blue-500"
-                }`}
-              >
-                {opt.value === "ral" && (
-                  <Palette className="w-5 h-5 text-white drop-shadow-md" />
-                )}
-              </span>
-              <span className="text-xs font-medium text-dark-700">{opt.label}</span>
-            </button>
-          ))}
+        <div>
+          <h2 className="text-label font-medium text-ink-600">{t("bodyColorOptionsTitle")}</h2>
+          <div className="mt-4 flex flex-wrap gap-4">
+            {bodyColorOptions.map((opt) => (
+              <Swatch
+                key={opt.value}
+                label={opt.label}
+                selected={selectedBody === opt.value}
+                onClick={() => setSelectedBody(selectedBody === opt.value ? null : opt.value)}
+                style={
+                  opt.value === "ral"
+                    ? { background: RAL_SWATCH }
+                    : { backgroundColor: BODY_COLORS[opt.value] }
+                }
+              />
+            ))}
+          </div>
         </div>
-      </div>
       )}
 
       {lightColorOptions.length > 0 && (
-      <div>
-        <h3 className="text-sm font-semibold text-dark-800 mb-3">
-          {t("lightColorOptionsTitle")}
-        </h3>
-        <div className="flex flex-wrap gap-4">
-          {lightColorOptions.map((opt) => (
-            <button
-              key={opt.kelvin}
-              type="button"
-              onClick={() =>
-                setSelectedLight(selectedLight === opt.label ? null : opt.label)
-              }
-              className="flex flex-col items-center gap-2 group"
-              aria-pressed={selectedLight === opt.label}
-            >
-              <span
-                className={`w-10 h-10 rounded-full border-2 flex items-center justify-center transition-all ${
-                  selectedLight === opt.label
-                    ? "ring-2 ring-primary-500 ring-offset-2 border-primary-600"
-                    : "border-gray-300 group-hover:border-gray-400"
-                }`}
-                style={{
-                  backgroundColor: KELVIN_COLORS[opt.kelvin] ?? "#e8e4d9",
-                  boxShadow: "inset 0 0 0 1px rgba(0,0,0,0.06)",
-                }}
+        <div>
+          <h2 className="text-label font-medium text-ink-600">{t("lightColorOptionsTitle")}</h2>
+          <div className="mt-4 flex flex-wrap gap-4">
+            {lightColorOptions.map((opt) => (
+              <Swatch
+                key={opt.kelvin}
+                label={opt.label}
+                selected={selectedLight === opt.label}
+                onClick={() => setSelectedLight(selectedLight === opt.label ? null : opt.label)}
+                style={{ backgroundColor: KELVIN_COLORS[opt.kelvin] ?? "#efece4" }}
               />
-              <span className="text-xs font-medium text-dark-700">{opt.label}</span>
-            </button>
-          ))}
+            ))}
+          </div>
         </div>
-      </div>
       )}
     </div>
   );

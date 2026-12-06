@@ -1,33 +1,30 @@
 "use client";
 
-import { useState } from "react";
 import { MessageCircle } from "lucide-react";
+import { useTranslations } from "next-intl";
 import { useWhatsAppMessage, DEFAULT_MESSAGE } from "@/contexts/WhatsAppMessageContext";
 
 const WHATSAPP_NUMBER = "905337816505";
 
 export default function WhatsAppButton() {
-  const [hovered, setHovered] = useState(false);
+  const t = useTranslations("home");
   const ctx = useWhatsAppMessage();
   const message = ctx?.message ?? DEFAULT_MESSAGE;
   const url = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
+  const label = t("ctaWhatsApp");
 
   return (
     <a
       href={url}
       target="_blank"
       rel="noopener noreferrer"
-      onMouseEnter={() => setHovered(true)}
-      onMouseLeave={() => setHovered(false)}
-      className="fixed bottom-6 right-6 z-[90] flex items-center gap-3 rounded-full bg-[#25D366] text-white shadow-lg shadow-[#25D366]/40 hover:shadow-xl hover:scale-105 transition-all duration-300 p-4"
-      aria-label="WhatsApp ile iletişime geç"
+      aria-label={label}
+      className="group fixed bottom-5 end-5 z-[90] flex items-center gap-2 rounded-full bg-[#25D366] p-3.5 text-paper shadow-[0_10px_30px_-10px_rgba(28,26,24,0.55)] transition-[padding] duration-500 ease-out-expo hover:pe-5 md:bottom-7 md:end-7"
     >
-      {hovered && (
-        <span className="text-sm font-medium whitespace-nowrap animate-in fade-in slide-in-from-right-2 duration-200">
-          Bize yazın
-        </span>
-      )}
-      <MessageCircle className="w-7 h-7 shrink-0" />
+      <MessageCircle className="h-6 w-6 shrink-0" aria-hidden />
+      <span className="max-w-0 overflow-hidden whitespace-nowrap text-ui-sm font-medium opacity-0 transition-[max-width,opacity] duration-500 ease-out-expo group-hover:max-w-[12rem] group-hover:opacity-100">
+        {label}
+      </span>
     </a>
   );
 }

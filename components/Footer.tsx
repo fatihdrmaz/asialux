@@ -1,128 +1,92 @@
 "use client";
 
+/** Site footer: `surface` gri zemin; marka + iletişim, ürün grupları, kurumsal bağlantılar. */
 import Link from "next/link";
-import { useTranslations, useLocale } from "next-intl";
-import { Mail, Phone, MapPin, Instagram, Facebook, Linkedin } from "lucide-react";
-import { PRODUCT_CATEGORY_IDS } from "@/data/products";
+import Image from "next/image";
+import { useLocale, useTranslations } from "next-intl";
+import { ArrowUpRight } from "lucide-react";
+import { CATEGORIES } from "@/data/categories";
+import { CONTACT, NAV, SOCIAL } from "@/data/site";
+import { localePath } from "@/lib/paths";
 
-/** Kategori id (slug) → products.* çeviri anahtarı (camelCase) */
-function categoryIdToTranslationKey(id: string): string {
-  return id
-    .split("-")
-    .map((word, i) => (i === 0 ? word : word.charAt(0).toUpperCase() + word.slice(1)))
-    .join("");
-}
+const linkCls = "text-ink-700 transition-colors hover:text-ink hover:underline";
 
 export default function Footer() {
   const t = useTranslations("footer");
-  const tProducts = useTranslations("products");
+  const tn = useTranslations("nav");
+  const tp = useTranslations("products");
   const locale = useLocale();
+  const lp = (p: string) => localePath(locale, p);
 
   return (
-    <footer className="bg-dark-950 text-white mt-20">
-      <div className="container mx-auto px-4 py-12">
-        <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
-          {/* Brand */}
-          <div className="col-span-1 md:col-span-2">
-            <h3 className="text-2xl font-display font-bold mb-4">ASIALUX</h3>
-            <p className="text-gray-400 mb-4 max-w-md">
-              {t("description")}
-            </p>
-            <div className="flex space-x-4">
-              <a
-                href="https://instagram.com/asialux"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-gray-400 hover:text-white transition-colors"
-              >
-                <Instagram className="w-5 h-5" />
-              </a>
-              <a
-                href="https://facebook.com/asialux"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-gray-400 hover:text-white transition-colors"
-              >
-                <Facebook className="w-5 h-5" />
-              </a>
-              <a
-                href="https://linkedin.com/company/asialux"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-gray-400 hover:text-white transition-colors"
-              >
-                <Linkedin className="w-5 h-5" />
-              </a>
-            </div>
-          </div>
+    <footer className="bg-surface">
+      <div className="container-page grid gap-12 pb-12 pt-16 md:grid-cols-12 md:pt-20">
+        <div className="md:col-span-4">
+          <Image src="/images/logo-w.webp" alt="Asialux" width={405} height={70} className="h-8 w-auto" />
+          <p className="mt-5 max-w-xs text-ui leading-relaxed text-ink-600">{t("description")}</p>
+          <address className="mt-6 space-y-1.5 text-ui not-italic">
+            <a href={CONTACT.phoneHref} className={`tabular block ${linkCls}`}>
+              <span dir="ltr">{CONTACT.phone}</span>
+            </a>
+            <a href={CONTACT.mobileHref} className={`tabular block ${linkCls}`}>
+              <span dir="ltr">{CONTACT.mobile}</span>
+            </a>
+            <a href={`mailto:${CONTACT.email}`} className={`block ${linkCls}`}>
+              {CONTACT.email}
+            </a>
+            <p className="whitespace-pre-line pt-2 leading-relaxed text-ink-600">{t("addressValue")}</p>
+          </address>
+        </div>
 
-          {/* Company / Quick Links */}
-          <div>
-            <h4 className="font-semibold mb-4">{t("about")}</h4>
-            <ul className="space-y-2 text-gray-400">
-              <li>
-                <Link href={locale === 'tr' ? '/about' : `/${locale}/about`} className="hover:text-white transition-colors">
-                  {t("about")}
+        <nav className="md:col-span-5" aria-labelledby="footer-products">
+          <h2 id="footer-products" className="text-label font-medium text-ink-600">
+            {t("products")}
+          </h2>
+          <ul className="mt-4 grid grid-cols-2 gap-x-6 gap-y-2.5 text-ui">
+            {CATEGORIES.map((c) => (
+              <li key={c.id}>
+                <Link href={lp(`/products/${c.id}`)} className={linkCls}>
+                  {tp(c.key as never)}
                 </Link>
               </li>
-              <li>
-                <Link href={locale === 'tr' ? '/blog' : `/${locale}/blog`} className="hover:text-white transition-colors">
-                  {t("blog")}
-                </Link>
-              </li>
-            </ul>
-          </div>
+            ))}
+          </ul>
+        </nav>
 
-          {/* Products */}
-          <div>
-            <h4 className="font-semibold mb-4">{t("products")}</h4>
-            <ul className="space-y-2 text-gray-400">
-              {PRODUCT_CATEGORY_IDS.map((categoryId) => {
-                const productHref = locale === "tr" ? `/products/${categoryId}` : `/${locale}/products/${categoryId}`;
-                const labelKey = categoryIdToTranslationKey(categoryId);
-                return (
-                  <li key={categoryId}>
-                    <Link href={productHref} className="hover:text-white transition-colors">
-                      {tProducts(labelKey as any)}
-                    </Link>
-                  </li>
-                );
-              })}
+        <div className="grid gap-10 sm:grid-cols-2 md:col-span-3 md:grid-cols-1">
+          <nav aria-labelledby="footer-company">
+            <h2 id="footer-company" className="text-label font-medium text-ink-600">
+              {t("company")}
+            </h2>
+            <ul className="mt-4 space-y-2.5 text-ui">
+              {NAV.filter((n) => n.href !== "/products").map((n) => (
+                <li key={n.href}>
+                  <Link href={lp(n.href)} className={linkCls}>
+                    {tn(n.key)}
+                  </Link>
+                </li>
+              ))}
             </ul>
-          </div>
-
-          {/* Contact */}
+          </nav>
           <div>
-            <h4 className="font-semibold mb-4">{t("contact")}</h4>
-            <ul className="space-y-3 text-gray-400">
-              <li className="flex items-start space-x-2">
-                <MapPin className="w-5 h-5 mt-0.5 flex-shrink-0" />
-                <span className="whitespace-pre-line">{t("addressValue")}</span>
-              </li>
-              <li className="flex items-center space-x-2">
-                <Phone className="w-5 h-5 flex-shrink-0" />
-                <div className="flex flex-col gap-1">
-                  <a href="tel:+902122440605" className="hover:text-white transition-colors">
-                    {t("phoneValue1")}
+            <h2 className="text-label font-medium text-ink-600">{t("follow")}</h2>
+            <ul className="mt-4 space-y-2.5 text-ui">
+              {SOCIAL.map((s) => (
+                <li key={s.label}>
+                  <a href={s.href} target="_blank" rel="noopener noreferrer" className={`inline-flex items-center gap-1 ${linkCls}`}>
+                    {s.label}
+                    <ArrowUpRight className="h-3.5 w-3.5" aria-hidden />
                   </a>
-                  <a href="tel:+905337816505" className="hover:text-white transition-colors">
-                    {t("phoneValue2")}
-                  </a>
-                </div>
-              </li>
-              <li className="flex items-center space-x-2">
-                <Mail className="w-5 h-5 flex-shrink-0" />
-                <a href="mailto:bilgi@asialux.com.tr" className="hover:text-white transition-colors">
-                  {t("emailValue")}
-                </a>
-              </li>
+                </li>
+              ))}
             </ul>
           </div>
         </div>
-
-        <div className="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400">
-          <p>&copy; {new Date().getFullYear()} ASIALUX. {t("rights")}</p>
-        </div>
+      </div>
+      <div className="container-page">
+        <p className="border-t border-line py-6 text-label text-ink-600">
+          © {new Date().getFullYear()} Asialux. {t("rights")}
+        </p>
       </div>
     </footer>
   );

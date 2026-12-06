@@ -1,0 +1,102 @@
+{
+  "desktop": {
+    "title": "Flos Official Online Store | Contemporary Lighting and Decorative Lights",
+    "bodyBg": "rgb(255, 255, 255)",
+    "htmlBg": "rgba(0, 0, 0, 0)",
+    "h1": {
+      "font": "AvenirLTStd, Arial, sans-serif",
+      "size": "14px",
+      "weight": "400",
+      "ls": "normal",
+      "tt": "none",
+      "color": "rgb(255, 255, 255)",
+      "text": "Flos Official Shop"
+    },
+    "h2": {
+      "font": "AvenirLTStd, Arial, sans-serif",
+      "size": "25px",
+      "weight": "600",
+      "ls": "normal",
+      "tt": "none",
+      "color": "rgb(0, 0, 0)",
+      "text": "Table"
+    },
+    "p": {
+      "font": "\"Avenir LT Std Otf\"",
+      "size": "16px",
+      "weight": "400",
+      "ls": "0.5px",
+      "tt": "none",
+      "color": "rgb(20, 20, 20)",
+      "text": "Flos S.p.A. use functional, analytical, profiling and market"
+    },
+    "navA": {
+      "font": "AvenirLTStd, Arial, sans-serif",
+      "size": "14px",
+      "weight": "600",
+      "ls": "0.5px",
+      "tt": "none",
+      "color": "rgb(255, 255, 255)",
+      "text": "Professional Space"
+    },
+    "biggest": [
+      {
+        "font": "AvenirLTStd, Arial, sans-serif",
+        "size": "80px",
+        "weight": "800",
+        "ls": "normal",
+        "tt": "none",
+        "color": "rgb(255, 255, 255)",
+        "text": "Give the Gift of Design"
+      },
+      {
+        "font": "AvenirLTStd, Arial, sans-serif",
+        "size": "80px",
+        "weight": "800",
+        "ls": "normal",
+        "tt": "none",
+        "color": "rgb(255, 255, 255)",
+        "text": "Design to Give"
+      },
+      {
+        "font": "AvenirLTStd, Arial, sans-serif",
+        "size": "80px",
+        "weight": "800",
+        "ls": "normal",
+        "tt": "none",
+        "color": "rgb(255, 255, 255)",
+        "text": "Foglio Small and Quarto Small"
+      }
+    ],
+    "fonts": [
+      [
+        "\"Avenir LT Std Otf\"",
+        592
+      ],
+      [
+        "AvenirLTStd",
+        352
+      ]
+    ],
+    "videos": 0,
+    "iframes": [
+      "https://player.vimeo.com/video/1241222818?title=0&portrait=0",
+      "https://player.vimeo.com/video/1241222512?title=0&portrait=0",
+      ""
+    ],
+    "libs": {
+      "gsap": false,
+      "ScrollTrigger": false,
+      "lenis": false,
+      "locomotive": false,
+      "swiper": false,
+      "slick": false,
+      "splide": false,
+      "owl": false,
+      "aos": false,
+      "framer": false
+    },
+    "headerPos": "fixed bg rgba(0, 0, 0, 0) h 110",
+    "docHeight": 7562
+  }
+}

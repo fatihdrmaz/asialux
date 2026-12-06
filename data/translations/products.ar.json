@@ -1,0 +1,8374 @@
+{
+ "150 V altında acil aydınlatma, 185 V üzerinde şarj": {
+  "text": "إضاءة الطوارئ تحت 150 V، والشحن فوق 185 V",
+  "status": "machine",
+  "field": "spec",
+  "codes": [
+   "MX 100",
+   "MX 101",
+   "MX 102",
+   "MX 103",
+   "MX 104",
+   "MX 105",
+   "MX 106",
+   "MX 200",
+   "MX 201",
+   "MX 202",
+   "MX 203",
+   "MX 204",
+   "MX 205",
+   "MX 206",
+   "MX 300",
+   "MX 301",
+   "MX 302",
+   "MX 303",
+   "MX 304",
+   "MX 305",
+   "MX 306"
+  ]
+ },
+ "15W – 20W seçenekleriyle": {
+  "text": "خيارات 15W – 20W",
+  "status": "machine",
+  "field": "spec",
+  "codes": [
+   "MR 1010-85",
+   "MR 1020-85",
+   "MD 1001-100"
+  ]
+ },
+ "1615 lm – 2380 lm seçenekleriyle": {
+  "text": "خيارات 1615 lm – 2380 lm",
+  "status": "machine",
+  "field": "spec",
+  "codes": [
+   "MR 1010-85",
+   "MR 1020-85"
+  ]
+ },
+ "20W – 27W seçenekleriyle": {
+  "text": "خيارات 20W – 27W",
+  "status": "machine",
+  "field": "spec",
+  "codes": [
+   "MR 1020-100",
+   "MR 1030-100"
+  ]
+ },
+ "20W – 27W – 38W seçenekleriyle": {
+  "text": "خيارات 20W – 27W – 38W",
+  "status": "machine",
+  "field": "spec",
+  "codes": [
+   "MR 1020-118"
+  ]
+ },
+ "2380 lm – 3150 lm seçenekleriyle": {
+  "text": "خيارات 2380 lm – 3150 lm",
+  "status": "machine",
+  "field": "spec",
+  "codes": [
+   "MR 1020-100",
+   "MR 1030-100"
+  ]
+ },
+ "2380 lm – 3150 lm – 4150 lm seçenekleriyle": {
+  "text": "خيارات 2380 lm – 3150 lm – 4150 lm",
+  "status": "machine",
+  "field": "spec",
+  "codes": [
+   "MR 1020-118"
+  ]
+ },
+ "24 saat": {
+  "text": "24 ساعة",
+  "status": "machine",
+  "field": "spec",
+  "codes": [
+   "MX 100",
+   "MX 101",
+   "MX 102",
+   "MX 103",
+   "MX 104",
+   "MX 105",
+   "MX 106",
+   "MX 200",
+   "MX 201",
+   "MX 202",
+   "MX 203",
+   "MX 204",
+   "MX 205",
+   "MX 206",
+   "MX 300",
+   "MX 301",
+   "MX 302",
+   "MX 303",
+   "MX 304",
+   "MX 305",
+   "MX 306"
+  ]
+ },
+ "285 V'a kadar dalgalanmalara dayanıklı": {
+  "text": "يتحمّل التذبذبات حتى 285 V",
+  "status": "machine",
+  "field": "spec",
+  "codes": [
+   "MX 100",
+   "MX 101",
+   "MX 102",
+   "MX 103",
+   "MX 104",
+   "MX 105",
+   "MX 106",
+   "MX 200",
+   "MX 201",
+   "MX 202",
+   "MX 203",
+   "MX 204",
+   "MX 205",
+   "MX 206",
+   "MX 300",
+   "MX 301",
+   "MX 302",
+   "MX 303",
+   "MX 304",
+   "MX 305",
+   "MX 306"
+  ]
+ },
+ "2D ÇİZİM": {
+  "text": "رسم 2D",
+  "status": "machine",
+  "field": "download",
+  "codes": [
+   "MR 1002",
+   "MR 1010-100",
+   "MR 1010-85",
+   "MR 1020-100",
+   "MR 1020-118",
+   "MR 1020-60",
+   "MR 1020-85",
+   "MR 1030-100",
+   "MR 1030-85",
+   "MR 1040",
+   "MR 1050-60",
+   "MR 1060",
+   "MR 301",
+   "MR 307",
+   "MR 418",
+   "MR 418-1",
+   "MR 418-2",
+   "MR 421",
+   "MR 423",
+   "MR 425-100",
+   "MR 425-118",
+   "MR 425-85",
+   "MR 501",
+   "MR 502",
+   "MR 601-100",
+   "MR 601-118",
+   "MR 602-100",
+   "MR 701-100",
+   "MR 701-85",
+   "MR 801-100",
+   "MR 801-85",
+   "MR 802-100",
+   "MR 802-85",
+   "MS 1000-118",
+   "MS 1000-150",
+   "MS 1000-85",
+   "MS 500-1",
+   "MS 500-2",
+   "MS 500-3",
+   "MS 605-100",
+   "MS 605-118",
+   "MS 605-60",
+   "MS 612-1-100",
+   "MS 612-1-118",
+   "MS 612-1-60",
+   "MS 612-1-85",
+   "MS 612-2-100",
+   "MS 612-2-118",
+   "MS 612-2-60",
+   "MS 612-2-85",
+   "MS 612-3-118",
+   "MS 612-3-60",
+   "MS 613",
+   "MS 614",
+   "MS 615",
+   "MS 615-1",
+   "MS 616-1",
+   "MS 616-2",
+   "MS 617-1",
+   "MS 617-2",
+   "MS 624",
+   "MS 630",
+   "MS 650",
+   "MS 700-110",
+   "MS 700-130",
+   "MS 700-70",
+   "MS 700-90",
+   "MS 701-110",
+   "MS 701-70",
+   "MS 701-90",
+   "MS 702",
+   "MD 010",
+   "MD 011",
+   "MD 1000-100",
+   "MD 1000-60",
+   "MD 1000-85",
+   "MD 1001-100",
+   "MD 1001-60",
+   "MD 1001-85",
+   "MD 101-1-100",
+   "MD 101-1-118",
+   "MD 101-1-60",
+   "MD 101-1-85",
+   "MD 101-2-100",
+   "MD 101-2-118",
+   "MD 101-2-60",
+   "MD 101-2-85",
+   "MD 101-3-118",
+   "MD 102-1-100",
+   "MD 102-1-118",
+   "MD 102-1-60",
+   "MD 102-1-85",
+   "MD 104",
+   "MD 105",
+   "MD 107-1-118",
+   "MD 107-2-118",
+   "MD 110-1-118",
+   "MD 110-1-60",
+   "MD 110-2-118",
+   "MD 110-2-60",
+   "MD 110-3-118",
+   "MD 110-3-60",
+   "MD 119-1-100",
+   "MD 119-1-118",
+   "MD 119-1-60",
+   "MD 119-1-85",
+   "MD 119-2-100",
+   "MD 119-2-118",
+   "MD 119-2-60",
+   "MD 119-2-85",
+   "MD 119-3-60",
+   "MD 121-1-60",
+   "MD 121-2-60",
+   "MD 121-3-60",
+   "MD 122-1-60",
+   "MD 122-118",
+   "MD 122-2-60",
+   "MD 122-3-60",
+   "MD 123-1-60",
+   "MD 125-100",
+   "MD 125-118",
+   "MD 125-60",
+   "MD 126",
+   "MD 128-1-60",
+   "MD 129-1-60",
+   "MD 130-60",
+   "MD 131-1-118",
+   "MD 131-2-118",
+   "MD 131-3-118",
+   "MD 140",
+   "MD 141",
+   "MD 151-1",
+   "MD 151-2",
+   "MD 151-3",
+   "MD 151-4",
+   "MD 151-5",
+   "MD 151-6",
+   "MD 160-1-100",
+   "MD 160-1-118",
+   "MD 160-1-60",
+   "MD 160-1-85",
+   "MD 161-1-100",
+   "MD 161-1-118",
+   "MD 161-1-85",
+   "MD 164-55",
+   "MD 165-55",
+   "MD 170",
+   "MD 171",
+   "MD 200-1-60",
+   "MD 200-2-60",
+   "MD 601-1-100",
+   "MD 603",
+   "MD 604",
+   "MD 616-1",
+   "MD 616-2",
+   "MD 617-1",
+   "MD 621-4",
+   "MD 621-7",
+   "MD 622-1",
+   "MD 622-3",
+   "MD 622-4",
+   "MD 622-5",
+   "MD 710-1-115",
+   "MD 710-2-170",
+   "MD 710-3-225",
+   "MD 800-185",
+   "MD 801-190",
+   "MD 900-100",
+   "MD 900-60",
+   "MD 900-85",
+   "MD 901-1-60",
+   "MD 901-100",
+   "MD 901-2-100",
+   "MD 901-2-60",
+   "MD 901-2-85",
+   "MD 901-85",
+   "MD 902-100",
+   "MD 902-60",
+   "MD 902-85",
+   "MD 903-100",
+   "MD 903-60",
+   "MD 903-85",
+   "MD 150-1",
+   "MD 150-2",
+   "MD 150-3",
+   "MD 150-4",
+   "MD 150-5",
+   "MD 150-6",
+   "MD 1002",
+   "MD 1003",
+   "MS 503-400",
+   "MS 503-500",
+   "MS 503-600",
+   "MS 504-500",
+   "MS 504-600",
+   "MS 504-700",
+   "MS 622",
+   "MS 623",
+   "MS 660",
+   "MS 670",
+   "MRM 100",
+   "MRM 101",
+   "MRM 102-1",
+   "MRM 102-2",
+   "MRM 102-3",
+   "MRM 102-4",
+   "MRM 103-3",
+   "MRM 103-4",
+   "MRM 104",
+   "MRM 105",
+   "MRM 300-60",
+   "mrm 102-5",
+   "mrm 106",
+   "mrm 107",
+   "mrm 109",
+   "MO 110",
+   "MO 111",
+   "MO 112",
+   "MO 113",
+   "MO 114",
+   "MO 120",
+   "MO 130",
+   "MO 131",
+   "MO 132",
+   "MO 133",
+   "MO 134",
+   "MO 135",
+   "MO 136",
+   "MO 201",
+   "MO 202",
+   "MO 203",
+   "MO 204",
+   "MO 204-1",
+   "MO 205",
+   "MO 206",
+   "MO 207",
+   "MO 208",
+   "MO 209",
+   "MO 209-1",
+   "MO 210",
+   "MO 210-1",
+   "MO 211",
+   "MO 212",
+   "MO 213",
+   "MO 214",
+   "MO 215",
+   "MO 216",
+   "MO 217",
+   "MO 218",
+   "MO 219",
+   "MO 220",
+   "MO 221",
+   "MO 222",
+   "MO 223",
+   "MO 224",
+   "MO 225",
+   "MO 226",
+   "MO 227",
+   "MO 228",
+   "MO 229",
+   "MO 230",
+   "MO 231",
+   "MO 232",
+   "MO 233",
+   "MO 234",
+   "MO 235",
+   "MO 236",
+   "MO 237",
+   "MO 238",
+   "MO 239",
+   "MO 240",
+   "MO 241",
+   "MO 242",
+   "MO 243",
+   "MO 244",
+   "MO 245",
+   "MO 246",
+   "MO 247",
+   "MO 248",
+   "MO 248-2",
+   "MO 248-3",
+   "MO 249-1",
+   "MO 249-2",
+   "MO 249-3",
+   "MO 250-1",
+   "MO 250-2",
+   "MO 250-3"
+  ]
+ },
+ "3D ÇİZİM": {
+  "text": "رسم 3D",
+  "status": "machine",
+  "field": "download",
+  "codes": [
+   "MR 1002",
+   "MR 1010-100",
+   "MR 1010-85",
+   "MR 1020-100",
+   "MR 1020-118",
+   "MR 1020-60",
+   "MR 1020-85",
+   "MR 1030-100",
+   "MR 1030-85",
+   "MR 1040",
+   "MR 1050-60",
+   "MR 301",
+   "MR 307",
+   "MR 418",
+   "MR 418-1",
+   "MR 418-2",
+   "MR 421",
+   "MR 423",
+   "MR 425-100",
+   "MR 425-118",
+   "MR 425-85",
+   "MR 501",
+   "MR 502",
+   "MR 601-100",
+   "MR 601-118",
+   "MR 602-100",
+   "MR 701-100",
+   "MR 701-85",
+   "MR 801-100",
+   "MR 801-85",
+   "MR 802-100",
+   "MR 802-85",
+   "MS 1000-118",
+   "MS 1000-150",
+   "MS 1000-85",
+   "MS 500-1",
+   "MS 500-2",
+   "MS 500-3",
+   "MS 605-100",
+   "MS 605-118",
+   "MS 605-60",
+   "MS 612-1-100",
+   "MS 612-1-118",
+   "MS 612-1-60",
+   "MS 612-1-85",
+   "MS 612-2-100",
+   "MS 612-2-118",
+   "MS 612-2-60",
+   "MS 612-2-85",
+   "MS 612-3-118",
+   "MS 612-3-60",
+   "MS 613",
+   "MS 614",
+   "MS 615",
+   "MS 615-1",
+   "MS 616-1",
+   "MS 616-2",
+   "MS 617-1",
+   "MS 617-2",
+   "MS 624",
+   "MS 630",
+   "MS 650",
+   "MS 700-110",
+   "MS 700-130",
+   "MS 700-70",
+   "MS 700-90",
+   "MS 701-110",
+   "MS 701-70",
+   "MS 701-90",
+   "MS 702",
+   "MD 010",
+   "MD 011",
+   "MD 1000-100",
+   "MD 1000-60",
+   "MD 1000-85",
+   "MD 1001-100",
+   "MD 1001-60",
+   "MD 1001-85",
+   "MD 101-1-100",
+   "MD 101-1-118",
+   "MD 101-1-60",
+   "MD 101-1-85",
+   "MD 101-2-100",
+   "MD 101-2-118",
+   "MD 101-2-60",
+   "MD 101-2-85",
+   "MD 101-3-118",
+   "MD 101-3-60",
+   "MD 101-3-85",
+   "MD 102-1-100",
+   "MD 102-1-118",
+   "MD 102-1-60",
+   "MD 102-1-85",
+   "MD 104",
+   "MD 105",
+   "MD 107-1-118",
+   "MD 107-2-118",
+   "MD 110-1-118",
+   "MD 110-1-60",
+   "MD 110-2-118",
+   "MD 110-2-60",
+   "MD 110-3-118",
+   "MD 110-3-60",
+   "MD 119-1-100",
+   "MD 119-1-118",
+   "MD 119-1-60",
+   "MD 119-1-85",
+   "MD 119-2-100",
+   "MD 119-2-118",
+   "MD 119-2-60",
+   "MD 119-2-85",
+   "MD 119-3-60",
+   "MD 121-1-60",
+   "MD 121-2-60",
+   "MD 121-3-60",
+   "MD 122-1-60",
+   "MD 122-100",
+   "MD 122-118",
+   "MD 122-2-60",
+   "MD 122-3-60",
+   "MD 123-1-60",
+   "MD 125-100",
+   "MD 125-118",
+   "MD 125-60",
+   "MD 126",
+   "MD 128-1-60",
+   "MD 129-1-60",
+   "MD 130-60",
+   "MD 131-1-118",
+   "MD 131-2-118",
+   "MD 131-3-118",
+   "MD 140",
+   "MD 141",
+   "MD 151-1",
+   "MD 151-2",
+   "MD 151-3",
+   "MD 151-4",
+   "MD 151-5",
+   "MD 151-6",
+   "MD 160-1-100",
+   "MD 160-1-118",
+   "MD 160-1-60",
+   "MD 160-1-85",
+   "MD 161-1-100",
+   "MD 161-1-118",
+   "MD 161-1-85",
+   "MD 164-55",
+   "MD 165-55",
+   "MD 170",
+   "MD 171",
+   "MD 200-1-60",
+   "MD 200-2-60",
+   "MD 601-1-100",
+   "MD 603",
+   "MD 604",
+   "MD 616-1",
+   "MD 616-2",
+   "MD 617-1",
+   "MD 621-4",
+   "MD 621-7",
+   "MD 622-1",
+   "MD 622-3",
+   "MD 622-4",
+   "MD 622-5",
+   "MD 710-1-115",
+   "MD 710-2-170",
+   "MD 710-3-225",
+   "MD 800-185",
+   "MD 801-190",
+   "MD 900-100",
+   "MD 900-60",
+   "MD 900-85",
+   "MD 901-1-60",
+   "MD 901-100",
+   "MD 901-2-100",
+   "MD 901-2-60",
+   "MD 901-2-85",
+   "MD 901-85",
+   "MD 902-100",
+   "MD 902-60",
+   "MD 902-85",
+   "MD 903-100",
+   "MD 903-60",
+   "MD 903-85",
+   "MD 150-1",
+   "MD 150-2",
+   "MD 150-3",
+   "MD 150-4",
+   "MD 150-5",
+   "MD 150-6",
+   "MD 1002",
+   "MD 1003",
+   "MS 503-400",
+   "MS 503-500",
+   "MS 503-600",
+   "MS 504-500",
+   "MS 504-600",
+   "MS 504-700",
+   "MS 622",
+   "MS 623",
+   "MS 660",
+   "MS 670",
+   "MRM 100",
+   "MRM 101",
+   "MRM 102-1",
+   "MRM 102-2",
+   "MRM 102-3",
+   "MRM 102-4",
+   "MRM 103-3",
+   "MRM 103-4",
+   "MRM 104",
+   "MRM 105",
+   "MRM 300-60",
+   "mrm 102-5",
+   "mrm 106",
+   "mrm 107",
+   "mrm 109",
+   "MO 110",
+   "MO 111",
+   "MO 112",
+   "MO 113",
+   "MO 114",
+   "MO 120",
+   "MO 130",
+   "MO 131",
+   "MO 132",
+   "MO 133",
+   "MO 134",
+   "MO 135",
+   "MO 136",
+   "MO 201",
+   "MO 202",
+   "MO 203",
+   "MO 204",
+   "MO 204-1",
+   "MO 205",
+   "MO 206",
+   "MO 207",
+   "MO 208",
+   "MO 209",
+   "MO 209-1",
+   "MO 210",
+   "MO 210-1",
+   "MO 211",
+   "MO 212",
+   "MO 213",
+   "MO 214",
+   "MO 215",
+   "MO 216",
+   "MO 217",
+   "MO 218",
+   "MO 219",
+   "MO 220",
+   "MO 221",
+   "MO 222",
+   "MO 223",
+   "MO 224",
+   "MO 225",
+   "MO 226",
+   "MO 227",
+   "MO 228",
+   "MO 229",
+   "MO 230",
+   "MO 231",
+   "MO 232",
+   "MO 233",
+   "MO 234",
+   "MO 235",
+   "MO 236",
+   "MO 237",
+   "MO 238",
+   "MO 239",
+   "MO 240",
+   "MO 241",
+   "MO 242",
+   "MO 243",
+   "MO 244",
+   "MO 245",
+   "MO 246",
+   "MO 247",
+   "MO 248",
+   "MO 248-2",
+   "MO 248-3",
+   "MO 249-1",
+   "MO 249-2",
+   "MO 249-3",
+   "MO 250-1",
+   "MO 250-2",
+   "MO 250-3"
+  ]
+ },
+ "3×800 mA -3×925 Ma seçenekleriyle": {
+  "text": "خيارات 3×800 mA – 3×925 mA",
+  "status": "machine",
+  "field": "spec",
+  "codes": [
+   "MD 110-3-118"
+  ]
+ },
+ "500 mA – 800 Ma seçenekleriyle": {
+  "text": "خيارات 500 mA – 800 mA",
+  "status": "machine",
+  "field": "spec",
+  "codes": [
+   "MD 102-1-100"
+  ]
+ },
+ "500 mA – 800 mA seçenekleriyle": {
+  "text": "خيارات 500 mA – 800 mA",
+  "status": "machine",
+  "field": "spec",
+  "codes": [
+   "MR 1030-100"
+  ]
+ },
+ "500 mA – 925 mA seçenekleriyle": {
+  "text": "خيارات 500 mA – 925 mA",
+  "status": "machine",
+  "field": "spec",
+  "codes": [
+   "MR 1020-100"
+  ]
+ },
+ "587 lm – 654 lm seçenekleriyle": {
+  "text": "خيارات 587 lm – 654 lm",
+  "status": "machine",
+  "field": "spec",
+  "codes": [
+   "MR 1020-60"
+  ]
+ },
+ "6502 sayılı Tüketicinin Korunması Hakkında Kanun kapsamında ücretsiz onarım veya yeni ürünle değişim hakkı saklıdır.": {
+  "text": "يُحفظ الحق في الإصلاح المجاني أو الاستبدال بمنتج جديد وفق قانون حماية المستهلك رقم 6502.",
+  "status": "machine",
+  "field": "warranty",
+  "codes": [
+   "MX 100",
+   "MX 101",
+   "MX 102",
+   "MX 103",
+   "MX 104",
+   "MX 105",
+   "MX 106",
+   "MX 200",
+   "MX 201",
+   "MX 202",
+   "MX 203",
+   "MX 204",
+   "MX 205",
+   "MX 206",
+   "MX 300",
+   "MX 301",
+   "MX 302",
+   "MX 303",
+   "MX 304",
+   "MX 305",
+   "MX 306",
+   "ME 1000",
+   "ME 150",
+   "ME 152",
+   "ME 153",
+   "ME 153-1",
+   "ME 154",
+   "ME 155",
+   "ME 156",
+   "ME 158",
+   "ME 159",
+   "ME 160",
+   "ME 161",
+   "ME 162",
+   "ME 163",
+   "ME 164",
+   "ME 165",
+   "ME 166",
+   "ME 171",
+   "ME 172",
+   "ME 173",
+   "ME 175",
+   "ME 177",
+   "ME 188",
+   "ME 240",
+   "ME 324",
+   "ME 325",
+   "ME 326",
+   "ME 327",
+   "ME 328",
+   "ME 330",
+   "ME 331",
+   "ME 334",
+   "ME 335",
+   "ME 748",
+   "ME 749",
+   "ME 751",
+   "ME 753",
+   "ME 754",
+   "ME 755",
+   "ME 756",
+   "ME 757",
+   "ME 780",
+   "ME 909",
+   "ME 990",
+   "ME 991",
+   "ME 992",
+   "ME 993",
+   "ME 994",
+   "ME 995",
+   "ME 996",
+   "ME 997",
+   "ME 998",
+   "ME 999",
+   "MB 100-100",
+   "MB 100-60",
+   "MB 100-85",
+   "MB 104-1",
+   "MB 104-2",
+   "MB 500",
+   "MB 506",
+   "MB 507",
+   "MB 600-1",
+   "MB 600-2"
+  ]
+ },
+ "800 mA – 925 Ma seçenekleriyle": {
+  "text": "خيارات 800 mA – 925 mA",
+  "status": "machine",
+  "field": "spec",
+  "codes": [
+   "MR 1020-118"
+  ]
+ },
+ "8W – 10W seçenekleriyle": {
+  "text": "خيارات 8W – 10W",
+  "status": "machine",
+  "field": "spec",
+  "codes": [
+   "MR 1020-60"
+  ]
+ },
+ "960 lm – 1280 lm seçenekleriyle": {
+  "text": "خيارات 960 lm – 1280 lm",
+  "status": "machine",
+  "field": "spec",
+  "codes": [
+   "MD 1001-100"
+  ]
+ },
+ "ALBA SERİSİ | MD 122-2-60 SIVA ALTI": {
+  "text": "سلسلة ALBA MD 122-2-60 مدمج",
+  "status": "machine",
+  "field": "name",
+  "codes": [
+   "MD 121-2-60"
+  ]
+ },
+ "ALBA SERİSİ | {code} SIVA ALTI": {
+  "text": "سلسلة ALBA {code} مدمج",
+  "status": "machine",
+  "field": "name",
+  "codes": [
+   "MD 107-1-118",
+   "MD 107-2-118",
+   "MD 121-1-60",
+   "MD 121-3-60",
+   "MD 122-1-60",
+   "MD 122-2-60",
+   "MD 122-3-60"
+  ]
+ },
+ "ALVARO SERİSİ | {code} SIVA ALTI": {
+  "text": "سلسلة ALVARO {code} مدمج",
+  "status": "machine",
+  "field": "name",
+  "codes": [
+   "MD 800-185",
+   "MD 801-190"
+  ]
+ },
+ "ALüminyum etanj armatür ;": {
+  "text": "وحدة إضاءة مانعة لتسرب الماء من الألومنيوم",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MJ 101",
+   "MJ 102",
+   "MJ 103"
+  ]
+ },
+ "AVA SERİSİ | MD 125-1-100 SIVA ALTI": {
+  "text": "سلسلة AVA MD 125-1-100 مدمج",
+  "status": "machine",
+  "field": "name",
+  "codes": [
+   "MD 125-100"
+  ]
+ },
+ "AVA SERİSİ | MD 125-1-118 SIVA ALTI": {
+  "text": "سلسلة AVA MD 125-1-118 مدمج",
+  "status": "machine",
+  "field": "name",
+  "codes": [
+   "MD 125-118"
+  ]
+ },
+ "AVA SERİSİ | {code} SIVA ALTI": {
+  "text": "سلسلة AVA {code} مدمج",
+  "status": "machine",
+  "field": "name",
+  "codes": [
+   "MD 125-60",
+   "MD 125-85",
+   "MD 130-60"
+  ]
+ },
+ "Acil aydınlatma armatüründe meydana gelen herhangi bir arıza durumunda yetkili servisimizle irtibata geçiniz.": {
+  "text": "في حال حدوث أي عطل في وحدة إضاءة الطوارئ، تواصلوا مع خدمتنا المعتمدة.",
+  "status": "machine",
+  "field": "important",
+  "codes": [
+   "MX 100",
+   "MX 101",
+   "MX 102",
+   "MX 103",
+   "MX 104",
+   "MX 105",
+   "MX 106",
+   "MX 200",
+   "MX 201",
+   "MX 202",
+   "MX 203",
+   "MX 204",
+   "MX 205",
+   "MX 206",
+   "MX 300",
+   "MX 301",
+   "MX 302",
+   "MX 303",
+   "MX 304",
+   "MX 305",
+   "MX 306"
+  ]
+ },
+ "Acil mod geçişi": {
+  "text": "التحوّل إلى وضع الطوارئ",
+  "status": "machine",
+  "field": "spec",
+  "codes": [
+   "MX 100",
+   "MX 101",
+   "MX 102",
+   "MX 103",
+   "MX 104",
+   "MX 105",
+   "MX 106",
+   "MX 200",
+   "MX 201",
+   "MX 202",
+   "MX 203",
+   "MX 204",
+   "MX 205",
+   "MX 206",
+   "MX 300",
+   "MX 301",
+   "MX 302",
+   "MX 303",
+   "MX 304",
+   "MX 305",
+   "MX 306"
+  ]
+ },
+ "Altın": {
+  "text": "ذهبي",
+  "status": "machine",
+  "field": "color",
+  "codes": [
+   "ME 186",
+   "MS 150",
+   "MS 150-2",
+   "MS 151",
+   "MS 152",
+   "MS 153",
+   "MS 154",
+   "MS 155",
+   "MS 156",
+   "MS 157",
+   "MS 158",
+   "MS 159",
+   "MS 162-1",
+   "MS 162-2",
+   "MS 162-3",
+   "MS 162-4",
+   "MS 163",
+   "MS 164",
+   "MS 170",
+   "MS 171",
+   "MS 172",
+   "MS 173",
+   "MS 174",
+   "MS 174-1",
+   "MS 176",
+   "MS 176-1",
+   "MS 177",
+   "MS 178",
+   "MS 178-1",
+   "MS 180",
+   "MS 181",
+   "MS 187",
+   "MS 188",
+   "MS 189",
+   "MS 190",
+   "MS 192",
+   "MS 193",
+   "MS 196",
+   "MS 197",
+   "MS 198",
+   "MS 199",
+   "MS 200",
+   "MS 201",
+   "MS 202",
+   "MS 205",
+   "MS 218",
+   "MS 219",
+   "MS 220",
+   "MS 220-1",
+   "MS 221",
+   "MS 223",
+   "MS 224",
+   "MS 225",
+   "MS 230",
+   "MS 231",
+   "MS 235",
+   "MS 236",
+   "MS 237",
+   "MS 239",
+   "MS 240",
+   "MS 241",
+   "MS 242",
+   "MS 243",
+   "MS 243-2",
+   "MS 244",
+   "MS 245",
+   "MS 246",
+   "MS 249",
+   "MS 253",
+   "MS 254",
+   "MS 255",
+   "MS 258",
+   "MS 259",
+   "MS 260",
+   "MS 269-1",
+   "MS 269-2",
+   "MS 269-3",
+   "MS 269-4",
+   "MS 271",
+   "MS 274",
+   "MS 275",
+   "MS 277",
+   "MS 278",
+   "MS 708",
+   "MS 709",
+   "MS 710",
+   "MS 711",
+   "MS 712",
+   "MS 713",
+   "MS 715",
+   "MS 719",
+   "MS 724",
+   "MS 725",
+   "MS 726",
+   "MS 727",
+   "MS 729",
+   "MS 730",
+   "MS 731",
+   "MS 732",
+   "MS 733",
+   "MS 735",
+   "MS 735-1",
+   "MS 736",
+   "MS 737",
+   "MS 738",
+   "MS 748",
+   "MS 749",
+   "MS 749-1",
+   "MS 754",
+   "MS 755",
+   "MS 759",
+   "MS 763",
+   "MS 765",
+   "MS 766",
+   "MS 767",
+   "MS 768",
+   "MS 769-1",
+   "MS 769-2",
+   "MS 800",
+   "MS 801",
+   "MS 802",
+   "MS 904",
+   "MS 905",
+   "MS 906",
+   "MS 907",
+   "MS 908",
+   "MS 908-1",
+   "MS 909",
+   "MS 909-1",
+   "MS 910",
+   "MS 911",
+   "MS 912",
+   "MS 913",
+   "MS 914",
+   "MS 915",
+   "MS 916",
+   "MS 917",
+   "MS 918",
+   "MS 919"
+  ]
+ },
+ "Aluminyum profil gövde, ABS plastik kapaklar": {
+  "text": "هيكل من مقاطع الألومنيوم، وأغطية من بلاستيك ABS",
+  "status": "machine",
+  "field": "feature",
+  "codes": [
+   "MX 100",
+   "MX 101",
+   "MX 102",
+   "MX 103",
+   "MX 104",
+   "MX 105",
+   "MX 106",
+   "MX 200",
+   "MX 201",
+   "MX 202",
+   "MX 203",
+   "MX 204",
+   "MX 205",
+   "MX 206",
+   "MX 300",
+   "MX 301",
+   "MX 302",
+   "MX 303",
+   "MX 304",
+   "MX 305",
+   "MX 306"
+  ]
+ },
+ "Alüminyum Etanj Armatürün;": {
+  "text": "ضمان وحدة الإضاءة المانعة لتسرب الماء من الألومنيوم:",
+  "status": "machine",
+  "field": "warranty",
+  "codes": [
+   "MJ 101",
+   "MJ 102",
+   "MJ 103"
+  ]
+ },
+ "Alüminyum enjeksiyon gövde": {
+  "text": "هيكل من الألومنيوم المصبوب",
+  "status": "machine",
+  "field": "feature",
+  "codes": [
+   "MR 1060",
+   "MD 622-1",
+   "MD 622-3",
+   "MD 622-4",
+   "MD 622-5"
+  ]
+ },
+ "Alüminyum gövde": {
+  "text": "هيكل من الألومنيوم",
+  "status": "machine",
+  "field": "feature",
+  "codes": [
+   "MD 621-4",
+   "MD 621-7"
+  ]
+ },
+ "Alışveriş merkezleri": {
+  "text": "مراكز التسوق",
+  "status": "machine",
+  "field": "usageArea",
+  "codes": [
+   "MX 100",
+   "MX 101",
+   "MX 102",
+   "MX 103",
+   "MX 104",
+   "MX 105",
+   "MX 106",
+   "MX 200",
+   "MX 201",
+   "MX 202",
+   "MX 203",
+   "MX 204",
+   "MX 205",
+   "MX 206",
+   "MX 300",
+   "MX 301",
+   "MX 302",
+   "MX 303",
+   "MX 304",
+   "MX 305",
+   "MX 306"
+  ]
+ },
+ "Ama ürünün ayıplı olduğunun anlaşılması durumunda tüketici, 6502 sayılı Tüketicinin Korunması Hakkında Kanunun 11. maddesinde yer alan;": {
+  "text": "إذا تبيّن أن المنتج معيب، يحق للمستهلك ما نصّت عليه المادة 11 من قانون حماية المستهلك رقم 6502:",
+  "status": "machine",
+  "field": "warranty",
+  "codes": [
+   "MO 110",
+   "MO 111",
+   "MO 113",
+   "MO 114",
+   "MO 131",
+   "MO 132",
+   "MO 133",
+   "MO 134",
+   "MO 135",
+   "MO 136",
+   "MO 201",
+   "MO 202",
+   "MO 203",
+   "MO 204",
+   "MO 204-1",
+   "MO 205",
+   "MO 206",
+   "MO 207",
+   "MO 208",
+   "MO 209",
+   "MO 209-1",
+   "MO 210",
+   "MO 210-1",
+   "MO 211",
+   "MO 212",
+   "MO 213",
+   "MO 214",
+   "MO 215",
+   "MO 216",
+   "MO 217",
+   "MO 218",
+   "MO 219",
+   "MO 220",
+   "MO 221",
+   "MO 222",
+   "MO 223",
+   "MO 224",
+   "MO 225",
+   "MO 226",
+   "MO 227",
+   "MO 228",
+   "MO 229",
+   "MO 230",
+   "MO 231",
+   "MO 232",
+   "MO 233",
+   "MO 234",
+   "MO 235",
+   "MO 236",
+   "MO 237",
+   "MO 238",
+   "MO 239",
+   "MO 240",
+   "MO 241",
+   "MO 242",
+   "MO 243",
+   "MO 244",
+   "MO 245",
+   "MO 246",
+   "MO 247",
+   "MO 248",
+   "MO 248-2",
+   "MO 248-3",
+   "MO 249-1",
+   "MO 249-2",
+   "MO 249-3",
+   "MO 250-1",
+   "MO 250-2",
+   "MO 250-3"
+  ]
+ },
+ "Arızalı ürünü garanti kapsamı dışına çıkaran kullanım hataları: Elektrik ve kullanıcının kullanımından doğan arızalar (elektrik kesilmesi, voltaj dalgalanması, makinaya ait olmayan aksesuar takılması yada kullanılması zorunlu olan aksesuarların kullanılmaması gibi), garantili ürünlerde yetkili servis dışında herhangi bir müdahalenin yapılması, garanti etiketi olan ürünlerde etiketin zarar görmesi, cihazın dış yüzeyinde oluşan kırık, çizik vb. nedenlerden meydana gelen arızalar, tozlu, rutubetli, aşırı sıcak ya da soğuk ortamlarda kullanılma sebebi ile oluşan arızalar, sel, yangın, deprem, yıldırım düşmesi vb. doğal afetlerin sebep olduğu arızalarda garanti kapsamı dışındadır.": {
+  "text": "أخطاء الاستخدام التي تُخرج المنتج المعطّل من نطاق الضمان: الأعطال الناتجة عن الكهرباء أو عن استخدام المستخدم (مثل انقطاع التيار، وتذبذب الجهد، وتركيب ملحقات لا تخص المنتج أو عدم استخدام الملحقات الإلزامية)، وأي تدخل في المنتجات المكفولة من غير الخدمة المعتمدة، وتلف ملصق الضمان في المنتجات التي تحمله، والأعطال الناتجة عن الكسور أو الخدوش ونحوها على السطح الخارجي، والأعطال الناتجة عن الاستخدام في بيئات مغبرة أو رطبة أو شديدة الحرارة أو البرودة، والأعطال الناتجة عن الكوارث الطبيعية كالفيضان والحريق والزلزال والصواعق؛ كلها لا يشملها الضمان.",
+  "status": "machine",
+  "field": "warranty",
+  "codes": [
+   "MR 1021-100",
+   "MR 1070"
+  ]
+ },
+ "Asialux ALBa Serisi sıva altı Spot Armatür {code} | 10W": {
+  "text": "سبوت مدمج من سلسلة Alba من Asialux {code} | 10W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MD 121-1-60",
+   "MD 122-1-60"
+  ]
+ },
+ "Asialux ALBa Serisi sıva altı Spot Armatür {code} | 20W – 27W": {
+  "text": "سبوت مدمج من سلسلة Alba من Asialux {code} | 20W – 27W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MD 107-1-118"
+  ]
+ },
+ "Asialux ALVARO Serisi sıva altı Armatür {code} | 15 W – 20 W – 27 W": {
+  "text": "وحدة إضاءة مدمجة من سلسلة Alvaro من Asialux {code} | 15W – 20W – 27W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MD 800-185"
+  ]
+ },
+ "Asialux ALVARO Serisi sıva altı Armatür {code} | 15w – 20W – 27W": {
+  "text": "وحدة إضاءة مدمجة من سلسلة Alvaro من Asialux {code} | 15W – 20W – 27W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MD 801-190"
+  ]
+ },
+ "Asialux AVa Serisi sıva altı Spot Armatür {code} | 10W": {
+  "text": "سبوت مدمج من سلسلة Ava من Asialux {code} | 10W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MD 130-60"
+  ]
+ },
+ "Asialux AVa Serisi sıva altı Spot Armatür {code} | 15W – 20W": {
+  "text": "سبوت مدمج من سلسلة Ava من Asialux {code} | 15W – 20W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MD 125-85"
+  ]
+ },
+ "Asialux Acil Aydınlatma ve Yönlendirme Armatürleri. Tavan montaj, sıva altı uygulamalarda kullanılabilecek, standartlara uygun, ekonomik işaretlemeler için tasarlanmıştır. Tüm plastik ekipmanlar gerekli alev almazlık koşullarını sağlar. Bataryasını ve güç kaynağını içerisinde barındıran bağımsız acil yönlendirme armatürüdür. Continius şarj yöntemi ile pilleri sürekli dolu ve hazır tutar.": {
+  "text": "وحدات إضاءة الطوارئ والإرشاد من Asialux. مصممة للافتات اقتصادية مطابقة للمعايير، للتركيب على السقف أو بشكل مدمج. جميع الأجزاء البلاستيكية تستوفي شروط مقاومة الاشتعال المطلوبة. وحدة إرشاد طوارئ مستقلة تضم بطاريتها ومزوّد الطاقة الخاص بها. تُبقي طريقة الشحن المستمر البطاريات ممتلئة وجاهزة دائمًا.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MX 100",
+   "MX 101",
+   "MX 102",
+   "MX 103",
+   "MX 104",
+   "MX 105",
+   "MX 106",
+   "MX 200",
+   "MX 201",
+   "MX 202",
+   "MX 203",
+   "MX 204",
+   "MX 205",
+   "MX 206",
+   "MX 300",
+   "MX 301",
+   "MX 302",
+   "MX 303",
+   "MX 304",
+   "MX 305",
+   "MX 306"
+  ]
+ },
+ "Asialux BRUNA Serisi sıva ÜSTÜ Spot Armatür {code}-4 | 5 W": {
+  "text": "سبوت مثبت على السطح من سلسلة Bruna من Asialux {code}-4 | 5W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MS 624"
+  ]
+ },
+ "Asialux Bronz Serisi Ledli Ray Spot Armatür {code} | 20W – 30W": {
+  "text": "سبوت ريل LED من البرونز من Asialux {code} | 20W – 30W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MB 100-100"
+  ]
+ },
+ "Asialux Clip-in Panel Aydınlatma": {
+  "text": "لوحة إضاءة Clip-in من Asialux",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MJ 106-300",
+   "MJ 106-600"
+  ]
+ },
+ "Asialux DOLa Serisi sıva altı Spot Armatür {code} | 20W – 27W": {
+  "text": "سبوت مدمج من سلسلة Dola من Asialux {code} | 20W – 27W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MD 140"
+  ]
+ },
+ "Asialux Dima Serisi sıva altı Spot Armatür {code} | 20W – 27W": {
+  "text": "سبوت مدمج من سلسلة Dima من Asialux {code} | 20W – 27W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MD 161-1-100"
+  ]
+ },
+ "Asialux DİMA Serisi sıva altı Spot Armatür {code} | 10W": {
+  "text": "سبوت مدمج من سلسلة Dima من Asialux {code} | 10W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MD 161-1-60"
+  ]
+ },
+ "Asialux DİMa Serisi sıva altı Spot Armatür {code} | 15W – 20W": {
+  "text": "سبوت مدمج من سلسلة Dima من Asialux {code} | 15W – 20W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MD 161-1-85"
+  ]
+ },
+ "Asialux DİMa Serisi sıva altı Spot Armatür {code} | 20W – 27W -38w": {
+  "text": "سبوت مدمج من سلسلة Dima من Asialux {code} | 20W – 27W – 38W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MD 161-1-118"
+  ]
+ },
+ "Asialux Dış Mekan Aplik Aydınlatma Çift Yönlü Duvar Aplik {code}": {
+  "text": "إضاءة جدارية خارجية باتجاهين من Asialux {code}",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MO 134"
+  ]
+ },
+ "Asialux Dış Mekan Aydınlatma Çift Yönlü Duvar Aplik {code}": {
+  "text": "إضاءة جدارية خارجية باتجاهين من Asialux {code}",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MO 110",
+   "MO 111",
+   "MO 113",
+   "MO 114",
+   "MO 131",
+   "MO 132",
+   "MO 133",
+   "MO 135",
+   "MO 136",
+   "MO 201",
+   "MO 202",
+   "MO 203",
+   "MO 204",
+   "MO 204-1",
+   "MO 205",
+   "MO 206",
+   "MO 207",
+   "MO 208",
+   "MO 209",
+   "MO 209-1",
+   "MO 210",
+   "MO 210-1",
+   "MO 211",
+   "MO 212",
+   "MO 213",
+   "MO 214",
+   "MO 215",
+   "MO 216",
+   "MO 217",
+   "MO 218",
+   "MO 219",
+   "MO 220",
+   "MO 221",
+   "MO 222",
+   "MO 223",
+   "MO 224",
+   "MO 225",
+   "MO 226",
+   "MO 227",
+   "MO 228",
+   "MO 229",
+   "MO 230",
+   "MO 231",
+   "MO 232",
+   "MO 233",
+   "MO 234",
+   "MO 235",
+   "MO 236",
+   "MO 237",
+   "MO 238",
+   "MO 239",
+   "MO 240",
+   "MO 241",
+   "MO 242",
+   "MO 243",
+   "MO 244",
+   "MO 245",
+   "MO 246",
+   "MO 247",
+   "MO 248",
+   "MO 248-2",
+   "MO 248-3",
+   "MO 249-1",
+   "MO 249-2",
+   "MO 249-3",
+   "MO 250-1",
+   "MO 250-2",
+   "MO 250-3"
+  ]
+ },
+ "Asialux Dış Mekan LED Projektör": {
+  "text": "كشاف LED خارجي من Asialux",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MO 200"
+  ]
+ },
+ "Asialux Etanj Armatür": {
+  "text": "وحدة إضاءة مانعة لتسرب الماء من Asialux",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MJ 103"
+  ]
+ },
+ "Asialux FLEİN Serisi sıva altı Spot Armatür {code} | 10W": {
+  "text": "سبوت مدمج من سلسلة Flein من Asialux {code} | 10W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MD 162-1-60"
+  ]
+ },
+ "Asialux JIWA Serisi tek YÖNLÜ DUVAR APLİK {code}": {
+  "text": "إضاءة جدارية باتجاه واحد من سلسلة Jiwa من Asialux {code}",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MO 134"
+  ]
+ },
+ "Asialux JIWA Serisi ÇİFT YÖNLÜ DUVAR APLİK {code}": {
+  "text": "إضاءة جدارية باتجاهين من سلسلة Jiwa من Asialux {code}",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MO 130",
+   "MO 131",
+   "MO 132",
+   "MO 133",
+   "MO 135",
+   "MO 136"
+  ]
+ },
+ "Asialux LANZO Serisi Ledli Ray Spot Armatür MR 1010-60 | 8W – 10W": {
+  "text": "سبوت ريل LED من سلسلة Lanzo من Asialux MR 1010-60 | 8W – 10W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MR 1020-60"
+  ]
+ },
+ "Asialux LANZO Serisi Ledli Ray Spot Armatür {code} | 10W": {
+  "text": "سبوت ريل LED من سلسلة Lanzo من Asialux {code} | 10W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MR 1050-60"
+  ]
+ },
+ "Asialux LANZo Serisi Ledli Ray Spot Armatür {code} | 20W – 27W – 38W": {
+  "text": "سبوت ريل LED من سلسلة Lanzo من Asialux {code} | 20W – 27W – 38W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MR 1020-118"
+  ]
+ },
+ "Asialux LARA Serisi sıva altı Spot Armatür {code} | 20W – 27W – 38W": {
+  "text": "سبوت مدمج من سلسلة Lara من Asialux {code} | 20W – 27W – 38W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MD 110-1-118"
+  ]
+ },
+ "Asialux LARa Serisi sıva altı Spot Armatür {code} | 10W": {
+  "text": "سبوت مدمج من سلسلة Lara من Asialux {code} | 10W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MD 110-1-60"
+  ]
+ },
+ "Asialux LARa Serisi sıva altı Spot Armatür {code} | 40W – 54W – 76w": {
+  "text": "سبوت مدمج من سلسلة Lara من Asialux {code} | 40W – 54W – 76W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MD 110-2-118"
+  ]
+ },
+ "Asialux LARa Serisi sıva altı Spot Armatür {code} | 60W – 81W – 114W": {
+  "text": "سبوت مدمج من سلسلة Lara من Asialux {code} | 60W – 81W – 114W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MD 110-3-118"
+  ]
+ },
+ "Asialux LED BAR Serisi Alüminyum LED BAR {code}": {
+  "text": "شريط LED من الألومنيوم من سلسلة LED BAR من Asialux {code}",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MJL 100",
+   "MJL 101",
+   "MJL 102"
+  ]
+ },
+ "Asialux LENA Serisi sıva altı Armatür {code} | 10W – 14w": {
+  "text": "وحدة إضاءة مدمجة من سلسلة Lena من Asialux {code} | 10W – 14W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MD 710-1-115"
+  ]
+ },
+ "Asialux LENA Serisi sıva altı Armatür {code} | 14W – 20W": {
+  "text": "وحدة إضاءة مدمجة من سلسلة Lena من Asialux {code} | 14W – 20W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MD 710-2-170"
+  ]
+ },
+ "Asialux LENA Serisi sıva altı Armatür {code} | 20W – 30W": {
+  "text": "وحدة إضاءة مدمجة من سلسلة Lena من Asialux {code} | 20W – 30W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MD 710-3-225"
+  ]
+ },
+ "Asialux LENA Serisi sıva altı Armatür {code} | 32W": {
+  "text": "وحدة إضاءة مدمجة من سلسلة Lena من Asialux {code} | 32W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MD 604"
+  ]
+ },
+ "Asialux LENA Serisi sıva altı Armatür {code} | 34W": {
+  "text": "وحدة إضاءة مدمجة من سلسلة Lena من Asialux {code} | 34W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MD 605"
+  ]
+ },
+ "Asialux LORa Serisi sıva altı Spot Armatür Md 160-1-100 | 20W – 27W": {
+  "text": "سبوت مدمج من سلسلة Lora من Asialux MD 160-1-100 | 20W – 27W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MD 601-1-100"
+  ]
+ },
+ "Asialux LORa Serisi sıva altı Spot Armatür {code} | 10W": {
+  "text": "سبوت مدمج من سلسلة Lora من Asialux {code} | 10W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MD 160-1-60"
+  ]
+ },
+ "Asialux LORa Serisi sıva altı Spot Armatür {code} | 20W – 27W": {
+  "text": "سبوت مدمج من سلسلة Lora من Asialux {code} | 20W – 27W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MD 160-1-100"
+  ]
+ },
+ "Asialux LORa Serisi sıva altı Spot Armatür {code} | 20W – 27W -38w": {
+  "text": "سبوت مدمج من سلسلة Lora من Asialux {code} | 20W – 27W – 38W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MD 160-1-118"
+  ]
+ },
+ "Asialux LUCIANO Serisi Ledli Ray Spot Armatür {code} | 20W – 27W": {
+  "text": "سبوت ريل LED من سلسلة Luciano من Asialux {code} | 20W – 27W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MR 701-100"
+  ]
+ },
+ "Asialux Lanzo Serisi Ledli Ray Spot Armatür {code} | 15W – 20W": {
+  "text": "سبوت ريل LED من سلسلة Lanzo من Asialux {code} | 15W – 20W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MR 1020-85"
+  ]
+ },
+ "Asialux Ledli Baffle Tavan Armatür MBF 100": {
+  "text": "وحدة إضاءة سقفية بافل LED من Asialux MBF 100",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MBF100"
+  ]
+ },
+ "Asialux Ledli Baffle Tavan Armatür {code}": {
+  "text": "وحدة إضاءة سقفية بافل LED من Asialux {code}",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MBF 101",
+   "MBF 102",
+   "MBF 103"
+  ]
+ },
+ "Asialux Ledli Ray Spot Armatür MR 1001, mağaza, ofis ve konut projelerinde yönlendirilebilir aydınlatma çözümü sunar. Alüminyum enjeksiyon gövde, yüksek saflıkta alüminyum reflektör ve elektrostatik toz boya ile üretilmiştir.": {
+  "text": "يوفّر سبوت الريل LED من Asialux طراز MR 1001 إضاءة موجّهة قابلة للتعديل لمشاريع المتاجر والمكاتب والمساكن. يُصنع بهيكل من الألومنيوم المصبوب وعاكس من الألومنيوم عالي النقاء وطلاء بودرة إلكتروستاتيكي.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MR 1021-100",
+   "MR 1070"
+  ]
+ },
+ "Asialux Ledli Ray Spot Armatür {code}": {
+  "text": "سبوت ريل LED من Asialux {code}",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MR 1002",
+   "MR 1010-100",
+   "MR 1010-85",
+   "MR 1020-100",
+   "MR 1020-118",
+   "MR 1020-60",
+   "MR 1020-85",
+   "MR 1030-100",
+   "MR 1030-85",
+   "MR 1040",
+   "MR 1050-60",
+   "MR 1060",
+   "MR 301",
+   "MR 307",
+   "MR 418",
+   "MR 418-1",
+   "MR 418-2",
+   "MR 421",
+   "MR 423",
+   "MR 425-100",
+   "MR 425-118",
+   "MR 425-85",
+   "MR 501",
+   "MR 502",
+   "MR 601-100",
+   "MR 601-118",
+   "MR 602-100",
+   "MR 701-100",
+   "MR 701-85",
+   "MR 801-100",
+   "MR 801-85",
+   "MR 802-100",
+   "MR 802-85"
+  ]
+ },
+ "Asialux Ledli Sıva Altı Lineer Armatür {code}": {
+  "text": "وحدة إضاءة خطية مدمجة LED من Asialux {code}",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MD 605"
+  ]
+ },
+ "Asialux Ledli Sıva Altı Spot Armatür MD 010": {
+  "text": "سبوت LED مدمج من Asialux MD 010",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MD 126",
+   "MD 151-1",
+   "MD 151-2",
+   "MD 151-3",
+   "MD 151-4",
+   "MD 151-5",
+   "MD 151-6",
+   "MD 164-55",
+   "MD 165-55",
+   "MD 170",
+   "MD 171",
+   "MD 603",
+   "MD 1002",
+   "MD 1003"
+  ]
+ },
+ "Asialux Ledli Sıva Altı Spot Armatür MD 122-1-100": {
+  "text": "سبوت LED مدمج من Asialux MD 122-1-100",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MD 122-100"
+  ]
+ },
+ "Asialux Ledli Sıva Altı Spot Armatür MD 122-1-118": {
+  "text": "سبوت LED مدمج من Asialux MD 122-1-118",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MD 122-118"
+  ]
+ },
+ "Asialux Ledli Sıva Altı Spot Armatür MD 122-2-60": {
+  "text": "سبوت LED مدمج من Asialux MD 122-2-60",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MD 121-2-60"
+  ]
+ },
+ "Asialux Ledli Sıva Altı Spot Armatür MD 160-1-100": {
+  "text": "سبوت LED مدمج من Asialux MD 160-1-100",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MD 601-1-100"
+  ]
+ },
+ "Asialux Ledli Sıva Altı Spot Armatür MD 901-1-100": {
+  "text": "سبوت LED مدمج من Asialux MD 901-1-100",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MD 901-100"
+  ]
+ },
+ "Asialux Ledli Sıva Altı Spot Armatür MD 901-1-85": {
+  "text": "سبوت LED مدمج من Asialux MD 901-1-85",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MD 901-85"
+  ]
+ },
+ "Asialux Ledli Sıva Altı Spot Armatür MD 901-60": {
+  "text": "سبوت LED مدمج من Asialux MD 901-60",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MD 901-1-60"
+  ]
+ },
+ "Asialux Ledli Sıva Altı Spot Armatür {code}": {
+  "text": "سبوت LED مدمج من Asialux {code}",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MD 010",
+   "MD 011",
+   "MD 1000-100",
+   "MD 1000-60",
+   "MD 1000-85",
+   "MD 1001-100",
+   "MD 1001-60",
+   "MD 1001-85",
+   "MD 101-1-100",
+   "MD 101-1-118",
+   "MD 101-1-60",
+   "MD 101-1-85",
+   "MD 101-2-100",
+   "MD 101-2-118",
+   "MD 101-2-60",
+   "MD 101-2-85",
+   "MD 101-3-100",
+   "MD 101-3-118",
+   "MD 101-3-60",
+   "MD 101-3-85",
+   "MD 102-1-100",
+   "MD 102-1-118",
+   "MD 102-1-60",
+   "MD 102-1-85",
+   "MD 103",
+   "MD 104",
+   "MD 105",
+   "MD 107-1-118",
+   "MD 107-2-118",
+   "MD 110-1-118",
+   "MD 110-1-60",
+   "MD 110-2-118",
+   "MD 110-2-60",
+   "MD 110-3-118",
+   "MD 110-3-60",
+   "MD 119-1-100",
+   "MD 119-1-118",
+   "MD 119-1-60",
+   "MD 119-1-85",
+   "MD 119-2-100",
+   "MD 119-2-118",
+   "MD 119-2-60",
+   "MD 119-2-85",
+   "MD 119-3-60",
+   "MD 119-3-85",
+   "MD 121-1-60",
+   "MD 121-3-60",
+   "MD 122-1-60",
+   "MD 122-2-60",
+   "MD 122-3-60",
+   "MD 123-1-60",
+   "MD 125-100",
+   "MD 125-118",
+   "MD 125-60",
+   "MD 125-85",
+   "MD 128-1-60",
+   "MD 129-1-60",
+   "MD 130-60",
+   "MD 131-1-118",
+   "MD 131-2-118",
+   "MD 131-3-118",
+   "MD 140",
+   "MD 141",
+   "MD 160-1-100",
+   "MD 160-1-118",
+   "MD 160-1-60",
+   "MD 160-1-85",
+   "MD 161-1-100",
+   "MD 161-1-118",
+   "MD 161-1-60",
+   "MD 161-1-85",
+   "MD 162-1-100",
+   "MD 162-1-118",
+   "MD 162-1-60",
+   "MD 162-1-85",
+   "MD 163-1-100",
+   "MD 163-1-118",
+   "MD 163-1-60",
+   "MD 163-1-85",
+   "MD 200-1-60",
+   "MD 200-2-60",
+   "MD 604",
+   "MD 621-4",
+   "MD 621-7",
+   "MD 622-1",
+   "MD 622-3",
+   "MD 622-4",
+   "MD 622-5",
+   "MD 710-1-115",
+   "MD 710-2-170",
+   "MD 710-3-225",
+   "MD 800-185",
+   "MD 801-190",
+   "MD 900-100",
+   "MD 900-60",
+   "MD 900-85",
+   "MD 901-2-100",
+   "MD 901-2-60",
+   "MD 901-2-85",
+   "MD 902-100",
+   "MD 902-60",
+   "MD 902-85",
+   "MD 903-100",
+   "MD 903-60",
+   "MD 903-85",
+   "MD 150-1",
+   "MD 150-2",
+   "MD 150-3",
+   "MD 150-4",
+   "MD 150-5",
+   "MD 150-6"
+  ]
+ },
+ "Asialux Ledli Sıva Altı Spot Armatür {code}-60": {
+  "text": "سبوت LED مدمج من Asialux {code}-60",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MD 616-1",
+   "MD 616-2",
+   "MD 617-1"
+  ]
+ },
+ "Asialux Ledli Sıva Üstü Spot Armatür MS 700-70": {
+  "text": "سبوت LED مثبت على السطح من Asialux MS 700-70",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MS 630",
+   "MS 650",
+   "MS 702"
+  ]
+ },
+ "Asialux Ledli Sıva Üstü Spot Armatür {code}": {
+  "text": "سبوت LED مثبت على السطح من Asialux {code}",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MS 1000-118",
+   "MS 1000-150",
+   "MS 1000-85",
+   "MS 500-1",
+   "MS 500-2",
+   "MS 500-3",
+   "MS 605-100",
+   "MS 605-118",
+   "MS 605-60",
+   "MS 612-1-100",
+   "MS 612-1-118",
+   "MS 612-1-60",
+   "MS 612-1-85",
+   "MS 612-2-100",
+   "MS 612-2-118",
+   "MS 612-2-60",
+   "MS 612-2-85",
+   "MS 612-3-118",
+   "MS 612-3-60",
+   "MS 613",
+   "MS 614",
+   "MS 615",
+   "MS 615-1",
+   "MS 616-1",
+   "MS 616-2",
+   "MS 617-1",
+   "MS 617-2",
+   "MS 700-110",
+   "MS 700-130",
+   "MS 700-70",
+   "MS 700-90",
+   "MS 701-110",
+   "MS 701-70",
+   "MS 701-90"
+  ]
+ },
+ "Asialux Ledli Sıva Üstü Spot Armatür {code}-4": {
+  "text": "سبوت LED مثبت على السطح من Asialux {code}-4",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MS 624"
+  ]
+ },
+ "Asialux Ledli, Eskitme Bronz Ray Spot Armatür. Özel Koleksiyon bronz serisi; mağaza, ofis ve konut projelerinde yönlendirilebilir aydınlatma ve dekoratif çözüm sunar. Alüminyum enjeksiyon gövde, yüksek saflıkta alüminyum reflektör ve elektrostatik toz boya ile üretilmiştir.": {
+  "text": "سبوت ريل LED من Asialux بلون البرونز العتيق. توفّر سلسلة البرونز من المجموعة الخاصة إضاءة موجّهة وزخرفية قابلة للتعديل لمشاريع المتاجر والمكاتب والمساكن. يُصنع بهيكل من الألومنيوم المصبوب وعاكس من الألومنيوم عالي النقاء وطلاء بودرة إلكتروستاتيكي.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MB 100-100",
+   "MB 100-60",
+   "MB 100-85",
+   "MB 104-1",
+   "MB 104-2",
+   "MB 500",
+   "MB 506",
+   "MB 507",
+   "MB 600-1",
+   "MB 600-2"
+  ]
+ },
+ "Asialux Luca Serisi Ledli Ray Spot Armatür MR 1001 | 20W – 27W": {
+  "text": "سبوت ريل LED من سلسلة Luca من Asialux MR 1001 | 20W – 27W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MR 1021-100",
+   "MR 1070"
+  ]
+ },
+ "Asialux Luca Serisi Ledli Ray Spot Armatür {code} | 20W – 27W": {
+  "text": "سبوت ريل LED من سلسلة Luca من Asialux {code} | 20W – 27W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MR 1002"
+  ]
+ },
+ "Asialux LİMA Serisi Ledli Ray Spot Armatür {code} | 15W – 20W": {
+  "text": "سبوت ريل LED من سلسلة Lima من Asialux {code} | 15W – 20W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MR 1010-85"
+  ]
+ },
+ "Asialux LİMA Serisi Ledli Ray Spot Armatür {code} | 20W – 27W": {
+  "text": "سبوت ريل LED من سلسلة Lima من Asialux {code} | 20W – 27W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MR 1010-100"
+  ]
+ },
+ "Asialux LİNDa Serisi sıva altı Spot Armatür {code} | 10W": {
+  "text": "سبوت مدمج من سلسلة Linda من Asialux {code} | 10W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MD 102-1-60",
+   "MD 103"
+  ]
+ },
+ "Asialux LİNDa Serisi sıva altı Spot Armatür {code} | 15W – 20W": {
+  "text": "سبوت مدمج من سلسلة Linda من Asialux {code} | 15W – 20W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MD 102-1-85"
+  ]
+ },
+ "Asialux LİNDa Serisi sıva altı Spot Armatür {code} | 20W – 27W": {
+  "text": "سبوت مدمج من سلسلة Linda من Asialux {code} | 20W – 27W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MD 102-1-100"
+  ]
+ },
+ "Asialux LİNDa Serisi sıva altı Spot Armatür {code} | 20W – 27W – 38W": {
+  "text": "سبوت مدمج من سلسلة Linda من Asialux {code} | 20W – 27W – 38W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MD 102-1-118"
+  ]
+ },
+ "Asialux MATTİa Serisi sıva altı Spot Armatür {code} | 40W – 54W": {
+  "text": "سبوت مدمج من سلسلة Mattia من Asialux {code} | 40W – 54W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MD 119-2-100"
+  ]
+ },
+ "Asialux MATTİa Serisi sıva altı Spot Armatür {code} | 40W – 54W – 76W": {
+  "text": "سبوت مدمج من سلسلة Mattia من Asialux {code} | 40W – 54W – 76W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MD 119-2-118"
+  ]
+ },
+ "Asialux MOSS Serisi TEK YÖNLÜ DUVAR APLİK {code}": {
+  "text": "إضاءة جدارية باتجاه واحد من سلسلة Moss من Asialux {code}",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MO 112"
+  ]
+ },
+ "Asialux MOSS Serisi kazıklı çim armatürü {code}": {
+  "text": "إضاءة حدائق بوتد أرضي من سلسلة Moss من Asialux {code}",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MO 120"
+  ]
+ },
+ "Asialux MOSS Serisi tek YÖNLÜ DUVAR APLİK {code}": {
+  "text": "إضاءة جدارية باتجاه واحد من سلسلة Moss من Asialux {code}",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MO 113",
+   "MO 114"
+  ]
+ },
+ "Asialux MOSS Serisi ÇİFT YÖNLÜ DUVAR APLİK {code}": {
+  "text": "إضاءة جدارية باتجاهين من سلسلة Moss من Asialux {code}",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MO 111"
+  ]
+ },
+ "Asialux Magnet Ray Sarkıt Armatür": {
+  "text": "إضاءة معلّقة على مسار مغناطيسي من Asialux",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MRM 300-60",
+   "mrm 107",
+   "mrm 109"
+  ]
+ },
+ "Asialux Magnet Ray Spot Armatür": {
+  "text": "سبوت مسار مغناطيسي من Asialux",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MRM 100",
+   "MRM 101",
+   "MRM 102-1",
+   "MRM 102-2",
+   "MRM 102-3",
+   "MRM 102-4",
+   "MRM 103-3",
+   "MRM 103-4",
+   "MRM 104",
+   "MRM 105",
+   "mrm 102-5",
+   "mrm 106"
+  ]
+ },
+ "Asialux Modern Duvar Aplik | {code}": {
+  "text": "إضاءة جدارية حديثة من Asialux {code}",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "ME 1000",
+   "ME 150",
+   "ME 990",
+   "ME 994"
+  ]
+ },
+ "Asialux MİNİA Serisi sıva altı Spot Armatür Md 010 | 3 W": {
+  "text": "سبوت مدمج من سلسلة Minia من Asialux MD 010 | 3W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MD 126",
+   "MD 151-1",
+   "MD 151-2",
+   "MD 151-3",
+   "MD 151-4",
+   "MD 151-5",
+   "MD 151-6",
+   "MD 164-55",
+   "MD 165-55",
+   "MD 170",
+   "MD 171",
+   "MD 603",
+   "MD 1002",
+   "MD 1003"
+  ]
+ },
+ "Asialux MİNİA Serisi sıva altı Spot Armatür {code} | 2 W": {
+  "text": "سبوت مدمج من سلسلة Minia من Asialux {code} | 2W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MD 011"
+  ]
+ },
+ "Asialux MİNİA Serisi sıva altı Spot Armatür {code} | 3 W": {
+  "text": "سبوت مدمج من سلسلة Minia من Asialux {code} | 3W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MD 010"
+  ]
+ },
+ "Asialux NENA Serisi Ledli Ray Spot Armatür {code} | 20W – 27W": {
+  "text": "سبوت ريل LED من سلسلة Nena من Asialux {code} | 20W – 27W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MR 801-100",
+   "MR 802-100"
+  ]
+ },
+ "Asialux NORa Serisi sıva ÜSTÜ Spot Armatür {code} | 14W – 20w": {
+  "text": "سبوت مثبت على السطح من سلسلة Nora من Asialux {code} | 14W – 20W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MS 500-2"
+  ]
+ },
+ "Asialux NORa Serisi sıva ÜSTÜ Spot Armatür {code} | 20W – 30w": {
+  "text": "سبوت مثبت على السطح من سلسلة Nora من Asialux {code} | 20W – 30W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MS 500-3"
+  ]
+ },
+ "Asialux NOYA Serisi sıva altı Armatür {code} | 12 W": {
+  "text": "وحدة إضاءة مدمجة من سلسلة Noya من Asialux {code} | 12W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MD 150-1"
+  ]
+ },
+ "Asialux NOYA Serisi sıva altı Armatür {code} | 15 W": {
+  "text": "وحدة إضاءة مدمجة من سلسلة Noya من Asialux {code} | 15W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MD 150-2"
+  ]
+ },
+ "Asialux NOYA Serisi sıva altı Armatür {code} | 20 W": {
+  "text": "وحدة إضاءة مدمجة من سلسلة Noya من Asialux {code} | 20W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MD 150-3"
+  ]
+ },
+ "Asialux NOYA Serisi sıva altı Armatür {code} | 27 W": {
+  "text": "وحدة إضاءة مدمجة من سلسلة Noya من Asialux {code} | 27W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MD 150-4"
+  ]
+ },
+ "Asialux NOYA Serisi sıva altı Armatür {code} | 33 W": {
+  "text": "وحدة إضاءة مدمجة من سلسلة Noya من Asialux {code} | 33W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MD 150-5"
+  ]
+ },
+ "Asialux NOYA Serisi sıva altı Armatür {code} | 38 W": {
+  "text": "وحدة إضاءة مدمجة من سلسلة Noya من Asialux {code} | 38W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MD 150-6"
+  ]
+ },
+ "Asialux Nora Serisi sıva ÜSTÜ Spot Armatür {code} | 10w-14w": {
+  "text": "سبوت مثبت على السطح من سلسلة Nora من Asialux {code} | 10W – 14W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MS 500-1"
+  ]
+ },
+ "Asialux ORNA Serisi sıva üstü Spot Armatür Ms 700-70 | 10W": {
+  "text": "سبوت مثبت على السطح من سلسلة Orna من Asialux MS 700-70 | 10W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MS 630",
+   "MS 650",
+   "MS 702"
+  ]
+ },
+ "Asialux ORNA Serisi sıva üstü Spot Armatür {code} | 10W": {
+  "text": "سبوت مثبت على السطح من سلسلة Orna من Asialux {code} | 10W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MS 700-70",
+   "MS 701-70"
+  ]
+ },
+ "Asialux ORNA Serisi sıva üstü Spot Armatür {code} | 12W": {
+  "text": "سبوت مثبت على السطح من سلسلة Orna من Asialux {code} | 12W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MS 700-90",
+   "MS 701-90"
+  ]
+ },
+ "Asialux ORNA Serisi sıva üstü Spot Armatür {code} | 15W": {
+  "text": "سبوت مثبت على السطح من سلسلة Orna من Asialux {code} | 15W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MS 700-110",
+   "MS 701-110"
+  ]
+ },
+ "Asialux ORNA Serisi sıva üstü Spot Armatür {code} | 30W": {
+  "text": "سبوت مثبت على السطح من سلسلة Orna من Asialux {code} | 30W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MS 700-130"
+  ]
+ },
+ "Asialux PANa Serisi sıva altı Spot Armatür {code} | 20W – 27W": {
+  "text": "سبوت مدمج من سلسلة Pana من Asialux {code} | 20W – 27W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MD 122-100"
+  ]
+ },
+ "Asialux Polikarbon Ekstrüzyon Etanj Armatür": {
+  "text": "وحدة إضاءة مانعة لتسرب الماء من البولي كربونات المبثوق من Asialux",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MJ 102"
+  ]
+ },
+ "Asialux ROTELLA Serisi Ledli Ray Spot Armatür {code} | 20W – 27W": {
+  "text": "سبوت ريل LED من سلسلة Rotella من Asialux {code} | 20W – 27W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MR 425-100"
+  ]
+ },
+ "Asialux ROTELLA Serisi Ledli Ray Spot Armatür {code} | 20W – 27W – 38W": {
+  "text": "سبوت ريل LED من سلسلة Rotella من Asialux {code} | 20W – 27W – 38W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MR 425-118"
+  ]
+ },
+ "Asialux Renardo Serisi Ledli Ray Spot Armatür {code} | 20W – 27W": {
+  "text": "سبوت ريل LED من سلسلة Renardo من Asialux {code} | 20W – 27W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MR 601-100",
+   "MR 602-100"
+  ]
+ },
+ "Asialux Renardo Serisi Ledli Ray Spot Armatür {code} | 20W – 27W – 38W": {
+  "text": "سبوت ريل LED من سلسلة Renardo من Asialux {code} | 20W – 27W – 38W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MR 601-118"
+  ]
+ },
+ "Asialux Renardo Serisi Ledli Ray Spot Armatür {code} | 27W – 38W": {
+  "text": "سبوت ريل LED من سلسلة Renardo من Asialux {code} | 27W – 38W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MR 1040"
+  ]
+ },
+ "Asialux SENITA Serisi Ledli Ray Spot Armatür {code} | 20W – 27W": {
+  "text": "سبوت ريل LED من سلسلة Senita من Asialux {code} | 20W – 27W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MR 1030-100"
+  ]
+ },
+ "Asialux SHANA Serisi sıva üstü Spot Armatür {code} | 15W – 20w": {
+  "text": "سبوت مثبت على السطح من سلسلة Shana من Asialux {code} | 15W – 20W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MS 1000-118"
+  ]
+ },
+ "Asialux Sıva Altı Panel Aydınlatma": {
+  "text": "لوحة إضاءة مدمجة من Asialux",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MP 300-30",
+   "MJ 105-600",
+   "MJ 105-300"
+  ]
+ },
+ "Asialux Sıva Üstü Panel Aydınlatma": {
+  "text": "لوحة إضاءة مثبتة على السطح من Asialux",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MJ 104-300",
+   "MJ 104-600"
+  ]
+ },
+ "Asialux Sıva Üstü Sarkıt ve Lineer Armatür": {
+  "text": "وحدة إضاءة سطحية ومعلّقة وخطية من Asialux",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MS 623",
+   "MS 660"
+  ]
+ },
+ "Asialux Sıva Üstü Sarkıt ve Lineer Armatür MS 619": {
+  "text": "وحدة إضاءة سطحية ومعلّقة وخطية من Asialux MS 619",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MS 620",
+   "MS 621"
+  ]
+ },
+ "Asialux Sıva Üstü Sarkıt ve Lineer Armatür {code}": {
+  "text": "وحدة إضاءة سطحية ومعلّقة وخطية من Asialux {code}",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MS 503-400",
+   "MS 503-500",
+   "MS 503-600",
+   "MS 504-500",
+   "MS 504-600",
+   "MS 504-700",
+   "MS 619",
+   "MS 622",
+   "MS 670"
+  ]
+ },
+ "Asialux Tek Yönlü Duvar Aplik {code}": {
+  "text": "إضاءة جدارية باتجاه واحد من Asialux {code}",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MO 112"
+  ]
+ },
+ "Asialux TİNTa Serisi sıva altı Spot Armatür {code} | 10W": {
+  "text": "سبوت مدمج من سلسلة Tinta من Asialux {code} | 10W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MD 616-1",
+   "MD 617-1"
+  ]
+ },
+ "Asialux VIGGO Serisi sıva altı Spot Armatür Md 901-1-100 | 20W – 27W": {
+  "text": "سبوت مدمج من سلسلة Viggo من Asialux MD 901-1-100 | 20W – 27W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MD 901-100"
+  ]
+ },
+ "Asialux VIGGO Serisi sıva altı Spot Armatür Md 901-1-85 | 15W – 20W": {
+  "text": "سبوت مدمج من سلسلة Viggo من Asialux MD 901-1-85 | 15W – 20W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MD 901-85"
+  ]
+ },
+ "Asialux VIGGO Serisi sıva altı Spot Armatür {code} | 10W – 12W": {
+  "text": "سبوت مدمج من سلسلة Viggo من Asialux {code} | 10W – 12W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MD 1000-85",
+   "MD 1001-85",
+   "MD 902-85",
+   "MD 903-85"
+  ]
+ },
+ "Asialux VIGGO Serisi sıva altı Spot Armatür {code} | 15W – 20W": {
+  "text": "سبوت مدمج من سلسلة Viggo من Asialux {code} | 15W – 20W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MD 1000-100",
+   "MD 1001-100",
+   "MD 900-85",
+   "MD 902-100",
+   "MD 903-100"
+  ]
+ },
+ "Asialux VIGGO Serisi sıva altı Spot Armatür {code} | 20w – 27w": {
+  "text": "سبوت مدمج من سلسلة Viggo من Asialux {code} | 20W – 27W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MD 900-100"
+  ]
+ },
+ "Asialux VIGGO Serisi sıva altı Spot Armatür {code} | 8W": {
+  "text": "سبوت مدمج من سلسلة Viggo من Asialux {code} | 8W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MD 1000-60",
+   "MD 1001-60",
+   "MD 902-60",
+   "MD 903-60"
+  ]
+ },
+ "Asialux Yüksek Tavan Armatür": {
+  "text": "وحدة إضاءة للأسقف العالية من Asialux",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MJ 106",
+   "MJ 107",
+   "MJ 108",
+   "MJ 109",
+   "MJ 110",
+   "MJ 111"
+  ]
+ },
+ "Asialux alba Serisi sıva altı Spot Armatür Md 122-2-60 | 20W": {
+  "text": "سبوت مدمج من سلسلة Alba من Asialux MD 122-2-60 | 20W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MD 121-2-60"
+  ]
+ },
+ "Asialux alba Serisi sıva altı Spot Armatür {code} | 20W": {
+  "text": "سبوت مدمج من سلسلة Alba من Asialux {code} | 20W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MD 122-2-60"
+  ]
+ },
+ "Asialux alba Serisi sıva altı Spot Armatür {code} | 30W": {
+  "text": "سبوت مدمج من سلسلة Alba من Asialux {code} | 30W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MD 121-3-60",
+   "MD 122-3-60"
+  ]
+ },
+ "Asialux alba Serisi sıva altı Spot Armatür {code} | 40W – 54W": {
+  "text": "سبوت مدمج من سلسلة Alba من Asialux {code} | 40W – 54W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MD 107-2-118"
+  ]
+ },
+ "Asialux ava Serisi sıva altı Spot Armatür {code} | 10W": {
+  "text": "سبوت مدمج من سلسلة Ava من Asialux {code} | 10W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MD 125-60"
+  ]
+ },
+ "Asialux ava Serisi sıva altı Spot Armatür {code} | 20W – 27W": {
+  "text": "سبوت مدمج من سلسلة Ava من Asialux {code} | 20W – 27W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MD 125-100"
+  ]
+ },
+ "Asialux ava Serisi sıva altı Spot Armatür {code} | 20W – 27W – 38W": {
+  "text": "سبوت مدمج من سلسلة Ava من Asialux {code} | 20W – 27W – 38W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MD 125-118"
+  ]
+ },
+ "Asialux baffle Serisi Baffle Tavan Armatür MBF 100 | 10W": {
+  "text": "وحدة إضاءة سقفية بافل من سلسلة Baffle من Asialux MBF 100 | 10W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MBF100"
+  ]
+ },
+ "Asialux baffle Serisi Baffle Tavan Armatür {code} | 10W": {
+  "text": "وحدة إضاءة سقفية بافل من سلسلة Baffle من Asialux {code} | 10W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MBF 102",
+   "MBF 103"
+  ]
+ },
+ "Asialux baffle Serisi Baffle Tavan Armatür {code} | 2 W": {
+  "text": "وحدة إضاءة سقفية بافل من سلسلة Baffle من Asialux {code} | 2W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MBF 101"
+  ]
+ },
+ "Asialux bruna Serisi Ledli Ray Spot Armatür {code} | 20W": {
+  "text": "سبوت ريل LED من سلسلة Bruna من Asialux {code} | 20W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MR 1060"
+  ]
+ },
+ "Asialux bruna Serisi sıva altı Spot Armatür {code} | 11,2 w": {
+  "text": "سبوت مدمج من سلسلة Bruna من Asialux {code} | 11.2W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MD 621-7"
+  ]
+ },
+ "Asialux bruna Serisi sıva altı Spot Armatür {code} | 12 w": {
+  "text": "سبوت مدمج من سلسلة Bruna من Asialux {code} | 12W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MD 622-3"
+  ]
+ },
+ "Asialux bruna Serisi sıva altı Spot Armatür {code} | 16 w": {
+  "text": "سبوت مدمج من سلسلة Bruna من Asialux {code} | 16W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MD 622-4"
+  ]
+ },
+ "Asialux bruna Serisi sıva altı Spot Armatür {code} | 20 w": {
+  "text": "سبوت مدمج من سلسلة Bruna من Asialux {code} | 20W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MD 622-5"
+  ]
+ },
+ "Asialux bruna Serisi sıva altı Spot Armatür {code} | 4 w": {
+  "text": "سبوت مدمج من سلسلة Bruna من Asialux {code} | 4W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MD 622-1"
+  ]
+ },
+ "Asialux bruna Serisi sıva altı Spot Armatür {code} | 5,93 w": {
+  "text": "سبوت مدمج من سلسلة Bruna من Asialux {code} | 5.93W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MD 621-4"
+  ]
+ },
+ "Asialux carla Serisi sıva ÜSTÜ Spot Armatür {code} | 10W": {
+  "text": "سبوت مثبت على السطح من سلسلة Carla من Asialux {code} | 10W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MS 612-1-60"
+  ]
+ },
+ "Asialux carla Serisi sıva üstü Spot Armatür {code} | 15W – 20W": {
+  "text": "سبوت مثبت على السطح من سلسلة Carla من Asialux {code} | 15W – 20W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MS 612-1-85"
+  ]
+ },
+ "Asialux carla Serisi sıva üstü Spot Armatür {code} | 20W – 30W": {
+  "text": "سبوت مثبت على السطح من سلسلة Carla من Asialux {code} | 20W – 30W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MS 612-1-100"
+  ]
+ },
+ "Asialux carla Serisi sıva üstü Spot Armatür {code} | 20w": {
+  "text": "سبوت مثبت على السطح من سلسلة Carla من Asialux {code} | 20W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MS 612-2-60"
+  ]
+ },
+ "Asialux carla Serisi sıva üstü Spot Armatür {code} | 30W – 40W": {
+  "text": "سبوت مثبت على السطح من سلسلة Carla من Asialux {code} | 30W – 40W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MS 612-1-118",
+   "MS 612-2-85"
+  ]
+ },
+ "Asialux carla Serisi sıva üstü Spot Armatür {code} | 30w": {
+  "text": "سبوت مثبت على السطح من سلسلة Carla من Asialux {code} | 30W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MS 612-3-60"
+  ]
+ },
+ "Asialux carla Serisi sıva üstü Spot Armatür {code} | 90W – 115W": {
+  "text": "سبوت مثبت على السطح من سلسلة Carla من Asialux {code} | 90W – 115W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MS 612-3-118"
+  ]
+ },
+ "Asialux duass Serisi sıva altı Spot Armatür {code}": {
+  "text": "سبوت مدمج من سلسلة Duass من Asialux {code}",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MD 104",
+   "MD 105"
+  ]
+ },
+ "Asialux flein Serisi sıva altı Spot Armatür {code} | 20W – 27W": {
+  "text": "سبوت مدمج من سلسلة Flein من Asialux {code} | 20W – 27W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MD 162-1-100"
+  ]
+ },
+ "Asialux flein Serisi sıva altı Spot Armatür {code} | 20W – 27W -38w": {
+  "text": "سبوت مدمج من سلسلة Flein من Asialux {code} | 20W – 27W – 38W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MD 162-1-118"
+  ]
+ },
+ "Asialux fleın Serisi sıva altı Spot Armatür {code} | 15W – 20W": {
+  "text": "سبوت مدمج من سلسلة Flein من Asialux {code} | 15W – 20W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MD 162-1-85"
+  ]
+ },
+ "Asialux golobo Serisi Ledli Ray Spot Armatür {code} | 20W – 27W": {
+  "text": "سبوت ريل LED من سلسلة Golobo من Asialux {code} | 20W – 27W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MR 301"
+  ]
+ },
+ "Asialux golobo Serisi Ledli Ray Spot Armatür {code} | 5W – 8W": {
+  "text": "سبوت ريل LED من سلسلة Golobo من Asialux {code} | 5W – 8W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MR 307"
+  ]
+ },
+ "Asialux lARa Serisi sıva altı Spot Armatür {code} | 30W": {
+  "text": "سبوت مدمج من سلسلة Lara من Asialux {code} | 30W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MD 110-3-60"
+  ]
+ },
+ "Asialux lanzo Serisi Ledli Ray Spot Armatür {code} | 20W – 27W": {
+  "text": "سبوت ريل LED من سلسلة Lanzo من Asialux {code} | 20W – 27W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MR 1020-100"
+  ]
+ },
+ "Asialux lara Serisi sıva altı Spot Armatür {code} | 20W": {
+  "text": "سبوت مدمج من سلسلة Lara من Asialux {code} | 20W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MD 110-2-60"
+  ]
+ },
+ "Asialux lora Serisi sıva altı Spot Armatür {code} | 15W – 20W": {
+  "text": "سبوت مدمج من سلسلة Lora من Asialux {code} | 15W – 20W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MD 160-1-85"
+  ]
+ },
+ "Asialux lucıano Serisi Ledli Ray Spot Armatür {code} | 15W – 20W": {
+  "text": "سبوت ريل LED من سلسلة Luciano من Asialux {code} | 15W – 20W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MR 701-85"
+  ]
+ },
+ "Asialux mattia Serisi sıva altı Spot Armatür {code}": {
+  "text": "سبوت مدمج من سلسلة Mattia من Asialux {code}",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MD 129-1-60"
+  ]
+ },
+ "Asialux mattia Serisi sıva altı Spot Armatür {code} | 10W": {
+  "text": "سبوت مدمج من سلسلة Mattia من Asialux {code} | 10W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MD 119-1-60",
+   "MD 128-1-60"
+  ]
+ },
+ "Asialux mattia Serisi sıva altı Spot Armatür {code} | 15W – 20W": {
+  "text": "سبوت مدمج من سلسلة Mattia من Asialux {code} | 15W – 20W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MD 119-1-85"
+  ]
+ },
+ "Asialux mattia Serisi sıva altı Spot Armatür {code} | 20W": {
+  "text": "سبوت مدمج من سلسلة Mattia من Asialux {code} | 20W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MD 119-2-60"
+  ]
+ },
+ "Asialux mattia Serisi sıva altı Spot Armatür {code} | 20W – 27W": {
+  "text": "سبوت مدمج من سلسلة Mattia من Asialux {code} | 20W – 27W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MD 119-1-100"
+  ]
+ },
+ "Asialux mattia Serisi sıva altı Spot Armatür {code} | 20W – 27W – 38W": {
+  "text": "سبوت مدمج من سلسلة Mattia من Asialux {code} | 20W – 27W – 38W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MD 119-1-118"
+  ]
+ },
+ "Asialux mattia Serisi sıva altı Spot Armatür {code} | 30W": {
+  "text": "سبوت مدمج من سلسلة Mattia من Asialux {code} | 30W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MD 119-3-60"
+  ]
+ },
+ "Asialux mattia Serisi sıva altı Spot Armatür {code} | 30W – 40W": {
+  "text": "سبوت مدمج من سلسلة Mattia من Asialux {code} | 30W – 40W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MD 119-2-85"
+  ]
+ },
+ "Asialux mattia Serisi sıva altı Spot Armatür {code} | 45W – 60W": {
+  "text": "سبوت مدمج من سلسلة Mattia من Asialux {code} | 45W – 60W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MD 119-3-85"
+  ]
+ },
+ "Asialux nena Serisi Ledli Ray Spot Armatür {code} | 15W – 20W": {
+  "text": "سبوت ريل LED من سلسلة Nena من Asialux {code} | 15W – 20W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MR 801-85",
+   "MR 802-85"
+  ]
+ },
+ "Asialux nora Serisi Ledli Ray Spot Armatür {code} | 5W – 8W": {
+  "text": "سبوت ريل LED من سلسلة Nora من Asialux {code} | 5W – 8W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MR 418",
+   "MR 418-1",
+   "MR 418-2",
+   "MR 421",
+   "MR 423"
+  ]
+ },
+ "Asialux nora Serisi sıva üstü sarkıt VE lineer Ms 619 | 33 W": {
+  "text": "وحدة إضاءة سطحية ومعلّقة وخطية من سلسلة Nora من Asialux MS 619 | 33W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MS 620",
+   "MS 621"
+  ]
+ },
+ "Asialux nora Serisi sıva üstü sarkıt VE lineer {code} | 30 W": {
+  "text": "وحدة إضاءة سطحية ومعلّقة وخطية من سلسلة Nora من Asialux {code} | 30W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MS 660",
+   "MS 670"
+  ]
+ },
+ "Asialux nora Serisi sıva üstü sarkıt VE lineer {code} | 32 W": {
+  "text": "وحدة إضاءة سطحية ومعلّقة وخطية من سلسلة Nora من Asialux {code} | 32W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MS 503-400",
+   "MS 504-500",
+   "MS 623"
+  ]
+ },
+ "Asialux nora Serisi sıva üstü sarkıt VE lineer {code} | 33 W": {
+  "text": "وحدة إضاءة سطحية ومعلّقة وخطية من سلسلة Nora من Asialux {code} | 33W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MS 619"
+  ]
+ },
+ "Asialux nora Serisi sıva üstü sarkıt VE lineer {code} | 37 W": {
+  "text": "وحدة إضاءة سطحية ومعلّقة وخطية من سلسلة Nora من Asialux {code} | 37W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MS 504-600"
+  ]
+ },
+ "Asialux nora Serisi sıva üstü sarkıt VE lineer {code} | 57 W": {
+  "text": "وحدة إضاءة سطحية ومعلّقة وخطية من سلسلة Nora من Asialux {code} | 57W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MS 503-500",
+   "MS 504-700"
+  ]
+ },
+ "Asialux nora Serisi sıva üstü sarkıt VE lineer {code} | 74 W": {
+  "text": "وحدة إضاءة سطحية ومعلّقة وخطية من سلسلة Nora من Asialux {code} | 74W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MS 503-600"
+  ]
+ },
+ "Asialux nora Serisi sıva üstü sarkıt VE lineer {code} | 76 W": {
+  "text": "وحدة إضاءة سطحية ومعلّقة وخطية من سلسلة Nora من Asialux {code} | 76W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MS 622"
+  ]
+ },
+ "Asialux pana Serisi sıva altı Spot Armatür Md 122-1-118 | 20W – 27W – 38W": {
+  "text": "سبوت مدمج من سلسلة Pana من Asialux MD 122-1-118 | 20W – 27W – 38W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MD 122-118"
+  ]
+ },
+ "Asialux pana Serisi sıva altı Spot Armatür {code} | 10W": {
+  "text": "سبوت مدمج من سلسلة Pana من Asialux {code} | 10W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MD 123-1-60",
+   "MD 200-1-60"
+  ]
+ },
+ "Asialux pana Serisi sıva altı Spot Armatür {code} | 20W": {
+  "text": "سبوت مدمج من سلسلة Pana من Asialux {code} | 20W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MD 200-2-60"
+  ]
+ },
+ "Asialux puto Serisi sıva üstü Spot Armatür {code}": {
+  "text": "سبوت مثبت على السطح من سلسلة Puto من Asialux {code}",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MS 613",
+   "MS 614",
+   "MS 615",
+   "MS 615-1"
+  ]
+ },
+ "Asialux rona Serisi sıva altı Spot Armatür {code} | 20W – 27W – 38W": {
+  "text": "سبوت مدمج من سلسلة Rona من Asialux {code} | 20W – 27W – 38W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MD 131-1-118"
+  ]
+ },
+ "Asialux rona Serisi sıva altı Spot Armatür {code} | 40W -54W – 76W": {
+  "text": "سبوت مدمج من سلسلة Rona من Asialux {code} | 40W – 54W – 76W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MD 131-2-118"
+  ]
+ },
+ "Asialux rona Serisi sıva altı Spot Armatür {code} | 60W – 81W – 114W": {
+  "text": "سبوت مدمج من سلسلة Rona من Asialux {code} | 60W – 81W – 114W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MD 131-3-118"
+  ]
+ },
+ "Asialux rotella Serisi Ledli Ray Spot Armatür {code} | 15W – 20W": {
+  "text": "سبوت ريل LED من سلسلة Rotella من Asialux {code} | 15W – 20W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MR 425-85"
+  ]
+ },
+ "Asialux saturn Serisi Ledli Ray Spot Armatür {code} | 20W – 27W": {
+  "text": "سبوت ريل LED من سلسلة Saturn من Asialux {code} | 20W – 27W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MR 501",
+   "MR 502"
+  ]
+ },
+ "Asialux saturn Serisi sıva altı Spot Armatür {code} | 20W – 27W": {
+  "text": "سبوت مدمج من سلسلة Saturn من Asialux {code} | 20W – 27W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MD 141"
+  ]
+ },
+ "Asialux senıta Serisi Ledli Ray Spot Armatür {code} | 15W – 20W": {
+  "text": "سبوت ريل LED من سلسلة Senita من Asialux {code} | 15W – 20W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MR 1030-85"
+  ]
+ },
+ "Asialux shanA Serisi sıva üstü Spot Armatür {code} | 27W – 38w": {
+  "text": "سبوت مثبت على السطح من سلسلة Shana من Asialux {code} | 27W – 38W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MS 1000-150"
+  ]
+ },
+ "Asialux shana Serisi sıva üstü Spot Armatür {code} | 10w": {
+  "text": "سبوت مثبت على السطح من سلسلة Shana من Asialux {code} | 10W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MS 1000-85"
+  ]
+ },
+ "Asialux tesca Serisi sıva altı Spot Armatür {code} | 10W": {
+  "text": "سبوت مدمج من سلسلة Tesca من Asialux {code} | 10W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MD 101-1-60"
+  ]
+ },
+ "Asialux tesca Serisi sıva altı Spot Armatür {code} | 15W – 20W": {
+  "text": "سبوت مدمج من سلسلة Tesca من Asialux {code} | 15W – 20W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MD 101-1-85"
+  ]
+ },
+ "Asialux tesca Serisi sıva altı Spot Armatür {code} | 20W": {
+  "text": "سبوت مدمج من سلسلة Tesca من Asialux {code} | 20W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MD 101-2-60"
+  ]
+ },
+ "Asialux tesca Serisi sıva altı Spot Armatür {code} | 20W – 27W": {
+  "text": "سبوت مدمج من سلسلة Tesca من Asialux {code} | 20W – 27W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MD 101-1-100"
+  ]
+ },
+ "Asialux tesca Serisi sıva altı Spot Armatür {code} | 20W – 27W -38w": {
+  "text": "سبوت مدمج من سلسلة Tesca من Asialux {code} | 20W – 27W – 38W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MD 101-1-118"
+  ]
+ },
+ "Asialux tesca Serisi sıva altı Spot Armatür {code} | 30W": {
+  "text": "سبوت مدمج من سلسلة Tesca من Asialux {code} | 30W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MD 101-3-60"
+  ]
+ },
+ "Asialux tesca Serisi sıva altı Spot Armatür {code} | 30W – 40W": {
+  "text": "سبوت مدمج من سلسلة Tesca من Asialux {code} | 30W – 40W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MD 101-2-85"
+  ]
+ },
+ "Asialux tesca Serisi sıva altı Spot Armatür {code} | 40W – 54W": {
+  "text": "سبوت مدمج من سلسلة Tesca من Asialux {code} | 40W – 54W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MD 101-2-100"
+  ]
+ },
+ "Asialux tesca Serisi sıva altı Spot Armatür {code} | 40W – 54W – 76w": {
+  "text": "سبوت مدمج من سلسلة Tesca من Asialux {code} | 40W – 54W – 76W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MD 101-2-118"
+  ]
+ },
+ "Asialux tesca Serisi sıva altı Spot Armatür {code} | 45W – 60W": {
+  "text": "سبوت مدمج من سلسلة Tesca من Asialux {code} | 45W – 60W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MD 101-3-85"
+  ]
+ },
+ "Asialux tesca Serisi sıva altı Spot Armatür {code} | 60W – 81W": {
+  "text": "سبوت مدمج من سلسلة Tesca من Asialux {code} | 60W – 81W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MD 101-3-100"
+  ]
+ },
+ "Asialux tesca Serisi sıva altı Spot Armatür {code} | 60W – 81W – 114W": {
+  "text": "سبوت مدمج من سلسلة Tesca من Asialux {code} | 60W – 81W – 114W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MD 101-3-118"
+  ]
+ },
+ "Asialux tina Serisi sıva üstü Spot Armatür {code}": {
+  "text": "سبوت مثبت على السطح من سلسلة Tina من Asialux {code}",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MS 605-60"
+  ]
+ },
+ "Asialux tina Serisi sıva üstü Spot Armatür {code} | 20W – 30W": {
+  "text": "سبوت مثبت على السطح من سلسلة Tina من Asialux {code} | 20W – 30W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MS 605-100"
+  ]
+ },
+ "Asialux tina Serisi sıva üstü Spot Armatür {code} | 30W – 40W": {
+  "text": "سبوت مثبت على السطح من سلسلة Tina من Asialux {code} | 30W – 40W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MS 605-118"
+  ]
+ },
+ "Asialux tina Serisi sıva üstü Spot Armatür {code} | 40W – 60W": {
+  "text": "سبوت مثبت على السطح من سلسلة Tina من Asialux {code} | 40W – 60W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MS 612-2-100"
+  ]
+ },
+ "Asialux tina Serisi sıva üstü Spot Armatür {code} | 60W – 75W": {
+  "text": "سبوت مثبت على السطح من سلسلة Tina من Asialux {code} | 60W – 75W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MS 612-2-118"
+  ]
+ },
+ "Asialux tinta Serisi sıva altı Spot Armatür {code} | 20W": {
+  "text": "سبوت مدمج من سلسلة Tinta من Asialux {code} | 20W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MD 616-2"
+  ]
+ },
+ "Asialux tİNTA Serisi sıva üstü Spot Armatür {code}": {
+  "text": "سبوت مثبت على السطح من سلسلة Tinta من Asialux {code}",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MS 616-1",
+   "MS 616-2"
+  ]
+ },
+ "Asialux tİNTA Serisi sıva üstü Spot Armatür {code} | 10 W": {
+  "text": "سبوت مثبت على السطح من سلسلة Tinta من Asialux {code} | 10W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MS 617-1",
+   "MS 617-2"
+  ]
+ },
+ "Asialux viggo Serisi sıva altı Spot Armatür Md 901-60 | 10W": {
+  "text": "سبوت مدمج من سلسلة Viggo من Asialux MD 901-60 | 10W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MD 901-1-60"
+  ]
+ },
+ "Asialux viggo Serisi sıva altı Spot Armatür {code} | 10W": {
+  "text": "سبوت مدمج من سلسلة Viggo من Asialux {code} | 10W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MD 900-60"
+  ]
+ },
+ "Asialux vıggo Serisi sıva altı Spot Armatür {code} | 20W": {
+  "text": "سبوت مدمج من سلسلة Viggo من Asialux {code} | 20W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MD 901-2-60"
+  ]
+ },
+ "Asialux vıggo Serisi sıva altı Spot Armatür {code} | 40W – 54W": {
+  "text": "سبوت مدمج من سلسلة Viggo من Asialux {code} | 40W – 54W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MD 901-2-100",
+   "MD 901-2-85"
+  ]
+ },
+ "Asialux Çift Yönlü Duvar Aplik {code}": {
+  "text": "إضاءة جدارية باتجاهين من Asialux {code}",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MO 130"
+  ]
+ },
+ "Asialux ÖZEL KOLEKSİYON Serisi MODERN SARKIT Armatür | MS 151": {
+  "text": "إضاءة معلّقة حديثة من المجموعة الخاصة من Asialux MS 151",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MS 912"
+  ]
+ },
+ "Asialux ÖZEL KOLEKSİYON Serisi MODERN SARKIT Armatür | {code}": {
+  "text": "إضاءة معلّقة حديثة من المجموعة الخاصة من Asialux {code}",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MS 909",
+   "MS 909-1",
+   "MS 910",
+   "MS 911"
+  ]
+ },
+ "Asialux Özel Koleksiyon Aplik Aydınlatma Armatür. Modern duvar aplik serisi; konut ve ticari mekânlarda dekoratif aydınlatma çözümü sunar.": {
+  "text": "إضاءة جدارية من المجموعة الخاصة من Asialux. سلسلة إضاءة جدارية حديثة توفّر إضاءة زخرفية للمساكن والمساحات التجارية.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "ME 1000",
+   "ME 150",
+   "ME 152",
+   "ME 153",
+   "ME 153-1",
+   "ME 154",
+   "ME 155",
+   "ME 156",
+   "ME 158",
+   "ME 159",
+   "ME 160",
+   "ME 161",
+   "ME 162",
+   "ME 163",
+   "ME 164",
+   "ME 165",
+   "ME 166",
+   "ME 171",
+   "ME 172",
+   "ME 173",
+   "ME 175",
+   "ME 177",
+   "ME 188",
+   "ME 240",
+   "ME 324",
+   "ME 325",
+   "ME 326",
+   "ME 327",
+   "ME 328",
+   "ME 330",
+   "ME 331",
+   "ME 334",
+   "ME 335",
+   "ME 748",
+   "ME 749",
+   "ME 751",
+   "ME 753",
+   "ME 754",
+   "ME 755",
+   "ME 756",
+   "ME 757",
+   "ME 780",
+   "ME 909",
+   "ME 990",
+   "ME 991",
+   "ME 992",
+   "ME 993",
+   "ME 994",
+   "ME 995",
+   "ME 996",
+   "ME 997",
+   "ME 998",
+   "ME 999"
+  ]
+ },
+ "Asialux İRA Serisi sıva altı Spot Armatür {code} | 10W": {
+  "text": "سبوت مدمج من سلسلة Ira من Asialux {code} | 10W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MD 163-1-60"
+  ]
+ },
+ "Asialux İRA Serisi sıva altı Spot Armatür {code} | 15W – 20W": {
+  "text": "سبوت مدمج من سلسلة Ira من Asialux {code} | 15W – 20W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MD 163-1-85"
+  ]
+ },
+ "Asialux İRA Serisi sıva altı Spot Armatür {code} | 20W – 27W": {
+  "text": "سبوت مدمج من سلسلة Ira من Asialux {code} | 20W – 27W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MD 163-1-100"
+  ]
+ },
+ "Asialux İRA Serisi sıva altı Spot Armatür {code} | 20W – 27W -38w": {
+  "text": "سبوت مدمج من سلسلة Ira من Asialux {code} | 20W – 27W – 38W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MD 163-1-118"
+  ]
+ },
+ "BAFFLE SERİSİ | MBF 100 BAFFLE TAVAN AYDINLATMA": {
+  "text": "سلسلة BAFFLE MBF 100 إضاءة سقفية بافل",
+  "status": "machine",
+  "field": "name",
+  "codes": [
+   "MBF100"
+  ]
+ },
+ "BAFFLE SERİSİ | {code} BAFFLE TAVAN AYDINLATMA": {
+  "text": "سلسلة BAFFLE {code} إضاءة سقفية بافل",
+  "status": "machine",
+  "field": "name",
+  "codes": [
+   "MBF 101",
+   "MBF 102",
+   "MBF 103"
+  ]
+ },
+ "BAFFLE TAVAN ARMATÜRÜ;": {
+  "text": "عند استخدام وحدة الإضاءة السقفية بافل:",
+  "status": "machine",
+  "field": "mounting",
+  "codes": [
+   "MBF 101",
+   "MBF 102",
+   "MBF 103",
+   "MBF100"
+  ]
+ },
+ "BELİNDA SERİSİ | {code} YÜKSEK TAVAN ARMATÜR": {
+  "text": "سلسلة BELINDA {code} وحدة إضاءة للأسقف العالية",
+  "status": "machine",
+  "field": "name",
+  "codes": [
+   "MJ 108",
+   "MJ 109"
+  ]
+ },
+ "BRUNA SERİSİ | {code} SIVA ALTI": {
+  "text": "سلسلة BRUNA {code} مدمج",
+  "status": "machine",
+  "field": "name",
+  "codes": [
+   "MD 621-4",
+   "MD 621-7",
+   "MD 622-1",
+   "MD 622-3",
+   "MD 622-4",
+   "MD 622-5"
+  ]
+ },
+ "BRUNA SERİSİ | {code} SIVA ÜSTÜ": {
+  "text": "سلسلة BRUNA {code} مثبت على السطح",
+  "status": "machine",
+  "field": "name",
+  "codes": [
+   "MS 624"
+  ]
+ },
+ "Baffle Tavan Armatürünün;": {
+  "text": "ضمان وحدة الإضاءة السقفية بافل:",
+  "status": "machine",
+  "field": "warranty",
+  "codes": [
+   "MBF 101",
+   "MBF 102",
+   "MBF 103",
+   "MBF100"
+  ]
+ },
+ "Baffle tavan armatüründe meydana gelen herhangi bir arıza durumunda uzman yetkili servisimizle irtibata geçiniz.": {
+  "text": "في حال حدوث أي عطل في وحدة الإضاءة السقفية بافل، تواصلوا مع خدمتنا الفنية المعتمدة.",
+  "status": "machine",
+  "field": "important",
+  "codes": [
+   "MBF 101",
+   "MBF 102",
+   "MBF 103",
+   "MBF100"
+  ]
+ },
+ "Bakır": {
+  "text": "نحاسي",
+  "status": "machine",
+  "field": "color",
+  "codes": [
+   "ME 186",
+   "MS 150",
+   "MS 150-2",
+   "MS 151",
+   "MS 152",
+   "MS 153",
+   "MS 154",
+   "MS 155",
+   "MS 156",
+   "MS 157",
+   "MS 158",
+   "MS 159",
+   "MS 162-1",
+   "MS 162-2",
+   "MS 162-3",
+   "MS 162-4",
+   "MS 163",
+   "MS 164",
+   "MS 170",
+   "MS 171",
+   "MS 172",
+   "MS 173",
+   "MS 174",
+   "MS 174-1",
+   "MS 176",
+   "MS 176-1",
+   "MS 177",
+   "MS 178",
+   "MS 178-1",
+   "MS 180",
+   "MS 181",
+   "MS 187",
+   "MS 188",
+   "MS 189",
+   "MS 190",
+   "MS 192",
+   "MS 193",
+   "MS 196",
+   "MS 197",
+   "MS 198",
+   "MS 199",
+   "MS 200",
+   "MS 201",
+   "MS 202",
+   "MS 205",
+   "MS 218",
+   "MS 219",
+   "MS 220",
+   "MS 220-1",
+   "MS 221",
+   "MS 223",
+   "MS 224",
+   "MS 225",
+   "MS 230",
+   "MS 231",
+   "MS 235",
+   "MS 236",
+   "MS 237",
+   "MS 239",
+   "MS 240",
+   "MS 241",
+   "MS 242",
+   "MS 243",
+   "MS 243-2",
+   "MS 244",
+   "MS 245",
+   "MS 246",
+   "MS 249",
+   "MS 253",
+   "MS 254",
+   "MS 255",
+   "MS 258",
+   "MS 259",
+   "MS 260",
+   "MS 269-1",
+   "MS 269-2",
+   "MS 269-3",
+   "MS 269-4",
+   "MS 271",
+   "MS 274",
+   "MS 275",
+   "MS 277",
+   "MS 278",
+   "MS 708",
+   "MS 709",
+   "MS 710",
+   "MS 711",
+   "MS 712",
+   "MS 713",
+   "MS 715",
+   "MS 719",
+   "MS 724",
+   "MS 725",
+   "MS 726",
+   "MS 727",
+   "MS 729",
+   "MS 730",
+   "MS 731",
+   "MS 732",
+   "MS 733",
+   "MS 735",
+   "MS 735-1",
+   "MS 736",
+   "MS 737",
+   "MS 738",
+   "MS 748",
+   "MS 749",
+   "MS 749-1",
+   "MS 754",
+   "MS 755",
+   "MS 759",
+   "MS 763",
+   "MS 765",
+   "MS 766",
+   "MS 767",
+   "MS 768",
+   "MS 769-1",
+   "MS 769-2",
+   "MS 800",
+   "MS 801",
+   "MS 802",
+   "MS 904",
+   "MS 905",
+   "MS 906",
+   "MS 907",
+   "MS 908",
+   "MS 908-1",
+   "MS 909",
+   "MS 909-1",
+   "MS 910",
+   "MS 911",
+   "MS 912",
+   "MS 913",
+   "MS 914",
+   "MS 915",
+   "MS 916",
+   "MS 917",
+   "MS 918",
+   "MS 919"
+  ]
+ },
+ "Bronz Koleksiyon | {code} RAY SPOT": {
+  "text": "مجموعة البرونز {code} سبوت ريل",
+  "status": "machine",
+  "field": "name",
+  "codes": [
+   "MB 100-100",
+   "MB 100-60",
+   "MB 100-85"
+  ]
+ },
+ "Bronz Koleksiyon | {code} SIVA ALTI": {
+  "text": "مجموعة البرونز {code} مدمج",
+  "status": "machine",
+  "field": "name",
+  "codes": [
+   "MB 104-1",
+   "MB 104-2"
+  ]
+ },
+ "Bronz Koleksiyon | {code} SIVA ÜSTÜ": {
+  "text": "مجموعة البرونز {code} مثبت على السطح",
+  "status": "machine",
+  "field": "name",
+  "codes": [
+   "MB 507",
+   "MB 600-1",
+   "MB 600-2"
+  ]
+ },
+ "Bronz Koleksiyon | {code} YARI SIVA ÜSTÜ": {
+  "text": "مجموعة البرونز {code} نصف مدمج",
+  "status": "machine",
+  "field": "name",
+  "codes": [
+   "MB 500",
+   "MB 506"
+  ]
+ },
+ "Bütün parçaları dahil olmak üzere tamamı garanti kapsamına girer.": {
+  "text": "يشمل الضمان المنتج بالكامل بما في ذلك جميع أجزائه.",
+  "status": "machine",
+  "field": "warranty",
+  "codes": [
+   "MR 1021-100",
+   "MR 1070"
+  ]
+ },
+ "CARLA SERİSİ | {code} SIVA ÜSTÜ": {
+  "text": "سلسلة CARLA {code} مثبت على السطح",
+  "status": "machine",
+  "field": "name",
+  "codes": [
+   "MS 612-1-100",
+   "MS 612-1-118",
+   "MS 612-1-60",
+   "MS 612-1-85",
+   "MS 612-2-100",
+   "MS 612-2-118",
+   "MS 612-2-60",
+   "MS 612-2-85",
+   "MS 612-3-118",
+   "MS 612-3-60"
+  ]
+ },
+ "CLIP-IN PANEL AYDINLATMA ;": {
+  "text": "لوحة إضاءة Clip-in",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MJ 106-300",
+   "MJ 106-600"
+  ]
+ },
+ "Clip-in Panel Armatürün;": {
+  "text": "ضمان لوحة الإضاءة Clip-in:",
+  "status": "machine",
+  "field": "warranty",
+  "codes": [
+   "MJ 106-300",
+   "MJ 106-600"
+  ]
+ },
+ "Clip-in Panel Aydınlatma üründe meydana gelen herhangi bir arıza durumunda uzman yetkili servisimizle irtibata geçiniz.": {
+  "text": "في حال حدوث أي عطل في لوحة الإضاءة Clip-in، تواصلوا مع خدمتنا الفنية المعتمدة.",
+  "status": "machine",
+  "field": "important",
+  "codes": [
+   "MJ 106-300",
+   "MJ 106-600"
+  ]
+ },
+ "DELİNA SERİSİ {code} YÜKSEK TAVAN ARMATÜR": {
+  "text": "سلسلة DELINA {code} وحدة إضاءة للأسقف العالية",
+  "status": "machine",
+  "field": "name",
+  "codes": [
+   "MYT 100",
+   "MYT 101",
+   "MYT 102",
+   "MYT 103"
+  ]
+ },
+ "DIARA SERİSİ {code} SIVA ALTI SPOT": {
+  "text": "سلسلة DIARA {code} سبوت مدمج",
+  "status": "machine",
+  "field": "name",
+  "codes": [
+   "MD 171"
+  ]
+ },
+ "DIŞ MEKAN APLİK AYDINLATMA;": {
+  "text": "عند استخدام الإضاءة الجدارية الخارجية:",
+  "status": "machine",
+  "field": "mounting",
+  "codes": [
+   "MO 110",
+   "MO 111",
+   "MO 113",
+   "MO 114",
+   "MO 131",
+   "MO 132",
+   "MO 133",
+   "MO 134",
+   "MO 135",
+   "MO 136",
+   "MO 201",
+   "MO 202",
+   "MO 203",
+   "MO 204",
+   "MO 204-1",
+   "MO 205",
+   "MO 206",
+   "MO 207",
+   "MO 208",
+   "MO 209",
+   "MO 209-1",
+   "MO 210",
+   "MO 210-1",
+   "MO 211",
+   "MO 212",
+   "MO 213",
+   "MO 214",
+   "MO 215",
+   "MO 216",
+   "MO 217",
+   "MO 218",
+   "MO 219",
+   "MO 220",
+   "MO 221",
+   "MO 222",
+   "MO 223",
+   "MO 224",
+   "MO 225",
+   "MO 226",
+   "MO 227",
+   "MO 228",
+   "MO 229",
+   "MO 230",
+   "MO 231",
+   "MO 232",
+   "MO 233",
+   "MO 234",
+   "MO 235",
+   "MO 236",
+   "MO 237",
+   "MO 238",
+   "MO 239",
+   "MO 240",
+   "MO 241",
+   "MO 242",
+   "MO 243",
+   "MO 244",
+   "MO 245",
+   "MO 246",
+   "MO 247",
+   "MO 248",
+   "MO 248-2",
+   "MO 248-3",
+   "MO 249-1",
+   "MO 249-2",
+   "MO 249-3",
+   "MO 250-1",
+   "MO 250-2",
+   "MO 250-3"
+  ]
+ },
+ "DIŞ MEKAN APLİK;": {
+  "text": "عند استخدام الإضاءة الجدارية الخارجية:",
+  "status": "machine",
+  "field": "mounting",
+  "codes": [
+   "MO 112",
+   "MO 120",
+   "MO 130"
+  ]
+ },
+ "DIŞ MEKAN LED PROJEKTÖR AYDINLATMA;": {
+  "text": "كشاف LED خارجي",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MO 200"
+  ]
+ },
+ "DOLA SERİSİ | {code} SIVA ALTI": {
+  "text": "سلسلة DOLA {code} مدمج",
+  "status": "machine",
+  "field": "name",
+  "codes": [
+   "MD 140"
+  ]
+ },
+ "DORA SERİSİ {code} RAY SPOT": {
+  "text": "سلسلة DORA {code} سبوت ريل",
+  "status": "machine",
+  "field": "name",
+  "codes": [
+   "MR 1090"
+  ]
+ },
+ "DORIKA SERİSİ {code} DIŞ MEKAN APLİK": {
+  "text": "سلسلة DORIKA {code} إضاءة جدارية خارجية",
+  "status": "machine",
+  "field": "name",
+  "codes": [
+   "MO 200",
+   "MO 201",
+   "MO 202",
+   "MO 203",
+   "MO 204",
+   "MO 204-1",
+   "MO 205",
+   "MO 206",
+   "MO 207",
+   "MO 208",
+   "MO 209",
+   "MO 209-1",
+   "MO 210",
+   "MO 210-1",
+   "MO 211",
+   "MO 212",
+   "MO 213",
+   "MO 214",
+   "MO 215",
+   "MO 216",
+   "MO 217",
+   "MO 218",
+   "MO 219",
+   "MO 220",
+   "MO 221",
+   "MO 222",
+   "MO 223",
+   "MO 224",
+   "MO 225",
+   "MO 226",
+   "MO 227"
+  ]
+ },
+ "DORIKA SERİSİ {code} DIŞ MEKAN LAMBADER": {
+  "text": "سلسلة DORIKA {code} عمود إنارة خارجي",
+  "status": "machine",
+  "field": "name",
+  "codes": [
+   "MO 228",
+   "MO 229",
+   "MO 230",
+   "MO 231",
+   "MO 232",
+   "MO 233",
+   "MO 234",
+   "MO 235",
+   "MO 236",
+   "MO 237",
+   "MO 238",
+   "MO 239",
+   "MO 240",
+   "MO 241",
+   "MO 242",
+   "MO 243",
+   "MO 244",
+   "MO 245",
+   "MO 246",
+   "MO 247",
+   "MO 248",
+   "MO 248-2",
+   "MO 248-3",
+   "MO 249-1",
+   "MO 249-2",
+   "MO 249-3",
+   "MO 250-1",
+   "MO 250-2",
+   "MO 250-3"
+  ]
+ },
+ "DOSIA SERİSİ | {code} CLIP-IN PANEL AYDINLATMA": {
+  "text": "سلسلة DOSIA {code} لوحة إضاءة Clip-in",
+  "status": "machine",
+  "field": "name",
+  "codes": [
+   "MJ 106-300",
+   "MJ 106-600"
+  ]
+ },
+ "DOSIA SERİSİ | {code} SIVA ALTI PANEL AYDINLATMA": {
+  "text": "سلسلة DOSIA {code} لوحة إضاءة مدمجة",
+  "status": "machine",
+  "field": "name",
+  "codes": [
+   "MP 300-30",
+   "MJ 105-600",
+   "MJ 105-300"
+  ]
+ },
+ "DOSIA SERİSİ | {code} SIVA ÜSTÜ PANEL AYDINLATMA": {
+  "text": "سلسلة DOSIA {code} لوحة إضاءة مثبتة على السطح",
+  "status": "machine",
+  "field": "name",
+  "codes": [
+   "MJ 104-300",
+   "MJ 104-600"
+  ]
+ },
+ "DUASS SERİSİ | {code} SIVA ALTI": {
+  "text": "سلسلة DUASS {code} مدمج",
+  "status": "machine",
+  "field": "name",
+  "codes": [
+   "MD 104",
+   "MD 105"
+  ]
+ },
+ "Duy tipi": {
+  "text": "نوع قاعدة المصباح",
+  "status": "machine",
+  "field": "feature",
+  "codes": [
+   "ME 1000",
+   "ME 150",
+   "ME 152",
+   "ME 153",
+   "ME 153-1",
+   "ME 154",
+   "ME 155",
+   "ME 156",
+   "ME 158",
+   "ME 159",
+   "ME 160",
+   "ME 161",
+   "ME 162",
+   "ME 163",
+   "ME 164",
+   "ME 165",
+   "ME 166",
+   "ME 171",
+   "ME 172",
+   "ME 173",
+   "ME 175",
+   "ME 177",
+   "ME 188",
+   "ME 240",
+   "ME 324",
+   "ME 325",
+   "ME 326",
+   "ME 327",
+   "ME 328",
+   "ME 330",
+   "ME 331",
+   "ME 334",
+   "ME 335",
+   "ME 748",
+   "ME 749",
+   "ME 751",
+   "ME 753",
+   "ME 754",
+   "ME 755",
+   "ME 756",
+   "ME 757",
+   "ME 780",
+   "ME 909",
+   "ME 990",
+   "ME 991",
+   "ME 992",
+   "ME 993",
+   "ME 995",
+   "ME 996",
+   "ME 997",
+   "ME 998",
+   "ME 999",
+   "ME 168",
+   "ME 176",
+   "ME 179",
+   "ME 185",
+   "ME 189",
+   "ME 191",
+   "ME 192",
+   "ME 193",
+   "ME 194",
+   "ME 198",
+   "ME 199",
+   "ME 202",
+   "ME 232",
+   "ME 234",
+   "ME 239",
+   "ME 300",
+   "ME 301"
+  ]
+ },
+ "DİMA SERİSİ | {code} SIVA ALTI": {
+  "text": "سلسلة DIMA {code} مدمج",
+  "status": "machine",
+  "field": "name",
+  "codes": [
+   "MD 161-1-100",
+   "MD 161-1-118",
+   "MD 161-1-60",
+   "MD 161-1-85"
+  ]
+ },
+ "Dış Mekan Aplik Aydınlatma Ürününün;": {
+  "text": "ضمان الإضاءة الجدارية الخارجية:",
+  "status": "machine",
+  "field": "warranty",
+  "codes": [
+   "MO 110",
+   "MO 111",
+   "MO 113",
+   "MO 114",
+   "MO 131",
+   "MO 132",
+   "MO 133",
+   "MO 134",
+   "MO 135",
+   "MO 136",
+   "MO 201",
+   "MO 202",
+   "MO 203",
+   "MO 204",
+   "MO 204-1",
+   "MO 205",
+   "MO 206",
+   "MO 207",
+   "MO 208",
+   "MO 209",
+   "MO 209-1",
+   "MO 210",
+   "MO 210-1",
+   "MO 211",
+   "MO 212",
+   "MO 213",
+   "MO 214",
+   "MO 215",
+   "MO 216",
+   "MO 217",
+   "MO 218",
+   "MO 219",
+   "MO 220",
+   "MO 221",
+   "MO 222",
+   "MO 223",
+   "MO 224",
+   "MO 225",
+   "MO 226",
+   "MO 227",
+   "MO 228",
+   "MO 229",
+   "MO 230",
+   "MO 231",
+   "MO 232",
+   "MO 233",
+   "MO 234",
+   "MO 235",
+   "MO 236",
+   "MO 237",
+   "MO 238",
+   "MO 239",
+   "MO 240",
+   "MO 241",
+   "MO 242",
+   "MO 243",
+   "MO 244",
+   "MO 245",
+   "MO 246",
+   "MO 247",
+   "MO 248",
+   "MO 248-2",
+   "MO 248-3",
+   "MO 249-1",
+   "MO 249-2",
+   "MO 249-3",
+   "MO 250-1",
+   "MO 250-2",
+   "MO 250-3"
+  ]
+ },
+ "Dış Mekan Aplik Ürününün;": {
+  "text": "ضمان الإضاءة الجدارية الخارجية:",
+  "status": "machine",
+  "field": "warranty",
+  "codes": [
+   "MO 112",
+   "MO 120",
+   "MO 130"
+  ]
+ },
+ "Dış Mekan LED Projektör Aydınlatma Ürününün;": {
+  "text": "ضمان كشاف LED الخارجي:",
+  "status": "machine",
+  "field": "warranty",
+  "codes": [
+   "MO 200"
+  ]
+ },
+ "Dış mekan LED projektör üründe meydana gelen herhangi bir arıza durumunda uzman yetkili servisimizle irtibata geçiniz.": {
+  "text": "في حال حدوث أي عطل في كشاف LED الخارجي، تواصلوا مع خدمتنا الفنية المعتمدة.",
+  "status": "machine",
+  "field": "important",
+  "codes": [
+   "MO 200"
+  ]
+ },
+ "Dış mekan aplik üründe meydana gelen herhangi bir arıza durumunda uzman yetkili servisimizle irtibata geçiniz.": {
+  "text": "في حال حدوث أي عطل في الإضاءة الجدارية الخارجية، تواصلوا مع خدمتنا الفنية المعتمدة.",
+  "status": "machine",
+  "field": "important",
+  "codes": [
+   "MO 110",
+   "MO 111",
+   "MO 112",
+   "MO 113",
+   "MO 114",
+   "MO 120",
+   "MO 130",
+   "MO 131",
+   "MO 132",
+   "MO 133",
+   "MO 134",
+   "MO 135",
+   "MO 136",
+   "MO 201",
+   "MO 202",
+   "MO 203",
+   "MO 204",
+   "MO 204-1",
+   "MO 205",
+   "MO 206",
+   "MO 207",
+   "MO 208",
+   "MO 209",
+   "MO 209-1",
+   "MO 210",
+   "MO 210-1",
+   "MO 211",
+   "MO 212",
+   "MO 213",
+   "MO 214",
+   "MO 215",
+   "MO 216",
+   "MO 217",
+   "MO 218",
+   "MO 219",
+   "MO 220",
+   "MO 221",
+   "MO 222",
+   "MO 223",
+   "MO 224",
+   "MO 225",
+   "MO 226",
+   "MO 227",
+   "MO 228",
+   "MO 229",
+   "MO 230",
+   "MO 231",
+   "MO 232",
+   "MO 233",
+   "MO 234",
+   "MO 235",
+   "MO 236",
+   "MO 237",
+   "MO 238",
+   "MO 239",
+   "MO 240",
+   "MO 241",
+   "MO 242",
+   "MO 243",
+   "MO 244",
+   "MO 245",
+   "MO 246",
+   "MO 247",
+   "MO 248",
+   "MO 248-2",
+   "MO 248-3",
+   "MO 249-1",
+   "MO 249-2",
+   "MO 249-3",
+   "MO 250-1",
+   "MO 250-2",
+   "MO 250-3"
+  ]
+ },
+ "ENDİ SERİSİ | MJ 107E YÜKSEK TAVAN ARMATÜR": {
+  "text": "سلسلة ENDI MJ 107E وحدة إضاءة للأسقف العالية",
+  "status": "machine",
+  "field": "name",
+  "codes": [
+   "MJ 107"
+  ]
+ },
+ "ENDİ SERİSİ | {code} YÜKSEK TAVAN ARMATÜR": {
+  "text": "سلسلة ENDI {code} وحدة إضاءة للأسقف العالية",
+  "status": "machine",
+  "field": "name",
+  "codes": [
+   "MJ 106"
+  ]
+ },
+ "ETA SERİSİ | {code} ALÜMİNYUM ETANJ ARMATÜR": {
+  "text": "سلسلة ETA {code} وحدة إضاءة مانعة لتسرب الماء من الألومنيوم",
+  "status": "machine",
+  "field": "name",
+  "codes": [
+   "MJ 101"
+  ]
+ },
+ "ETA SERİSİ | {code} ETANJ ARMATÜR": {
+  "text": "سلسلة ETA {code} وحدة إضاءة مانعة لتسرب الماء",
+  "status": "machine",
+  "field": "name",
+  "codes": [
+   "MJ 103"
+  ]
+ },
+ "ETA SERİSİ | {code} POLİKARBON ETANJ ARMATÜR": {
+  "text": "سلسلة ETA {code} وحدة إضاءة مانعة لتسرب الماء من البولي كربونات",
+  "status": "machine",
+  "field": "name",
+  "codes": [
+   "MJ 100",
+   "MJ 102"
+  ]
+ },
+ "ETANJ SERİSİ {code} ETANJ ARMATÜR": {
+  "text": "سلسلة الإضاءة المانعة لتسرب الماء {code}",
+  "status": "machine",
+  "field": "name",
+  "codes": [
+   "MO 100-120",
+   "MO 100-60",
+   "MO 101-120",
+   "MO 101-60"
+  ]
+ },
+ "Elektrik bağlantıları sadece ama sadece uzman personel tarafından yapılmalıdır.": {
+  "text": "يجب أن يقوم بالتوصيلات الكهربائية فنيون مختصون فقط.",
+  "status": "machine",
+  "field": "mounting",
+  "codes": [
+   "MD 150-3"
+  ]
+ },
+ "Elektrik bağlantıları sadece ama sadeceuzman personel tarafından yapılmalıdır.": {
+  "text": "يجب أن يقوم بالتوصيلات الكهربائية فنيون مختصون فقط.",
+  "status": "machine",
+  "field": "mounting",
+  "codes": [
+   "MD 901-2-85"
+  ]
+ },
+ "Elektrik bağlantılarısadece ama sadece uzman personel tarafından yapılmalıdır.": {
+  "text": "يجب أن يقوم بالتوصيلات الكهربائية فنيون مختصون فقط.",
+  "status": "machine",
+  "field": "mounting",
+  "codes": [
+   "MD 621-4"
+  ]
+ },
+ "Elektrik ve kullanıcının kullanımından doğan arızalar (elektrik kesilmesi, voltaj dalgalanması, makinaya ait olmayan aksesuar takılması ya da kullanılması zorunlu olan aksesuarların kullanılmaması gibi) garantili ürünlerde yetkili servis dışında herhangi bir müdahalenin yapılması, garanti etiketi olan ürünlerde etiketin zarar görmesi, cihazın dış yüzeyinde oluşan kırık, çizik vb. nedenlerden meydana gelen arızalar, tozlu, rutubetli, aşırı sıcak ya da soğuk ortamlarda kullanılma sebebi ile oluşan arızalar, sel, yangın, deprem, yıldırım düşmesi vb. doğal afetlerin sebep olduğu arızalarda garanti kapsamı dışındadır.": {
+  "text": "الأعطال الناتجة عن الكهرباء أو عن استخدام المستخدم (مثل انقطاع التيار، وتذبذب الجهد، وتركيب ملحقات لا تخص المنتج أو عدم استخدام الملحقات الإلزامية)، وأي تدخل في المنتجات المكفولة من غير الخدمة المعتمدة، وتلف ملصق الضمان في المنتجات التي تحمله، والأعطال الناتجة عن الكسور أو الخدوش ونحوها على السطح الخارجي، والأعطال الناتجة عن الاستخدام في بيئات مغبرة أو رطبة أو شديدة الحرارة أو البرودة، والأعطال الناتجة عن الكوارث الطبيعية كالفيضان والحريق والزلزال والصواعق؛ كلها لا يشملها الضمان.",
+  "status": "machine",
+  "field": "warranty",
+  "codes": [
+   "MS 503-400",
+   "MS 503-600",
+   "MS 504-500",
+   "MS 504-600",
+   "MS 504-700",
+   "MS 619",
+   "MS 620",
+   "MS 621",
+   "MS 622",
+   "MS 623",
+   "MS 660",
+   "MS 670"
+  ]
+ },
+ "Elektronik balast ile": {
+  "text": "مع كابح إلكتروني",
+  "status": "machine",
+  "field": "feature",
+  "codes": [
+   "MS 503-400",
+   "MS 503-500",
+   "MS 503-600",
+   "MS 504-500",
+   "MS 504-600",
+   "MS 504-700",
+   "MS 619",
+   "MS 620",
+   "MS 621",
+   "MS 622",
+   "MS 623",
+   "MS 660",
+   "MS 670"
+  ]
+ },
+ "Elektrostatik toz boya ve vernik kaplamalı": {
+  "text": "طلاء بودرة إلكتروستاتيكي وورنيش",
+  "status": "machine",
+  "field": "feature",
+  "codes": [
+   "ME 1000",
+   "ME 150",
+   "ME 152",
+   "ME 153",
+   "ME 153-1",
+   "ME 154",
+   "ME 155",
+   "ME 156",
+   "ME 158",
+   "ME 159",
+   "ME 160",
+   "ME 161",
+   "ME 162",
+   "ME 163",
+   "ME 164",
+   "ME 165",
+   "ME 166",
+   "ME 171",
+   "ME 172",
+   "ME 173",
+   "ME 175",
+   "ME 177",
+   "ME 188",
+   "ME 240",
+   "ME 324",
+   "ME 325",
+   "ME 326",
+   "ME 327",
+   "ME 328",
+   "ME 330",
+   "ME 331",
+   "ME 334",
+   "ME 335",
+   "ME 748",
+   "ME 749",
+   "ME 751",
+   "ME 753",
+   "ME 754",
+   "ME 755",
+   "ME 756",
+   "ME 757",
+   "ME 780",
+   "ME 909",
+   "ME 990",
+   "ME 991",
+   "ME 992",
+   "ME 993",
+   "ME 995",
+   "ME 996",
+   "ME 997",
+   "ME 998",
+   "ME 999"
+  ]
+ },
+ "Eğlence kulüpleri": {
+  "text": "النوادي الترفيهية",
+  "status": "machine",
+  "field": "usageArea",
+  "codes": [
+   "MX 100",
+   "MX 101",
+   "MX 102",
+   "MX 103",
+   "MX 104",
+   "MX 105",
+   "MX 106",
+   "MX 200",
+   "MX 201",
+   "MX 202",
+   "MX 203",
+   "MX 204",
+   "MX 205",
+   "MX 206",
+   "MX 300",
+   "MX 301",
+   "MX 302",
+   "MX 303",
+   "MX 304",
+   "MX 305",
+   "MX 306"
+  ]
+ },
+ "FLEİN SERİSİ | {code} SIVA ALTI": {
+  "text": "سلسلة FLEIN {code} مدمج",
+  "status": "machine",
+  "field": "name",
+  "codes": [
+   "MD 162-1-100",
+   "MD 162-1-118",
+   "MD 162-1-60",
+   "MD 162-1-85"
+  ]
+ },
+ "Garanti süresi fatura tarihinden itibaren 2 yıldır. Tüm parçalar garanti kapsamındadır.": {
+  "text": "مدة الضمان سنتان من تاريخ الفاتورة. جميع الأجزاء مشمولة بالضمان.",
+  "status": "machine",
+  "field": "warranty",
+  "codes": [
+   "MX 100",
+   "MX 101",
+   "MX 102",
+   "MX 103",
+   "MX 104",
+   "MX 105",
+   "MX 106",
+   "MX 200",
+   "MX 201",
+   "MX 202",
+   "MX 203",
+   "MX 204",
+   "MX 205",
+   "MX 206",
+   "MX 300",
+   "MX 301",
+   "MX 302",
+   "MX 303",
+   "MX 304",
+   "MX 305",
+   "MX 306",
+   "ME 1000",
+   "ME 150",
+   "ME 152",
+   "ME 153",
+   "ME 153-1",
+   "ME 154",
+   "ME 155",
+   "ME 156",
+   "ME 158",
+   "ME 159",
+   "ME 160",
+   "ME 161",
+   "ME 162",
+   "ME 163",
+   "ME 164",
+   "ME 165",
+   "ME 166",
+   "ME 171",
+   "ME 172",
+   "ME 173",
+   "ME 175",
+   "ME 177",
+   "ME 188",
+   "ME 240",
+   "ME 324",
+   "ME 325",
+   "ME 326",
+   "ME 327",
+   "ME 328",
+   "ME 330",
+   "ME 331",
+   "ME 334",
+   "ME 335",
+   "ME 748",
+   "ME 749",
+   "ME 751",
+   "ME 753",
+   "ME 754",
+   "ME 755",
+   "ME 756",
+   "ME 757",
+   "ME 780",
+   "ME 909",
+   "ME 990",
+   "ME 991",
+   "ME 992",
+   "ME 993",
+   "ME 994",
+   "ME 995",
+   "ME 996",
+   "ME 997",
+   "ME 998",
+   "ME 999",
+   "MB 100-100",
+   "MB 100-60",
+   "MB 100-85",
+   "MB 104-1",
+   "MB 104-2",
+   "MB 500",
+   "MB 506",
+   "MB 507",
+   "MB 600-1",
+   "MB 600-2"
+  ]
+ },
+ "Gümüş": {
+  "text": "فضي",
+  "status": "machine",
+  "field": "color",
+  "codes": [
+   "ME 186",
+   "MS 150",
+   "MS 150-2",
+   "MS 151",
+   "MS 152",
+   "MS 153",
+   "MS 154",
+   "MS 155",
+   "MS 156",
+   "MS 157",
+   "MS 158",
+   "MS 159",
+   "MS 162-1",
+   "MS 162-2",
+   "MS 162-3",
+   "MS 162-4",
+   "MS 163",
+   "MS 164",
+   "MS 170",
+   "MS 171",
+   "MS 172",
+   "MS 173",
+   "MS 174",
+   "MS 174-1",
+   "MS 176",
+   "MS 176-1",
+   "MS 177",
+   "MS 178",
+   "MS 178-1",
+   "MS 180",
+   "MS 181",
+   "MS 187",
+   "MS 188",
+   "MS 189",
+   "MS 190",
+   "MS 192",
+   "MS 193",
+   "MS 196",
+   "MS 197",
+   "MS 198",
+   "MS 199",
+   "MS 200",
+   "MS 201",
+   "MS 202",
+   "MS 205",
+   "MS 218",
+   "MS 219",
+   "MS 220",
+   "MS 220-1",
+   "MS 221",
+   "MS 223",
+   "MS 224",
+   "MS 225",
+   "MS 230",
+   "MS 231",
+   "MS 235",
+   "MS 236",
+   "MS 237",
+   "MS 239",
+   "MS 240",
+   "MS 241",
+   "MS 242",
+   "MS 243",
+   "MS 243-2",
+   "MS 244",
+   "MS 245",
+   "MS 246",
+   "MS 249",
+   "MS 253",
+   "MS 254",
+   "MS 255",
+   "MS 258",
+   "MS 259",
+   "MS 260",
+   "MS 269-1",
+   "MS 269-2",
+   "MS 269-3",
+   "MS 269-4",
+   "MS 271",
+   "MS 274",
+   "MS 275",
+   "MS 277",
+   "MS 278",
+   "MS 708",
+   "MS 709",
+   "MS 710",
+   "MS 711",
+   "MS 712",
+   "MS 713",
+   "MS 715",
+   "MS 719",
+   "MS 724",
+   "MS 725",
+   "MS 726",
+   "MS 727",
+   "MS 729",
+   "MS 730",
+   "MS 731",
+   "MS 732",
+   "MS 733",
+   "MS 735",
+   "MS 735-1",
+   "MS 736",
+   "MS 737",
+   "MS 738",
+   "MS 748",
+   "MS 749",
+   "MS 749-1",
+   "MS 754",
+   "MS 755",
+   "MS 759",
+   "MS 763",
+   "MS 765",
+   "MS 766",
+   "MS 767",
+   "MS 768",
+   "MS 769-1",
+   "MS 769-2",
+   "MS 800",
+   "MS 801",
+   "MS 802",
+   "MS 904",
+   "MS 905",
+   "MS 906",
+   "MS 907",
+   "MS 908",
+   "MS 908-1",
+   "MS 909",
+   "MS 909-1",
+   "MS 910",
+   "MS 911",
+   "MS 912",
+   "MS 913",
+   "MS 914",
+   "MS 915",
+   "MS 916",
+   "MS 917",
+   "MS 918",
+   "MS 919"
+  ]
+ },
+ "Güç kablolarının hasarlı olduğu durumda ürünü kullanmayınız.": {
+  "text": "لا تستخدموا المنتج إذا كانت كابلات الطاقة تالفة.",
+  "status": "machine",
+  "field": "mounting",
+  "codes": [
+   "MX 100",
+   "MX 101",
+   "MX 102",
+   "MX 103",
+   "MX 104",
+   "MX 105",
+   "MX 106",
+   "MX 200",
+   "MX 201",
+   "MX 202",
+   "MX 203",
+   "MX 204",
+   "MX 205",
+   "MX 206",
+   "MX 300",
+   "MX 301",
+   "MX 302",
+   "MX 303",
+   "MX 304",
+   "MX 305",
+   "MX 306",
+   "ME 1000",
+   "ME 150",
+   "ME 152",
+   "ME 153",
+   "ME 153-1",
+   "ME 154",
+   "ME 155",
+   "ME 156",
+   "ME 158",
+   "ME 159",
+   "ME 160",
+   "ME 161",
+   "ME 162",
+   "ME 163",
+   "ME 164",
+   "ME 165",
+   "ME 166",
+   "ME 171",
+   "ME 172",
+   "ME 173",
+   "ME 175",
+   "ME 177",
+   "ME 188",
+   "ME 240",
+   "ME 324",
+   "ME 325",
+   "ME 326",
+   "ME 327",
+   "ME 328",
+   "ME 330",
+   "ME 331",
+   "ME 334",
+   "ME 335",
+   "ME 748",
+   "ME 749",
+   "ME 751",
+   "ME 753",
+   "ME 754",
+   "ME 755",
+   "ME 756",
+   "ME 757",
+   "ME 780",
+   "ME 909",
+   "ME 990",
+   "ME 991",
+   "ME 992",
+   "ME 993",
+   "ME 994",
+   "ME 995",
+   "ME 996",
+   "ME 997",
+   "ME 998",
+   "ME 999",
+   "MB 100-100",
+   "MB 100-60",
+   "MB 100-85",
+   "MB 104-1",
+   "MB 104-2",
+   "MB 500",
+   "MB 506",
+   "MB 507",
+   "MB 600-1",
+   "MB 600-2"
+  ]
+ },
+ "IP Koruma Sınıfı": {
+  "text": "درجة الحماية IP",
+  "status": "machine",
+  "field": "spec",
+  "codes": [
+   "MRM 100",
+   "MRM 101",
+   "MRM 102-1",
+   "MRM 102-2",
+   "MRM 102-3",
+   "MRM 102-4",
+   "MRM 103-3",
+   "MRM 103-4",
+   "MRM 104",
+   "MRM 105",
+   "MRM 300-60",
+   "mrm 102-5",
+   "mrm 106",
+   "mrm 107",
+   "mrm 109"
+  ]
+ },
+ "Işık Akısı": {
+  "text": "التدفق الضوئي",
+  "status": "machine",
+  "field": "spec",
+  "codes": [
+   "MRM 100",
+   "MRM 101",
+   "MRM 102-1",
+   "MRM 104",
+   "MRM 105",
+   "mrm 106",
+   "MO 112",
+   "MO 131",
+   "MO 132",
+   "MO 135",
+   "MO 201",
+   "MO 202",
+   "MO 203",
+   "MO 204",
+   "MO 204-1",
+   "MO 205",
+   "MO 206",
+   "MO 207",
+   "MO 208",
+   "MO 215",
+   "MO 216",
+   "MO 217",
+   "MO 218",
+   "MO 219",
+   "MO 221",
+   "MO 222",
+   "MO 223",
+   "MO 224",
+   "MO 225",
+   "MO 226",
+   "MO 227",
+   "MO 228",
+   "MO 229",
+   "MO 230",
+   "MO 231",
+   "MO 232",
+   "MO 233",
+   "MO 234",
+   "MO 235",
+   "MO 236",
+   "MO 237",
+   "MO 238",
+   "MO 239",
+   "MO 240",
+   "MO 241",
+   "MO 242",
+   "MO 243",
+   "MO 244",
+   "MO 245",
+   "MO 246",
+   "MO 247"
+  ]
+ },
+ "JİWA SERİSİ {code} DIŞ MEKAN APLİK": {
+  "text": "سلسلة JIWA {code} إضاءة جدارية خارجية",
+  "status": "machine",
+  "field": "name",
+  "codes": [
+   "MO 130",
+   "MO 131",
+   "MO 132",
+   "MO 133",
+   "MO 134",
+   "MO 135",
+   "MO 136"
+  ]
+ },
+ "Kazıklı Çim Armatür {code}": {
+  "text": "إضاءة حدائق بوتد أرضي {code}",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MO 120"
+  ]
+ },
+ "Koruma Sınıfı": {
+  "text": "فئة الحماية",
+  "status": "machine",
+  "field": "spec",
+  "codes": [
+   "MO 231"
+  ]
+ },
+ "Kullanım Klavuzu": {
+  "text": "دليل الاستخدام",
+  "status": "machine",
+  "field": "download",
+  "codes": [
+   "MR 1002",
+   "MR 1010-100",
+   "MR 1010-85",
+   "MR 1020-100",
+   "MR 1020-118",
+   "MR 1020-60",
+   "MR 1020-85",
+   "MR 1030-100",
+   "MR 1030-85",
+   "MR 1040",
+   "MR 1050-60",
+   "MR 1060",
+   "MR 301",
+   "MR 307",
+   "MR 418",
+   "MR 418-1",
+   "MR 418-2",
+   "MR 421",
+   "MR 423",
+   "MR 425-100",
+   "MR 425-118",
+   "MR 425-85",
+   "MR 501",
+   "MR 502",
+   "MR 601-100",
+   "MR 601-118",
+   "MR 602-100",
+   "MR 701-100",
+   "MR 701-85",
+   "MR 801-100",
+   "MR 801-85",
+   "MR 802-100",
+   "MR 802-85",
+   "MD 010",
+   "MD 011",
+   "MD 1000-100",
+   "MD 1000-60",
+   "MD 1000-85",
+   "MD 1001-100",
+   "MD 1001-60",
+   "MD 1001-85",
+   "MD 101-1-100",
+   "MD 101-1-118",
+   "MD 101-1-60",
+   "MD 101-1-85",
+   "MD 101-2-100",
+   "MD 101-2-118",
+   "MD 101-2-60",
+   "MD 101-2-85",
+   "MD 101-3-118",
+   "MD 102-1-100",
+   "MD 102-1-118",
+   "MD 102-1-60",
+   "MD 102-1-85",
+   "MD 104",
+   "MD 105",
+   "MD 107-1-118",
+   "MD 107-2-118",
+   "MD 110-1-118",
+   "MD 110-1-60",
+   "MD 110-2-118",
+   "MD 110-2-60",
+   "MD 110-3-118",
+   "MD 110-3-60",
+   "MD 119-1-100",
+   "MD 119-1-118",
+   "MD 119-1-60",
+   "MD 119-1-85",
+   "MD 119-2-100",
+   "MD 119-2-118",
+   "MD 119-2-60",
+   "MD 119-2-85",
+   "MD 119-3-60",
+   "MD 121-1-60",
+   "MD 121-2-60",
+   "MD 121-3-60",
+   "MD 122-1-60",
+   "MD 122-100",
+   "MD 122-118",
+   "MD 122-2-60",
+   "MD 122-3-60",
+   "MD 123-1-60",
+   "MD 125-100",
+   "MD 125-118",
+   "MD 125-60",
+   "MD 125-85",
+   "MD 126",
+   "MD 128-1-60",
+   "MD 129-1-60",
+   "MD 130-60",
+   "MD 131-1-118",
+   "MD 131-2-118",
+   "MD 131-3-118",
+   "MD 140",
+   "MD 141",
+   "MD 151-1",
+   "MD 151-2",
+   "MD 151-3",
+   "MD 151-4",
+   "MD 151-5",
+   "MD 151-6",
+   "MD 160-1-100",
+   "MD 160-1-118",
+   "MD 160-1-60",
+   "MD 160-1-85",
+   "MD 161-1-100",
+   "MD 161-1-118",
+   "MD 161-1-85",
+   "MD 164-55",
+   "MD 165-55",
+   "MD 170",
+   "MD 171",
+   "MD 200-1-60",
+   "MD 200-2-60",
+   "MD 601-1-100",
+   "MD 603",
+   "MD 604",
+   "MD 616-1",
+   "MD 616-2",
+   "MD 617-1",
+   "MD 621-4",
+   "MD 621-7",
+   "MD 622-1",
+   "MD 622-3",
+   "MD 622-4",
+   "MD 622-5",
+   "MD 710-1-115",
+   "MD 710-2-170",
+   "MD 710-3-225",
+   "MD 800-185",
+   "MD 801-190",
+   "MD 900-100",
+   "MD 900-60",
+   "MD 900-85",
+   "MD 901-1-60",
+   "MD 901-100",
+   "MD 901-2-100",
+   "MD 901-2-60",
+   "MD 901-2-85",
+   "MD 901-85",
+   "MD 902-100",
+   "MD 902-60",
+   "MD 902-85",
+   "MD 903-100",
+   "MD 903-60",
+   "MD 903-85",
+   "MD 150-1",
+   "MD 150-2",
+   "MD 150-3",
+   "MD 150-4",
+   "MD 150-5",
+   "MD 150-6",
+   "MD 1002",
+   "MD 1003",
+   "MS 504-500",
+   "MO 110",
+   "MO 111",
+   "MO 112",
+   "MO 113",
+   "MO 114",
+   "MO 130",
+   "MO 131",
+   "MO 132",
+   "MO 133",
+   "MO 134",
+   "MO 135",
+   "MO 136",
+   "MO 201",
+   "MO 202",
+   "MO 203",
+   "MO 204",
+   "MO 204-1",
+   "MO 205",
+   "MO 206",
+   "MO 207",
+   "MO 208",
+   "MO 209",
+   "MO 209-1",
+   "MO 210",
+   "MO 210-1",
+   "MO 211",
+   "MO 212",
+   "MO 213",
+   "MO 214",
+   "MO 215",
+   "MO 216",
+   "MO 217",
+   "MO 218",
+   "MO 219",
+   "MO 220",
+   "MO 221",
+   "MO 222",
+   "MO 223",
+   "MO 224",
+   "MO 225",
+   "MO 226",
+   "MO 227",
+   "MO 228",
+   "MO 229",
+   "MO 230",
+   "MO 231",
+   "MO 232",
+   "MO 233",
+   "MO 234",
+   "MO 235",
+   "MO 236",
+   "MO 237",
+   "MO 238",
+   "MO 239",
+   "MO 240",
+   "MO 241",
+   "MO 242",
+   "MO 243",
+   "MO 244",
+   "MO 245",
+   "MO 246",
+   "MO 247",
+   "MO 248",
+   "MO 248-2",
+   "MO 248-3",
+   "MO 249-1",
+   "MO 249-2",
+   "MO 249-3",
+   "MO 250-1",
+   "MO 250-2",
+   "MO 250-3",
+   "MS 150",
+   "MS 150-2",
+   "MS 151",
+   "MS 156",
+   "MS 157",
+   "MS 158",
+   "MS 162-1",
+   "MS 162-2",
+   "MS 162-3",
+   "MS 170",
+   "MS 172",
+   "MS 173",
+   "MS 174",
+   "MS 174-1",
+   "MS 181",
+   "MS 187",
+   "MS 188",
+   "MS 189",
+   "MS 198",
+   "MS 199",
+   "MS 200",
+   "MS 218",
+   "MS 225",
+   "MS 236",
+   "MS 239",
+   "MS 240",
+   "MS 241",
+   "MS 242",
+   "MS 244",
+   "MS 245",
+   "MS 246",
+   "MS 269-1",
+   "MS 269-2",
+   "MS 269-3",
+   "MS 269-4",
+   "MS 271",
+   "MS 274",
+   "MS 278",
+   "MS 724"
+  ]
+ },
+ "LARA SERİSİ | {code} SIVA ALTI": {
+  "text": "سلسلة LARA {code} مدمج",
+  "status": "machine",
+  "field": "name",
+  "codes": [
+   "MD 110-1-118",
+   "MD 110-1-60",
+   "MD 110-2-118",
+   "MD 110-2-60",
+   "MD 110-3-118",
+   "MD 110-3-60"
+  ]
+ },
+ "LED BAR üzerinde meydana gelen herhangi bir arıza durumunda uzman yetkili servisimizle irtibata geçiniz.": {
+  "text": "في حال حدوث أي عطل في شريط LED، تواصلوا مع خدمتنا الفنية المعتمدة.",
+  "status": "machine",
+  "field": "important",
+  "codes": [
+   "MJL 100",
+   "MJL 101",
+   "MJL 102"
+  ]
+ },
+ "LED driver ile": {
+  "text": "مع مشغّل LED",
+  "status": "machine",
+  "field": "feature",
+  "codes": [
+   "MD 604",
+   "MD 605",
+   "MD 710-1-115",
+   "MD 710-2-170",
+   "MD 710-3-225",
+   "MD 800-185",
+   "MD 801-190",
+   "MD 150-1",
+   "MD 150-2",
+   "MD 150-3",
+   "MD 150-4",
+   "MD 150-5",
+   "MD 150-6"
+  ]
+ },
+ "LENA SERİSİ {code} SIVA ALTI SPOT": {
+  "text": "سلسلة LENA {code} سبوت مدمج",
+  "status": "machine",
+  "field": "name",
+  "codes": [
+   "MD 603"
+  ]
+ },
+ "LENA SERİSİ | {code} SIVA ALTI": {
+  "text": "سلسلة LENA {code} مدمج",
+  "status": "machine",
+  "field": "name",
+  "codes": [
+   "MD 604",
+   "MD 710-1-115",
+   "MD 710-2-170",
+   "MD 710-3-225"
+  ]
+ },
+ "LENA SERİSİ | {code} SIVA ALTI LİNEER": {
+  "text": "سلسلة LENA {code} خطية مدمجة",
+  "status": "machine",
+  "field": "name",
+  "codes": [
+   "MD 605"
+  ]
+ },
+ "LINDA SERİSİ | {code} SIVA ALTI": {
+  "text": "سلسلة LINDA {code} مدمج",
+  "status": "machine",
+  "field": "name",
+  "codes": [
+   "MD 102-1-85"
+  ]
+ },
+ "LIVA SERİSİ {code} SIVA ALTI SPOT": {
+  "text": "سلسلة LIVA {code} سبوت مدمج",
+  "status": "machine",
+  "field": "name",
+  "codes": [
+   "MD 126"
+  ]
+ },
+ "LORA SERİSİ | MD 160-1-100 SIVA ALTI": {
+  "text": "سلسلة LORA MD 160-1-100 مدمج",
+  "status": "machine",
+  "field": "name",
+  "codes": [
+   "MD 601-1-100"
+  ]
+ },
+ "LORA SERİSİ | {code} SIVA ALTI": {
+  "text": "سلسلة LORA {code} مدمج",
+  "status": "machine",
+  "field": "name",
+  "codes": [
+   "MD 160-1-100",
+   "MD 160-1-118",
+   "MD 160-1-60",
+   "MD 160-1-85"
+  ]
+ },
+ "LUNA SERİSİ {code} SIVA ALTI SPOT": {
+  "text": "سلسلة LUNA {code} سبوت مدمج",
+  "status": "machine",
+  "field": "name",
+  "codes": [
+   "MD 164-55"
+  ]
+ },
+ "LİMA SERİSİ | {code} RAY SPOT": {
+  "text": "سلسلة LIMA {code} سبوت ريل",
+  "status": "machine",
+  "field": "name",
+  "codes": [
+   "MR 1010-100",
+   "MR 1010-85"
+  ]
+ },
+ "LİNDA SERİSİ | {code} SIVA ALTI": {
+  "text": "سلسلة LINDA {code} مدمج",
+  "status": "machine",
+  "field": "name",
+  "codes": [
+   "MD 102-1-100",
+   "MD 102-1-118",
+   "MD 102-1-60",
+   "MD 103"
+  ]
+ },
+ "MAGNET Ray Sarkıtınızı;": {
+  "text": "إضاءة معلّقة على مسار مغناطيسي",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MRM 300-60",
+   "mrm 107",
+   "mrm 109"
+  ]
+ },
+ "MAGNET SERİSİ {code} MAGNET SARKIT": {
+  "text": "سلسلة MAGNET {code} إضاءة معلّقة على مسار مغناطيسي",
+  "status": "machine",
+  "field": "name",
+  "codes": [
+   "MRM 300-60"
+  ]
+ },
+ "MAGNET SERİSİ | {code} MAGNET RAY SARKIT": {
+  "text": "سلسلة MAGNET {code} إضاءة معلّقة على مسار مغناطيسي",
+  "status": "machine",
+  "field": "name",
+  "codes": [
+   "mrm 107",
+   "mrm 109"
+  ]
+ },
+ "MATTIA SERİSİ | {code} SIVA ALTI": {
+  "text": "سلسلة MATTIA {code} مدمج",
+  "status": "machine",
+  "field": "name",
+  "codes": [
+   "MD 119-1-100",
+   "MD 119-1-118",
+   "MD 119-1-60",
+   "MD 119-1-85",
+   "MD 119-2-100",
+   "MD 119-2-118",
+   "MD 119-2-60",
+   "MD 119-2-85",
+   "MD 119-3-60",
+   "MD 119-3-85",
+   "MD 128-1-60",
+   "MD 129-1-60"
+  ]
+ },
+ "MOSS SERİSİ {code} DIŞ MEKAN APLİK": {
+  "text": "سلسلة MOSS {code} إضاءة جدارية خارجية",
+  "status": "machine",
+  "field": "name",
+  "codes": [
+   "MO 110",
+   "MO 111",
+   "MO 112",
+   "MO 113",
+   "MO 114"
+  ]
+ },
+ "MOSS SERİSİ {code} DIŞ MEKAN KAZIKLI ÇİM": {
+  "text": "سلسلة MOSS {code} إضاءة حدائق خارجية بوتد أرضي",
+  "status": "machine",
+  "field": "name",
+  "codes": [
+   "MO 120"
+  ]
+ },
+ "Magnet Ray Sarkıt Ürününün;": {
+  "text": "ضمان الإضاءة المعلّقة على المسار المغناطيسي:",
+  "status": "machine",
+  "field": "warranty",
+  "codes": [
+   "MRM 300-60",
+   "mrm 107",
+   "mrm 109"
+  ]
+ },
+ "Magnet Ray Spot Ürününün;": {
+  "text": "ضمان سبوت المسار المغناطيسي:",
+  "status": "machine",
+  "field": "warranty",
+  "codes": [
+   "MRM 100",
+   "MRM 101",
+   "MRM 102-1",
+   "MRM 102-2",
+   "MRM 102-3",
+   "MRM 102-4",
+   "MRM 103-3",
+   "MRM 103-4",
+   "MRM 104",
+   "MRM 105",
+   "mrm 102-5",
+   "mrm 106"
+  ]
+ },
+ "Magnet Ray spot üründe meydana gelen herhangi bir arıza durumunda uzman yetkili servisimizle irtibata geçiniz.": {
+  "text": "في حال حدوث أي عطل في سبوت المسار المغناطيسي، تواصلوا مع خدمتنا الفنية المعتمدة.",
+  "status": "machine",
+  "field": "important",
+  "codes": [
+   "MRM 102-1",
+   "MRM 102-2",
+   "MRM 102-3",
+   "MRM 102-4",
+   "MRM 103-3",
+   "MRM 103-4",
+   "mrm 102-5",
+   "mrm 106"
+  ]
+ },
+ "Magnet ray spot üründe meydana gelen herhangi bir arıza durumunda uzman yetkili servisimizle irtibata geçiniz.": {
+  "text": "في حال حدوث أي عطل في سبوت المسار المغناطيسي، تواصلوا مع خدمتنا الفنية المعتمدة.",
+  "status": "machine",
+  "field": "important",
+  "codes": [
+   "MRM 100",
+   "MRM 104",
+   "MRM 105",
+   "MRM 300-60",
+   "mrm 107",
+   "mrm 109"
+  ]
+ },
+ "Mat ve opal pleksiglas seçenekleri": {
+  "text": "خيارات ناشر أكريليك مطفأ وأوبال",
+  "status": "machine",
+  "field": "feature",
+  "codes": [
+   "MD 604",
+   "MD 605",
+   "MD 710-1-115",
+   "MD 710-2-170",
+   "MD 710-3-225",
+   "MD 800-185",
+   "MD 801-190"
+  ]
+ },
+ "Mat veya opal pleksiglas seçenekleri": {
+  "text": "خيارات ناشر أكريليك مطفأ أو أوبال",
+  "status": "machine",
+  "field": "feature",
+  "codes": [
+   "MS 500-1",
+   "MS 500-2",
+   "MS 500-3"
+  ]
+ },
+ "Metal gövde": {
+  "text": "هيكل معدني",
+  "status": "machine",
+  "field": "feature",
+  "codes": [
+   "MRM 100",
+   "MRM 101",
+   "MRM 102-1",
+   "MRM 102-2",
+   "MRM 102-3",
+   "MRM 102-4",
+   "MRM 103-3",
+   "MRM 103-4",
+   "MRM 104",
+   "MRM 105",
+   "MRM 300-60",
+   "mrm 102-5",
+   "mrm 106",
+   "mrm 107",
+   "mrm 109"
+  ]
+ },
+ "Metal kaplamalı gövde": {
+  "text": "هيكل مكسو بالمعدن",
+  "status": "machine",
+  "field": "feature",
+  "codes": [
+   "ME 1000",
+   "ME 150",
+   "ME 152",
+   "ME 153",
+   "ME 153-1",
+   "ME 154",
+   "ME 155",
+   "ME 156",
+   "ME 158",
+   "ME 159",
+   "ME 160",
+   "ME 161",
+   "ME 162",
+   "ME 163",
+   "ME 164",
+   "ME 165",
+   "ME 166",
+   "ME 171",
+   "ME 172",
+   "ME 173",
+   "ME 175",
+   "ME 177",
+   "ME 188",
+   "ME 240",
+   "ME 324",
+   "ME 325",
+   "ME 326",
+   "ME 327",
+   "ME 328",
+   "ME 330",
+   "ME 331",
+   "ME 334",
+   "ME 335",
+   "ME 748",
+   "ME 749",
+   "ME 751",
+   "ME 753",
+   "ME 754",
+   "ME 755",
+   "ME 756",
+   "ME 757",
+   "ME 780",
+   "ME 909",
+   "ME 990",
+   "ME 991",
+   "ME 992",
+   "ME 993",
+   "ME 995",
+   "ME 996",
+   "ME 997",
+   "ME 998",
+   "ME 999"
+  ]
+ },
+ "Metal sıvama gövde": {
+  "text": "هيكل معدني مطلي",
+  "status": "machine",
+  "field": "feature",
+  "codes": [
+   "MS 503-400",
+   "MS 503-500",
+   "MS 503-600",
+   "MS 504-500",
+   "MS 504-600",
+   "MS 504-700",
+   "MS 619",
+   "MS 620",
+   "MS 621",
+   "MS 622",
+   "MS 623",
+   "MS 660",
+   "MS 670"
+  ]
+ },
+ "Mid Power LED veya GU 10 Ampul": {
+  "text": "Mid Power LED أو مصباح GU10",
+  "status": "machine",
+  "field": "spec",
+  "codes": [
+   "MS 612-1-60",
+   "MS 612-2-60",
+   "MS 612-3-60",
+   "MS 617-1",
+   "MS 617-2",
+   "MBF 102",
+   "MBF 103",
+   "MBF100",
+   "MD 101-1-60",
+   "MD 101-2-60",
+   "MD 101-3-60",
+   "MD 102-1-60",
+   "MD 103",
+   "MD 104",
+   "MD 105",
+   "MD 110-1-60",
+   "MD 110-2-60",
+   "MD 110-3-60",
+   "MD 119-1-60",
+   "MD 119-2-60",
+   "MD 119-3-60",
+   "MD 121-1-60",
+   "MD 121-2-60",
+   "MD 121-3-60",
+   "MD 122-1-60",
+   "MD 122-2-60",
+   "MD 122-3-60",
+   "MD 125-60",
+   "MD 128-1-60",
+   "MD 130-60",
+   "MD 160-1-60",
+   "MD 161-1-60",
+   "MD 162-1-60",
+   "MD 163-1-60",
+   "MD 616-1",
+   "MD 616-2",
+   "MD 617-1",
+   "MB 100-100",
+   "MB 100-60",
+   "MB 100-85",
+   "MB 104-1",
+   "MB 104-2",
+   "MB 500",
+   "MB 506",
+   "MB 507",
+   "MB 600-1",
+   "MB 600-2"
+  ]
+ },
+ "Modern iç mekân tasarımlarında fark yaratmak isteyenler için özel olarak geliştirilen Baffle Tavan Armatürü, hem estetik hem de teknik açıdan kusursuz bir aydınlatma çözümüdür. Kompakt formuyla tavan yüzeyine modern bir görünüm kazandıran bu armatür, sofistike tasarımıyla minimal mekanlardan lüks iç dekorasyonlara kadar her stile uyum sağlar. Özel baffle yapısı sayesinde ışığın doğrudan gözle temasını engelleyerek konforlu ve yumuşak bir aydınlatma sunar.": {
+  "text": "صُممت وحدة الإضاءة السقفية بافل خصيصًا للتصاميم الداخلية الحديثة التي تريد التميّز، وهي حل إضاءة متقن من الناحيتين الجمالية والتقنية. يمنح شكلها المدمج السقفَ مظهرًا عصريًا، ويناسب تصميمها كل الأساليب من المساحات البسيطة إلى الديكورات الفاخرة. وبفضل بنية البافل الخاصة تحجب مصدر الضوء عن العين مباشرة فتوفّر إضاءة مريحة وناعمة.",
+  "status": "machine",
+  "field": "usageArea",
+  "codes": [
+   "MBF 101",
+   "MBF 102",
+   "MBF 103",
+   "MBF100"
+  ]
+ },
+ "MİNİA SERİSİ | {code} SIVA ALTI": {
+  "text": "سلسلة MINIA {code} مدمج",
+  "status": "machine",
+  "field": "name",
+  "codes": [
+   "MD 010",
+   "MD 011"
+  ]
+ },
+ "NORA SERİSİ | {code} SIVA ÜSTÜ": {
+  "text": "سلسلة NORA {code} مثبت على السطح",
+  "status": "machine",
+  "field": "name",
+  "codes": [
+   "MS 500-1",
+   "MS 500-2",
+   "MS 500-3"
+  ]
+ },
+ "NORA SERİSİ | {code} SIVA ÜSTÜ SARKIT VE LİNEER": {
+  "text": "سلسلة NORA {code} سطحية ومعلّقة وخطية",
+  "status": "machine",
+  "field": "name",
+  "codes": [
+   "MS 503-400",
+   "MS 503-500",
+   "MS 503-600",
+   "MS 504-500",
+   "MS 504-600",
+   "MS 504-700",
+   "MS 619",
+   "MS 620",
+   "MS 621",
+   "MS 622",
+   "MS 623",
+   "MS 660",
+   "MS 670"
+  ]
+ },
+ "NOYA SERİSİ {code} SIVA ALTI SPOT": {
+  "text": "سلسلة NOYA {code} سبوت مدمج",
+  "status": "machine",
+  "field": "name",
+  "codes": [
+   "MD 151-1",
+   "MD 151-2",
+   "MD 151-3",
+   "MD 151-4",
+   "MD 151-5",
+   "MD 151-6"
+  ]
+ },
+ "NOYA SERİSİ | {code} SIVA ALTI": {
+  "text": "سلسلة NOYA {code} مدمج",
+  "status": "machine",
+  "field": "name",
+  "codes": [
+   "MD 150-1",
+   "MD 150-2",
+   "MD 150-3",
+   "MD 150-4",
+   "MD 150-5",
+   "MD 150-6"
+  ]
+ },
+ "ORNA SERİSİ | {code} SIVA ÜSTÜ": {
+  "text": "سلسلة ORNA {code} مثبت على السطح",
+  "status": "machine",
+  "field": "name",
+  "codes": [
+   "MS 700-110",
+   "MS 700-130",
+   "MS 700-70",
+   "MS 700-90",
+   "MS 701-110",
+   "MS 701-70",
+   "MS 701-90"
+  ]
+ },
+ "Ofisler": {
+  "text": "المكاتب",
+  "status": "machine",
+  "field": "usageArea",
+  "codes": [
+   "MX 100",
+   "MX 101",
+   "MX 102",
+   "MX 103",
+   "MX 104",
+   "MX 105",
+   "MX 106",
+   "MX 200",
+   "MX 201",
+   "MX 202",
+   "MX 203",
+   "MX 204",
+   "MX 205",
+   "MX 206",
+   "MX 300",
+   "MX 301",
+   "MX 302",
+   "MX 303",
+   "MX 304",
+   "MX 305",
+   "MX 306"
+  ]
+ },
+ "Oteller ve barlar": {
+  "text": "الفنادق والمقاهي",
+  "status": "machine",
+  "field": "usageArea",
+  "codes": [
+   "MX 100",
+   "MX 101",
+   "MX 102",
+   "MX 103",
+   "MX 104",
+   "MX 105",
+   "MX 106",
+   "MX 200",
+   "MX 201",
+   "MX 202",
+   "MX 203",
+   "MX 204",
+   "MX 205",
+   "MX 206",
+   "MX 300",
+   "MX 301",
+   "MX 302",
+   "MX 303",
+   "MX 304",
+   "MX 305",
+   "MX 306"
+  ]
+ },
+ "PANA SERİSİ | MD 122-1-100 SIVA ALTI": {
+  "text": "سلسلة PANA MD 122-1-100 مدمج",
+  "status": "machine",
+  "field": "name",
+  "codes": [
+   "MD 122-100"
+  ]
+ },
+ "PANA SERİSİ | MD 122-1-118 SIVA ALTI": {
+  "text": "سلسلة PANA MD 122-1-118 مدمج",
+  "status": "machine",
+  "field": "name",
+  "codes": [
+   "MD 122-118"
+  ]
+ },
+ "PANA SERİSİ | {code} SIVA ALTI": {
+  "text": "سلسلة PANA {code} مدمج",
+  "status": "machine",
+  "field": "name",
+  "codes": [
+   "MD 123-1-60",
+   "MD 200-1-60",
+   "MD 200-2-60"
+  ]
+ },
+ "POLİKARBON etanj armatür ;": {
+  "text": "وحدة إضاءة مانعة لتسرب الماء من البولي كربونات",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MJ 100",
+   "MK 200",
+   "MK 300",
+   "MK 400",
+   "MO 100-120",
+   "MO 100-60",
+   "MO 101-120",
+   "MO 101-60",
+   "MPS 300-30",
+   "MYT 100",
+   "MYT 101",
+   "MYT 102",
+   "MYT 103"
+  ]
+ },
+ "PUTO SERİSİ | {code} SIVA ÜSTÜ": {
+  "text": "سلسلة PUTO {code} مثبت على السطح",
+  "status": "machine",
+  "field": "name",
+  "codes": [
+   "MS 613",
+   "MS 614",
+   "MS 615",
+   "MS 615-1"
+  ]
+ },
+ "Parlak bitişli reflektör": {
+  "text": "عاكس بلمسة نهائية لامعة",
+  "status": "machine",
+  "field": "feature",
+  "codes": [
+   "MD 621-4",
+   "MD 621-7"
+  ]
+ },
+ "Polikarbon Etanj Armatürün;": {
+  "text": "ضمان وحدة الإضاءة المانعة لتسرب الماء من البولي كربونات:",
+  "status": "machine",
+  "field": "warranty",
+  "codes": [
+   "MJ 100",
+   "MK 200",
+   "MK 300",
+   "MK 400",
+   "MO 100-120",
+   "MO 100-60",
+   "MO 101-120",
+   "MO 101-60",
+   "MPS 300-30",
+   "MYT 100",
+   "MYT 101",
+   "MYT 102",
+   "MYT 103"
+  ]
+ },
+ "QUTA SERİSİ {code} SIVA ALTI SPOT": {
+  "text": "سلسلة QUTA {code} سبوت مدمج",
+  "status": "machine",
+  "field": "name",
+  "codes": [
+   "MD 165-55"
+  ]
+ },
+ "RAL / İstediğiniz renk": {
+  "text": "RAL / اللون الذي تختارونه",
+  "status": "machine",
+  "field": "color",
+  "codes": [
+   "ME 186",
+   "MS 150",
+   "MS 150-2",
+   "MS 151",
+   "MS 152",
+   "MS 153",
+   "MS 154",
+   "MS 155",
+   "MS 156",
+   "MS 157",
+   "MS 158",
+   "MS 159",
+   "MS 162-1",
+   "MS 162-2",
+   "MS 162-3",
+   "MS 162-4",
+   "MS 163",
+   "MS 164",
+   "MS 170",
+   "MS 171",
+   "MS 172",
+   "MS 173",
+   "MS 174",
+   "MS 174-1",
+   "MS 176",
+   "MS 176-1",
+   "MS 177",
+   "MS 178",
+   "MS 178-1",
+   "MS 180",
+   "MS 181",
+   "MS 187",
+   "MS 188",
+   "MS 189",
+   "MS 190",
+   "MS 192",
+   "MS 193",
+   "MS 196",
+   "MS 197",
+   "MS 198",
+   "MS 199",
+   "MS 200",
+   "MS 201",
+   "MS 202",
+   "MS 205",
+   "MS 218",
+   "MS 219",
+   "MS 220",
+   "MS 220-1",
+   "MS 221",
+   "MS 223",
+   "MS 224",
+   "MS 225",
+   "MS 230",
+   "MS 231",
+   "MS 235",
+   "MS 236",
+   "MS 237",
+   "MS 239",
+   "MS 240",
+   "MS 241",
+   "MS 242",
+   "MS 243",
+   "MS 243-2",
+   "MS 244",
+   "MS 245",
+   "MS 246",
+   "MS 249",
+   "MS 253",
+   "MS 254",
+   "MS 255",
+   "MS 258",
+   "MS 259",
+   "MS 260",
+   "MS 269-1",
+   "MS 269-2",
+   "MS 269-3",
+   "MS 269-4",
+   "MS 271",
+   "MS 274",
+   "MS 275",
+   "MS 277",
+   "MS 278",
+   "MS 708",
+   "MS 709",
+   "MS 710",
+   "MS 711",
+   "MS 712",
+   "MS 713",
+   "MS 715",
+   "MS 719",
+   "MS 724",
+   "MS 725",
+   "MS 726",
+   "MS 727",
+   "MS 729",
+   "MS 730",
+   "MS 731",
+   "MS 732",
+   "MS 733",
+   "MS 735",
+   "MS 735-1",
+   "MS 736",
+   "MS 737",
+   "MS 738",
+   "MS 748",
+   "MS 749",
+   "MS 749-1",
+   "MS 754",
+   "MS 755",
+   "MS 759",
+   "MS 763",
+   "MS 765",
+   "MS 766",
+   "MS 767",
+   "MS 768",
+   "MS 769-1",
+   "MS 769-2",
+   "MS 800",
+   "MS 801",
+   "MS 802",
+   "MS 904",
+   "MS 905",
+   "MS 906",
+   "MS 907",
+   "MS 908",
+   "MS 908-1",
+   "MS 909",
+   "MS 909-1",
+   "MS 910",
+   "MS 911",
+   "MS 912",
+   "MS 913",
+   "MS 914",
+   "MS 915",
+   "MS 916",
+   "MS 917",
+   "MS 918",
+   "MS 919"
+  ]
+ },
+ "REKTA SERİSİ {code} SIVA ÜSTÜ SPOT": {
+  "text": "سلسلة REKTA {code} سبوت مثبت على السطح",
+  "status": "machine",
+  "field": "name",
+  "codes": [
+   "MS 650"
+  ]
+ },
+ "RETA SERİSİ {code} SIVA ALTI SPOT": {
+  "text": "سلسلة RETA {code} سبوت مدمج",
+  "status": "machine",
+  "field": "name",
+  "codes": [
+   "MD 170"
+  ]
+ },
+ "RONA SERİSİ | {code} SIVA ALTI": {
+  "text": "سلسلة RONA {code} مدمج",
+  "status": "machine",
+  "field": "name",
+  "codes": [
+   "MD 131-1-118",
+   "MD 131-2-118",
+   "MD 131-3-118"
+  ]
+ },
+ "RONDA SERİSİ | {code} YÜKSEK TAVAN ARMATÜR": {
+  "text": "سلسلة RONDA {code} وحدة إضاءة للأسقف العالية",
+  "status": "machine",
+  "field": "name",
+  "codes": [
+   "MJ 110",
+   "MJ 111"
+  ]
+ },
+ "Ray Spot Ürününün;": {
+  "text": "ضمان سبوت الريل:",
+  "status": "machine",
+  "field": "warranty",
+  "codes": [
+   "MR 1002",
+   "MR 1010-100",
+   "MR 1010-85",
+   "MR 1020-100",
+   "MR 1020-118",
+   "MR 1020-60",
+   "MR 1020-85",
+   "MR 1021-100",
+   "MR 1030-100",
+   "MR 1030-85",
+   "MR 1040",
+   "MR 1050-60",
+   "MR 1060",
+   "MR 1070",
+   "MR 301",
+   "MR 307",
+   "MR 418",
+   "MR 418-1",
+   "MR 418-2",
+   "MR 421",
+   "MR 423",
+   "MR 425-100",
+   "MR 425-118",
+   "MR 425-85",
+   "MR 501",
+   "MR 502",
+   "MR 601-100",
+   "MR 601-118",
+   "MR 602-100",
+   "MR 701-100",
+   "MR 701-85",
+   "MR 801-100",
+   "MR 801-85",
+   "MR 802-100",
+   "MR 802-85"
+  ]
+ },
+ "Ray spot üründe meydana gelen herhangi bir arıza durumunda uzman yetkili servisimizle irtibata geçiniz.": {
+  "text": "في حال حدوث أي عطل في سبوت الريل، تواصلوا مع خدمتنا الفنية المعتمدة.",
+  "status": "machine",
+  "field": "important",
+  "codes": [
+   "MR 1002",
+   "MR 1010-100",
+   "MR 1010-85",
+   "MR 1020-100",
+   "MR 1020-118",
+   "MR 1020-60",
+   "MR 1020-85",
+   "MR 1021-100",
+   "MR 1030-100",
+   "MR 1030-85",
+   "MR 1040",
+   "MR 1050-60",
+   "MR 1060",
+   "MR 1070",
+   "MR 301",
+   "MR 307",
+   "MR 418",
+   "MR 418-1",
+   "MR 418-2",
+   "MR 421",
+   "MR 423",
+   "MR 425-100",
+   "MR 425-118",
+   "MR 425-85",
+   "MR 501",
+   "MR 502",
+   "MR 601-100",
+   "MR 601-118",
+   "MR 602-100",
+   "MR 701-100",
+   "MR 701-85",
+   "MR 801-100",
+   "MR 801-85",
+   "MR 802-100",
+   "MR 802-85",
+   "MRM 101",
+   "MB 100-100",
+   "MB 100-60",
+   "MB 100-85",
+   "MB 104-1",
+   "MB 104-2",
+   "MB 500",
+   "MB 506",
+   "MB 507",
+   "MB 600-1",
+   "MB 600-2"
+  ]
+ },
+ "Reflektör Derecesi": {
+  "text": "زاوية العاكس",
+  "status": "machine",
+  "field": "feature",
+  "codes": [
+   "MRM 100",
+   "MRM 300-60",
+   "mrm 107",
+   "mrm 109"
+  ]
+ },
+ "Resepsiyon alanları": {
+  "text": "مناطق الاستقبال",
+  "status": "machine",
+  "field": "usageArea",
+  "codes": [
+   "MX 100",
+   "MX 101",
+   "MX 102",
+   "MX 103",
+   "MX 104",
+   "MX 105",
+   "MX 106",
+   "MX 200",
+   "MX 201",
+   "MX 202",
+   "MX 203",
+   "MX 204",
+   "MX 205",
+   "MX 206",
+   "MX 300",
+   "MX 301",
+   "MX 302",
+   "MX 303",
+   "MX 304",
+   "MX 305",
+   "MX 306"
+  ]
+ },
+ "SATURN SERİSİ | {code} SIVA ALTI": {
+  "text": "سلسلة SATURN {code} مدمج",
+  "status": "machine",
+  "field": "name",
+  "codes": [
+   "MD 141"
+  ]
+ },
+ "SENİTA SERİSİ | {code} RAY SPOT": {
+  "text": "سلسلة SENITA {code} سبوت ريل",
+  "status": "machine",
+  "field": "name",
+  "codes": [
+   "MR 1030-100",
+   "MR 1030-85"
+  ]
+ },
+ "SHAIN SERİSİ {code} SIVA ÜSTÜ SPOT": {
+  "text": "سلسلة SHAIN {code} سبوت مثبت على السطح",
+  "status": "machine",
+  "field": "name",
+  "codes": [
+   "MS 702"
+  ]
+ },
+ "SHANA SERİSİ | {code} SIVA ÜSTÜ": {
+  "text": "سلسلة SHANA {code} مثبت على السطح",
+  "status": "machine",
+  "field": "name",
+  "codes": [
+   "MS 1000-118",
+   "MS 1000-150",
+   "MS 1000-85"
+  ]
+ },
+ "SHARK SERİSİ {code} RAY SPOT": {
+  "text": "سلسلة SHARK {code} سبوت ريل",
+  "status": "machine",
+  "field": "name",
+  "codes": [
+   "MR 1071"
+  ]
+ },
+ "Sıva Altı Lineer Ürününün;": {
+  "text": "ضمان وحدة الإضاءة الخطية المدمجة:",
+  "status": "machine",
+  "field": "warranty",
+  "codes": [
+   "MD 605"
+  ]
+ },
+ "Sıva Altı Panel Armatür üründe meydana gelen herhangi bir arıza durumunda uzman yetkili servisimizle irtibata geçiniz.": {
+  "text": "في حال حدوث أي عطل في لوحة الإضاءة المدمجة، تواصلوا مع خدمتنا الفنية المعتمدة.",
+  "status": "machine",
+  "field": "important",
+  "codes": [
+   "MP 300-30",
+   "MJ 105-600",
+   "MJ 105-300"
+  ]
+ },
+ "Sıva Altı Panel Armatürün;": {
+  "text": "ضمان لوحة الإضاءة المدمجة:",
+  "status": "machine",
+  "field": "warranty",
+  "codes": [
+   "MP 300-30",
+   "MJ 105-600",
+   "MJ 105-300"
+  ]
+ },
+ "Sıva Altı Spot Armatürün;": {
+  "text": "ضمان السبوت المدمج:",
+  "status": "machine",
+  "field": "warranty",
+  "codes": [
+   "MD 621-4",
+   "MD 621-7"
+  ]
+ },
+ "Sıva Altı Spot Ürününün;": {
+  "text": "ضمان السبوت المدمج:",
+  "status": "machine",
+  "field": "warranty",
+  "codes": [
+   "MD 010",
+   "MD 011",
+   "MD 1000-100",
+   "MD 1000-60",
+   "MD 1000-85",
+   "MD 1001-100",
+   "MD 1001-60",
+   "MD 1001-85",
+   "MD 101-1-100",
+   "MD 101-1-118",
+   "MD 101-1-60",
+   "MD 101-1-85",
+   "MD 101-2-100",
+   "MD 101-2-118",
+   "MD 101-2-60",
+   "MD 101-2-85",
+   "MD 101-3-100",
+   "MD 101-3-118",
+   "MD 101-3-60",
+   "MD 101-3-85",
+   "MD 102-1-100",
+   "MD 102-1-118",
+   "MD 102-1-60",
+   "MD 102-1-85",
+   "MD 103",
+   "MD 104",
+   "MD 105",
+   "MD 107-1-118",
+   "MD 107-2-118",
+   "MD 110-1-118",
+   "MD 110-1-60",
+   "MD 110-2-118",
+   "MD 110-2-60",
+   "MD 110-3-118",
+   "MD 110-3-60",
+   "MD 119-1-100",
+   "MD 119-1-118",
+   "MD 119-1-60",
+   "MD 119-1-85",
+   "MD 119-2-100",
+   "MD 119-2-118",
+   "MD 119-2-60",
+   "MD 119-2-85",
+   "MD 119-3-60",
+   "MD 119-3-85",
+   "MD 121-1-60",
+   "MD 121-2-60",
+   "MD 121-3-60",
+   "MD 122-1-60",
+   "MD 122-100",
+   "MD 122-118",
+   "MD 122-2-60",
+   "MD 122-3-60",
+   "MD 123-1-60",
+   "MD 125-100",
+   "MD 125-118",
+   "MD 125-60",
+   "MD 125-85",
+   "MD 126",
+   "MD 128-1-60",
+   "MD 129-1-60",
+   "MD 130-60",
+   "MD 131-1-118",
+   "MD 131-2-118",
+   "MD 131-3-118",
+   "MD 140",
+   "MD 141",
+   "MD 151-1",
+   "MD 151-2",
+   "MD 151-3",
+   "MD 151-4",
+   "MD 151-5",
+   "MD 151-6",
+   "MD 160-1-100",
+   "MD 160-1-118",
+   "MD 160-1-60",
+   "MD 160-1-85",
+   "MD 161-1-100",
+   "MD 161-1-118",
+   "MD 161-1-60",
+   "MD 161-1-85",
+   "MD 162-1-100",
+   "MD 162-1-118",
+   "MD 162-1-60",
+   "MD 162-1-85",
+   "MD 163-1-100",
+   "MD 163-1-118",
+   "MD 163-1-60",
+   "MD 163-1-85",
+   "MD 164-55",
+   "MD 165-55",
+   "MD 170",
+   "MD 171",
+   "MD 200-1-60",
+   "MD 200-2-60",
+   "MD 601-1-100",
+   "MD 603",
+   "MD 604",
+   "MD 616-1",
+   "MD 616-2",
+   "MD 617-1",
+   "MD 622-1",
+   "MD 622-3",
+   "MD 622-4",
+   "MD 622-5",
+   "MD 710-1-115",
+   "MD 710-2-170",
+   "MD 710-3-225",
+   "MD 800-185",
+   "MD 801-190",
+   "MD 900-100",
+   "MD 900-60",
+   "MD 900-85",
+   "MD 901-1-60",
+   "MD 901-100",
+   "MD 901-2-100",
+   "MD 901-2-60",
+   "MD 901-2-85",
+   "MD 901-85",
+   "MD 902-100",
+   "MD 902-60",
+   "MD 902-85",
+   "MD 903-100",
+   "MD 903-60",
+   "MD 903-85",
+   "MD 150-1",
+   "MD 150-2",
+   "MD 150-3",
+   "MD 150-4",
+   "MD 150-5",
+   "MD 150-6",
+   "MD 1002",
+   "MD 1003"
+  ]
+ },
+ "Sıva altı lineer üründe meydana gelen herhangi bir arıza durumunda uzman yetkili servisimizle irtibata geçiniz.": {
+  "text": "في حال حدوث أي عطل في وحدة الإضاءة الخطية المدمجة، تواصلوا مع خدمتنا الفنية المعتمدة.",
+  "status": "machine",
+  "field": "important",
+  "codes": [
+   "MD 605"
+  ]
+ },
+ "Sıva altı spot üründe meydana gelen herhangi bir arıza durumunda uzman yetkili servisimizle irtibata geçiniz.": {
+  "text": "في حال حدوث أي عطل في السبوت المدمج، تواصلوا مع خدمتنا الفنية المعتمدة.",
+  "status": "machine",
+  "field": "important",
+  "codes": [
+   "MD 010",
+   "MD 011",
+   "MD 1000-100",
+   "MD 1000-60",
+   "MD 1000-85",
+   "MD 1001-100",
+   "MD 1001-60",
+   "MD 1001-85",
+   "MD 101-1-100",
+   "MD 101-1-118",
+   "MD 101-1-60",
+   "MD 101-1-85",
+   "MD 101-2-100",
+   "MD 101-2-118",
+   "MD 101-2-60",
+   "MD 101-2-85",
+   "MD 101-3-100",
+   "MD 101-3-118",
+   "MD 101-3-60",
+   "MD 101-3-85",
+   "MD 102-1-100",
+   "MD 102-1-118",
+   "MD 102-1-60",
+   "MD 102-1-85",
+   "MD 103",
+   "MD 104",
+   "MD 105",
+   "MD 107-1-118",
+   "MD 107-2-118",
+   "MD 110-1-118",
+   "MD 110-1-60",
+   "MD 110-2-118",
+   "MD 110-2-60",
+   "MD 110-3-118",
+   "MD 110-3-60",
+   "MD 119-1-100",
+   "MD 119-1-118",
+   "MD 119-1-60",
+   "MD 119-1-85",
+   "MD 119-2-100",
+   "MD 119-2-118",
+   "MD 119-2-60",
+   "MD 119-2-85",
+   "MD 119-3-60",
+   "MD 119-3-85",
+   "MD 121-1-60",
+   "MD 121-2-60",
+   "MD 121-3-60",
+   "MD 122-1-60",
+   "MD 122-100",
+   "MD 122-118",
+   "MD 122-2-60",
+   "MD 122-3-60",
+   "MD 123-1-60",
+   "MD 125-100",
+   "MD 125-118",
+   "MD 125-60",
+   "MD 125-85",
+   "MD 126",
+   "MD 128-1-60",
+   "MD 129-1-60",
+   "MD 130-60",
+   "MD 131-1-118",
+   "MD 131-2-118",
+   "MD 131-3-118",
+   "MD 140",
+   "MD 141",
+   "MD 151-1",
+   "MD 151-2",
+   "MD 151-3",
+   "MD 151-4",
+   "MD 151-5",
+   "MD 151-6",
+   "MD 160-1-100",
+   "MD 160-1-118",
+   "MD 160-1-60",
+   "MD 160-1-85",
+   "MD 161-1-100",
+   "MD 161-1-118",
+   "MD 161-1-60",
+   "MD 161-1-85",
+   "MD 162-1-100",
+   "MD 162-1-118",
+   "MD 162-1-60",
+   "MD 162-1-85",
+   "MD 163-1-100",
+   "MD 163-1-118",
+   "MD 163-1-60",
+   "MD 163-1-85",
+   "MD 164-55",
+   "MD 165-55",
+   "MD 170",
+   "MD 171",
+   "MD 200-1-60",
+   "MD 200-2-60",
+   "MD 601-1-100",
+   "MD 603",
+   "MD 604",
+   "MD 616-1",
+   "MD 616-2",
+   "MD 617-1",
+   "MD 621-4",
+   "MD 621-7",
+   "MD 622-1",
+   "MD 622-3",
+   "MD 622-4",
+   "MD 622-5",
+   "MD 710-1-115",
+   "MD 710-2-170",
+   "MD 710-3-225",
+   "MD 800-185",
+   "MD 801-190",
+   "MD 900-100",
+   "MD 900-60",
+   "MD 900-85",
+   "MD 901-1-60",
+   "MD 901-100",
+   "MD 901-2-100",
+   "MD 901-2-60",
+   "MD 901-2-85",
+   "MD 901-85",
+   "MD 902-100",
+   "MD 902-60",
+   "MD 902-85",
+   "MD 903-100",
+   "MD 903-60",
+   "MD 903-85",
+   "MD 150-1",
+   "MD 150-2",
+   "MD 150-3",
+   "MD 150-4",
+   "MD 150-5",
+   "MD 150-6",
+   "MD 1002",
+   "MD 1003"
+  ]
+ },
+ "Sıva altı spot ürününüzü teslim alırken, fiziksel bir hasar olup olmadığını kontrol ediniz. Nakliye hasarlı ürünlerin değişimini kargodan ya da ambardan talep ediniz ve ürün ile birlikte gelmesi gereken aksesuarlar varsa tam olup olmadığını kontrol ediniz.": {
+  "text": "عند استلام السبوت المدمج، تحققوا من عدم وجود أي ضرر مادي. اطلبوا استبدال المنتجات المتضررة أثناء الشحن من شركة الشحن أو المستودع، وتأكدوا من اكتمال الملحقات المرفقة بالمنتج إن وُجدت.",
+  "status": "machine",
+  "field": "mounting",
+  "codes": [
+   "MD 621-4",
+   "MD 621-7"
+  ]
+ },
+ "Sıva Üstü Panel Armatür üründe meydana gelen herhangi bir arıza durumunda uzman yetkili servisimizle irtibata geçiniz.": {
+  "text": "في حال حدوث أي عطل في لوحة الإضاءة المثبتة على السطح، تواصلوا مع خدمتنا الفنية المعتمدة.",
+  "status": "machine",
+  "field": "important",
+  "codes": [
+   "MJ 104-300",
+   "MJ 104-600"
+  ]
+ },
+ "Sıva Üstü Panel Armatürün;": {
+  "text": "ضمان لوحة الإضاءة المثبتة على السطح:",
+  "status": "machine",
+  "field": "warranty",
+  "codes": [
+   "MJ 104-300",
+   "MJ 104-600"
+  ]
+ },
+ "Sıva Üstü Sarkıt ve Lineer": {
+  "text": "سطحية ومعلّقة وخطية",
+  "status": "machine",
+  "field": "feature",
+  "codes": [
+   "MS 503-400",
+   "MS 503-500",
+   "MS 503-600",
+   "MS 504-500",
+   "MS 504-600",
+   "MS 504-700",
+   "MS 619",
+   "MS 620",
+   "MS 621",
+   "MS 622",
+   "MS 623",
+   "MS 660",
+   "MS 670"
+  ]
+ },
+ "Sıva Üstü Sarkıt ve Lineer Armatür spot üründe meydana gelen herhangi bir arıza durumunda uzman yetkili servisimizle irtibata geçiniz.": {
+  "text": "في حال حدوث أي عطل في وحدة الإضاءة السطحية أو المعلّقة أو الخطية، تواصلوا مع خدمتنا الفنية المعتمدة.",
+  "status": "machine",
+  "field": "important",
+  "codes": [
+   "MS 503-400",
+   "MS 503-500",
+   "MS 503-600",
+   "MS 504-500",
+   "MS 504-600",
+   "MS 504-700",
+   "MS 619",
+   "MS 620",
+   "MS 621",
+   "MS 622",
+   "MS 623",
+   "MS 660",
+   "MS 670"
+  ]
+ },
+ "Sıva Üstü Sarkıt ve Lineer Armatürün;": {
+  "text": "ضمان وحدة الإضاءة السطحية والمعلّقة والخطية:",
+  "status": "machine",
+  "field": "warranty",
+  "codes": [
+   "MS 503-400",
+   "MS 503-500",
+   "MS 503-600",
+   "MS 504-500",
+   "MS 504-600",
+   "MS 504-700",
+   "MS 619",
+   "MS 620",
+   "MS 621",
+   "MS 622",
+   "MS 623",
+   "MS 660",
+   "MS 670"
+  ]
+ },
+ "Sıva Üstü Spot Armatürün;": {
+  "text": "ضمان السبوت المثبت على السطح:",
+  "status": "machine",
+  "field": "warranty",
+  "codes": [
+   "MS 1000-118",
+   "MS 1000-150",
+   "MS 1000-85",
+   "MS 500-1",
+   "MS 500-2",
+   "MS 500-3",
+   "MS 605-100",
+   "MS 605-118",
+   "MS 605-60",
+   "MS 612-1-100",
+   "MS 612-1-118",
+   "MS 612-1-60",
+   "MS 612-1-85",
+   "MS 612-2-100",
+   "MS 612-2-118",
+   "MS 612-2-60",
+   "MS 612-2-85",
+   "MS 612-3-118",
+   "MS 612-3-60",
+   "MS 613",
+   "MS 614",
+   "MS 615",
+   "MS 615-1",
+   "MS 616-1",
+   "MS 616-2",
+   "MS 617-1",
+   "MS 617-2",
+   "MS 624",
+   "MS 630",
+   "MS 650",
+   "MS 700-110",
+   "MS 700-130",
+   "MS 700-70",
+   "MS 700-90",
+   "MS 701-110",
+   "MS 701-70",
+   "MS 701-90",
+   "MS 702"
+  ]
+ },
+ "Sıva üstü spot üründe meydana gelen herhangi bir arıza durumunda uzman yetkili servisimizle irtibata geçiniz.": {
+  "text": "في حال حدوث أي عطل في السبوت المثبت على السطح، تواصلوا مع خدمتنا الفنية المعتمدة.",
+  "status": "machine",
+  "field": "important",
+  "codes": [
+   "MS 1000-118",
+   "MS 1000-150",
+   "MS 1000-85",
+   "MS 500-1",
+   "MS 500-2",
+   "MS 500-3",
+   "MS 605-100",
+   "MS 605-118",
+   "MS 605-60",
+   "MS 612-1-100",
+   "MS 612-1-118",
+   "MS 612-1-60",
+   "MS 612-1-85",
+   "MS 612-2-100",
+   "MS 612-2-118",
+   "MS 612-2-60",
+   "MS 612-2-85",
+   "MS 612-3-118",
+   "MS 612-3-60",
+   "MS 613",
+   "MS 614",
+   "MS 615",
+   "MS 615-1",
+   "MS 616-1",
+   "MS 616-2",
+   "MS 617-1",
+   "MS 617-2",
+   "MS 624",
+   "MS 630",
+   "MS 650",
+   "MS 700-110",
+   "MS 700-130",
+   "MS 700-70",
+   "MS 700-90",
+   "MS 701-110",
+   "MS 701-70",
+   "MS 701-90",
+   "MS 702"
+  ]
+ },
+ "Sıva üstü spot ürününüzü teslim alırken, fiziksel bir hasar olup olmadığını kontrol ediniz. Nakliye hasarlı ürünlerin değişimini kargodan ya da ambardan talep ediniz ve ürün ile birlikte gelmesi gereken aksesuarlar varsa tam olup olmadığını kontrol ediniz.": {
+  "text": "عند استلام السبوت المثبت على السطح، تحققوا من عدم وجود أي ضرر مادي. اطلبوا استبدال المنتجات المتضررة أثناء الشحن من شركة الشحن أو المستودع، وتأكدوا من اكتمال الملحقات المرفقة بالمنتج إن وُجدت.",
+  "status": "machine",
+  "field": "mounting",
+  "codes": [
+   "MS 1000-118",
+   "MS 1000-150",
+   "MS 1000-85",
+   "MS 500-1",
+   "MS 500-2",
+   "MS 500-3",
+   "MS 605-100",
+   "MS 605-118",
+   "MS 605-60",
+   "MS 612-1-100",
+   "MS 612-1-118",
+   "MS 612-1-60",
+   "MS 612-1-85",
+   "MS 612-2-100",
+   "MS 612-2-118",
+   "MS 612-2-60",
+   "MS 612-2-85",
+   "MS 612-3-118",
+   "MS 612-3-60",
+   "MS 613",
+   "MS 614",
+   "MS 615",
+   "MS 615-1",
+   "MS 616-1",
+   "MS 616-2",
+   "MS 617-1",
+   "MS 624",
+   "MS 630",
+   "MS 650",
+   "MS 700-110",
+   "MS 700-130",
+   "MS 700-70",
+   "MS 700-90",
+   "MS 701-110",
+   "MS 701-70",
+   "MS 701-90",
+   "MS 702"
+  ]
+ },
+ "Sıva üstü spot ürününüzü teslim alırken, fiziksel bir hasar olup olmadığını kontrol ediniz. Nakliye hasarlı ürünlerin değişimini kargodan yada ambardan talep ediniz ve ürün ile birlikte gelmesi gereken aksesuarlar varsa tam olup olmadığını kontrol ediniz.": {
+  "text": "عند استلام السبوت المثبت على السطح، تحققوا من عدم وجود أي ضرر مادي. اطلبوا استبدال المنتجات المتضررة أثناء الشحن من شركة الشحن أو المستودع، وتأكدوا من اكتمال الملحقات المرفقة بالمنتج إن وُجدت.",
+  "status": "machine",
+  "field": "mounting",
+  "codes": [
+   "MS 617-2"
+  ]
+ },
+ "TESCA SERİSİ | {code} SIVA ALTI": {
+  "text": "سلسلة TESCA {code} مدمج",
+  "status": "machine",
+  "field": "name",
+  "codes": [
+   "MD 101-1-100",
+   "MD 101-1-118",
+   "MD 101-1-60",
+   "MD 101-1-85",
+   "MD 101-2-100",
+   "MD 101-2-118",
+   "MD 101-2-60",
+   "MD 101-2-85",
+   "MD 101-3-100",
+   "MD 101-3-118",
+   "MD 101-3-60",
+   "MD 101-3-85"
+  ]
+ },
+ "TINTA SERİSİ {code} SIVA ÜSTÜ SPOT": {
+  "text": "سلسلة TINTA {code} سبوت مثبت على السطح",
+  "status": "machine",
+  "field": "name",
+  "codes": [
+   "MS 630"
+  ]
+ },
+ "TINTA SERİSİ | {code}-60 SIVA ALTI": {
+  "text": "سلسلة TINTA {code}-60 مدمج",
+  "status": "machine",
+  "field": "name",
+  "codes": [
+   "MD 616-1",
+   "MD 616-2",
+   "MD 617-1"
+  ]
+ },
+ "Tadilat, tamir, oynama veya herhangi bir fiziksel müdahalede bulunmayınız. Bu işlem sonucu maddi hasar oluşabileceği gibi, ürün garantisi de geçersiz kalacaktır.": {
+  "text": "لا تقوموا بتعديل المنتج أو إصلاحه أو العبث به أو التدخل فيه ماديًا بأي شكل. فقد يؤدي ذلك إلى أضرار مادية، كما يُبطل ضمان المنتج.",
+  "status": "machine",
+  "field": "mounting",
+  "codes": [
+   "MR 1021-100",
+   "MR 1070"
+  ]
+ },
+ "Tamir süresi 20 iş gününü geçemez. Kullanma kılavuzuna aykırı kullanımdan kaynaklanan arızalar garanti dışıdır.": {
+  "text": "لا تتجاوز مدة الإصلاح 20 يوم عمل. الأعطال الناتجة عن الاستخدام المخالف لدليل الاستخدام غير مشمولة بالضمان.",
+  "status": "machine",
+  "field": "warranty",
+  "codes": [
+   "MX 100",
+   "MX 101",
+   "MX 102",
+   "MX 103",
+   "MX 104",
+   "MX 105",
+   "MX 106",
+   "MX 200",
+   "MX 201",
+   "MX 202",
+   "MX 203",
+   "MX 204",
+   "MX 205",
+   "MX 206",
+   "MX 300",
+   "MX 301",
+   "MX 302",
+   "MX 303",
+   "MX 304",
+   "MX 305",
+   "MX 306",
+   "ME 1000",
+   "ME 150",
+   "ME 152",
+   "ME 153",
+   "ME 153-1",
+   "ME 154",
+   "ME 155",
+   "ME 156",
+   "ME 158",
+   "ME 159",
+   "ME 160",
+   "ME 161",
+   "ME 162",
+   "ME 163",
+   "ME 164",
+   "ME 165",
+   "ME 166",
+   "ME 171",
+   "ME 172",
+   "ME 173",
+   "ME 175",
+   "ME 177",
+   "ME 188",
+   "ME 240",
+   "ME 324",
+   "ME 325",
+   "ME 326",
+   "ME 327",
+   "ME 328",
+   "ME 330",
+   "ME 331",
+   "ME 334",
+   "ME 335",
+   "ME 748",
+   "ME 749",
+   "ME 751",
+   "ME 753",
+   "ME 754",
+   "ME 755",
+   "ME 756",
+   "ME 757",
+   "ME 780",
+   "ME 909",
+   "ME 990",
+   "ME 991",
+   "ME 992",
+   "ME 993",
+   "ME 994",
+   "ME 995",
+   "ME 996",
+   "ME 997",
+   "ME 998",
+   "ME 999",
+   "MB 100-100",
+   "MB 100-60",
+   "MB 100-85",
+   "MB 104-1",
+   "MB 104-2",
+   "MB 500",
+   "MB 506",
+   "MB 507",
+   "MB 600-1",
+   "MB 600-2"
+  ]
+ },
+ "Tek ve Çift Yüzlü Uygulama": {
+  "text": "تطبيق بوجه واحد أو بوجهين",
+  "status": "machine",
+  "field": "feature",
+  "codes": [
+   "MX 100",
+   "MX 101",
+   "MX 102",
+   "MX 103",
+   "MX 104",
+   "MX 105",
+   "MX 106",
+   "MX 200",
+   "MX 201",
+   "MX 202",
+   "MX 203",
+   "MX 204",
+   "MX 205",
+   "MX 206",
+   "MX 300",
+   "MX 301",
+   "MX 302",
+   "MX 303",
+   "MX 304",
+   "MX 305",
+   "MX 306"
+  ]
+ },
+ "Teslim alırken, fiziksel bir hasar olup olmadığını kontrol ediniz. Nakliye hasarlı ürünlerin değişimini kargodan ya da ambardan talep ediniz.": {
+  "text": "عند الاستلام، تحققوا من عدم وجود أي ضرر مادي. اطلبوا استبدال المنتجات المتضررة أثناء الشحن من شركة الشحن أو المستودع.",
+  "status": "machine",
+  "field": "mounting",
+  "codes": [
+   "MX 100",
+   "MX 101",
+   "MX 102",
+   "MX 103",
+   "MX 104",
+   "MX 105",
+   "MX 106",
+   "MX 200",
+   "MX 201",
+   "MX 202",
+   "MX 203",
+   "MX 204",
+   "MX 205",
+   "MX 206",
+   "MX 300",
+   "MX 301",
+   "MX 302",
+   "MX 303",
+   "MX 304",
+   "MX 305",
+   "MX 306",
+   "MB 100-100",
+   "MB 100-60",
+   "MB 100-85",
+   "MB 104-1",
+   "MB 104-2",
+   "MB 500",
+   "MB 506",
+   "MB 507",
+   "MB 600-1",
+   "MB 600-2"
+  ]
+ },
+ "Teslim alırken, fiziksel bir hasar olup olmadığını kontrol ediniz. Nakliye hasarlı ürünlerin değişimini kargodan yada ambardan talep ediniz ve ürün ile birlikte gelmesi gereken aksesuarlar varsa tam olup olmadığını kontrol ediniz.": {
+  "text": "عند الاستلام، تحققوا من عدم وجود أي ضرر مادي. اطلبوا استبدال المنتجات المتضررة أثناء الشحن من شركة الشحن أو المستودع، وتأكدوا من اكتمال الملحقات المرفقة بالمنتج إن وُجدت.",
+  "status": "machine",
+  "field": "mounting",
+  "codes": [
+   "MD 101-3-60",
+   "MD 104",
+   "MD 105",
+   "MD 119-1-60",
+   "MD 119-3-60",
+   "MD 121-1-60",
+   "MD 121-2-60",
+   "MD 121-3-60",
+   "MD 122-1-60",
+   "MD 122-2-60",
+   "MD 616-1",
+   "MD 616-2",
+   "MD 617-1",
+   "MRM 100",
+   "MRM 101",
+   "MRM 102-1",
+   "MRM 102-2",
+   "MRM 102-3",
+   "MRM 102-4",
+   "MRM 103-3",
+   "MRM 103-4",
+   "MRM 104",
+   "MRM 105",
+   "MRM 300-60",
+   "mrm 102-5",
+   "mrm 106",
+   "mrm 107",
+   "mrm 109",
+   "MJ 100",
+   "MJ 101",
+   "MJ 102",
+   "MJ 103",
+   "MJ 106",
+   "MJ 107",
+   "MJ 108",
+   "MJ 109",
+   "MJ 110",
+   "MJ 111",
+   "MJL 100",
+   "MJL 101",
+   "MJL 102",
+   "MK 200",
+   "MK 300",
+   "MK 400",
+   "MO 100-120",
+   "MO 100-60",
+   "MO 101-120",
+   "MO 101-60",
+   "MJ 104-300",
+   "MJ 106-300",
+   "MJ 106-600",
+   "MP 300-30",
+   "MJ 105-600",
+   "MJ 105-300",
+   "MJ 104-600",
+   "MPS 300-30",
+   "MYT 100",
+   "MYT 101",
+   "MYT 102",
+   "MYT 103",
+   "MO 110",
+   "MO 111",
+   "MO 112",
+   "MO 113",
+   "MO 114",
+   "MO 120",
+   "MO 130",
+   "MO 131",
+   "MO 132",
+   "MO 133",
+   "MO 134",
+   "MO 135",
+   "MO 136",
+   "MO 200",
+   "MO 201",
+   "MO 202",
+   "MO 203",
+   "MO 204",
+   "MO 204-1",
+   "MO 205",
+   "MO 206",
+   "MO 207",
+   "MO 208",
+   "MO 209",
+   "MO 209-1",
+   "MO 210",
+   "MO 210-1",
+   "MO 211",
+   "MO 212",
+   "MO 213",
+   "MO 214",
+   "MO 215",
+   "MO 216",
+   "MO 217",
+   "MO 218",
+   "MO 219",
+   "MO 220",
+   "MO 221",
+   "MO 222",
+   "MO 223",
+   "MO 224",
+   "MO 225",
+   "MO 226",
+   "MO 227",
+   "MO 228",
+   "MO 229",
+   "MO 230",
+   "MO 231",
+   "MO 232",
+   "MO 233",
+   "MO 234",
+   "MO 235",
+   "MO 236",
+   "MO 237",
+   "MO 238",
+   "MO 239",
+   "MO 240",
+   "MO 241",
+   "MO 242",
+   "MO 243",
+   "MO 244",
+   "MO 245",
+   "MO 246",
+   "MO 247",
+   "MO 248",
+   "MO 248-2",
+   "MO 248-3",
+   "MO 249-1",
+   "MO 249-2",
+   "MO 249-3",
+   "MO 250-1",
+   "MO 250-2",
+   "MO 250-3"
+  ]
+ },
+ "Toplantı odaları": {
+  "text": "قاعات الاجتماعات",
+  "status": "machine",
+  "field": "usageArea",
+  "codes": [
+   "MX 100",
+   "MX 101",
+   "MX 102",
+   "MX 103",
+   "MX 104",
+   "MX 105",
+   "MX 106",
+   "MX 200",
+   "MX 201",
+   "MX 202",
+   "MX 203",
+   "MX 204",
+   "MX 205",
+   "MX 206",
+   "MX 300",
+   "MX 301",
+   "MX 302",
+   "MX 303",
+   "MX 304",
+   "MX 305",
+   "MX 306"
+  ]
+ },
+ "Tüm endüstriyel aydınlatma ürünlerimizi incelemek için linke tıklayınız..": {
+  "text": "تصفّحوا جميع منتجات الإضاءة الصناعية في مجموعة الإضاءة الصناعية.",
+  "status": "machine",
+  "field": "warranty",
+  "codes": [
+   "MJ 108",
+   "MJ 109",
+   "MJ 110",
+   "MJ 111"
+  ]
+ },
+ "TİNA SERİSİ MS | 605-60 SIVA ÜSTÜ": {
+  "text": "سلسلة TINA MS 605-60 مثبت على السطح",
+  "status": "machine",
+  "field": "name",
+  "codes": [
+   "MS 605-60"
+  ]
+ },
+ "TİNA SERİSİ | {code} SIVA ÜSTÜ": {
+  "text": "سلسلة TINA {code} مثبت على السطح",
+  "status": "machine",
+  "field": "name",
+  "codes": [
+   "MS 605-100",
+   "MS 605-118"
+  ]
+ },
+ "TİNTA SERİSİ | {code} SIVA ÜSTÜ": {
+  "text": "سلسلة TINTA {code} مثبت على السطح",
+  "status": "machine",
+  "field": "name",
+  "codes": [
+   "MS 616-1",
+   "MS 616-2",
+   "MS 617-1",
+   "MS 617-2"
+  ]
+ },
+ "VIGGO SERİSİ | MD 901-1-100 SIVA ALTI": {
+  "text": "سلسلة VIGGO MD 901-1-100 مدمج",
+  "status": "machine",
+  "field": "name",
+  "codes": [
+   "MD 901-100"
+  ]
+ },
+ "VIGGO SERİSİ | MD 901-1-85 SIVA ALTI": {
+  "text": "سلسلة VIGGO MD 901-1-85 مدمج",
+  "status": "machine",
+  "field": "name",
+  "codes": [
+   "MD 901-85"
+  ]
+ },
+ "VIGGO SERİSİ | MD-901-2-85 SIVA ALTI": {
+  "text": "سلسلة VIGGO MD-901-2-85 مدمج",
+  "status": "machine",
+  "field": "name",
+  "codes": [
+   "MD 901-2-85"
+  ]
+ },
+ "VIGGO SERİSİ | {code} SIVA ALTI": {
+  "text": "سلسلة VIGGO {code} مدمج",
+  "status": "machine",
+  "field": "name",
+  "codes": [
+   "MD 1000-100",
+   "MD 1000-60",
+   "MD 1000-85",
+   "MD 1001-100",
+   "MD 1001-60",
+   "MD 1001-85",
+   "MD 900-100",
+   "MD 900-60",
+   "MD 900-85",
+   "MD 901-1-60",
+   "MD 901-2-100",
+   "MD 901-2-60",
+   "MD 902-100",
+   "MD 902-60",
+   "MD 902-85",
+   "MD 903-100",
+   "MD 903-60",
+   "MD 903-85"
+  ]
+ },
+ "VOKO SERİSİ {code} SIVA ALTI SPOT": {
+  "text": "سلسلة VOKO {code} سبوت مدمج",
+  "status": "machine",
+  "field": "name",
+  "codes": [
+   "MD 1003"
+  ]
+ },
+ "Voltaj dayanımı": {
+  "text": "تحمّل الجهد",
+  "status": "machine",
+  "field": "spec",
+  "codes": [
+   "MX 100",
+   "MX 101",
+   "MX 102",
+   "MX 103",
+   "MX 104",
+   "MX 105",
+   "MX 106",
+   "MX 200",
+   "MX 201",
+   "MX 202",
+   "MX 203",
+   "MX 204",
+   "MX 205",
+   "MX 206",
+   "MX 300",
+   "MX 301",
+   "MX 302",
+   "MX 303",
+   "MX 304",
+   "MX 305",
+   "MX 306"
+  ]
+ },
+ "VİGGO SERİSİ {code} SIVA ALTI SPOT": {
+  "text": "سلسلة VIGGO {code} سبوت مدمج",
+  "status": "machine",
+  "field": "name",
+  "codes": [
+   "MD 1002"
+  ]
+ },
+ "VİRA SERİSİ {code} RAY SPOT": {
+  "text": "سلسلة VIRA {code} سبوت ريل",
+  "status": "machine",
+  "field": "name",
+  "codes": [
+   "MR 1081"
+  ]
+ },
+ "YAMAS SERİSİ | {code} SARKIT ACİL AYDINLATMA ve YÖNLENDİRME ARMATÜRÜ": {
+  "text": "سلسلة YAMAS {code} وحدة إضاءة طوارئ وإرشاد معلّقة",
+  "status": "machine",
+  "field": "name",
+  "codes": [
+   "MX 200",
+   "MX 201",
+   "MX 202",
+   "MX 203",
+   "MX 204",
+   "MX 205",
+   "MX 206"
+  ]
+ },
+ "YAMAS SERİSİ | {code} SIVA ALTI ACİL AYDINLATMA ve YÖNLENDİRME ARMATÜRÜ": {
+  "text": "سلسلة YAMAS {code} وحدة إضاءة طوارئ وإرشاد مدمجة",
+  "status": "machine",
+  "field": "name",
+  "codes": [
+   "MX 300",
+   "MX 301",
+   "MX 302",
+   "MX 303",
+   "MX 304",
+   "MX 305",
+   "MX 306"
+  ]
+ },
+ "YAMAS SERİSİ | {code} SIVA ÜSTÜ ACİL AYDINLATMA ve YÖNLENDİRME ARMATÜRÜ": {
+  "text": "سلسلة YAMAS {code} وحدة إضاءة طوارئ وإرشاد مثبتة على السطح",
+  "status": "machine",
+  "field": "name",
+  "codes": [
+   "MX 100",
+   "MX 101",
+   "MX 102",
+   "MX 103",
+   "MX 104",
+   "MX 105",
+   "MX 106"
+  ]
+ },
+ "Yangın çıkış kapıları": {
+  "text": "أبواب مخارج الحريق",
+  "status": "machine",
+  "field": "usageArea",
+  "codes": [
+   "MX 100",
+   "MX 101",
+   "MX 102",
+   "MX 103",
+   "MX 104",
+   "MX 105",
+   "MX 106",
+   "MX 200",
+   "MX 201",
+   "MX 202",
+   "MX 203",
+   "MX 204",
+   "MX 205",
+   "MX 206",
+   "MX 300",
+   "MX 301",
+   "MX 302",
+   "MX 303",
+   "MX 304",
+   "MX 305",
+   "MX 306"
+  ]
+ },
+ "YÜKSEK TAVAN armatür ;": {
+  "text": "وحدة إضاءة للأسقف العالية",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MJ 106",
+   "MJ 107",
+   "MJ 108",
+   "MJ 109",
+   "MJ 110",
+   "MJ 111"
+  ]
+ },
+ "Yüksek Tavan Armatürün;": {
+  "text": "ضمان وحدة الإضاءة للأسقف العالية:",
+  "status": "machine",
+  "field": "warranty",
+  "codes": [
+   "MJ 106",
+   "MJ 107",
+   "MJ 108",
+   "MJ 109",
+   "MJ 110",
+   "MJ 111"
+  ]
+ },
+ "Yüksek geçirgenliğe sahip PMMA": {
+  "text": "PMMA عالي النفاذية",
+  "status": "machine",
+  "field": "feature",
+  "codes": [
+   "MX 100",
+   "MX 101",
+   "MX 102",
+   "MX 103",
+   "MX 104",
+   "MX 105",
+   "MX 106",
+   "MX 200",
+   "MX 201",
+   "MX 202",
+   "MX 203",
+   "MX 204",
+   "MX 205",
+   "MX 206",
+   "MX 300",
+   "MX 301",
+   "MX 302",
+   "MX 303",
+   "MX 304",
+   "MX 305",
+   "MX 306"
+  ]
+ },
+ "Yüksek tavan armatür üzerinde meydana gelen herhangi bir arıza durumunda uzman yetkili servisimizle irtibata geçiniz.": {
+  "text": "في حال حدوث أي عطل في وحدة الإضاءة للأسقف العالية، تواصلوا مع خدمتنا الفنية المعتمدة.",
+  "status": "machine",
+  "field": "important",
+  "codes": [
+   "MJ 106",
+   "MJ 107",
+   "MJ 108",
+   "MJ 109",
+   "MJ 110",
+   "MJ 111"
+  ]
+ },
+ "Yüzeyi alkol, benzin gibi yanıcı maddelerle temizlemeyiniz. Çocukların ulaşamayacakları yerlerde muhafaza ediniz.": {
+  "text": "لا تنظفوا السطح بمواد قابلة للاشتعال مثل الكحول أو البنزين. احفظوه بعيدًا عن متناول الأطفال.",
+  "status": "machine",
+  "field": "important",
+  "codes": [
+   "MX 100",
+   "MX 101",
+   "MX 102",
+   "MX 103",
+   "MX 104",
+   "MX 105",
+   "MX 106",
+   "MX 200",
+   "MX 201",
+   "MX 202",
+   "MX 203",
+   "MX 204",
+   "MX 205",
+   "MX 206",
+   "MX 300",
+   "MX 301",
+   "MX 302",
+   "MX 303",
+   "MX 304",
+   "MX 305",
+   "MX 306",
+   "ME 1000",
+   "ME 150",
+   "ME 152",
+   "ME 153",
+   "ME 153-1",
+   "ME 154",
+   "ME 155",
+   "ME 156",
+   "ME 158",
+   "ME 159",
+   "ME 160",
+   "ME 161",
+   "ME 162",
+   "ME 163",
+   "ME 164",
+   "ME 165",
+   "ME 166",
+   "ME 171",
+   "ME 172",
+   "ME 173",
+   "ME 175",
+   "ME 177",
+   "ME 188",
+   "ME 240",
+   "ME 324",
+   "ME 325",
+   "ME 326",
+   "ME 327",
+   "ME 328",
+   "ME 330",
+   "ME 331",
+   "ME 334",
+   "ME 335",
+   "ME 748",
+   "ME 749",
+   "ME 751",
+   "ME 753",
+   "ME 754",
+   "ME 755",
+   "ME 756",
+   "ME 757",
+   "ME 780",
+   "ME 909",
+   "ME 990",
+   "ME 991",
+   "ME 992",
+   "ME 993",
+   "ME 994",
+   "ME 995",
+   "ME 996",
+   "ME 997",
+   "ME 998",
+   "ME 999",
+   "MB 100-100",
+   "MB 100-60",
+   "MB 100-85",
+   "MB 104-1",
+   "MB 104-2",
+   "MB 500",
+   "MB 506",
+   "MB 507",
+   "MB 600-1",
+   "MB 600-2"
+  ]
+ },
+ "n barkodunun, model ve seri numarasının zarar görmemesine dikkat ediniz.": {
+  "text": "احرصوا على عدم إتلاف الباركود ورقم الطراز والرقم التسلسلي للمنتج.",
+  "status": "machine",
+  "field": "mounting",
+  "codes": [
+   "MS 503-400",
+   "MS 503-500",
+   "MS 503-600",
+   "MS 504-500",
+   "MS 504-600",
+   "MS 504-700",
+   "MS 619",
+   "MS 620",
+   "MS 621",
+   "MS 622",
+   "MS 623",
+   "MS 660",
+   "MS 670"
+  ]
+ },
+ "sıva ALTI PANEL AYDINLATMA ;": {
+  "text": "لوحة إضاءة مدمجة",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MP 300-30",
+   "MJ 105-600",
+   "MJ 105-300"
+  ]
+ },
+ "sıva altı LİNEER aydınlatma armatürünüzü;": {
+  "text": "عند استخدام وحدة الإضاءة الخطية المدمجة:",
+  "status": "machine",
+  "field": "mounting",
+  "codes": [
+   "MD 605"
+  ]
+ },
+ "sıva altı aydınlatma armatürünüzü;": {
+  "text": "عند استخدام وحدة الإضاءة المدمجة:",
+  "status": "machine",
+  "field": "mounting",
+  "codes": [
+   "MD 604",
+   "MD 710-1-115",
+   "MD 710-2-170",
+   "MD 710-3-225",
+   "MD 800-185",
+   "MD 801-190",
+   "MD 150-1",
+   "MD 150-2",
+   "MD 150-3",
+   "MD 150-4",
+   "MD 150-5",
+   "MD 150-6"
+  ]
+ },
+ "sıva altı spot ARMATÜRÜNÜZÜ;": {
+  "text": "عند استخدام السبوت المدمج:",
+  "status": "machine",
+  "field": "mounting",
+  "codes": [
+   "MD 621-4",
+   "MD 621-7"
+  ]
+ },
+ "sıva altı spotunuzu;": {
+  "text": "عند استخدام السبوت المدمج:",
+  "status": "machine",
+  "field": "mounting",
+  "codes": [
+   "MD 010",
+   "MD 011",
+   "MD 1000-100",
+   "MD 1000-60",
+   "MD 1000-85",
+   "MD 1001-100",
+   "MD 1001-60",
+   "MD 1001-85",
+   "MD 101-1-100",
+   "MD 101-1-118",
+   "MD 101-1-60",
+   "MD 101-1-85",
+   "MD 101-2-100",
+   "MD 101-2-118",
+   "MD 101-2-60",
+   "MD 101-2-85",
+   "MD 101-3-100",
+   "MD 101-3-118",
+   "MD 101-3-60",
+   "MD 101-3-85",
+   "MD 102-1-100",
+   "MD 102-1-118",
+   "MD 102-1-60",
+   "MD 102-1-85",
+   "MD 103",
+   "MD 104",
+   "MD 105",
+   "MD 107-1-118",
+   "MD 107-2-118",
+   "MD 110-1-118",
+   "MD 110-1-60",
+   "MD 110-2-118",
+   "MD 110-2-60",
+   "MD 110-3-118",
+   "MD 110-3-60",
+   "MD 119-1-100",
+   "MD 119-1-118",
+   "MD 119-1-60",
+   "MD 119-1-85",
+   "MD 119-2-100",
+   "MD 119-2-118",
+   "MD 119-2-60",
+   "MD 119-2-85",
+   "MD 119-3-60",
+   "MD 119-3-85",
+   "MD 121-1-60",
+   "MD 121-2-60",
+   "MD 121-3-60",
+   "MD 122-1-60",
+   "MD 122-100",
+   "MD 122-118",
+   "MD 122-2-60",
+   "MD 122-3-60",
+   "MD 123-1-60",
+   "MD 125-100",
+   "MD 125-118",
+   "MD 125-60",
+   "MD 125-85",
+   "MD 126",
+   "MD 128-1-60",
+   "MD 129-1-60",
+   "MD 130-60",
+   "MD 131-1-118",
+   "MD 131-2-118",
+   "MD 131-3-118",
+   "MD 140",
+   "MD 141",
+   "MD 151-1",
+   "MD 151-2",
+   "MD 151-3",
+   "MD 151-4",
+   "MD 151-5",
+   "MD 151-6",
+   "MD 160-1-100",
+   "MD 160-1-118",
+   "MD 160-1-60",
+   "MD 160-1-85",
+   "MD 161-1-100",
+   "MD 161-1-118",
+   "MD 161-1-60",
+   "MD 161-1-85",
+   "MD 162-1-100",
+   "MD 162-1-118",
+   "MD 162-1-60",
+   "MD 162-1-85",
+   "MD 163-1-100",
+   "MD 163-1-118",
+   "MD 163-1-60",
+   "MD 163-1-85",
+   "MD 164-55",
+   "MD 165-55",
+   "MD 170",
+   "MD 171",
+   "MD 200-1-60",
+   "MD 200-2-60",
+   "MD 601-1-100",
+   "MD 603",
+   "MD 616-1",
+   "MD 616-2",
+   "MD 617-1",
+   "MD 622-1",
+   "MD 622-3",
+   "MD 622-4",
+   "MD 622-5",
+   "MD 900-100",
+   "MD 900-60",
+   "MD 900-85",
+   "MD 901-1-60",
+   "MD 901-100",
+   "MD 901-2-100",
+   "MD 901-2-60",
+   "MD 901-2-85",
+   "MD 901-85",
+   "MD 902-100",
+   "MD 902-60",
+   "MD 902-85",
+   "MD 903-100",
+   "MD 903-60",
+   "MD 903-85",
+   "MD 1002",
+   "MD 1003"
+  ]
+ },
+ "sıva ÜSTÜ PANEL AYDINLATMA ;": {
+  "text": "لوحة إضاءة مثبتة على السطح",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MJ 104-300",
+   "MJ 104-600"
+  ]
+ },
+ "sıva ÜSTÜ SARKIT ve Lineer ;": {
+  "text": "عند استخدام وحدة الإضاءة السطحية والمعلّقة والخطية:",
+  "status": "machine",
+  "field": "mounting",
+  "codes": [
+   "MS 503-400",
+   "MS 503-500",
+   "MS 503-600",
+   "MS 504-500",
+   "MS 504-600",
+   "MS 504-700",
+   "MS 619",
+   "MS 620",
+   "MS 621",
+   "MS 622",
+   "MS 623",
+   "MS 660",
+   "MS 670"
+  ]
+ },
+ "sıva ÜSTÜ spot ARMATÜRÜNÜZÜ;": {
+  "text": "عند استخدام السبوت المثبت على السطح:",
+  "status": "machine",
+  "field": "mounting",
+  "codes": [
+   "MS 1000-118",
+   "MS 1000-150",
+   "MS 1000-85",
+   "MS 500-1",
+   "MS 500-2",
+   "MS 500-3",
+   "MS 605-100",
+   "MS 605-118",
+   "MS 605-60",
+   "MS 612-1-100",
+   "MS 612-1-118",
+   "MS 612-1-60",
+   "MS 612-1-85",
+   "MS 612-2-100",
+   "MS 612-2-118",
+   "MS 612-2-60",
+   "MS 612-2-85",
+   "MS 612-3-118",
+   "MS 612-3-60",
+   "MS 613",
+   "MS 614",
+   "MS 615",
+   "MS 615-1",
+   "MS 616-1",
+   "MS 616-2",
+   "MS 617-1",
+   "MS 617-2",
+   "MS 624",
+   "MS 630",
+   "MS 650",
+   "MS 700-110",
+   "MS 700-130",
+   "MS 700-70",
+   "MS 700-90",
+   "MS 701-110",
+   "MS 701-70",
+   "MS 701-90",
+   "MS 702"
+  ]
+ },
+ "{code} SENSÖRLÜ ARMATÜR": {
+  "text": "{code} وحدة إضاءة بحساس",
+  "status": "machine",
+  "field": "name",
+  "codes": [
+   "MK 200",
+   "MK 300",
+   "MK 400"
+  ]
+ },
+ "Özel Koleksiyon Masa lambası ve Lambaderinizin ;": {
+  "text": "ضمان مصباح الطاولة والمصباح الأرضي من المجموعة الخاصة:",
+  "status": "machine",
+  "field": "warranty",
+  "codes": [
+   "ME 168",
+   "ME 176",
+   "ME 185",
+   "ME 189",
+   "ME 191",
+   "ME 192",
+   "ME 193",
+   "ME 199",
+   "ME 239"
+  ]
+ },
+ "Özel Lens": {
+  "text": "عدسة خاصة",
+  "status": "machine",
+  "field": "feature",
+  "codes": [
+   "MD 010",
+   "MD 011",
+   "MD 126",
+   "MD 151-1",
+   "MD 151-2",
+   "MD 151-3",
+   "MD 151-4",
+   "MD 151-5",
+   "MD 151-6",
+   "MD 164-55",
+   "MD 165-55",
+   "MD 170",
+   "MD 171",
+   "MD 603",
+   "MD 1002",
+   "MD 1003"
+  ]
+ },
+ "Özel koleksiyon aplik aydınlatma ürününde meydana gelen herhangi bir arıza durumunda yetkili servisimizle irtibata geçiniz.": {
+  "text": "في حال حدوث أي عطل في الإضاءة الجدارية من المجموعة الخاصة، تواصلوا مع خدمتنا المعتمدة.",
+  "status": "machine",
+  "field": "important",
+  "codes": [
+   "ME 1000",
+   "ME 150",
+   "ME 152",
+   "ME 153",
+   "ME 153-1",
+   "ME 154",
+   "ME 155",
+   "ME 156",
+   "ME 158",
+   "ME 159",
+   "ME 160",
+   "ME 161",
+   "ME 162",
+   "ME 163",
+   "ME 164",
+   "ME 165",
+   "ME 166",
+   "ME 171",
+   "ME 172",
+   "ME 173",
+   "ME 175",
+   "ME 177",
+   "ME 188",
+   "ME 240",
+   "ME 324",
+   "ME 325",
+   "ME 326",
+   "ME 327",
+   "ME 328",
+   "ME 330",
+   "ME 331",
+   "ME 334",
+   "ME 335",
+   "ME 748",
+   "ME 749",
+   "ME 751",
+   "ME 753",
+   "ME 754",
+   "ME 755",
+   "ME 756",
+   "ME 757",
+   "ME 780",
+   "ME 909",
+   "ME 990",
+   "ME 991",
+   "ME 992",
+   "ME 993",
+   "ME 994",
+   "ME 995",
+   "ME 996",
+   "ME 997",
+   "ME 998",
+   "ME 999"
+  ]
+ },
+ "Özel koleksiyon aplik ürününüzü teslim alırken, fiziksel bir hasar olup olmadığını kontrol ediniz. Nakliye hasarlı ürünlerin değişimini kargodan ya da ambardan talep ediniz.": {
+  "text": "عند استلام الإضاءة الجدارية من المجموعة الخاصة، تحققوا من عدم وجود أي ضرر مادي. اطلبوا استبدال المنتجات المتضررة أثناء الشحن من شركة الشحن أو المستودع.",
+  "status": "machine",
+  "field": "mounting",
+  "codes": [
+   "ME 1000",
+   "ME 150",
+   "ME 152",
+   "ME 153",
+   "ME 153-1",
+   "ME 154",
+   "ME 155",
+   "ME 156",
+   "ME 158",
+   "ME 159",
+   "ME 160",
+   "ME 161",
+   "ME 162",
+   "ME 163",
+   "ME 164",
+   "ME 165",
+   "ME 166",
+   "ME 171",
+   "ME 172",
+   "ME 173",
+   "ME 175",
+   "ME 177",
+   "ME 188",
+   "ME 240",
+   "ME 324",
+   "ME 325",
+   "ME 326",
+   "ME 327",
+   "ME 328",
+   "ME 330",
+   "ME 331",
+   "ME 334",
+   "ME 335",
+   "ME 748",
+   "ME 749",
+   "ME 751",
+   "ME 753",
+   "ME 754",
+   "ME 755",
+   "ME 756",
+   "ME 757",
+   "ME 780",
+   "ME 909",
+   "ME 990",
+   "ME 991",
+   "ME 992",
+   "ME 993",
+   "ME 994",
+   "ME 995",
+   "ME 996",
+   "ME 997",
+   "ME 998",
+   "ME 999"
+  ]
+ },
+ "Özel koleksiyon sarkıt aydınlatma ürününde meydana gelen herhangi bir arıza durumunda uzman yetkili servisimizle irtibata geçiniz.": {
+  "text": "في حال حدوث أي عطل في الإضاءة المعلّقة من المجموعة الخاصة، تواصلوا مع خدمتنا الفنية المعتمدة.",
+  "status": "machine",
+  "field": "important",
+  "codes": [
+   "MS 150",
+   "MS 151",
+   "MS 156",
+   "MS 157",
+   "MS 158",
+   "MS 162-1",
+   "MS 162-2",
+   "MS 162-3",
+   "MS 170",
+   "MS 172",
+   "MS 173",
+   "MS 174",
+   "MS 174-1",
+   "MS 181",
+   "MS 187",
+   "MS 188",
+   "MS 189",
+   "MS 198",
+   "MS 199",
+   "MS 200",
+   "MS 218",
+   "MS 225",
+   "MS 236",
+   "MS 239",
+   "MS 240",
+   "MS 241",
+   "MS 242",
+   "MS 244",
+   "MS 245",
+   "MS 246",
+   "MS 269-1",
+   "MS 269-2",
+   "MS 269-3",
+   "MS 269-4",
+   "MS 271",
+   "MS 274",
+   "MS 278",
+   "MS 708",
+   "MS 709",
+   "MS 724",
+   "MS 725",
+   "MS 726",
+   "MS 727",
+   "MS 729",
+   "MS 730",
+   "MS 736",
+   "MS 749",
+   "MS 749-1",
+   "MS 754",
+   "MS 755",
+   "MS 759",
+   "MS 763",
+   "MS 765",
+   "MS 766",
+   "MS 767",
+   "MS 768",
+   "MS 769-1",
+   "MS 769-2",
+   "MS 800",
+   "MS 801",
+   "MS 802",
+   "MS 904",
+   "MS 905",
+   "MS 906",
+   "MS 908-1",
+   "MS 909",
+   "MS 909-1",
+   "MS 910",
+   "MS 911",
+   "MS 912",
+   "MS 913",
+   "MS 915"
+  ]
+ },
+ "Özel koleksiyon sarkıt üründe meydana gelen herhangi bir arıza durumunda uzman yetkili servisimizle irtibata geçiniz.": {
+  "text": "في حال حدوث أي عطل في الإضاءة المعلّقة من المجموعة الخاصة، تواصلوا مع خدمتنا الفنية المعتمدة.",
+  "status": "machine",
+  "field": "important",
+  "codes": [
+   "MS 150-2"
+  ]
+ },
+ "Özel koleksiyon sarkıt ürününüzü teslim alırken, fiziksel bir hasar olup olmadığını kontrol ediniz. Nakliye hasarlı ürünlerin değişimini kargodan yada ambardan talep ediniz ve ürün ile birlikte gelmesi gereken aksesuarlar varsa tam olup olmadığını kontrol ediniz.": {
+  "text": "عند استلام الإضاءة المعلّقة من المجموعة الخاصة، تحققوا من عدم وجود أي ضرر مادي. اطلبوا استبدال المنتجات المتضررة أثناء الشحن من شركة الشحن أو المستودع، وتأكدوا من اكتمال الملحقات المرفقة بالمنتج إن وُجدت.",
+  "status": "machine",
+  "field": "mounting",
+  "codes": [
+   "MS 150",
+   "MS 150-2",
+   "MS 151",
+   "MS 156",
+   "MS 157",
+   "MS 158",
+   "MS 162-1",
+   "MS 162-2",
+   "MS 162-3",
+   "MS 170",
+   "MS 172",
+   "MS 173",
+   "MS 174",
+   "MS 174-1",
+   "MS 181",
+   "MS 187",
+   "MS 188",
+   "MS 189",
+   "MS 198",
+   "MS 199",
+   "MS 200",
+   "MS 218",
+   "MS 225",
+   "MS 236",
+   "MS 239",
+   "MS 240",
+   "MS 241",
+   "MS 242",
+   "MS 244",
+   "MS 245",
+   "MS 246",
+   "MS 269-1",
+   "MS 269-2",
+   "MS 269-3",
+   "MS 269-4",
+   "MS 271",
+   "MS 274",
+   "MS 278",
+   "MS 708",
+   "MS 709",
+   "MS 724",
+   "MS 725",
+   "MS 726",
+   "MS 727",
+   "MS 729",
+   "MS 730",
+   "MS 736",
+   "MS 749",
+   "MS 749-1",
+   "MS 754",
+   "MS 755",
+   "MS 759",
+   "MS 763",
+   "MS 765",
+   "MS 766",
+   "MS 767",
+   "MS 768",
+   "MS 769-1",
+   "MS 769-2",
+   "MS 800",
+   "MS 801",
+   "MS 802",
+   "MS 904",
+   "MS 905",
+   "MS 906",
+   "MS 908-1",
+   "MS 909",
+   "MS 909-1",
+   "MS 910",
+   "MS 911",
+   "MS 912",
+   "MS 913",
+   "MS 915"
+  ]
+ },
+ "Üniversiteler, yurtlar, okullar ve kolejler": {
+  "text": "الجامعات والمساكن الطلابية والمدارس والكليات",
+  "status": "machine",
+  "field": "usageArea",
+  "codes": [
+   "MX 100",
+   "MX 101",
+   "MX 102",
+   "MX 103",
+   "MX 104",
+   "MX 105",
+   "MX 106",
+   "MX 200",
+   "MX 201",
+   "MX 202",
+   "MX 203",
+   "MX 204",
+   "MX 205",
+   "MX 206",
+   "MX 300",
+   "MX 301",
+   "MX 302",
+   "MX 303",
+   "MX 304",
+   "MX 305",
+   "MX 306"
+  ]
+ },
+ "Ürün çalışır durumdayken yüzeyi sıcak olduğu için enerjisi kesilmeli ve soğumadan dokunulmamalıdır.": {
+  "text": "يكون سطح المنتج ساخنًا أثناء التشغيل، لذا يجب فصل التيار وعدم لمسه قبل أن يبرد.",
+  "status": "machine",
+  "field": "important",
+  "codes": [
+   "MX 100",
+   "MX 101",
+   "MX 102",
+   "MX 103",
+   "MX 104",
+   "MX 105",
+   "MX 106",
+   "MX 200",
+   "MX 201",
+   "MX 202",
+   "MX 203",
+   "MX 204",
+   "MX 205",
+   "MX 206",
+   "MX 300",
+   "MX 301",
+   "MX 302",
+   "MX 303",
+   "MX 304",
+   "MX 305",
+   "MX 306",
+   "ME 1000",
+   "ME 150",
+   "ME 152",
+   "ME 153",
+   "ME 153-1",
+   "ME 154",
+   "ME 155",
+   "ME 156",
+   "ME 158",
+   "ME 159",
+   "ME 160",
+   "ME 161",
+   "ME 162",
+   "ME 163",
+   "ME 164",
+   "ME 165",
+   "ME 166",
+   "ME 171",
+   "ME 172",
+   "ME 173",
+   "ME 175",
+   "ME 177",
+   "ME 188",
+   "ME 240",
+   "ME 324",
+   "ME 325",
+   "ME 326",
+   "ME 327",
+   "ME 328",
+   "ME 330",
+   "ME 331",
+   "ME 334",
+   "ME 335",
+   "ME 748",
+   "ME 749",
+   "ME 751",
+   "ME 753",
+   "ME 754",
+   "ME 755",
+   "ME 756",
+   "ME 757",
+   "ME 780",
+   "ME 909",
+   "ME 990",
+   "ME 991",
+   "ME 992",
+   "ME 993",
+   "ME 994",
+   "ME 995",
+   "ME 996",
+   "ME 997",
+   "ME 998",
+   "ME 999",
+   "MB 100-100",
+   "MB 100-60",
+   "MB 100-85",
+   "MB 104-1",
+   "MB 104-2",
+   "MB 500",
+   "MB 506",
+   "MB 507",
+   "MB 600-1",
+   "MB 600-2"
+  ]
+ },
+ "İRA SERİSİ | {code} SIVA ALTI": {
+  "text": "سلسلة IRA {code} مدمج",
+  "status": "machine",
+  "field": "name",
+  "codes": [
+   "MD 163-1-100",
+   "MD 163-1-118",
+   "MD 163-1-60",
+   "MD 163-1-85"
+  ]
+ },
+ "İlk şarj süresi": {
+  "text": "مدة الشحن الأولى",
+  "status": "machine",
+  "field": "spec",
+  "codes": [
+   "MX 100",
+   "MX 101",
+   "MX 102",
+   "MX 103",
+   "MX 104",
+   "MX 105",
+   "MX 106",
+   "MX 200",
+   "MX 201",
+   "MX 202",
+   "MX 203",
+   "MX 204",
+   "MX 205",
+   "MX 206",
+   "MX 300",
+   "MX 301",
+   "MX 302",
+   "MX 303",
+   "MX 304",
+   "MX 305",
+   "MX 306"
+  ]
+ },
+ "Şebeke besleme": {
+  "text": "تغذية الشبكة",
+  "status": "machine",
+  "field": "spec",
+  "codes": [
+   "MX 100",
+   "MX 101",
+   "MX 102",
+   "MX 103",
+   "MX 104",
+   "MX 105",
+   "MX 106",
+   "MX 200",
+   "MX 201",
+   "MX 202",
+   "MX 203",
+   "MX 204",
+   "MX 205",
+   "MX 206",
+   "MX 300",
+   "MX 301",
+   "MX 302",
+   "MX 303",
+   "MX 304",
+   "MX 305",
+   "MX 306"
+  ]
+ }
+}

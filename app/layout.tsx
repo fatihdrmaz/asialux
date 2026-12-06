@@ -1,23 +1,6 @@
 import type { Metadata } from "next";
-import { Inter, Playfair_Display } from "next/font/google";
-import { Analytics } from "@vercel/analytics/next";
-import { SpeedInsights } from "@vercel/speed-insights/next";
-import GoogleAnalytics from "@/components/GoogleAnalytics";
-import ReCaptchaProvider from "@/components/ReCaptchaProvider";
 import { getBaseUrl } from "@/lib/seo";
 import "./globals.css";
-
-const inter = Inter({
-  subsets: ["latin"],
-  variable: "--font-inter",
-  display: "swap",
-});
-
-const playfair = Playfair_Display({
-  subsets: ["latin"],
-  variable: "--font-playfair",
-  display: "swap",
-});
 
 const siteName = "Asialux";
 const defaultTitle = "Asialux - Premium Lighting Solutions";
@@ -41,6 +24,7 @@ export const metadata: Metadata = {
     siteName,
     title: defaultTitle,
     description: defaultDescription,
+    images: [{ url: "/images/spaces/lobby-1400.webp", width: 1400, height: 934, alt: "Asialux" }],
   },
   twitter: {
     card: "summary_large_image",
@@ -54,21 +38,10 @@ export const metadata: Metadata = {
   },
 };
 
-export default function RootLayout({
-  children,
-}: {
-  children: React.ReactNode;
-}) {
-  return (
-    <html suppressHydrationWarning>
-      <body className={`${inter.variable} ${playfair.variable} font-sans antialiased`}>
-        <ReCaptchaProvider>
-          <GoogleAnalytics />
-          {children}
-          <Analytics />
-          <SpeedInsights />
-        </ReCaptchaProvider>
-      </body>
-    </html>
-  );
+/**
+ * <html> ve <body> app/[locale]/layout.tsx içinde render edilir;
+ * böylece `lang` ve `dir` her dil için doğru değeri alır.
+ */
+export default function RootLayout({ children }: { children: React.ReactNode }) {
+  return children;
 }

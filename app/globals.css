@@ -2,51 +2,284 @@
 @tailwind components;
 @tailwind utilities;
 
-body {
-  color: #000000;
-  background-color: #ffffff;
+/* ------------------------------------------------------------------
+   Asialux — Yön A2 "Işık stüdyosu"
+   Beyaz zemin, soğuk grafit nötrler, mürekkep metin.
+   Tek vurgu camgöbeği (#019EE2) yalnız "nokta"; sıcak ışık yalnız armatürde.
+   Renkler "R G B" kanalı olarak tutulur (Tailwind opaklık ekleri için).
+   Ayrıntı: DESIGN.md
+------------------------------------------------------------------- */
+
+:root {
+  --paper: 255 255 255;
+  --surface: 244 245 247;
+
+  --ink-50: 244 245 247;
+  --ink-100: 238 240 243;
+  --ink-200: 230 232 236;
+  --ink-300: 207 211 218;
+  --ink-400: 163 168 177;
+  --ink-500: 134 140 150;
+  --ink-600: 91 97 110;
+  --ink-700: 59 64 74;
+  --ink-800: 42 47 56;
+  --ink-900: 26 29 35;
+  --ink-950: 15 17 21;
+
+  --line: 230 232 236;
+  --line-soft: 238 240 243;
+  --line-strong: 207 211 218;
+
+  --accent: 1 158 226;
+  --accent-ink: 0 112 159;
+
+  /* Durum renkleri (yalnız form geri bildirimi) */
+  --success: 22 101 52;
+  --danger: 161 32 32;
+
+  --light: 255 193 104;
+  --light-soft: 255 214 160;
+
+  /* Ürün kesitlerinin zemini: kesit görselleri bu tek tona çekildi, karoya dikişsiz oturur. */
+  --cutout: 244 243 245;
+
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --header-h: 4.75rem;
+
+  --font-sans: var(--font-onest), system-ui, sans-serif;
 }
 
-/* Modern selection & focus */
+/* Arapça: IBM Plex Sans Arabic (OFL, public/fonts; yalnız Arapça karakter aralığı).
+   Latin rakamlar ve ürün kodları Onest'e düşer. 400 ve 700 yalnız ar sayfalarında preload edilir.
+   font-display: optional — yazı geç gelirse o görünümde sistem Arapça yazısı kalır, yeniden kırılma (CLS) olmaz. */
+@font-face {
+  font-family: "Plex Arabic";
+  font-style: normal;
+  font-weight: 400;
+  font-display: optional;
+  src: url("/fonts/plex-arabic-400.woff2") format("woff2");
+  unicode-range: U+0600-06FF, U+0750-077F, U+0870-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FEFC;
+}
+@font-face {
+  font-family: "Plex Arabic";
+  font-style: normal;
+  font-weight: 500;
+  font-display: optional;
+  src: url("/fonts/plex-arabic-500.woff2") format("woff2");
+  unicode-range: U+0600-06FF, U+0750-077F, U+0870-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FEFC;
+}
+@font-face {
+  font-family: "Plex Arabic";
+  font-style: normal;
+  font-weight: 600;
+  font-display: optional;
+  src: url("/fonts/plex-arabic-600.woff2") format("woff2");
+  unicode-range: U+0600-06FF, U+0750-077F, U+0870-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FEFC;
+}
+@font-face {
+  font-family: "Plex Arabic";
+  font-style: normal;
+  font-weight: 700;
+  font-display: optional;
+  src: url("/fonts/plex-arabic-700.woff2") format("woff2");
+  unicode-range: U+0600-06FF, U+0750-077F, U+0870-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FEFC;
+}
+html[lang="ar"] {
+  --font-sans: "Plex Arabic", var(--font-onest), system-ui, sans-serif;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  text-rendering: optimizeLegibility;
+  scroll-padding-top: calc(var(--header-h) + 1rem);
+}
+
+body {
+  color: rgb(var(--ink-950));
+  background-color: rgb(var(--paper));
+  font-feature-settings: "kern" 1;
+}
+
 ::selection {
-  background-color: rgba(29, 78, 216, 0.25);
-  color: inherit;
+  background-color: rgb(var(--accent) / 0.2);
+  color: rgb(var(--ink-950));
 }
 
 :focus-visible {
-  outline: 2px solid rgba(29, 78, 216, 0.6);
-  outline-offset: 2px;
+  outline: 2px solid rgb(var(--accent));
+  outline-offset: 3px;
+}
+
+a {
+  text-underline-offset: 0.22em;
+  text-decoration-thickness: 1px;
+}
+
+input,
+textarea {
+  caret-color: rgb(var(--accent));
+}
+
+/* Tailwind preflight'ın input::placeholder (#9CA3AF, 2.5:1) kuralını geçecek özgüllükte: 4.5:1 üstü */
+input::placeholder,
+textarea::placeholder {
+  color: rgb(var(--ink-600));
+  opacity: 1;
+}
+
+/* Lenis */
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+.lenis.lenis-stopped {
+  overflow: hidden;
+}
+
+/* Kaydırma çubuğu: grafit, ince */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: rgb(var(--ink-300)) transparent;
+}
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgb(var(--ink-300));
+  border-radius: 999px;
+  border: 3px solid rgb(var(--paper));
+}
+
+@layer components {
+  /* Konteyner: 1440 px, yan boşluk 20 / 40 px */
+  .container-page {
+    @apply mx-auto w-full max-w-page px-gutter md:px-gutter-md;
+  }
+
+  /* Formlar ve eski sayfalar için düz birincil düğme (ok noktasız). Ok noktalı sürüm: components/ui/Button.tsx */
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-full bg-ink px-6 py-3.5 text-ui font-medium text-paper transition-colors duration-300 ease-out-expo hover:bg-ink-800 disabled:cursor-not-allowed disabled:bg-ink-400;
+  }
 }
 
 @layer utilities {
   .text-balance {
     text-wrap: balance;
   }
-  /* Gradient text for headlines */
-  .text-gradient {
-    @apply bg-clip-text text-transparent bg-gradient-to-r from-white via-gray-100 to-primary-200;
+  .text-pretty {
+    text-wrap: pretty;
+  }
+  .tabular {
+    font-variant-numeric: tabular-nums lining-nums;
+  }
+  .bg-cutout {
+    background-color: rgb(var(--cutout));
   }
 }
 
-/* Smooth scrolling */
-html {
-  scroll-behavior: smooth;
+/* ------------------------------------------------------------------
+   Hareket. İçerik varsayılan olarak GÖRÜNÜR.
+   Giriş animasyonları yalnız JS çalışıp hareket azaltma istenmediğinde
+   (`html.motion-ok`, components/motion/MotionRoot.tsx) devreye girer.
+------------------------------------------------------------------- */
+
+/* Yumuşak reveal: bulanıklıktan netliğe yükselme (≤ 400 ms).
+   Yalnız MotionRoot'un izlemeye aldığı (`data-armed`) öğe gizlenir: izlenmeyen öğe asla görünmez kalmaz. */
+html.motion-ok [data-reveal="soft"] {
+  transition:
+    opacity 0.4s var(--ease-out-expo),
+    transform 0.4s var(--ease-out-expo),
+    filter 0.4s var(--ease-out-expo);
+}
+html.motion-ok [data-reveal="soft"][data-armed]:not([data-inview]) {
+  opacity: 0;
+  transform: translate3d(0, 0.75rem, 0);
+  filter: blur(4px);
 }
 
-/* Custom scrollbar */
-::-webkit-scrollbar {
-  width: 10px;
+/* Sahne girişleri (ilk çizimde başlar) */
+@keyframes stage-in {
+  from {
+    clip-path: inset(8% 8% 8% 8% round 32px);
+    transform: scale(1.04);
+  }
+  to {
+    clip-path: inset(0 0 0 0 round 0px);
+    transform: none;
+  }
+}
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 18px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+/* Mega menü: ince açılış (gösterilince yeniden başlar) ve önizleme geçişi; reduce'da anahtar kareler kapanır. */
+@keyframes mega-in {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 6px, 0);
+  }
+}
+@keyframes mega-fade {
+  from {
+    opacity: 0;
+  }
+}
+.mega-panel {
+  animation: mega-in 0.22s var(--ease-out-expo) both;
+}
+.mega-preview {
+  animation: mega-fade 0.3s ease-out both;
 }
 
-::-webkit-scrollbar-track {
-  background: #f1f1f1;
+/* Hero başlığı: kelime kelime bulanıktan nete (saf CSS; JS beklemez). */
+@keyframes hero-word {
+  from {
+    opacity: 0;
+    filter: blur(12px);
+    transform: translate3d(0, 22px, 0);
+  }
+  to {
+    opacity: 1;
+    filter: none;
+    transform: none;
+  }
 }
 
-::-webkit-scrollbar-thumb {
-  background: #888;
-  border-radius: 5px;
+@media (prefers-reduced-motion: no-preference) {
+  .hero-word {
+    animation: hero-word 0.55s var(--ease-out-expo) both;
+  }
+  .stage-in {
+    animation: stage-in 1.4s var(--ease-out-expo) both;
+  }
+  .fade-up {
+    animation: fade-up 1s var(--ease-out-expo) both;
+  }
 }
 
-::-webkit-scrollbar-thumb:hover {
-  background: #555;
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  /* Yalnız anahtar kare animasyonları (döngü, giriş) kapanır; durum geri bildirimi veren
+     renk/opaklık geçişleri korunur. Hareketli bileşenler kendi reduce dalını da uygular. */
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+  }
 }

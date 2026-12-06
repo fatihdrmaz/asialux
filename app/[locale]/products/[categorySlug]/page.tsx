@@ -1,127 +1,102 @@
 import type { Metadata } from "next";
-import { setRequestLocale } from "next-intl/server";
-import { getTranslations } from "next-intl/server";
+import { getTranslations, setRequestLocale } from "next-intl/server";
 import { notFound } from "next/navigation";
-import Link from "next/link";
-import ProductGrid from "@/components/ProductGrid";
+import PageHeader from "@/components/site/PageHeader";
+import CategoryBrowser from "@/components/products/CategoryBrowser";
 import SetWhatsAppCategoryMessage from "@/components/SetWhatsAppCategoryMessage";
-import { getProductsByCategory } from "@/data/products";
-import { ChevronLeft } from "lucide-react";
-import { getAlternates } from "@/lib/seo";
-
-const CATEGORY_I18N_KEYS: Record<string, string> = {
-  "ray-spot": "raySpot",
-  "surface-mounted": "surfaceMounted",
-  recessed: "recessed",
-  linear: "linear",
-  magnet: "magnet",
-  "industrial-lighting": "industrialLighting",
-  outdoor: "outdoor",
-  "emergency-lighting": "emergencyLighting",
-  "wall-light": "wallLight",
-  "bronze-collection": "bronzeCollection",
-  pendant: "pendant",
-  "lamp-shade": "lampShade",
-};
-
-const CATEGORY_TITLES: Record<string, string> = {
-  "ray-spot": "Ray Spot Aydınlatma",
-  "surface-mounted": "Sıva Üstü Aydınlatma",
-  recessed: "Sıva Altı Aydınlatma",
-  linear: "Lineer Aydınlatma",
-  magnet: "Magnet Ray Spot",
-  "industrial-lighting": "Endüstriyel Aydınlatma",
-  outdoor: "Dış Mekan Aydınlatma",
-  "emergency-lighting": "Acil Aydınlatma ve Yönlendirmeler",
-  "wall-light": "Aplik Aydınlatma",
-  "bronze-collection": "Bronz Koleksiyon",
-  pendant: "Sarkıt Aydınlatma",
-  "lamp-shade": "Abajur ve Lambader",
-};
-
-const CATEGORY_SUBTITLES: Record<string, string> = {
-  "ray-spot": "Ray spot serisi ürünlerimiz; mağaza, ofis ve konut projelerinde yönlendirilebilir aydınlatma çözümü sunar.",
-  "surface-mounted": "Sıva üstü serisi ürünlerimiz.",
-  recessed: "Sıva altı serisi ürünlerimiz.",
-  linear: "Sıva üstü lineer serisi ürünlerimiz.",
-  magnet: "Magnet ray spot serisi ürünlerimiz.",
-  "industrial-lighting": "Endüstriyel aydınlatma ürünlerimiz.",
-  outdoor: "Dış mekan aydınlatma ürünlerimiz.",
-  "emergency-lighting": "YAMAS serisi acil aydınlatma ve yönlendirme armatürleri; sıva üstü, sarkıt ve sıva altı seçenekleri.",
-  "wall-light": "Özel Koleksiyon ve Aplik duvar armatürleri; Masialux ozel-koleksiyon/aplik ile eşleşir.",
-  "bronze-collection": "Özel Koleksiyon bronz ray spot, sıva üstü ve sıva altı armatürler; Masialux ozel-koleksiyon/bronz ile eşleşir.",
-  pendant: "Sarkıt aydınlatma serisi ürünlerimiz; tavan sarkıt armatürleri.",
-  "lamp-shade": "Abajur ve masa lambası (lambader) serisi ürünlerimiz.",
-};
+import JsonLd from "@/components/JsonLd";
+import { PRODUCT_CATEGORY_IDS, getProductsByCategory } from "@/data/products";
+import { CATEGORY_IMAGES, categoryMessageKey } from "@/data/categories";
+import { buildCards } from "@/lib/catalog";
+import { getAlternates, getBaseUrl, social } from "@/lib/seo";
+import { localePath } from "@/lib/paths";
 
 type Props = { params: { locale: string; categorySlug: string } };
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { locale, categorySlug } = params;
-  const tProducts = await getTranslations({ locale, namespace: "products" });
-  const key = CATEGORY_I18N_KEYS[categorySlug];
-  const title = key ? tProducts(key) : categorySlug;
-  const path = `products/${categorySlug}`;
+  const tp = await getTranslations({ locale, namespace: "products" });
+  const tc = await getTranslations({ locale, namespace: "catalog" });
+  const key = categoryMessageKey(categorySlug);
+  const title = tp(key as never);
+  const description = tc(`lead.${key}` as never, { count: getProductsByCategory(categorySlug).length });
   return {
     title,
-    description: CATEGORY_SUBTITLES[categorySlug] ?? title,
-    alternates: getAlternates(path, locale),
-    openGraph: { title },
+    description,
+    alternates: getAlternates(`products/${categorySlug}`, locale),
+    ...social(locale, `products/${categorySlug}`, {
+      title,
+      description,
+      images: [{ url: `/images/categories/web/${CATEGORY_IMAGES[categorySlug]}-1200.webp`, width: 1200, height: 800, alt: title }],
+    }),
   };
 }
 
 export default async function CategoryProductsPage({ params }: Props) {
   const { locale, categorySlug } = params;
   setRequestLocale(locale);
-  const t = await getTranslations("productDetail");
+  const tp = await getTranslations("products");
+  const tc = await getTranslations("catalog");
+  const tn = await getTranslations("nav");
 
   const products = getProductsByCategory(categorySlug);
   if (products.length === 0) notFound();
 
-  const title = CATEGORY_TITLES[categorySlug] ?? products[0]?.category ?? categorySlug;
-  const subtitle = CATEGORY_SUBTITLES[categorySlug] ?? "";
+  const key = categoryMessageKey(categorySlug);
+  const title = tp(key as never);
+  const cards = buildCards(products);
+  const img = CATEGORY_IMAGES[categorySlug];
+  const base = getBaseUrl();
 
-  const productsHref = locale === "tr" ? "/products" : `/${locale}/products`;
+  const listLd = {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    name: title,
+    url: `${base}${localePath(locale, `/products/${categorySlug}`)}`,
+    mainEntity: {
+      "@type": "ItemList",
+      numberOfItems: cards.length,
+      itemListElement: cards.slice(0, 50).map((c, i) => ({
+        "@type": "ListItem",
+        position: i + 1,
+        url: `${base}${localePath(locale, `/products/${categorySlug}/${c.id}`)}`,
+        name: c.code,
+      })),
+    },
+  };
 
   return (
-    <div className="min-h-screen bg-white pt-24 pb-16">
+    <>
+      <JsonLd data={listLd} />
       <SetWhatsAppCategoryMessage categoryName={title} />
-      <div className="container mx-auto px-4">
-        <Link
-          href={productsHref}
-          className="inline-flex items-center gap-2 text-gray-600 hover:text-primary-600 mb-8"
-        >
-          <ChevronLeft className="w-5 h-5" /> {t("productsBreadcrumb")}
-        </Link>
-        <div className="text-center mb-12">
-          <h1 className="text-4xl md:text-5xl font-display font-bold mb-4 text-dark-950">
-            {title}
-          </h1>
-          {subtitle && (
-            <p className="text-lg text-gray-600 max-w-2xl mx-auto">
-              {subtitle}
-            </p>
-          )}
-        </div>
-        <ProductGrid categorySlug={categorySlug} />
-      </div>
-    </div>
+      <PageHeader
+        navLabel={tn("breadcrumb")}
+        crumbs={[{ href: localePath(locale, "/products"), label: tn("products") }, { label: title }]}
+        title={title}
+        lead={tc(`lead.${key}` as never, { count: products.length })}
+        aside={
+          <div className="relative hidden overflow-hidden rounded-frame bg-cutout md:block">
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img
+              src={`/images/categories/web/${img}-1200.webp`}
+              srcSet={`/images/categories/web/${img}-640.webp 640w, /images/categories/web/${img}-1200.webp 1200w`}
+              sizes="(min-width:1024px) 40vw, 100vw"
+              alt=""
+              width={1200}
+              height={800}
+              fetchPriority="high"
+              className="aspect-[16/9] w-full object-contain lg:aspect-[16/10]"
+            />
+          </div>
+        }
+      />
+      <section className="container-page pb-section md:pb-28" aria-label={tc("listLabel", { name: title })}>
+        <CategoryBrowser cards={cards} groupName={title} />
+      </section>
+    </>
   );
 }
 
 export function generateStaticParams() {
-  return [
-    { categorySlug: "ray-spot" },
-    { categorySlug: "surface-mounted" },
-    { categorySlug: "recessed" },
-    { categorySlug: "linear" },
-    { categorySlug: "magnet" },
-    { categorySlug: "industrial-lighting" },
-    { categorySlug: "outdoor" },
-    { categorySlug: "emergency-lighting" },
-    { categorySlug: "wall-light" },
-    { categorySlug: "bronze-collection" },
-    { categorySlug: "pendant" },
-    { categorySlug: "lamp-shade" },
-  ];
+  return PRODUCT_CATEGORY_IDS.map((categorySlug) => ({ categorySlug }));
 }

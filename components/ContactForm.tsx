@@ -1,27 +1,73 @@
 "use client";
 
-import { useState } from "react";
+/**
+ * İletişim formu.
+ * - Alan içi doğrulama (lib/contactValidation, sunucuyla aynı kural): gönderimde tüm alanlar, sonra
+ *   dokunulan alan çıkışta (blur) ve düzeltilirken yeniden denetlenir. Hata: aria-invalid + aria-describedby,
+ *   ilk hatalı alana odak, üstte kısa özet (role=alert).
+ * - reCAPTCHA v3 ("contact_form") token'ı ile /api/contact; sunucu `code` döner, mesaj burada dile çevrilir.
+ */
+
+import { useRef, useState } from "react";
 import { useTranslations, useLocale } from "next-intl";
 import { useGoogleReCaptcha } from "react-google-recaptcha-v3";
-import { motion } from "framer-motion";
-import { Send, Mail, Phone, MapPin } from "lucide-react";
+import { AlertCircle, CheckCircle2, Send } from "lucide-react";
+import ReCaptchaProvider from "@/components/ReCaptchaProvider";
+import { CONTACT_LIMITS, validateContact, validateContactField, type ContactData, type ContactErrorKey, type ContactField } from "@/lib/contactValidation";
+
+const EMPTY: ContactData = { name: "", email: "", phone: "", message: "" };
+const ORDER: ContactField[] = ["name", "phone", "email", "message"];
+const SERVER_MESSAGE: Record<string, string> = { recaptcha_missing: "security", recaptcha_failed: "security", invalid_fields: "summary" };
 
 export default function ContactForm() {
+  const locale = useLocale();
+  return (
+    <ReCaptchaProvider locale={locale}>
+      <ContactFormInner />
+    </ReCaptchaProvider>
+  );
+}
+
+function ContactFormInner() {
   const t = useTranslations("contact");
   const locale = useLocale();
   const { executeRecaptcha } = useGoogleReCaptcha();
-  const [formData, setFormData] = useState({
-    name: "",
-    email: "",
-    phone: "",
-    message: "",
-  });
+  const [formData, setFormData] = useState<ContactData>(EMPTY);
+  const [errors, setErrors] = useState<Partial<Record<ContactField, ContactErrorKey>>>({});
+  const [touched, setTouched] = useState<Partial<Record<ContactField, boolean>>>({});
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [submitStatus, setSubmitStatus] = useState<"idle" | "success" | "error">("idle");
   const [errorMessage, setErrorMessage] = useState("");
+  const formRef = useRef<HTMLFormElement>(null);
+
+  const setField = (f: ContactField, v: string) => {
+    setFormData((d) => ({ ...d, [f]: v }));
+    // Hata gösterilen alan yazarken düzelir (yeni hata eklenmez, yalnız kalkar / güncellenir).
+    if (touched[f] || errors[f]) setErrors((e) => ({ ...e, [f]: validateContactField(f, v) }));
+  };
+  const onBlur = (f: ContactField) => {
+    setTouched((x) => ({ ...x, [f]: true }));
+    // Boş bırakılıp geçilen zorunlu alan için hemen uyarma; gönderimde uyarılır.
+    if (formData[f].trim() || errors[f]) setErrors((e) => ({ ...e, [f]: validateContactField(f, formData[f]) }));
+  };
+
+  const focusFirst = (errs: Partial<Record<ContactField, unknown>>) => {
+    const first = ORDER.find((f) => errs[f]);
+    if (first) formRef.current?.querySelector<HTMLElement>(`#contact-${first}`)?.focus();
+  };
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
+    const errs = validateContact(formData);
+    setErrors(errs);
+    setTouched({ name: true, email: true, phone: true, message: true });
+    if (Object.keys(errs).length) {
+      setSubmitStatus("error");
+      setErrorMessage(t("errors.summary"));
+      focusFirst(errs);
+      return;
+    }
+
     setIsSubmitting(true);
     setSubmitStatus("idle");
     setErrorMessage("");
@@ -41,10 +87,17 @@ export default function ContactForm() {
 
       if (res.ok && data.success) {
         setSubmitStatus("success");
-        setFormData({ name: "", email: "", phone: "", message: "" });
+        setFormData(EMPTY);
+        setTouched({});
+        setErrors({});
       } else {
         setSubmitStatus("error");
-        setErrorMessage(data.message || t("errorMessage"));
+        if (data.fields && typeof data.fields === "object") {
+          setErrors(data.fields);
+          focusFirst(data.fields);
+        }
+        const key = SERVER_MESSAGE[data.code as string];
+        setErrorMessage(key ? t(`errors.${key}` as never) : t("errorMessage"));
       }
     } catch {
       setSubmitStatus("error");
@@ -54,163 +107,89 @@ export default function ContactForm() {
     }
   };
 
+  const field = (f: ContactField) =>
+    `block w-full rounded-2xl border bg-paper px-4 py-3.5 text-ui outline-none transition-colors focus:border-ink ${
+      errors[f] ? "border-danger" : "border-line"
+    }`;
+
+  const a11y = (f: ContactField) => ({
+    id: `contact-${f}`,
+    name: f,
+    value: formData[f],
+    maxLength: CONTACT_LIMITS[f],
+    "aria-invalid": errors[f] ? true : undefined,
+    "aria-describedby": errors[f] ? `contact-${f}-error` : undefined,
+    onBlur: () => onBlur(f),
+  });
+
+  const FieldError = ({ f }: { f: ContactField }) =>
+    errors[f] ? (
+      <p id={`contact-${f}-error`} className="mt-2 flex items-start gap-1.5 text-ui-sm text-danger">
+        <AlertCircle className="mt-0.5 h-4 w-4 shrink-0" aria-hidden />
+        {t(`errors.${errors[f]}` as never)}
+      </p>
+    ) : null;
+
+  const Label = ({ f, optional }: { f: ContactField; optional?: boolean }) => (
+    <label htmlFor={`contact-${f}`} className="mb-2 block text-ui-sm font-medium text-ink-700">
+      {t(f)}
+      {optional ? <span className="font-normal text-ink-600"> ({t("optional")})</span> : <span aria-hidden className="text-ink-600"> *</span>}
+    </label>
+  );
+
   return (
-    <div className="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-12">
-      {/* Contact Form */}
-      <motion.div
-        initial={{ opacity: 0, x: -20 }}
-        animate={{ opacity: 1, x: 0 }}
-        transition={{ duration: 0.6 }}
-        className="bg-white rounded-2xl shadow-xl p-8"
-      >
-        <h3 className="text-2xl font-bold mb-6 text-dark-950">{t("formTitle")}</h3>
+    <form ref={formRef} onSubmit={handleSubmit} className="space-y-5" noValidate aria-describedby="contact-status">
+      <div className="grid gap-5 sm:grid-cols-2">
+        <div>
+          <Label f="name" />
+          <input {...a11y("name")} type="text" autoComplete="name" required aria-required onChange={(e) => setField("name", e.target.value)} className={field("name")} />
+          <FieldError f="name" />
+        </div>
+        <div>
+          <Label f="phone" optional />
+          <input {...a11y("phone")} type="tel" autoComplete="tel" inputMode="tel" dir="ltr" onChange={(e) => setField("phone", e.target.value)} className={`${field("phone")} rtl:text-end`} />
+          <FieldError f="phone" />
+        </div>
+      </div>
+      <div>
+        <Label f="email" />
+        <input {...a11y("email")} type="email" autoComplete="email" required aria-required dir="ltr" onChange={(e) => setField("email", e.target.value)} className={`${field("email")} rtl:text-end`} />
+        <FieldError f="email" />
+      </div>
+      <div>
+        <Label f="message" />
+        <textarea {...a11y("message")} required aria-required rows={6} onChange={(e) => setField("message", e.target.value)} className={`${field("message")} resize-y`} />
+        <FieldError f="message" />
+      </div>
+
+      <div id="contact-status" aria-live="polite">
         {submitStatus === "success" && (
-          <div className="mb-6 p-4 rounded-lg bg-green-50 text-green-800 border border-green-200">
+          <p role="status" className="flex items-start gap-2 rounded-2xl bg-surface p-4 text-ui text-success">
+            <CheckCircle2 className="mt-0.5 h-5 w-5 shrink-0" aria-hidden />
             {t("successMessage")}
-          </div>
+          </p>
         )}
         {submitStatus === "error" && (
-          <div className="mb-6 p-4 rounded-lg bg-red-50 text-red-800 border border-red-200">
+          <p role="alert" className="flex items-start gap-2 rounded-2xl bg-surface p-4 text-ui text-danger">
+            <AlertCircle className="mt-0.5 h-5 w-5 shrink-0" aria-hidden />
             {errorMessage}
-          </div>
+          </p>
         )}
-        <form onSubmit={handleSubmit} className="space-y-6">
-          <div>
-            <label htmlFor="name" className="block text-sm font-medium text-gray-700 mb-2">
-              {t("name")}
-            </label>
-            <input
-              type="text"
-              id="name"
-              required
-              value={formData.name}
-              onChange={(e) => setFormData({ ...formData, name: e.target.value })}
-              className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary-500 focus:border-transparent transition-all"
-            />
-          </div>
+      </div>
 
-          <div>
-            <label htmlFor="email" className="block text-sm font-medium text-gray-700 mb-2">
-              {t("email")}
-            </label>
-            <input
-              type="email"
-              id="email"
-              required
-              value={formData.email}
-              onChange={(e) => setFormData({ ...formData, email: e.target.value })}
-              className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary-500 focus:border-transparent transition-all"
-            />
-          </div>
-
-          <div>
-            <label htmlFor="phone" className="block text-sm font-medium text-gray-700 mb-2">
-              {t("phone")}
-            </label>
-            <input
-              type="tel"
-              id="phone"
-              value={formData.phone}
-              onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
-              className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary-500 focus:border-transparent transition-all"
-            />
-          </div>
-
-          <div>
-            <label htmlFor="message" className="block text-sm font-medium text-gray-700 mb-2">
-              {t("message")}
-            </label>
-            <textarea
-              id="message"
-              required
-              rows={5}
-              value={formData.message}
-              onChange={(e) => setFormData({ ...formData, message: e.target.value })}
-              className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary-500 focus:border-transparent transition-all resize-none"
-            />
-          </div>
-
-          <button
-            type="submit"
-            disabled={isSubmitting}
-            className="w-full btn-primary disabled:opacity-50 disabled:cursor-not-allowed disabled:transform-none space-x-2"
-          >
-            {isSubmitting ? (
-              <>
-                <div className="w-5 h-5 border-2 border-white border-t-transparent rounded-full animate-spin" />
-                <span>{t("submitting")}</span>
-              </>
-            ) : (
-              <>
-                <Send className="w-5 h-5" />
-                <span>{t("send")}</span>
-              </>
-            )}
-          </button>
-        </form>
-      </motion.div>
-
-      {/* Contact Info */}
-      <motion.div
-        initial={{ opacity: 0, x: 20 }}
-        animate={{ opacity: 1, x: 0 }}
-        transition={{ duration: 0.6 }}
-        className="space-y-8"
-      >
-        <div className="bg-gradient-to-br from-primary-600 to-primary-700 rounded-2xl shadow-xl p-8 text-white">
-          <h3 className="text-2xl font-bold mb-6">{t("infoTitle")}</h3>
-          
-          <div className="space-y-6">
-            <div className="flex items-start space-x-4">
-              <div className="w-12 h-12 bg-white/20 rounded-lg flex items-center justify-center flex-shrink-0">
-                <MapPin className="w-6 h-6" />
-              </div>
-              <div>
-                <h4 className="font-semibold mb-1">{t("address")}</h4>
-                <p className="text-white/90 whitespace-pre-line">{t("addressValue")}</p>
-              </div>
-            </div>
-
-            <div className="flex items-start space-x-4">
-              <div className="w-12 h-12 bg-white/20 rounded-lg flex items-center justify-center flex-shrink-0">
-                <Phone className="w-6 h-6" />
-              </div>
-              <div>
-                <h4 className="font-semibold mb-1">{t("phoneLabel")}</h4>
-                <div className="space-y-1">
-                  <a href="tel:+902122440605" className="text-white/90 hover:text-white transition-colors block">
-                    {t("phoneValue1")}
-                  </a>
-                  <a href="tel:+905337816505" className="text-white/90 hover:text-white transition-colors block">
-                    {t("phoneValue2")}
-                  </a>
-                </div>
-              </div>
-            </div>
-
-            <div className="flex items-start space-x-4">
-              <div className="w-12 h-12 bg-white/20 rounded-lg flex items-center justify-center flex-shrink-0">
-                <Mail className="w-6 h-6" />
-              </div>
-              <div>
-                <h4 className="font-semibold mb-1">{t("emailLabel")}</h4>
-                <a href="mailto:bilgi@asialux.com.tr" className="text-white/90 hover:text-white transition-colors">
-                  {t("emailValue")}
-                </a>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <div className="bg-gray-50 rounded-2xl p-8">
-          <h4 className="font-bold text-lg mb-4 text-dark-950">{t("workingHoursTitle")}</h4>
-          <div className="space-y-2 text-gray-600">
-            <p>{t("workingHoursWeekday")}</p>
-            <p>{t("workingHoursSaturday")}</p>
-            <p>{t("workingHoursSunday")}</p>
-          </div>
-        </div>
-      </motion.div>
-    </div>
+      <button type="submit" disabled={isSubmitting} aria-busy={isSubmitting} className="btn-primary min-h-[52px] w-full sm:w-auto">
+        {isSubmitting ? (
+          <>
+            <span className="h-4 w-4 animate-spin rounded-full border-2 border-paper border-t-transparent" aria-hidden />
+            {t("submitting")}
+          </>
+        ) : (
+          <>
+            <Send className="h-4 w-4 rtl:-scale-x-100" aria-hidden />
+            {t("send")}
+          </>
+        )}
+      </button>
+    </form>
   );
 }

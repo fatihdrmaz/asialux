@@ -7,18 +7,29 @@
     "projects": "Projeler",
     "about": "Hakkımızda",
     "blog": "Blog",
-    "contact": "İletişim"
+    "contact": "İletişim",
+    "skip": "İçeriğe geç",
+    "homeAria": "Asialux ana sayfa",
+    "mainNav": "Ana menü",
+    "searchCode": "Ürün kodu ara",
+    "language": "Dil",
+    "quote": "Teklif alın",
+    "openMenu": "Menüyü aç",
+    "closeMenu": "Menüyü kapat",
+    "close": "Kapat",
+    "breadcrumb": "Sayfa konumu",
+    "corporate": "Kurumsal"
   },
   "hero": {
     "title": "Premium Aydınlatma Çözümleri",
-    "subtitle": "Modern tasarım ve üstün kalite ile mekanlarınızı aydınlatın",
+    "subtitle": "Modern tasarım ve üstün kalite ile mekânlarınızı aydınlatın",
     "cta": "Ürünleri Keşfet",
     "ctaSecondary": "Uygulamalarımız",
-    "imageAlt": "Premium aydınlatma iç mekan"
+    "imageAlt": "Premium aydınlatma iç mekân"
   },
   "products": {
     "title": "Ürün Gruplarımız",
-    "subtitle": "Her mekan için özel çözümler",
+    "subtitle": "Her mekân için özel çözümler",
     "productCount": "{count} ürün",
     "cardTagline": "Premium LED aydınlatma çözümü",
     "raySpot": "Ray Spot",
@@ -26,8 +37,8 @@
     "recessed": "Sıva Altı",
     "wallLight": "Aplik",
     "pendant": "Sarkıt",
-    "outdoor": "Dış Mekan",
-    "linear": "Linear",
+    "outdoor": "Dış Mekân",
+    "linear": "Lineer",
     "magnet": "Magnet",
     "lampShade": "Abajur ve Lambader",
     "bronzeCollection": "Bronz Koleksiyon",
@@ -51,13 +62,25 @@
     "cafe": "Kafe ve Bistro",
     "office": "Plaza ve Ofis",
     "industrial": "Üretim Tesisleri",
-    "outdoor": "Dış Mekan",
+    "outdoor": "Dış Mekân",
     "custom": "Özel Tasarım",
     "ctaTitle": "Projeniz İçin Doğru Aydınlatma",
-    "ctaDescription": "Mekanınıza özel aydınlatma çözümleri için ekibimizle iletişime geçin. Ücretsiz keşif ve profesyonel danışmanlık hizmeti sunuyoruz.",
+    "ctaDescription": "Mekânınıza özel aydınlatma çözümleri için ekibimizle iletişime geçin. Ücretsiz keşif ve profesyonel danışmanlık hizmeti sunuyoruz.",
     "ctaButton": "Bize Ulaşın",
     "galleryTitle": "Projelerimizden Kareler",
-    "gallerySubtitle": "Tamamladığımız projelerden seçme görseller"
+    "gallerySubtitle": "Tamamladığımız projelerden seçme görseller",
+    "pageLead": "Konuttan üretim tesisine, tamamlanan projelerden seçilmiş mekânlar. Fotoğraftaki noktalardan o armatürün ürününe ya da grubuna geçin.",
+    "spacesTitle": "Mekâna göre uygulamalar",
+    "filterLabel": "Mekâna göre filtrele",
+    "filterAll": "Tümü",
+    "photoAlt": "{name} uygulaması",
+    "seeGroup": "{group} grubunu inceleyin",
+    "galleryLead": "Projelerden seçme kareler. Sürükleyin, büyütmek için dokunun.",
+    "prev": "Önceki",
+    "next": "Sonraki",
+    "openPhoto": "{n}. fotoğrafı büyüt",
+    "photoDialog": "Fotoğraf {n} / {total}",
+    "close": "Kapat"
   },
   "features": {
     "valuesLabel": "Değerlerimiz",
@@ -68,7 +91,7 @@
     },
     "design": {
       "title": "Modern Tasarım",
-      "description": "Zamansız ve şık tasarımlarla mekanlarınızı dönüştürün"
+      "description": "Zamansız ve şık tasarımlarla mekânlarınızı dönüştürün"
     },
     "export": {
       "title": "İhracat Odaklı",
@@ -105,7 +128,20 @@
     "addressValue": "Bereketzade Mahallesi Okçumusa Cd.\nYücel İş Merkezi No:13\nKaraköy / Beyoğlu / İstanbul\nPk: 34421",
     "phoneValue1": "+90 212 244 06 05",
     "phoneValue2": "+90 533 781 65 05",
-    "emailValue": "bilgi@asialux.com.tr"
+    "emailValue": "bilgi@asialux.com.tr",
+    "pageLead": "Ürün, adet ve mekân bilgisini paylaşın; teknik ekibimiz size dönüş yapsın. Acil sorular için WhatsApp ve telefon.",
+    "errors": {
+      "nameRequired": "Adınızı yazın.",
+      "emailRequired": "E-posta adresinizi yazın.",
+      "emailInvalid": "Geçerli bir e-posta adresi yazın (ör. ad@firma.com).",
+      "phoneInvalid": "Telefon numarası yalnız rakam, boşluk, +, ( ) ve - içerebilir.",
+      "messageRequired": "Mesajınızı yazın.",
+      "messageShort": "Mesajınız en az 10 karakter olmalı.",
+      "tooLong": "Bu alan çok uzun; lütfen kısaltın.",
+      "summary": "Gönderilmedi: işaretli alanları düzeltin.",
+      "security": "Güvenlik doğrulaması tamamlanamadı. Sayfayı yenileyip tekrar deneyin."
+    },
+    "optional": "isteğe bağlı"
   },
   "footer": {
     "about": "Hakkımızda",
@@ -119,11 +155,13 @@
     "subscribe": "Abone Ol",
     "newsletterPlaceholder": "E-posta adresiniz",
     "newsletterSuccess": "Teşekkürler, kaydınız alındı.",
-    "description": "Premium aydınlatma çözümleri ile mekanlarınızı dönüştürün. Modern tasarım ve üstün kalite ile ihracat odaklı hizmet.",
+    "description": "Premium aydınlatma çözümleri ile mekânlarınızı dönüştürün. Modern tasarım ve üstün kalite ile ihracat odaklı hizmet.",
     "addressValue": "Bereketzade Mahallesi Okçumusa Cd.\nYücel İş Merkezi No:13\nKaraköy / Beyoğlu / İstanbul\nPk: 34421",
     "phoneValue1": "+90 212 244 06 05",
     "phoneValue2": "+90 533 781 65 05",
-    "emailValue": "bilgi@asialux.com.tr"
+    "emailValue": "bilgi@asialux.com.tr",
+    "company": "Kurumsal",
+    "follow": "Takip edin"
   },
   "stats": {
     "countries": "Ülkeye ihracat",
@@ -137,11 +175,12 @@
   },
   "certificates": {
     "title": "Sertifikalarımız",
-    "subtitle": "Kalite ve güvenin belgesi"
+    "subtitle": "Kalite ve güvenin belgesi",
+    "open": "{name} belgesini büyüt"
   },
   "showcase": {
     "title": "Premium Tasarımlarımız",
-    "subtitle": "Modern mekanlarda hayat bulan aydınlatma çözümlerimiz",
+    "subtitle": "Modern mekânlarda hayat bulan aydınlatma çözümlerimiz",
     "image1Alt": "Özel tasarım portföy 1",
     "image2Alt": "Özel tasarım portföy 2",
     "image3Alt": "Özel tasarım portföy 3",
@@ -164,7 +203,9 @@
     "readMore": "Devamını oku",
     "backToBlog": "Bloga dön",
     "homeSectionTitle": "Son Yazılar",
-    "viewAll": "Tüm yazılar"
+    "viewAll": "Tüm yazılar",
+    "readingTime": "{minutes} dk okuma",
+    "morePosts": "Diğer yazılar"
   },
   "faq": {
     "title": "Sıkça Sorulan Sorular",
@@ -206,14 +247,28 @@
     "ctaWhatsApp": "WhatsApp ile İletişim",
     "ctaRequestQuote": "Teklif / Bilgi Al",
     "bodyColorOptionsTitle": "Gövde Renk Seçenekleri",
-    "lightColorOptionsTitle": "Işık Renk Seçenekleri"
+    "lightColorOptionsTitle": "Işık Renk Seçenekleri",
+    "keyPower": "Güç",
+    "keyFlux": "Işık akısı",
+    "keyCct": "Renk sıcaklığı",
+    "keyCri": "Renk sunumu",
+    "keyIp": "Koruma",
+    "keySize": "Ölçüler",
+    "specSheetTitle": "Teknik pafta",
+    "specTableTitle": "Şartname",
+    "callUs": "Telefonla arayın",
+    "contactForm": "İletişim formu",
+    "galleryLabel": "Ürün görselleri",
+    "showImage": "{n}. görseli göster",
+    "prevImage": "Önceki görsel",
+    "nextImage": "Sonraki görsel"
   },
   "aboutPage": {
     "title": "Hakkımızda",
-    "subtitle": "Aynı deneyim, aynı kalite, kardeş marka güvencesi",
+    "subtitle": "Deneyim, kalite ve geniş ürün portföyü",
     "storyTitle": "Hikayemiz",
-    "storyIntro": "Asialux, 2022 yılında Masialux'tan ayrılarak kurulmuş, aynı deneyim ve aynı ürün portföyüyle hizmet veren kardeş bir firmadır.",
-    "storyP1": "Masialux'un 2005'te profesyonel kimliğini kazandığı aydınlatma ailesi, yıllar içinde ışığın estetikle birleştiği özel tasarımlar sunagelmiştir. Asialux da bu kökten doğarak, üretimden satışa kadar aynı kalite anlayışı ve Avrupa standartlarını temel ilke edinmiştir. Geniş ürün portföyümüzü güçlü teknik altyapı ve ürün garantisi ile destekliyoruz.",
+    "storyIntro": "Asialux, 2022 yılında İstanbul'da kurulmuş bir aydınlatma markasıdır; arkasında 2005'ten bu yana sektörde biriken deneyim vardır.",
+    "storyP1": "2005'ten bu yana biriken aydınlatma deneyimi, yıllar içinde ışığın estetikle birleştiği özel tasarımlara dönüştü. Asialux bu birikimle, üretimden satışa kadar aynı kalite anlayışını ve Avrupa standartlarını temel ilke edinir. Geniş ürün portföyümüzü güçlü teknik altyapı ve ürün garantisi ile destekliyoruz.",
     "storyP2": "Her bir detayda kusursuz tasarım, işlevsellik ve uzun ömürlülük dengesi gözetilir. Bu yaklaşım yalnızca aydınlatma değil; mekânın ruhuna dokunan, yaşam alanlarını dönüştüren ışık deneyimleri yaratır. Küresel trendleri ve teknolojik gelişmeleri yakından takip eden ekibimiz, enerji verimliliğini estetikle buluşturarak sektöre yön veren çözümler sunmaktadır.",
     "qualityTitle": "Kalite Politikamız",
     "qualityIntro": "Asialux için kalite, yalnızca bir standart değil; ışığın, tasarımın ve mühendisliğin mükemmel bir dengede buluştuğu bir değer anlayışıdır.",
@@ -222,10 +277,169 @@
     "productionTitle": "Üretim ve Vizyonumuz",
     "productionP1": "Hedefimiz, yalnızca ürün üretmek değil; ışığın kalitesini, estetiğini ve verimliliğini ileri teknolojiyle birleştirerek, sektöre yön veren çözümler geliştirmektir. Entegre üretim anlayışımızı, yenilikçi mühendislik ve sürekli gelişen tasarım vizyonumuzla güçlendiriyoruz.",
     "productionP2": "Her bir ürün, aynı aileden gelen kalite felsefesini temsil eden, dayanıklılık, zarafet ve fonksiyonelliği bir araya getirir. Asialux olarak; tasarım, teknoloji ve sürdürülebilirlik ekseninde ilerleyerek, aydınlatma sektöründe güvenilir bir kardeş marka olma yolunda emin adımlarla ilerliyoruz.",
-    "sisterBrand": "Kardeş marka",
+    "sisterBrand": "Deneyim",
     "since": "Kuruluş",
     "sameQuality": "Aynı kalite anlayışı",
     "sameProducts": "Aynı ürün portföyü",
-    "sameProductsSubtitle": "Masialux ile aynı ürün gamı"
+    "sameProductsSubtitle": "Geniş ve sürekli güncellenen ürün gamı"
+  },
+  "home": {
+    "heroLead": "Ray spottan sarkıta, sıva altından dış mekâna {count} armatür. Projeniz için doğru ışığı teknik ekibimizle birlikte seçin.",
+    "heroPrimary": "Ürünleri keşfedin",
+    "statsTitle": "Rakamlarla Asialux",
+    "hotspotAria": "{name}: {count} ürün",
+    "categoriesTitle": "Her mekân için bir ürün grubu.",
+    "allProducts": "Tüm ürünler",
+    "projectPhotoAlt": "{name} uygulaması",
+    "referencesTitle": "Birlikte çalıştığımız markalar",
+    "ctaTitle": "Projeniz için teklif alın.",
+    "ctaLead": "Ürün, adet ve mekân bilgisini paylaşın; teknik ekibimiz size dönüş yapsın.",
+    "ctaWhatsApp": "WhatsApp ile yazın",
+    "blogTitle": "Yazılar",
+    "heroLines": [
+      "Işığı mimariyle",
+      "birlikte",
+      "tasarlayın."
+    ],
+    "light": "Işık",
+    "lightOn": "açık",
+    "lightOff": "kapalı",
+    "factProducts": "ürün",
+    "factGroups": "ürün grubu",
+    "factCountries": "ülke",
+    "projectsTitle": "Uygulamalardan",
+    "projectsLead": "Yaşam alanlarından üretim tesislerine, ışığın mekânla kurduğu ilişki. Sürükleyin.",
+    "prev": "Önceki",
+    "next": "Sonraki",
+    "hotspotProductAria": "{code}: {name} ürün sayfası",
+    "statContext": {
+      "projects": "Yaşam alanlarından üretim tesislerine",
+      "years": "2005'ten bu yana",
+      "products": "{groups} ürün grubunda"
+    },
+    "videoPause": "Videoyu duraklat",
+    "videoPlay": "Videoyu oynat",
+    "logosPause": "Logo şeridini durdur",
+    "logosPlay": "Logo şeridini oynat"
+  },
+  "catalog": {
+    "searchLabel": "Bu grupta ürün kodu veya seri ara",
+    "searchPlaceholder": "Kod veya seri (örn. MR 10, LUCA)",
+    "count": "{count} ürün",
+    "sortLabel": "Sırala",
+    "sortCatalog": "Katalog sırası",
+    "sortCode": "Ürün koduna göre",
+    "sortPowerAsc": "Güç: düşükten yükseğe",
+    "sortPowerDesc": "Güç: yüksekten düşüğe",
+    "filterPower": "Güç",
+    "filterCct": "Renk sıcaklığı",
+    "filterIp": "Koruma sınıfı",
+    "filterBody": "Gövde rengi",
+    "color": {
+      "black": "Siyah",
+      "white": "Beyaz",
+      "copper": "Bakır",
+      "gold": "Altın",
+      "silver": "Gümüş",
+      "ral": "RAL / özel renk"
+    },
+    "clear": "Filtreleri temizle",
+    "emptyTitle": "Bu filtrelere uyan ürün yok.",
+    "emptyLead": "Bir filtreyi kaldırın ya da kodu farklı yazmayı deneyin.",
+    "listLabel": "{name} ürünleri",
+    "lead": {
+      "raySpot": "Mağaza, ofis ve konut projelerinde yönlendirilebilir vurgu ışığı için {count} ray spot.",
+      "surfaceMounted": "Asma tavan gerektirmeyen yerlerde tavana doğrudan monte edilen {count} sıva üstü armatür.",
+      "recessed": "Tavanın içine gömülen, yüzeyle aynı hizada kalan {count} sıva altı spot ve downlight.",
+      "wallLight": "Duvarı aydınlatan, mekâna karakter katan {count} aplik.",
+      "pendant": "Masanın, tezgâhın ve boşluğun üstünde duran {count} sarkıt; özel koleksiyon dahil.",
+      "outdoor": "Cephe, bahçe ve yol için suya ve toza dayanıklı {count} dış mekân armatürü.",
+      "linear": "Ofis ve geniş alanlar için eşit dağılan ışık veren {count} lineer armatür.",
+      "magnet": "Mıknatıslı ray üzerinde istenen yere taşınabilen {count} magnet ray armatürü.",
+      "lampShade": "Masa ve zemin için {count} abajur ve lambader.",
+      "bronzeCollection": "Bronz gövdeli ray spot, sıva üstü ve sıva altı {count} özel koleksiyon armatürü.",
+      "industrialLighting": "Üretim tesisi, depo ve otopark için {count} endüstriyel armatür.",
+      "emergencyLighting": "Sıva üstü, sarkıt ve sıva altı {count} acil aydınlatma ve yönlendirme armatürü."
+    },
+    "productsTitle": "Ürünler",
+    "productsLead": "{groups} ürün grubunda {count} armatür. Gruba göre gezin ya da ürün kodunu doğrudan arayın.",
+    "groupsLabel": "Ürün grupları",
+    "filters": "Filtrele",
+    "resultsHeading": "Ürünler"
+  },
+  "notFound": {
+    "title": "Aradığınız sayfa bulunamadı.",
+    "lead": "Adres değişmiş ya da kaldırılmış olabilir. Ürün kodunu arayın ya da ürün gruplarına göz atın.",
+    "products": "Ürünlere göz atın",
+    "home": "Ana sayfa"
+  },
+  "compare": {
+    "title": "Aynı mekân, doğru ışıkla.",
+    "lead": "Armatürler kapalıyken mekân düz ve loş; doğru ışık yandığında derinlik, sıcaklık ve yön kazanır. Ayırıcıyı sürükleyin.",
+    "on": "Işık açık",
+    "off": "Işık kapalı",
+    "onAlt": "Sarkıtları yanan restoran",
+    "offAlt": "Aynı restoran, ışıklar kapalı (temsili)",
+    "handle": "Işık açık / kapalı karşılaştırması",
+    "valueText": "Işık açık kısım yüzde {on}",
+    "note": "Temsili karşılaştırma: \"ışık kapalı\" hâli aynı fotoğraftan görüntü işlemeyle üretildi."
+  },
+  "production": {
+    "title": "Işığın kalitesi armatürün içinde başlar.",
+    "lead": "Gövde, optik ve LED kaynağı aynı kalite anlayışıyla seçilir. Her ürünün güç, ışık akısı ve renk sıcaklığı teknik paftasında açıkça yazar; datasheet ve çizimler indirilebilir.",
+    "photoAlt": "Kafe projesinde MS 181 sarkıtlar",
+    "cri": {
+      "title": "{value} optik",
+      "text": "Renkleri doğal gösteren yüksek renk sunumlu LED kaynaklar."
+    },
+    "criGeneric": {
+      "title": "Değerler pafta üstünde",
+      "text": "Güç, ışık akısı ve renk sıcaklığı her ürünün sayfasında; datasheet indirilebilir."
+    },
+    "aluminium": {
+      "title": "Alüminyum gövde",
+      "text": "Birçok seride alüminyum enjeksiyon gövde ve elektrostatik toz boya."
+    },
+    "macadam": {
+      "title": "{value}",
+      "text": "Projede homojen ışık tonu ve göz yormayan kamaşma kontrolü."
+    },
+    "macadamGeneric": {
+      "title": "Tek ışık rengi",
+      "text": "2700, 3000, 4000 ve 6500 K seçenekleri; projedeki tüm armatürler aynı tonda seçilir."
+    },
+    "ownProduction": {
+      "title": "Kendi üretimimiz",
+      "text": "Üretimden satışa aynı kalite anlayışı ve ürün garantisi."
+    }
+  },
+  "reasons": {
+    "title": "Üretimden projeye, tek muhatap.",
+    "export": {
+      "title": "{value} ülkeye ihracat",
+      "text": "Ödeme ve lojistik konularında destekle, projenizin bulunduğu ülkeye teslim.",
+      "link": "Teklif isteyin"
+    },
+    "project": {
+      "title": "Projeye özel çözümler",
+      "text": "Mekâna özel ölçü ve formda avize ve sarkıtlar; mimar ve proje ekipleriyle birlikte.",
+      "link": "Özel tasarım projeleri"
+    },
+    "drawings": {
+      "title": "Teknik doküman hazır",
+      "text": "Her ürün için datasheet, montaj kılavuzu ve 2D / 3D çizim dosyaları indirilebilir.",
+      "link": "Ürünlere göz atın"
+    },
+    "ownProduction": {
+      "title": "Kendi üretimimiz",
+      "text": "Entegre üretim, güçlü teknik altyapı ve ürün garantisi; arkasında 2005'ten bu yana biriken deneyim.",
+      "link": "Hikâyemiz"
+    }
+  },
+  "menu": {
+    "allProducts": "Tüm ürünler",
+    "allApplications": "Tüm uygulamalar",
+    "certificates": "Sertifikalar",
+    "count": "{count} ürün"
   }
 }

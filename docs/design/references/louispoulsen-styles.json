@@ -1,0 +1,106 @@
+{
+  "desktop": {
+    "title": "Designer Lighting in Scandinavian Design",
+    "bodyBg": "rgb(255, 255, 255)",
+    "htmlBg": "rgba(0, 0, 0, 0)",
+    "h1": {
+      "font": "\"Reckless Neue Light\", \"Helvetica Neue LT W01_65 Md\", Arial, sans-serif",
+      "size": "58px",
+      "weight": "400",
+      "ls": "-1.16px",
+      "tt": "uppercase",
+      "color": "rgb(255, 255, 255)",
+      "text": "Gifts for generations"
+    },
+    "h2": {
+      "font": "\"Reckless Neue Light\", \"Helvetica Neue LT W01_65 Md\", Arial, sans-serif",
+      "size": "55px",
+      "weight": "400",
+      "ls": "-1.1px",
+      "tt": "uppercase",
+      "color": "rgb(0, 0, 0)",
+      "text": "New products"
+    },
+    "p": {
+      "font": "\"Helvetica Neue LT W01_55 Roman\", Arial, sans-serif",
+      "size": "15px",
+      "weight": "400",
+      "ls": "0.1px",
+      "tt": "none",
+      "color": "rgb(20, 20, 20)",
+      "text": "Some of the data collected by this provider is for the purpo"
+    },
+    "navA": {
+      "font": "\"Helvetica Neue LT W01_55 Roman\", Arial, sans-serif",
+      "size": "14px",
+      "weight": "400",
+      "ls": "normal",
+      "tt": "none",
+      "color": "rgb(255, 255, 255)",
+      "text": "Toolbox"
+    },
+    "biggest": [
+      {
+        "font": "\"Reckless Neue Light\", \"Helvetica Neue LT W01_65 Md\", Arial, sans-serif",
+        "size": "58px",
+        "weight": "400",
+        "ls": "-1.16px",
+        "tt": "uppercase",
+        "color": "rgb(255, 255, 255)",
+        "text": "Gifts for generations"
+      },
+      {
+        "font": "\"Reckless Neue Light\", \"Helvetica Neue LT W01_65 Md\", Arial, sans-serif",
+        "size": "58px",
+        "weight": "400",
+        "ls": "-1.16px",
+        "tt": "uppercase",
+        "color": "rgb(255, 255, 255)",
+        "text": "Gifts for generations"
+      },
+      {
+        "font": "\"Reckless Neue Light\", \"Helvetica Neue LT W01_65 Md\", Arial, sans-serif",
+        "size": "55px",
+        "weight": "400",
+        "ls": "-1.1px",
+        "tt": "uppercase",
+        "color": "rgb(0, 0, 0)",
+        "text": "New products"
+      }
+    ],
+    "fonts": [
+      [
+        "\"Helvetica Neue LT W01_55 Roman\"",
+        24680
+      ],
+      [
+        "helvetica",
+        16
+      ],
+      [
+        "\"Reckless Neue Light\"",
+        7
+      ]
+    ],
+    "videos": 2,
+    "iframes": [
+      "",
+      "",
+      "https://consentcdn.cookiebot.com/sdk/bc-v5.min.html"
+    ],
+    "libs": {
+      "gsap": false,
+      "ScrollTrigger": false,
+      "lenis": false,
+      "locomotive": false,
+      "swiper": false,
+      "slick": false,
+      "splide": false,
+      "owl": false,
+      "aos": false,
+      "framer": false
+    },
+    "headerPos": "fixed bg rgba(0, 0, 0, 0) h 120",
+    "docHeight": 6680
+  }
+}

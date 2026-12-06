@@ -1,30 +1,33 @@
 import type { Metadata } from "next";
 import { setRequestLocale } from "next-intl/server";
 import { getTranslations } from "next-intl/server";
-import Hero from "@/components/Hero";
-import ProductCategories from "@/components/ProductCategories";
-import Features from "@/components/Features";
-import Stats from "@/components/Stats";
-import References from "@/components/References";
-import Showcase from "@/components/Showcase";
-import Applications from "@/components/Applications";
-import CTA from "@/components/CTA";
+import Hero from "@/components/home/Hero";
+import ProductGroups from "@/components/home/ProductGroups";
+import ProjectStrip from "@/components/home/ProjectStrip";
+import StatsBand from "@/components/home/StatsBand";
+import ContactCard from "@/components/home/ContactCard";
+import LightCompare from "@/components/home/LightCompare";
+import ProductionBand from "@/components/home/ProductionBand";
+import Reasons from "@/components/home/Reasons";
 import HomeBlogSection from "@/components/HomeBlogSection";
-import { getAlternates, getBaseUrl } from "@/lib/seo";
+import { getAlternates, getBaseUrl, social } from "@/lib/seo";
 import JsonLd from "@/components/JsonLd";
+import { PRODUCT_TOTAL } from "@/data/claims";
 
 type Props = { params: { locale: string } };
+
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { locale } = params;
   const t = await getTranslations({ locale, namespace: "hero" });
+  const th = await getTranslations({ locale, namespace: "home" });
   const title = t("title");
-  const description = t("subtitle");
+  const description = th("heroLead", { count: PRODUCT_TOTAL.label });
   return {
     title,
     description,
     alternates: getAlternates("", locale),
-    openGraph: { title, description },
+    ...social(locale, "", { title, description }),
   };
 }
 
@@ -59,15 +62,21 @@ export default async function Home({ params }: Props) {
   return (
     <>
       <JsonLd data={[organizationLd, websiteLd]} />
+      {/*
+        Sıra ve gerekçe (docs/design/phase-1/homepage-order.md):
+        ne (gruplar) → ışığın farkı (karşılaştırma) → nasıl üretiyoruz (koyu üretim bandı) → neden biz (nedenler)
+        → kanıt (rakamlar + markalar, koyu) → nerede (projeler) → okuma → iletişim. İki koyu bant arasında açık
+        "nedenler" bölümü var; art arda gelmezler.
+      */}
       <Hero />
-      <ProductCategories />
-      <Features />
-      <Stats />
-      <References />
-      <Showcase />
-      <Applications />
-      <CTA />
+      <ProductGroups />
+      <LightCompare />
+      <ProductionBand />
+      <Reasons locale={locale} />
+      <StatsBand />
+      <ProjectStrip />
       <HomeBlogSection locale={locale} />
+      <ContactCard />
     </>
   );
 }
