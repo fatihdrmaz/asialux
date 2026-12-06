@@ -998,5 +998,297 @@
   "surface-mounted/ms-630": {
     "subtitle": "MS 630 · Tinta serisi sıva üstü armatür — 10 W",
     "description": "10 W güçte çalışan MS 630, 998 lm ışık üretir. Dekorasyon, mağaza, süpermarket ve konut uygulamalarında kullanılır. Koruma sınıfı IP20; ışık açısı 30° – 45°; duy tipi GU10."
+  },
+  "outdoor/mo-200": {
+    "subtitle": "Dış mekân LED projektör MO 200 (Dorika serisi)",
+    "description": "MO 200, 6 W güçte çalışır. Gövde rengi siyah, beyaz ya da RAL. Renk sıcaklığı 2700, 3000, 4000 ya da 6500 K."
+  },
+  "outdoor/mo-201": {
+    "subtitle": "Dorika serisinde MO 201: dış mekân duvar apliği · 5 W",
+    "description": "MO 201, 5 W güçte 380 lm ışık verir; ışık kaynağı COB LED. Balkon, veranda, bahçe, teras ve giriş kapıları için uygundur. Renk sıcaklığı 3000 K. IP54 koruma sınıfındaki armatürde alüminyum gövde kullanılır."
+  },
+  "outdoor/mo-202": {
+    "subtitle": "Dorika serisinde MO 202: dış mekân duvar apliği · 8 W",
+    "description": "480 lm ışık akısıyla MO 202, 8 W olarak sunulur; COB LED kaynak kullanır. Alüminyum gövde ile üretilir; koruma sınıfı IP54. Seçenekler: ışık 3000 K. Önerilen alanlar: balkon, veranda, bahçe, teras ve giriş kapıları."
+  },
+  "outdoor/mo-203": {
+    "subtitle": "MO 203, Dorika tasarımlı dış mekân duvar apliği",
+    "description": "Alüminyum gövde ile üretilir; koruma sınıfı IP54. 720 lm ışık akısıyla MO 203, 12 W olarak sunulur; SMD LED kaynak kullanır. Işığını 3000 K tonunda veren armatür. Balkon, veranda, bahçe, teras ve giriş kapıları için düşünülmüştür."
+  },
+  "outdoor/mo-204": {
+    "subtitle": "MO 204 · Dorika serisi dış mekân duvar apliği — 2 x 3 W",
+    "description": "SMD LED kaynak ile çalışan MO 204, 2 x 3 W güçte 480 lm üretir. Seçenekler: gövde siyah; ışık 3000 K. IP54 koruma sınıfındaki armatürde alüminyum gövde kullanılır."
+  },
+  "outdoor/mo-204-1": {
+    "subtitle": "MO 204-1 — Dorika ailesinden dış mekân duvar apliği",
+    "description": "Koruma sınıfı IP54; alüminyum gövde ile tamamlanır. MO 204-1, 4 W güçte 320 lm ışık verir; ışık kaynağı SMD LED. Seçenekler: gövde siyah; ışık 3000 K."
+  },
+  "outdoor/mo-205": {
+    "subtitle": "Dış mekân duvar apliği MO 205 (Dorika serisi)",
+    "description": "Güç 16 W, ışık akısı 800 lm, ışık kaynağı COB LED. Alüminyum gövde ve şeffaf cam ile üretilir; koruma sınıfı IP54. Seçenekler: gövde siyah; ışık 3000 K. Önerilen alanlar: balkon, veranda, bahçe, teras ve giriş kapıları."
+  },
+  "outdoor/mo-206": {
+    "subtitle": "MO 206, Dorika tasarımlı dış mekân duvar apliği",
+    "description": "COB LED kaynak ile çalışan MO 206, 5 W güçte 280 lm üretir. Koruma sınıfı IP54; alüminyum gövde ile tamamlanır. Seçenekler: gövde siyah; ışık 3000 K. Önerilen alanlar: balkon, veranda, bahçe, teras ve giriş kapıları."
+  },
+  "outdoor/mo-207": {
+    "subtitle": "MO 207, Dorika tasarımlı dış mekân duvar apliği",
+    "description": "Güç 8 W, ışık akısı 500 lm, ışık kaynağı SMD LED. Balkon, veranda, bahçe, teras ve giriş kapıları gibi alanlarda kullanılır; 3000 K renk sıcaklığında ışık verir. Gövde rengi seçeneği: siyah. Koruma sınıfı IP54; alüminyum gövde ile tamamlanır."
+  },
+  "outdoor/mo-208": {
+    "subtitle": "MO 208, Dorika tasarımlı dış mekân duvar apliği",
+    "description": "IP54 koruma sınıfındaki armatürde alüminyum gövde kullanılır. 340 lm ışık akısıyla MO 208, 12 W olarak sunulur; COB LED kaynak kullanır. Balkon, veranda, bahçe, teras ve giriş kapıları için uygundur. Renk sıcaklığı 3000 K."
+  },
+  "outdoor/mo-209": {
+    "subtitle": "MO 209 · Dorika serisi dış mekân duvar apliği",
+    "description": "IP54 koruma sınıfındaki armatürde alüminyum gövde kullanılır. G9 duylu armatür balkon, veranda, bahçe, teras ve giriş kapıları için tasarlandı."
+  },
+  "outdoor/mo-209-1": {
+    "subtitle": "MO 209-1 — Dorika ailesinden dış mekân duvar apliği",
+    "description": "IP54 koruma sınıfındaki armatürde alüminyum gövde kullanılır. Armatür G9 ampulle çalışır."
+  },
+  "outdoor/mo-210": {
+    "subtitle": "Dış mekân duvar apliği MO 210 (Dorika serisi)",
+    "description": "IP54 koruma sınıfındaki armatürde alüminyum gövde kullanılır. Armatür 2 x G9 ampulle çalışır. Balkon, veranda, bahçe, teras ve giriş kapıları için düşünülmüştür."
+  },
+  "outdoor/mo-210-1": {
+    "subtitle": "MO 210-1 · Dorika serisi dış mekân duvar apliği",
+    "description": "Alüminyum gövde ile üretilir; koruma sınıfı IP54. Seçenekler: duy 2 x G9. Önerilen alanlar: balkon, veranda, bahçe, teras ve giriş kapıları."
+  },
+  "outdoor/mo-211": {
+    "subtitle": "Dorika çizgisinden MO 211: dış mekân duvar apliği",
+    "description": "Balkon, veranda, bahçe, teras ve giriş kapıları gibi alanlarda kullanılır. G9 duy kullanır. IP54 koruma sınıfındaki armatürde alüminyum gövde, opal cam kullanılır."
+  },
+  "outdoor/mo-212": {
+    "subtitle": "MO 212 — Dorika ailesinden dış mekân duvar apliği",
+    "description": "IP54 koruma sınıfındaki armatürde alüminyum gövde, opal cam kullanılır. Seçenekler: duy G9. Önerilen alanlar: balkon, veranda, bahçe, teras ve giriş kapıları."
+  },
+  "outdoor/mo-213": {
+    "subtitle": "MO 213 · Dorika serisi dış mekân duvar apliği",
+    "description": "Alüminyum gövde ve opal cam ile üretilir; koruma sınıfı IP54. Armatür G9 ampulle çalışır. Balkon, veranda, bahçe, teras ve giriş kapıları için düşünülmüştür."
+  },
+  "outdoor/mo-214": {
+    "subtitle": "Dorika çizgisinden MO 214: dış mekân duvar apliği",
+    "description": "Koruma sınıfı IP54; alüminyum gövde, opal cam ile tamamlanır. G9 duylu armatür balkon, veranda, bahçe, teras ve giriş kapıları için tasarlandı. Siyah gövde seçeneği vardır."
+  },
+  "outdoor/mo-215": {
+    "subtitle": "Dış mekân duvar apliği MO 215 (Dorika serisi)",
+    "description": "Koruma sınıfı IP54; alüminyum gövde ile tamamlanır. COB LED kaynak ile çalışan MO 215, 12 W güçte 600 lm üretir. Işığını 3000 K tonunda veren armatür. Balkon, veranda, bahçe, teras ve giriş kapıları için düşünülmüştür."
+  },
+  "outdoor/mo-216": {
+    "subtitle": "MO 216 — Dorika ailesinden dış mekân duvar apliği",
+    "description": "MO 216, 6 W güçte 300 lm ışık verir; ışık kaynağı SMD LED. Armatür balkon, veranda, bahçe, teras ve giriş kapıları için tasarlandı. 3000 K ışık seçeneği vardır. Alüminyum gövde ile üretilir; koruma sınıfı IP54."
+  },
+  "outdoor/mo-217": {
+    "subtitle": "Dorika serisinde MO 217: dış mekân duvar apliği · 8 W",
+    "description": "580 lm ışık akısıyla MO 217, 8 W olarak sunulur; COB LED kaynak kullanır. Balkon, veranda, bahçe, teras ve giriş kapıları için uygundur. Renk sıcaklığı 3000 K. Koruma sınıfı IP54; alüminyum gövde, şeffaf cam detay ile tamamlanır."
+  },
+  "outdoor/mo-218": {
+    "subtitle": "Dorika serisi MO 218: dış mekân duvar apliği, 6 W",
+    "description": "Alüminyum gövde ile üretilir; koruma sınıfı IP54. SMD LED kaynak ile çalışan MO 218, 6 W güçte 480 lm üretir. Balkon, veranda, bahçe, teras ve giriş kapıları için uygundur. Renk sıcaklığı 3000 K."
+  },
+  "outdoor/mo-219": {
+    "subtitle": "MO 219, Dorika tasarımlı dış mekân duvar apliği",
+    "description": "SMD LED kaynak ile çalışan MO 219, 5 W güçte 300 lm üretir. Balkon, veranda, bahçe, teras ve giriş kapıları gibi alanlarda kullanılır; 3000 K renk sıcaklığında ışık verir. Gövde rengi seçeneği: beyaz. Alüminyum gövde ile üretilir; koruma sınıfı IP54."
+  },
+  "outdoor/mo-220": {
+    "subtitle": "MO 220 · Dorika serisi dış mekân duvar apliği",
+    "description": "Işık kaynağı SMD LED. Alüminyum gövde ile üretilir; koruma sınıfı IP54. Balkon, veranda, bahçe, teras ve giriş kapıları için uygundur. Gövde rengi beyaz. Renk sıcaklığı 3000 K."
+  },
+  "outdoor/mo-221": {
+    "subtitle": "MO 221 · Dorika serisi dış mekân duvar apliği — 8 W",
+    "description": "Güç 8 W, ışık akısı 420 lm, ışık kaynağı SMD LED. IP54 koruma sınıfındaki armatürde alüminyum gövde kullanılır. Armatür balkon, veranda, bahçe, teras ve giriş kapıları için tasarlandı. 3000 K ışık seçeneği vardır."
+  },
+  "outdoor/mo-222": {
+    "subtitle": "Dorika MO 222 · dış mekân duvar apliği (4 W)",
+    "description": "240 lm ışık akısıyla MO 222, 4 W olarak sunulur; COB LED kaynak kullanır. Balkon, veranda, bahçe, teras ve giriş kapıları gibi alanlarda kullanılır; 3000 K renk sıcaklığında ışık verir. Alüminyum gövde ile üretilir; koruma sınıfı IP54."
+  },
+  "outdoor/mo-223": {
+    "subtitle": "MO 223, Dorika tasarımlı dış mekân duvar apliği",
+    "description": "IP54 koruma sınıfındaki armatürde alüminyum gövde kullanılır. MO 223, 12 W güçte 760 lm ışık verir; ışık kaynağı SMD LED. Işığını 3000 K tonunda veren armatür. Balkon, veranda, bahçe, teras ve giriş kapıları için düşünülmüştür."
+  },
+  "outdoor/mo-224": {
+    "subtitle": "MO 224, Dorika tasarımlı dış mekân duvar apliği",
+    "description": "Güç 2 x 4 W, ışık akısı 420 lm, ışık kaynağı COB LED. Armatür balkon, veranda, bahçe, teras ve giriş kapıları için tasarlandı. Siyah gövde ve 3000 K ışık seçeneği vardır. Alüminyum gövde ve şeffaf cam detay ile üretilir."
+  },
+  "outdoor/mo-225": {
+    "subtitle": "MO 225 — Dorika ailesinden dış mekân duvar apliği",
+    "description": "SMD LED kaynak ile çalışan MO 225, 12 W güçte 700 lm üretir. Koruma sınıfı IP54; alüminyum gövde ile tamamlanır. Armatür balkon, veranda, bahçe, teras ve giriş kapıları için tasarlandı. 3000 K ışık seçeneği vardır."
+  },
+  "outdoor/mo-226": {
+    "subtitle": "MO 226 · Dorika serisi dış mekân duvar apliği — 7.5 W",
+    "description": "Güç 7.5 W, ışık akısı 430 lm, ışık kaynağı SMD LED. Alüminyum gövde ile üretilir; koruma sınıfı IP54. Seçenekler: ışık 3000 K. Önerilen alanlar: balkon, veranda, bahçe, teras ve giriş kapıları."
+  },
+  "outdoor/mo-227": {
+    "subtitle": "MO 227 — Dorika ailesinden dış mekân duvar apliği",
+    "description": "Güç 7.5 W, ışık akısı 385 lm, ışık kaynağı SMD LED. IP54 koruma sınıfındaki armatürde alüminyum gövde kullanılır. Seçenekler: ışık 3000 K. Önerilen alanlar: balkon, veranda, bahçe, teras ve giriş kapıları."
+  },
+  "outdoor/mo-228": {
+    "subtitle": "Dış mekân lambaderi MO 228 (Dorika serisi)",
+    "description": "1200 lm ışık akısıyla MO 228, 24 W olarak sunulur; COB LED kaynak kullanır. Bahçe ve peyzaj alanları, yürüyüş yolları, parklar, site ve bina girişleri, villa çevreleri, teraslar ve otel dış mekânları için uygundur. Gövde rengi siyah. Renk sıcaklığı 3000 K. Alüminyum gövde ile üretilir; koruma sınıfı IP54."
+  },
+  "outdoor/mo-229": {
+    "subtitle": "Dorika serisinde MO 229: dış mekân lambaderi · 5 W",
+    "description": "Güç 5 W, ışık akısı 300 lm, ışık kaynağı SMD LED. Alüminyum gövde ile üretilir; koruma sınıfı IP65. Bahçe ve peyzaj alanları, yürüyüş yolları, parklar, site ve bina girişleri, villa çevreleri, teraslar ve otel dış mekânları gibi alanlarda kullanılır; 3000 K renk sıcaklığında ışık verir."
+  },
+  "outdoor/mo-230": {
+    "subtitle": "Dorika serisi MO 230: dış mekân lambaderi, 6 W",
+    "description": "SMD LED kaynak ile çalışan MO 230, 6 W güçte 360 lm üretir. IP65 koruma sınıfındaki armatürde alüminyum gövde kullanılır. Işığını 3000 K tonunda veren armatür. Bahçe ve peyzaj alanları, yürüyüş yolları, parklar, site ve bina girişleri, villa çevreleri, teraslar ve otel dış mekânları için düşünülmüştür."
+  },
+  "outdoor/mo-231": {
+    "subtitle": "MO 231 — Dorika ailesinden dış mekân lambaderi",
+    "description": "MO 231, 6 W güçte 180 lm ışık verir; ışık kaynağı LED. Koruma sınıfı IP54; alüminyum gövde ile tamamlanır. Işığını 3000 K tonunda veren armatür. Bahçe ve peyzaj alanları, yürüyüş yolları, parklar, site ve bina girişleri, villa çevreleri, teraslar ve otel dış mekânları için düşünülmüştür."
+  },
+  "outdoor/mo-232": {
+    "subtitle": "Dış mekân lambaderi MO 232 (Dorika serisi)",
+    "description": "680 lm ışık akısıyla MO 232, 10 W olarak sunulur; SMD LED kaynak kullanır. Alüminyum gövde ile üretilir; koruma sınıfı IP65. Seçenekler: gövde siyah; ışık 3000 K. Önerilen alanlar: bahçe ve peyzaj alanları, yürüyüş yolları, parklar, site ve bina girişleri, villa çevreleri, teraslar ve otel dış mekânları."
+  },
+  "outdoor/mo-233": {
+    "subtitle": "Dorika serisinde MO 233: dış mekân lambaderi · 10 W",
+    "description": "SMD LED kaynak ile çalışan MO 233, 10 W güçte 680 lm üretir. Bahçe ve peyzaj alanları, yürüyüş yolları, parklar, site ve bina girişleri, villa çevreleri, teraslar ve otel dış mekânları için uygundur. Renk sıcaklığı 3000 K. Alüminyum gövde ile üretilir; koruma sınıfı IP65."
+  },
+  "outdoor/mo-234": {
+    "subtitle": "Dorika MO 234 · dış mekân lambaderi (8 W)",
+    "description": "Koruma sınıfı IP65; alüminyum gövde ile tamamlanır. 420 lm ışık akısıyla MO 234, 8 W olarak sunulur; SMD LED kaynak kullanır. Armatür bahçe ve peyzaj alanları, yürüyüş yolları, parklar, site ve bina girişleri, villa çevreleri, teraslar ve otel dış mekânları için tasarlandı. Siyah gövde ve 3000 K ışık seçeneği vardır."
+  },
+  "outdoor/mo-235": {
+    "subtitle": "Dorika serisinde MO 235: dış mekân lambaderi · 8 W",
+    "description": "IP65 koruma sınıfındaki armatürde alüminyum gövde kullanılır. Güç 8 W, ışık akısı 420 lm, ışık kaynağı SMD LED. Işığını 3000 K tonunda veren armatür. Siyah gövde rengiyle sipariş edilebilir. Bahçe ve peyzaj alanları, yürüyüş yolları, parklar, site ve bina girişleri, villa çevreleri, teraslar ve otel dış mekânları için düşünülmüştür."
+  },
+  "outdoor/mo-236": {
+    "subtitle": "Dorika serisinde MO 236: dış mekân lambaderi · 6 W",
+    "description": "360 lm ışık akısıyla MO 236, 6 W olarak sunulur; SMD LED kaynak kullanır. IP65 koruma sınıfındaki armatürde alüminyum gövde kullanılır. Bahçe ve peyzaj alanları, yürüyüş yolları, parklar, site ve bina girişleri, villa çevreleri, teraslar ve otel dış mekânları için uygundur. Renk sıcaklığı 3000 K."
+  },
+  "outdoor/mo-237": {
+    "subtitle": "MO 237, Dorika tasarımlı dış mekân lambaderi",
+    "description": "MO 237, 6 W güçte 360 lm ışık verir; ışık kaynağı SMD LED. Bahçe ve peyzaj alanları, yürüyüş yolları, parklar, site ve bina girişleri, villa çevreleri, teraslar ve otel dış mekânları için uygundur. Renk sıcaklığı 3000 K. Koruma sınıfı IP65; alüminyum gövde ile tamamlanır."
+  },
+  "outdoor/mo-238": {
+    "subtitle": "Dorika serisi MO 238: dış mekân lambaderi, 15 W",
+    "description": "Alüminyum gövde ile üretilir; koruma sınıfı IP65. MO 238, 15 W güçte 900 lm ışık verir; ışık kaynağı COB LED. Seçenekler: ışık 3000 K. Önerilen alanlar: bahçe ve peyzaj alanları, yürüyüş yolları, parklar, site ve bina girişleri, villa çevreleri, teraslar ve otel dış mekânları."
+  },
+  "outdoor/mo-239": {
+    "subtitle": "Dorika MO 239 · dış mekân lambaderi (5 W)",
+    "description": "MO 239, 5 W güçte 300 lm ışık verir; ışık kaynağı COB LED. Armatür bahçe ve peyzaj alanları, yürüyüş yolları, parklar, site ve bina girişleri, villa çevreleri, teraslar ve otel dış mekânları için tasarlandı. 3000 K ışık seçeneği vardır. Koruma sınıfı IP65; alüminyum gövde ile tamamlanır."
+  },
+  "outdoor/mo-240": {
+    "subtitle": "Dorika MO 240 · dış mekân lambaderi (16 W)",
+    "description": "MO 240, 16 W güçte 1100 lm ışık verir; ışık kaynağı SMD LED. Seçenekler: gövde siyah; ışık 3000 K. Önerilen alanlar: bahçe ve peyzaj alanları, yürüyüş yolları, parklar, site ve bina girişleri, villa çevreleri, teraslar ve otel dış mekânları. IP65 koruma sınıfındaki armatürde alüminyum gövde kullanılır."
+  },
+  "outdoor/mo-241": {
+    "subtitle": "Dorika serisinde MO 241: dış mekân lambaderi · 16 W",
+    "description": "IP65 koruma sınıfındaki armatürde alüminyum gövde kullanılır. SMD LED kaynak ile çalışan MO 241, 16 W güçte 1100 lm üretir. Armatür bahçe ve peyzaj alanları, yürüyüş yolları, parklar, site ve bina girişleri, villa çevreleri, teraslar ve otel dış mekânları için tasarlandı. Siyah gövde ve 3000 K ışık seçeneği vardır."
+  },
+  "outdoor/mo-242": {
+    "subtitle": "Dorika MO 242 · dış mekân lambaderi (20 W)",
+    "description": "SMD LED kaynak ile çalışan MO 242, 20 W güçte 590 lm üretir. Koruma sınıfı IP65; alüminyum gövde, şeffaf cam detay ile tamamlanır. Seçenekler: gövde siyah; ışık 3000 K. Önerilen alanlar: bahçe ve peyzaj alanları, yürüyüş yolları, parklar, site ve bina girişleri, villa çevreleri, teraslar ve otel dış mekânları."
+  },
+  "outdoor/mo-243": {
+    "subtitle": "MO 243 · Dorika serisi dış mekân lambaderi — 12 W",
+    "description": "Koruma sınıfı IP65; alüminyum gövde, şeffaf cam detay ile tamamlanır. 460 lm ışık akısıyla MO 243, 12 W olarak sunulur; SMD LED kaynak kullanır. Işığını 3000 K tonunda veren armatür. Siyah gövde rengiyle sipariş edilebilir. Bahçe ve peyzaj alanları, yürüyüş yolları, parklar, site ve bina girişleri, villa çevreleri, teraslar ve otel dış mekânları için düşünülmüştür."
+  },
+  "outdoor/mo-244": {
+    "subtitle": "MO 244, Dorika tasarımlı dış mekân lambaderi",
+    "description": "Güç 12 W, ışık akısı 720 lm, ışık kaynağı SMD LED. Armatür bahçe ve peyzaj alanları, yürüyüş yolları, parklar, site ve bina girişleri, villa çevreleri, teraslar ve otel dış mekânları için tasarlandı. Siyah gövde ve 3000 K ışık seçeneği vardır. Koruma sınıfı IP54; alüminyum gövde, şeffaf cam detay ile tamamlanır."
+  },
+  "outdoor/mo-245": {
+    "subtitle": "Dorika çizgisinden MO 245: dış mekân lambaderi",
+    "description": "IP54 koruma sınıfındaki armatürde alüminyum gövde, şeffaf cam detay kullanılır. SMD LED kaynak ile çalışan MO 245, 12 W güçte 720 lm üretir. Bahçe ve peyzaj alanları, yürüyüş yolları, parklar, site ve bina girişleri, villa çevreleri, teraslar ve otel dış mekânları gibi alanlarda kullanılır; 3000 K renk sıcaklığında ışık verir. Gövde rengi seçeneği: siyah."
+  },
+  "outdoor/mo-246": {
+    "subtitle": "Dış mekân lambaderi MO 246 (Dorika serisi)",
+    "description": "SMD LED kaynak ile çalışan MO 246, 8 W güçte 590 lm üretir. Bahçe ve peyzaj alanları, yürüyüş yolları, parklar, site ve bina girişleri, villa çevreleri, teraslar ve otel dış mekânları için uygundur. Gövde rengi siyah. Renk sıcaklığı 3000 K. IP65 koruma sınıfındaki armatürde alüminyum gövde kullanılır."
+  },
+  "outdoor/mo-247": {
+    "subtitle": "Dorika çizgisinden MO 247: dış mekân lambaderi",
+    "description": "Güç 6 W, ışık akısı 250 lm, ışık kaynağı SMD LED. Koruma sınıfı IP65; alüminyum gövde ile tamamlanır. Seçenekler: ışık 3000 K. Önerilen alanlar: bahçe ve peyzaj alanları, yürüyüş yolları, parklar, site ve bina girişleri, villa çevreleri, teraslar ve otel dış mekânları."
+  },
+  "outdoor/mo-248": {
+    "subtitle": "MO 248 · Dorika serisi dış mekân bahçe armatürü",
+    "description": "; koruma sınıfı IP65. Bahçe ve peyzaj alanları, yürüyüş yolları, parklar, site ve bina girişleri, villa çevreleri, teraslar ve otel dış mekânları için uygundur. Gövde rengi beyaz. Duy: E27."
+  },
+  "outdoor/mo-248-2": {
+    "subtitle": "Dorika çizgisinden MO 248-2: dış mekân bahçe armatürü",
+    "description": "Bahçe ve peyzaj alanları, yürüyüş yolları, parklar, site ve bina girişleri, villa çevreleri, teraslar ve otel dış mekânları gibi alanlarda kullanılır. Gövde rengi seçeneği: beyaz. E27 duy kullanır. Koruma sınıfı IP65."
+  },
+  "outdoor/mo-248-3": {
+    "subtitle": "MO 248-3, Dorika tasarımlı dış mekân bahçe armatürü",
+    "description": "Armatür E27 ampulle çalışır. Beyaz gövde rengiyle sipariş edilebilir. Bahçe ve peyzaj alanları, yürüyüş yolları, parklar, site ve bina girişleri, villa çevreleri, teraslar ve otel dış mekânları için düşünülmüştür. ; koruma sınıfı IP65."
+  },
+  "outdoor/mo-249-1": {
+    "subtitle": "Dorika çizgisinden MO 249-1: dış mekân bahçe armatürü",
+    "description": "Seçenekler: gövde beyaz. Önerilen alanlar: bahçe ve peyzaj alanları, yürüyüş yolları, parklar, site ve bina girişleri, villa çevreleri, teraslar ve otel dış mekânları. ; koruma sınıfı IP65."
+  },
+  "outdoor/mo-249-2": {
+    "subtitle": "Dış mekân bahçe armatürü MO 249-2 (Dorika serisi)",
+    "description": "Armatür bahçe ve peyzaj alanları, yürüyüş yolları, parklar, site ve bina girişleri, villa çevreleri, teraslar ve otel dış mekânları için tasarlandı. Beyaz gövde seçeneği vardır. Koruma sınıfı IP65."
+  },
+  "outdoor/mo-249-3": {
+    "subtitle": "Dış mekân bahçe armatürü MO 249-3 (Dorika serisi)",
+    "description": "Koruma sınıfı IP65. Beyaz gövde rengiyle sipariş edilebilir. Bahçe ve peyzaj alanları, yürüyüş yolları, parklar, site ve bina girişleri, villa çevreleri, teraslar ve otel dış mekânları için düşünülmüştür."
+  },
+  "outdoor/mo-250-1": {
+    "subtitle": "Dorika serisinde MO 250-1: dış mekân bahçe armatürü (Ø60)",
+    "description": "Bahçe ve peyzaj alanları, yürüyüş yolları, parklar, site ve bina girişleri, villa çevreleri, teraslar ve otel dış mekânları gibi alanlarda kullanılır. ; koruma sınıfı IP65."
+  },
+  "outdoor/mo-250-2": {
+    "subtitle": "Dorika serisi MO 250-2: dış mekân bahçe armatürü (Ø50)",
+    "description": "Bahçe ve peyzaj alanları, yürüyüş yolları, parklar, site ve bina girişleri, villa çevreleri, teraslar ve otel dış mekânları için uygundur. Koruma sınıfı IP65."
+  },
+  "outdoor/mo-250-3": {
+    "subtitle": "MO 250-3 · Dorika serisi dış mekân bahçe armatürü (Ø30)",
+    "description": "Koruma sınıfı IP65. Önerilen alanlar: bahçe ve peyzaj alanları, yürüyüş yolları, parklar, site ve bina girişleri, villa çevreleri, teraslar ve otel dış mekânları."
+  },
+  "outdoor/mo-130": {
+    "subtitle": "Jiwa serisi MO 130: dış mekân çift yönlü duvar apliği",
+    "description": "Dış mekânda kullanılır; 2700, 3000, 4000 ya da 6500 K renk sıcaklığında ışık verir. Gövde rengi seçeneği: siyah, beyaz ya da RAL. GU10 duy kullanır."
+  },
+  "outdoor/mo-131": {
+    "subtitle": "Jiwa çizgisinden MO 131: dış mekân çift yönlü duvar apliği",
+    "description": "MO 131, 2 W güçte 200 lm üretir. Gövde rengi siyah, beyaz ya da RAL. Renk sıcaklığı 2700, 3000, 4000 ya da 6500 K."
+  },
+  "outdoor/mo-132": {
+    "subtitle": "Jiwa serisinde MO 132: dış mekân çift yönlü duvar apliği · 2 W",
+    "description": "Güç 2 W, ışık akısı 200 lm. Seçenekler: gövde siyah, beyaz ya da RAL; ışık 2700, 3000, 4000 ya da 6500 K."
+  },
+  "outdoor/mo-133": {
+    "subtitle": "MO 133, Jiwa tasarımlı dış mekân çift yönlü duvar apliği",
+    "description": "Işığını 2700, 3000, 4000 ya da 6500 K tonunda veren armatür GU10 ampulle çalışır. Siyah, beyaz ya da RAL gövde rengiyle sipariş edilebilir."
+  },
+  "outdoor/mo-134": {
+    "subtitle": "Jiwa serisinde MO 134: dış mekân duvar apliği",
+    "description": "GU10 duylu armatür dış mekân içindir. Siyah, beyaz ya da RAL gövde ve 2700, 3000, 4000 ya da 6500 K ışık seçeneği vardır."
+  },
+  "outdoor/mo-135": {
+    "subtitle": "Dış mekân çift yönlü duvar apliği MO 135 (Jiwa serisi)",
+    "description": "200 lm ışık akısıyla MO 135, 2 W olarak sunulur. Seçenekler: gövde siyah, beyaz ya da RAL; ışık 2700, 3000, 4000 ya da 6500 K."
+  },
+  "outdoor/mo-136": {
+    "subtitle": "MO 136 · Jiwa serisi dış mekân çift yönlü duvar apliği",
+    "description": "Seçenekler: gövde siyah, beyaz ya da RAL; ışık 2700, 3000, 4000 ya da 6500 K."
+  },
+  "outdoor/mo-110": {
+    "subtitle": "Moss çizgisinden MO 110: dış mekân çift yönlü duvar apliği",
+    "description": "Gövde rengi siyah, beyaz ya da RAL. Renk sıcaklığı 2700, 3000, 4000 ya da 6500 K. Duy: E27."
+  },
+  "outdoor/mo-111": {
+    "subtitle": "Dış mekân çift yönlü duvar apliği MO 111 (Moss serisi)",
+    "description": "GU10 duylu armatür dış mekân içindir. Siyah, beyaz ya da RAL gövde ve 2700, 3000, 4000 ya da 6500 K ışık seçeneği vardır."
+  },
+  "outdoor/mo-112": {
+    "subtitle": "Moss serisinde MO 112: dış mekân tek yönlü duvar apliği · 20 W",
+    "description": "MO 112, 20 W güçte 2110 lm ışık verir. Seçenekler: gövde siyah, beyaz ya da RAL; ışık 2700, 3000, 4000 ya da 6500 K; duy E27."
+  },
+  "outdoor/mo-113": {
+    "subtitle": "Dış mekân duvar apliği MO 113 (Moss serisi)",
+    "description": "Seçenekler: gövde siyah, beyaz ya da RAL; ışık 2700, 3000, 4000 ya da 6500 K; duy GU10."
+  },
+  "outdoor/mo-114": {
+    "subtitle": "Dış mekân duvar apliği MO 114 (Moss serisi)",
+    "description": "Gövde rengi siyah, beyaz ya da RAL. Renk sıcaklığı 2700, 3000, 4000 ya da 6500 K. Duy: GU10."
+  },
+  "outdoor/mo-120": {
+    "subtitle": "Moss çizgisinden MO 120: kazıklı çim armatürü",
+    "description": "Seçenekler: gövde siyah, beyaz ya da RAL; ışık 2700, 3000, 4000 ya da 6500 K; duy GU10."
   }
 }
