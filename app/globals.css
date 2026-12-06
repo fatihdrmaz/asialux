@@ -241,6 +241,25 @@ html.motion-ok [data-reveal="soft"][data-armed]:not([data-inview]) {
   animation: light-ambient 1.3s ease-out 0.1s both;
 }
 
+/* Mega menü: ince açılış (gösterilince yeniden başlar) ve önizleme geçişi; reduce'da anahtar kareler kapanır. */
+@keyframes mega-in {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 6px, 0);
+  }
+}
+@keyframes mega-fade {
+  from {
+    opacity: 0;
+  }
+}
+.mega-panel {
+  animation: mega-in 0.22s var(--ease-out-expo) both;
+}
+.mega-preview {
+  animation: mega-fade 0.3s ease-out both;
+}
+
 /* Hero başlığı: kelime kelime bulanıktan nete (saf CSS; JS beklemez). */
 @keyframes hero-word {
   from {

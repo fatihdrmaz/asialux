@@ -17,7 +17,8 @@
     "openMenu": "Open menu",
     "closeMenu": "Close menu",
     "close": "Close",
-    "breadcrumb": "Breadcrumb"
+    "breadcrumb": "Breadcrumb",
+    "corporate": "Company"
   },
   "hero": {
     "title": "Premium Lighting Solutions",
@@ -360,5 +361,88 @@
     "lead": "The address may have changed or been removed. Search a product code or browse the product groups.",
     "products": "Browse products",
     "home": "Home"
+  },
+  "compare": {
+    "title": "The same space, with the right light.",
+    "lead": "With the luminaires off the space is flat and dim; with the right light it gains depth, warmth and direction. Drag the divider.",
+    "on": "Light on",
+    "off": "Light off",
+    "onAlt": "Restaurant with its pendants lit",
+    "offAlt": "The same restaurant with the lights off (representative)",
+    "handle": "Light on / off comparison",
+    "valueText": "{on} percent showing light on",
+    "note": "Representative comparison: the \"light off\" state was produced from the same photo by image processing."
+  },
+  "production": {
+    "title": "Light quality starts inside the luminaire.",
+    "lead": "Body, optics and LED source are chosen with the same quality approach. Every product's power, luminous flux and colour temperature are on its spec sheet; datasheets and drawings can be downloaded.",
+    "photoAlt": "MS 181 pendants in a café project",
+    "cri": {
+      "title": "{value} optics",
+      "text": "High colour-rendering LED sources that show colours naturally."
+    },
+    "criGeneric": {
+      "title": "Values on the sheet",
+      "text": "Power, luminous flux and colour temperature on every product page; datasheets to download."
+    },
+    "aluminium": {
+      "title": "Aluminium body",
+      "text": "Die-cast aluminium bodies with electrostatic powder coating across many series."
+    },
+    "macadam": {
+      "title": "{value}",
+      "text": "Consistent light tone across the project and comfortable glare control."
+    },
+    "macadamGeneric": {
+      "title": "One light colour",
+      "text": "2700, 3000, 4000 and 6500 K options; every luminaire in a project is specified in the same tone."
+    },
+    "productionPlace": {
+      "title": "Local production",
+      "text": "Made at our facility in {value}, with one quality approach from production to sale."
+    },
+    "productionGeneric": {
+      "title": "Integrated production",
+      "text": "One quality approach from production to sale, backed by product warranty."
+    }
+  },
+  "reasons": {
+    "title": "From production to project, one partner.",
+    "productionPlace": {
+      "title": "Made in our own facility",
+      "text": "Made at our facility in {value}, with experience built up since 2005.",
+      "link": "Our story"
+    },
+    "productionGeneric": {
+      "title": "One quality, production to sale",
+      "text": "Integrated production, strong technical infrastructure and product warranty, backed by experience built up since 2005.",
+      "link": "Our story"
+    },
+    "export": {
+      "title": "Exports to {value} countries",
+      "text": "Delivered to your project's country, with support on payment and logistics.",
+      "link": "Request a quote"
+    },
+    "project": {
+      "title": "Solutions for your project",
+      "text": "Chandeliers and pendants made to the size and form of the space, together with architects and project teams.",
+      "link": "Custom design projects"
+    },
+    "designTool": {
+      "title": "3D design and documentation",
+      "text": "Our 3D design tool and per-product technical documents get your project ready fast.",
+      "link": "Browse products"
+    },
+    "drawings": {
+      "title": "Documentation ready",
+      "text": "Datasheet, installation guide and 2D / 3D drawing files to download for every product.",
+      "link": "Browse products"
+    }
+  },
+  "menu": {
+    "allProducts": "All products",
+    "allApplications": "All applications",
+    "certificates": "Certificates",
+    "count": "{count} products"
   }
 }

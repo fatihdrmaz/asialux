@@ -1,17 +1,12 @@
 # 1. aşama — Temel + ana sayfa (Yön A2)
 
+> **Güncel durum:** Sahip kararıyla aşamalar tek PR'da (#4, "Yeni tasarım: tüm site") birleşti. 2. aşama (ürünler), 3. aşama (kurumsal) ve 4. aşama (cila) da bu branch'te tamamlandı. Tüm sitenin sayfa sayfa durumu, skoru ve LCP'si [`review.md`](review.md) ve [`review.html`](review.html) dosyalarında. Aşağısı 1. aşamanın kaydıdır.
+
 **Durum:**
 - A2 sitenin gerçek ana sayfası (`/`, `/en`, `/ar`).
 - Önizleme rotaları (`/preview/a|a1|a2|b|c`) kaldırıldı.
 - Diğer sayfalar yeni Header/Footer ve tokenlarla çalışıyor. Tasarımları 2. ve 3. aşamada.
 - Diller: tr, en, ar açık. de ve ru kapalı.
-
-## Tüm sayfalar gözden geçirme
-
-- **Liste:** [`review.md`](review.md). 24 rota × 3 dil = 72 sayfa; her biri için önizleme bağlantısı, durum ve sorunlar.
-- **Galeri:** [`review.html`](review.html). Dosyayı tarayıcıda açın; sayfa adı, bağlantı, masaüstü + mobil görüntü ve durum etiketi var.
-- **Ekran görüntüleri:** `pages/<rota>-<dil>-{desktop,mobile}.webp`.
-- **Sonuç:** 1 rota yeni tasarım, 23 rota kısmi, 0 eski. Otomatik kontrollerde 0 bulgu (HTTP, konsol, kırık görsel, yatay taşma); gözle 8 sorun.
 
 ## Kararlar (sahip, 2026-12-05)
 

@@ -17,7 +17,8 @@
     "openMenu": "Menüyü aç",
     "closeMenu": "Menüyü kapat",
     "close": "Kapat",
-    "breadcrumb": "Sayfa konumu"
+    "breadcrumb": "Sayfa konumu",
+    "corporate": "Kurumsal"
   },
   "hero": {
     "title": "Premium Aydınlatma Çözümleri",
@@ -360,5 +361,88 @@
     "lead": "Adres değişmiş ya da kaldırılmış olabilir. Ürün kodunu arayın ya da ürün gruplarına göz atın.",
     "products": "Ürünlere göz atın",
     "home": "Ana sayfa"
+  },
+  "compare": {
+    "title": "Aynı mekân, doğru ışıkla.",
+    "lead": "Armatürler kapalıyken mekân düz ve loş; doğru ışık yandığında derinlik, sıcaklık ve yön kazanır. Ayırıcıyı sürükleyin.",
+    "on": "Işık açık",
+    "off": "Işık kapalı",
+    "onAlt": "Sarkıtları yanan restoran",
+    "offAlt": "Aynı restoran, ışıklar kapalı (temsili)",
+    "handle": "Işık açık / kapalı karşılaştırması",
+    "valueText": "Işık açık kısım yüzde {on}",
+    "note": "Temsili karşılaştırma: \"ışık kapalı\" hâli aynı fotoğraftan görüntü işlemeyle üretildi."
+  },
+  "production": {
+    "title": "Işığın kalitesi armatürün içinde başlar.",
+    "lead": "Gövde, optik ve LED kaynağı aynı kalite anlayışıyla seçilir. Her ürünün güç, ışık akısı ve renk sıcaklığı teknik paftasında açıkça yazar; datasheet ve çizimler indirilebilir.",
+    "photoAlt": "Kafe projesinde MS 181 sarkıtlar",
+    "cri": {
+      "title": "{value} optik",
+      "text": "Renkleri doğal gösteren yüksek renk sunumlu LED kaynaklar."
+    },
+    "criGeneric": {
+      "title": "Değerler pafta üstünde",
+      "text": "Güç, ışık akısı ve renk sıcaklığı her ürünün sayfasında; datasheet indirilebilir."
+    },
+    "aluminium": {
+      "title": "Alüminyum gövde",
+      "text": "Birçok seride alüminyum enjeksiyon gövde ve elektrostatik toz boya."
+    },
+    "macadam": {
+      "title": "{value}",
+      "text": "Projede homojen ışık tonu ve göz yormayan kamaşma kontrolü."
+    },
+    "macadamGeneric": {
+      "title": "Tek ışık rengi",
+      "text": "2700, 3000, 4000 ve 6500 K seçenekleri; projedeki tüm armatürler aynı tonda seçilir."
+    },
+    "productionPlace": {
+      "title": "Yerli üretim",
+      "text": "{value}'deki tesisimizde, üretimden satışa aynı kalite anlayışıyla."
+    },
+    "productionGeneric": {
+      "title": "Entegre üretim",
+      "text": "Üretimden satışa aynı kalite anlayışı ve ürün garantisi."
+    }
+  },
+  "reasons": {
+    "title": "Üretimden projeye, tek muhatap.",
+    "productionPlace": {
+      "title": "Kendi tesisimizde üretim",
+      "text": "{value}'deki tesisimizde, 2005'ten bu yana biriken deneyimle.",
+      "link": "Hikâyemiz"
+    },
+    "productionGeneric": {
+      "title": "Üretimden satışa tek kalite",
+      "text": "Entegre üretim anlayışı, güçlü teknik altyapı ve ürün garantisi; arkasında 2005'ten bu yana biriken deneyim.",
+      "link": "Hikâyemiz"
+    },
+    "export": {
+      "title": "{value} ülkeye ihracat",
+      "text": "Ödeme ve lojistik konularında destekle, projenizin bulunduğu ülkeye teslim.",
+      "link": "Teklif isteyin"
+    },
+    "project": {
+      "title": "Projeye özel çözümler",
+      "text": "Mekâna özel ölçü ve formda avize ve sarkıtlar; mimar ve proje ekipleriyle birlikte.",
+      "link": "Özel tasarım projeleri"
+    },
+    "designTool": {
+      "title": "3D tasarım ve teknik doküman",
+      "text": "3D tasarım aracımız ve ürün başına teknik dokümanlarla projeniz hızla hazır.",
+      "link": "Ürünlere göz atın"
+    },
+    "drawings": {
+      "title": "Teknik doküman hazır",
+      "text": "Her ürün için datasheet, montaj kılavuzu ve 2D / 3D çizim dosyaları indirilebilir.",
+      "link": "Ürünlere göz atın"
+    }
+  },
+  "menu": {
+    "allProducts": "Tüm ürünler",
+    "allApplications": "Tüm uygulamalar",
+    "certificates": "Sertifikalar",
+    "count": "{count} ürün"
   }
 }

@@ -6,6 +6,9 @@ import ProductGroups from "@/components/home/ProductGroups";
 import ProjectStrip from "@/components/home/ProjectStrip";
 import StatsBand from "@/components/home/StatsBand";
 import ContactCard from "@/components/home/ContactCard";
+import LightCompare from "@/components/home/LightCompare";
+import ProductionBand from "@/components/home/ProductionBand";
+import Reasons from "@/components/home/Reasons";
 import HomeBlogSection from "@/components/HomeBlogSection";
 import { getAlternates, getBaseUrl } from "@/lib/seo";
 import JsonLd from "@/components/JsonLd";
@@ -59,11 +62,19 @@ export default async function Home({ params }: Props) {
   return (
     <>
       <JsonLd data={[organizationLd, websiteLd]} />
+      {/*
+        Sıra ve gerekçe (docs/design/phase-1/homepage-order.md):
+        ne (gruplar) → ışığın farkı (karşılaştırma) → nasıl üretiyoruz (koyu üretim bandı) → neden biz (nedenler)
+        → kanıt (rakamlar + markalar, koyu) → nerede (projeler) → okuma → iletişim. İki koyu bant arasında açık
+        "nedenler" bölümü var; art arda gelmezler.
+      */}
       <Hero />
-      {/* Ürün grupları: ?groups=1 (Bento, varsayılan) | ?groups=2 (Liste + sahne). Sahip seçince tek varyant kalır. */}
       <ProductGroups />
-      <ProjectStrip />
+      <LightCompare />
+      <ProductionBand />
+      <Reasons locale={locale} />
       <StatsBand />
+      <ProjectStrip />
       <HomeBlogSection locale={locale} />
       <ContactCard />
     </>

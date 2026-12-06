@@ -4,7 +4,7 @@
  * Uygulamalar: mekâna göre filtre + büyük fotoğraflar. Fotoğraftaki armatür noktaları ana sayfadakiyle aynı
  * eşleşmeyi kullanır (data/home.ts › PROJECTS, docs/design/hotspot-map.md). Kart başlığı ürün grubuna gider.
  */
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import Link from "next/link";
 import { useLocale, useTranslations } from "next-intl";
 import { ArrowUpRight } from "lucide-react";
@@ -20,6 +20,11 @@ export default function SpacesExplorer() {
   const tp = useTranslations("products");
   const locale = useLocale();
   const [space, setSpace] = useState<Project["id"] | "all">("all");
+  // Menüden / bağlantıdan gelen ?space=<id> ön seçimi (sunucu çıktısı "Tümü"; JS'siz de tüm mekânlar görünür)
+  useEffect(() => {
+    const q = new URLSearchParams(window.location.search).get("space");
+    if (q && PROJECTS.some((p) => p.id === q)) setSpace(q as Project["id"]);
+  }, []);
   const list = space === "all" ? PROJECTS : PROJECTS.filter((p) => p.id === space);
 
   return (

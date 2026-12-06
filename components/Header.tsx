@@ -17,7 +17,9 @@ import { locales, type Locale } from "@/i18n";
 import ProductCodeSearch from "@/components/ProductCodeSearch";
 import Magnet from "@/components/ui/reactbits/Magnet";
 import { localePath as toLocalePath } from "@/lib/paths";
-import { NAV, whatsappUrl } from "@/data/site";
+import { whatsappUrl } from "@/data/site";
+import MegaMenu, { useMenuLabel } from "@/components/site/MegaMenu";
+import { MENU } from "@/components/site/menu";
 import { DEFAULT_MESSAGE, useWhatsAppMessage } from "@/contexts/WhatsAppMessageContext";
 import { setScrollLock, useScrolled } from "@/components/motion/hooks";
 
@@ -42,6 +44,10 @@ export default function Header() {
   const quoteHref = whatsappUrl(wa?.message ?? DEFAULT_MESSAGE);
 
   const [menuOpen, setMenuOpen] = useState(false);
+  const [megaOpen, setMegaOpen] = useState<string | null>(null);
+  const [mobileGroup, setMobileGroup] = useState<string | null>(null);
+  const headerRef = useRef<HTMLElement>(null);
+  const menuLabel = useMenuLabel();
   const [searchOpen, setSearchOpen] = useState(false);
   const [langOpen, setLangOpen] = useState(false);
   const [mounted, setMounted] = useState(false);
@@ -122,7 +128,20 @@ export default function Header() {
     };
   }, [menuOpen, searchOpen]);
 
-  useEffect(() => setMenuOpen(false), [pathname]);
+  useEffect(() => {
+    setMenuOpen(false);
+    setMegaOpen(null);
+  }, [pathname]);
+
+  // Açık mega menü: header dışına tıklanınca kapanır
+  useEffect(() => {
+    if (!megaOpen) return;
+    const onDown = (e: MouseEvent) => {
+      if (!headerRef.current?.contains(e.target as Node)) setMegaOpen(null);
+    };
+    document.addEventListener("mousedown", onDown);
+    return () => document.removeEventListener("mousedown", onDown);
+  }, [megaOpen]);
 
   const lp = useCallback((path: string) => toLocalePath(locale, path), [locale]);
   // Varsayılan dil (tr) sunucuda /tr/... olarak yeniden yazılır, istemcide öneksizdir.
@@ -148,6 +167,7 @@ export default function Header() {
         {t("skip")}
       </a>
       <header
+        ref={headerRef}
         className={`fixed inset-x-0 top-0 z-[100] bg-paper/90 backdrop-blur-xl transition-shadow duration-500 ${scrolled || menuOpen ? "shadow-hairline" : ""}`}
       >
         <div className="mx-auto flex h-header max-w-page items-center gap-6 px-gutter md:px-gutter-md lg:gap-8">
@@ -157,23 +177,28 @@ export default function Header() {
 
           <nav className="hidden flex-1 justify-center lg:flex" aria-label={t("mainNav")}>
             <ul className="flex items-center gap-1 rounded-full bg-surface p-1">
-              {NAV.map((n) => {
-                const active = isActive(n.href);
-                return (
-                  <li key={n.href}>
-                    <Link
-                      href={lp(n.href)}
-                      aria-current={active ? "page" : undefined}
-                      className={`flex items-center gap-2 rounded-full px-4 py-2 text-ui-sm font-medium transition-[background-color,color,box-shadow] duration-300 hover:bg-paper hover:text-ink hover:shadow-[0_1px_2px_rgb(var(--ink-950)/0.06)] ${
-                        active ? "bg-paper text-ink shadow-[0_1px_2px_rgb(var(--ink-950)/0.06)]" : "text-ink-700"
-                      }`}
-                    >
-                      {active && <span className="h-1.5 w-1.5 rounded-full bg-accent" aria-hidden />}
-                      {t(n.key)}
-                    </Link>
-                  </li>
-                );
-              })}
+              {MENU.map((g) => (
+                <MegaMenu
+                  key={g.id}
+                  group={g}
+                  active={g.match.some((m) => isActive(m))}
+                  open={megaOpen === g.id}
+                  onOpen={() => setMegaOpen(g.id)}
+                  onClose={() => setMegaOpen((cur) => (cur === g.id ? null : cur))}
+                />
+              ))}
+              <li>
+                <Link
+                  href={lp("/contact")}
+                  aria-current={isActive("/contact") ? "page" : undefined}
+                  className={`flex items-center gap-2 rounded-full px-4 py-2 text-ui-sm font-medium transition-[background-color,color,box-shadow] duration-300 hover:bg-paper hover:text-ink hover:shadow-[0_1px_2px_rgb(var(--ink-950)/0.06)] ${
+                    isActive("/contact") ? "bg-paper text-ink shadow-[0_1px_2px_rgb(var(--ink-950)/0.06)]" : "text-ink-700"
+                  }`}
+                >
+                  {isActive("/contact") && <span className="h-1.5 w-1.5 rounded-full bg-accent" aria-hidden />}
+                  {t("contact")}
+                </Link>
+              </li>
             </ul>
           </nav>
 
@@ -272,19 +297,55 @@ export default function Header() {
           >
             <nav aria-label={t("mainNav")} className="px-gutter pt-4">
               <ul>
-                {NAV.map((n) => (
-                  <li key={n.href} className="border-b border-line-soft">
-                    <Link
-                      href={lp(n.href)}
-                      onClick={() => setMenuOpen(false)}
-                      aria-current={isActive(n.href) ? "page" : undefined}
-                      className="flex items-center justify-between py-4 text-2xl font-semibold tracking-[-0.02em]"
-                    >
-                      {t(n.key)}
-                      {isActive(n.href) && <span className="h-2 w-2 rounded-full bg-accent" aria-hidden />}
-                    </Link>
-                  </li>
-                ))}
+                {MENU.map((g) => {
+                  const open = mobileGroup === g.id;
+                  const pid = `m-${g.id}`;
+                  return (
+                    <li key={g.id} className="border-b border-line-soft">
+                      <button
+                        type="button"
+                        aria-expanded={open}
+                        aria-controls={pid}
+                        tabIndex={menuOpen ? 0 : -1}
+                        onClick={() => setMobileGroup(open ? null : g.id)}
+                        className="flex w-full items-center justify-between py-4 text-start text-2xl font-semibold tracking-[-0.02em]"
+                      >
+                        <span className="flex items-center gap-3">
+                          {g.match.some((m) => isActive(m)) && <span className="h-2 w-2 rounded-full bg-accent" aria-hidden />}
+                          {t(g.label as never)}
+                        </span>
+                        <ChevronDown className={`h-5 w-5 transition-transform duration-300 ${open ? "rotate-180" : ""}`} aria-hidden />
+                      </button>
+                      <ul id={pid} hidden={!open} className="pb-4">
+                        {g.items.map((it) => (
+                          <li key={it.href}>
+                            <Link
+                              href={lp(it.href)}
+                              onClick={() => setMenuOpen(false)}
+                              tabIndex={menuOpen ? 0 : -1}
+                              className="flex min-h-11 items-center justify-between rounded-xl px-2 text-ui text-ink-700 hover:bg-surface hover:text-ink"
+                            >
+                              {menuLabel(it)}
+                              {it.count != null && <span className="text-label text-ink-600 tabular">{it.count}</span>}
+                            </Link>
+                          </li>
+                        ))}
+                      </ul>
+                    </li>
+                  );
+                })}
+                <li className="border-b border-line-soft">
+                  <Link
+                    href={lp("/contact")}
+                    onClick={() => setMenuOpen(false)}
+                    tabIndex={menuOpen ? 0 : -1}
+                    aria-current={isActive("/contact") ? "page" : undefined}
+                    className="flex items-center justify-between py-4 text-2xl font-semibold tracking-[-0.02em]"
+                  >
+                    {t("contact")}
+                    {isActive("/contact") && <span className="h-2 w-2 rounded-full bg-accent" aria-hidden />}
+                  </Link>
+                </li>
               </ul>
             </nav>
             <div className="flex flex-col gap-3 px-gutter pb-10 pt-8">
