@@ -1052,6 +1052,16 @@ function genericOnly(t?: ProductDetail): Partial<ProductDetail> | undefined {
 }
 const OUTDOOR_EXTRA_SPECS = new Set(["IP Koruma Sınıfı", "Işık Açısı", "Işık Kaynağı"]); // duy detailMap’te ("Duy")
 
+/**
+ * Özgün TR alt başlık / açıklama (docs/seo/rewrite-wave-*.md). Her dalda çeviriden önce uygulanır; EN / AR bu metinden
+ * çeviri belleğiyle üretilir.
+ */
+function applyCopy(detail: ProductDetail, key: string): void {
+  const copy = (productCopyTr as Record<string, { subtitle?: string; description?: string }>)[key];
+  if (copy?.subtitle) detail.subtitle = copy.subtitle;
+  if (copy?.description) detail.description = copy.description;
+}
+
 /** Label'a göre tekrarları kaldır (ilk geçen kalır) */
 function dedupeByLabel<T extends { label: string }>(items: T[]): T[] {
   if (!items?.length) return items ?? [];
@@ -1217,6 +1227,7 @@ export function getProductDetail(
     merged.features = dedupeByLabel(merged.features ?? []);
     merged.technicalSpecs = dedupeByLabel(merged.technicalSpecs ?? []);
 
+    applyCopy(merged, key);
     const loc = locale === "en" || locale === "ar" ? locale : undefined;
     if (loc) {
       const overrides = productDetailTranslations[loc][key];
@@ -1269,6 +1280,7 @@ export function getProductDetail(
     merged.features = dedupeByLabel(merged.features ?? []);
     merged.technicalSpecs = dedupeByLabel(merged.technicalSpecs ?? []);
 
+    applyCopy(merged, key);
     const loc = locale === "en" || locale === "ar" ? locale : undefined;
     if (loc) {
       const overrides = productDetailTranslations[loc][key];
@@ -1321,6 +1333,7 @@ export function getProductDetail(
     merged.features = dedupeByLabel(merged.features ?? []);
     merged.technicalSpecs = dedupeByLabel(merged.technicalSpecs ?? []);
 
+    applyCopy(merged, key);
     const loc = locale === "en" || locale === "ar" ? locale : undefined;
     if (loc) {
       const overrides = productDetailTranslations[loc][key];
@@ -1369,6 +1382,7 @@ export function getProductDetail(
         images: product.listImagePath ? [product.listImagePath] : undefined,
         bodyColorOptions: PENDANT_BODY_COLORS,
       };
+      applyCopy(merged, key);
       const loc = locale === "en" || locale === "ar" ? locale : undefined;
       if (loc) applyGlossaryToDetail(merged, loc);
       return merged;
@@ -1397,6 +1411,7 @@ export function getProductDetail(
         relatedIds,
         images: product.listImagePath ? [product.listImagePath] : undefined,
       };
+      applyCopy(merged, key);
       const loc = locale === "en" || locale === "ar" ? locale : undefined;
       if (loc) applyGlossaryToDetail(merged, loc);
       return merged;
@@ -1434,13 +1449,10 @@ export function getProductDetail(
     merged.name = (merged.name || "").replace(/\bMS\s*619\b/gi, modelFromSlug);
   }
   if (key === "magnet/mrm-300-60") merged.name = base?.name ?? "MAGNET SERİSİ MRM 300-60 MAGNET SARKIT";
-  // Özgün TR alt başlık / açıklama (docs/seo/rewrite-wave-1.md). EN / AR bu metinden çeviri belleğiyle üretilir.
-  const copy = (productCopyTr as Record<string, { subtitle?: string; description?: string }>)[key];
-  if (copy?.subtitle) merged.subtitle = copy.subtitle;
-  if (copy?.description) merged.description = copy.description;
   extractUsageAreasFromIndustrialDescription(merged);
   if (merged.categorySlug === "pendant") merged.bodyColorOptions = PENDANT_BODY_COLORS;
 
+  applyCopy(merged, key);
   const loc = locale === "en" || locale === "ar" ? locale : undefined;
   if (loc) {
     const overrides = productDetailTranslations[loc][key];
