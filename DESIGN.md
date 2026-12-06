@@ -74,6 +74,10 @@ typography:
     fontFamily: "Onest, system-ui, sans-serif"
     fontSize: "0.8125rem"
     fontWeight: 400
+  arabic:
+    fontFamily: "Plex Arabic, Onest, system-ui, sans-serif"
+    fontSize: "inherit"
+    fontWeight: 400
 rounded:
   tile: "22px"
   card: "28px"
@@ -227,6 +231,8 @@ Derinlik çerçeve-kart üst üste binmesiyle ve ışıkla kuruluyor.
 ### Navigation
 - Beyaz, 76 px sabit header. Ortada gri kapsül menü; hover'da beyaz hap, aktif sayfa beyaz hap + camgöbeği nokta.
 - Sağda "Ürün kodu ara" hapı (⌘K / Ctrl+K diyaloğu), dil seçici (TR / EN / AR) ve mürekkep "Teklif alın" (WhatsApp, sayfaya göre mesaj; Magnet).
+- **Mega menü** (Ürünler, Uygulamalarımız, Kurumsal; İletişim düz bağlantı): header altında tam genişlik beyaz panel (32 px köşe, `shadow-menu`). Solda liste (ürün sayılarıyla; 8'den fazlaysa yukarıdan aşağı iki sütun), sağda üzerine gelinen / odaklanan öğenin kesiti ya da fotoğrafı. Açılış: opaklık + 6 px, 220 ms. Hover (90 ms gecikme), tıklama, klavye (↓ açar, ↑ ↓ Home End gezinir, Esc kapatır ve odağı geri verir). Dokunmatikte ilk dokunuş açar. Veri `components/site/menu.ts`.
+- Mobilde gruplar akordeon.
 - Mobilde tam ekran menü: büyük başlıklar, teklif düğmesi, dil hapları. "İçeriğe geç" bağlantısı klavyede ilk odak.
 
 ### İç sayfa başlığı (PageHeader)
@@ -245,6 +251,11 @@ Derinlik çerçeve-kart üst üste binmesiyle ve ışıkla kuruluyor.
 
 ### Yazı kartı ve makale
 - Kart: 22 px görsel karo, tarih (`formatDate`, tek biçim; Arapçada Latin rakam), başlık. Makale: 68ch ölçü, 18 px / 1.75 gövde, giriş paragrafı Title lg.
+
+### Ana sayfa bölümleri (karşılaştırma, üretim, nedenler)
+- **Karşılaştırma:** iki hâlli fotoğraf, `clip-path` ile açılır; beyaz yuvarlak tutamak (`role="slider"`), üst köşelerde "Işık açık / kapalı" etiketleri, altında "Temsili karşılaştırma" notu.
+- **Üretim bandı (koyu):** ink zemin, sol metin + 2×2 teknik nokta (paper/20 üst çizgi), sağda üst üste binen fotoğraf + kesit karosu ve beyaz kod kartları (`shadow-float`). Rakam bandıyla art arda gelmez.
+- **Nedenler:** ikon kutusu yok; mürekkep üst çizgili 2×2 tipografik düzen, her maddede bir bağlantı. İddialar `data/claims.ts`'ten.
 
 ### Armatür noktası (Hotspot)
 - Proje fotoğrafının üstünde 16 px camgöbeği nokta + nabız; hover / odakta etiket (dokunmatikte daima açık).
