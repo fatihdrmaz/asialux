@@ -478,5 +478,58 @@
       "industrialLighting": "Industrial Light",
       "emergencyLighting": "Emergency Light"
     }
+  },
+  "care": {
+    "nav": "Installation, safety and warranty",
+    "title": "Installation, safety and warranty",
+    "metaTitle": "Installation, Safety and Warranty Terms",
+    "metaDescription": "Checks on delivery, installation and electrical safety, usage warnings and the 2-year warranty terms for Asialux luminaires.",
+    "lead": "What to check when you receive, install and use Asialux luminaires, and the warranty conditions. This information applies to all our product groups; product-specific technical values are on each product page.",
+    "sections": [
+      {
+        "title": "On delivery",
+        "items": [
+          "When you receive the product, check it for physical damage and make sure that all accessories that should come with it are complete. Ask the courier or warehouse to replace products damaged in transit.",
+          "Keep the original box or packaging, the accessories and the invoice, as they may be needed for service later.",
+          "Protect the barcode, model and serial number on the product: if they become unreadable or worn, the product is not covered by the warranty."
+        ]
+      },
+      {
+        "title": "Installation and electrical connection",
+        "items": [
+          "Electrical connections must be made only by qualified personnel, with the power switched off during installation.",
+          "Before installation, check that the cables and the outer surfaces of the product are intact. Do not use a product whose power cable is damaged; this can cause death, serious injury or property damage.",
+          "Make sure the luminaire is not supplied with a voltage higher than the operating voltage on its label. The seller cannot be held responsible for faults caused by such a mismatch, and these faults are not covered by the warranty.",
+          "The mains connection must be made with connection materials that comply with the electrical installation regulations of the country where the product is used.",
+          "Always insulate cable connection points with terminal blocks or insulating tape.",
+          "Use only the additional fittings specified by our company for installation.",
+          "Do not use in places with electrical leakage.",
+          "Do not use the product for purposes other than its intended use. The seller is not responsible for injury or damage resulting from improper use.",
+          "Do not modify, repair, adjust or otherwise physically interfere with the product: this can cause property damage and voids the product warranty."
+        ]
+      },
+      {
+        "title": "Use and care",
+        "items": [
+          "In case of a fault, contact our qualified authorised service. Do not let anyone other than our authorised technical service work on the product; otherwise the product is entirely excluded from the warranty.",
+          "If the external flexible cable or cord of the product is damaged, it must be replaced by an authorised person to avoid a hazard.",
+          "The surface of the product gets hot during operation: switch off the power and let it cool before touching. Do not look directly into the light while the product is on.",
+          "Do not clean the surface with flammable substances such as alcohol or petrol.",
+          "Store the product out of the reach of children and in its own box."
+        ]
+      },
+      {
+        "title": "Warranty terms",
+        "items": [
+          "The warranty period is 2 years and starts on the invoice date. All parts of the product are covered by the warranty.",
+          "If the product is found to be defective, the consumer has the right under Article 11 of Turkish Consumer Protection Law No. 6502 to request a) free repair or b) replacement with a new product if it cannot be repaired.",
+          "When the right to free repair is used, the seller must have the product repaired without charging for labour, replaced parts or anything else.",
+          "If the product fails within the warranty period, the time spent in repair is added to the warranty period; repair may not exceed 20 working days.",
+          "The warranty does not cover: faults caused by use contrary to the user manual; faults caused by electricity or by the user (such as power cuts, voltage fluctuations, fitting an accessory that does not belong to the product or not using mandatory accessories); interventions by anyone other than the authorised service; damage to the warranty label on products that have one; faults caused by breaks, scratches and similar damage to the outer surface; faults caused by use in dusty, damp, very hot or very cold environments; faults caused by natural disasters such as floods, fire, earthquakes or lightning."
+        ]
+      }
+    ],
+    "productSummary": "This product has a 2-year warranty from the invoice date. Electrical connection must be made only by qualified personnel, with the power switched off.",
+    "productLink": "All delivery, installation and usage warnings and the full warranty terms"
   }
 }

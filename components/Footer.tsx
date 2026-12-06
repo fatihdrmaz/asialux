@@ -19,6 +19,7 @@ export default function Footer() {
   const t = useTranslations("footer");
   const tn = useTranslations("nav");
   const tp = useTranslations("products");
+  const tc = useTranslations("care");
   const locale = useLocale();
   const lp = (p: string) => localePath(locale, p);
   // Bu sayfanın diğer dillerdeki karşılığı. Üst menüdeki dil seçici yalnız açılınca DOM'a girdiği için
@@ -74,6 +75,11 @@ export default function Footer() {
                   </Link>
                 </li>
               ))}
+              <li>
+                <Link href={lp("/installation-safety-warranty")} className={linkCls}>
+                  {tc("nav")}
+                </Link>
+              </li>
             </ul>
           </nav>
           <div>

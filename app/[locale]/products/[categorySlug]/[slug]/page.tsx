@@ -14,7 +14,6 @@ import { CONTACT } from "@/data/site";
 import { getKeySpecs, KEY_SPEC_LABEL } from "@/lib/specs";
 import ProductImageGallery from "@/components/ProductImageGallery";
 import ProductColorOptions from "@/components/ProductColorOptions";
-import ProductWarningsAccordion from "@/components/ProductWarningsAccordion";
 import SetWhatsAppProductMessage from "@/components/SetWhatsAppProductMessage";
 import JsonLd from "@/components/JsonLd";
 import { breadcrumbLd, displayCase, getAlternates, getBaseUrl, ORGANIZATION_ID, social } from "@/lib/seo";
@@ -79,6 +78,7 @@ export default async function ProductDetailPage({ params }: Props) {
   const t = await getTranslations("productDetail");
   const tn = await getTranslations("nav");
   const tp = await getTranslations("products");
+  const tc = await getTranslations("care");
 
   const detail = getProductDetail(categorySlug, slug, locale);
   const product = getProductById(categorySlug, slug);
@@ -397,24 +397,19 @@ export default async function ProductDetailPage({ params }: Props) {
       )}
 
       {hasWarnings && (
-        <section className="container-page py-section lg:py-20">
-          <div className="lg:ms-[calc(33.333%+1.17rem)]">
-            <ProductWarningsAccordion
-              mountingTitle={t("mountingWarnings")}
-              importantTitle={t("importantWarnings")}
-              warrantyTitle={t("warrantyTerms")}
-              mounting={
-                detail!.mountingSafetyWarnings?.length
-                  ? { intro: detail!.mountingSafetyWarnings[0], items: detail!.mountingSafetyWarnings.slice(1) }
-                  : undefined
-              }
-              important={detail!.importantWarnings?.length ? { items: detail!.importantWarnings } : undefined}
-              warranty={
-                detail!.warrantyTerms && detail!.warrantyTerms.items.length > 0
-                  ? { title: detail!.warrantyTerms.title, items: detail!.warrantyTerms.items }
-                  : undefined
-              }
-            />
+        <section className="container-page py-section lg:py-20" aria-labelledby="care-summary">
+          <div className="max-w-[60ch] lg:ms-[calc(33.333%+1.17rem)]">
+            <h2 id="care-summary" className="text-title-lg font-semibold">
+              {tc("title")}
+            </h2>
+            <p className="mt-3 text-pretty text-body text-ink-700">{tc("productSummary")}</p>
+            <Link
+              href={`${base}/installation-safety-warranty`}
+              className="group mt-4 inline-flex items-center gap-2 text-ui font-medium text-ink underline-offset-4 hover:underline"
+            >
+              {tc("productLink")}
+              <ArrowRight className={arrowCls} aria-hidden />
+            </Link>
           </div>
         </section>
       )}

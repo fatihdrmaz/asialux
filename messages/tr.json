@@ -478,5 +478,58 @@
       "industrialLighting": "Endüstriyel Aydınlatma",
       "emergencyLighting": "Acil Aydınlatma"
     }
+  },
+  "care": {
+    "nav": "Montaj, güvenlik ve garanti",
+    "title": "Montaj, güvenlik ve garanti",
+    "metaTitle": "Montaj, Güvenlik ve Garanti Şartları",
+    "metaDescription": "Asialux armatürlerinde teslim alma kontrolü, montaj ve elektrik güvenliği, kullanım uyarıları ve 2 yıllık garanti şartları.",
+    "lead": "Asialux armatürlerini teslim alırken, monte ederken ve kullanırken dikkat edilmesi gerekenler ile garanti koşulları. Bu bilgiler bütün ürün gruplarımız için geçerlidir; ürüne özgü teknik değerler ürün sayfasında yer alır.",
+    "sections": [
+      {
+        "title": "Teslim alırken",
+        "items": [
+          "Ürünü teslim alırken fiziksel bir hasar olup olmadığını ve ürünle birlikte gelmesi gereken aksesuarların eksiksiz olup olmadığını kontrol edin. Taşıma sırasında hasar görmüş ürünlerin değişimini kargo firmasından ya da ambardan isteyin.",
+          "İleride servis gerekebileceği için orijinal kutuyu ya da ambalajı, aksesuarları ve faturayı saklayın.",
+          "Ürün üzerindeki barkodu, model ve seri numarasını koruyun: bunlar okunamaz ya da yıpranmış hâle gelirse ürün garanti kapsamına girmez."
+        ]
+      },
+      {
+        "title": "Montaj ve elektrik bağlantısı",
+        "items": [
+          "Elektrik bağlantısını yalnızca uzman personel yapmalıdır; kurulum sırasında elektrik mutlaka kesik olmalıdır.",
+          "Montaja başlamadan önce kabloların ve ürünün dış yüzeylerinin sağlam olduğunu kontrol edin. Güç kablosu hasarlı bir ürünü kullanmayın; bu durum ölüme, ciddi yaralanmaya ya da maddi hasara yol açabilir.",
+          "Armatüre, etiketinde yazan çalışma geriliminden daha yüksek gerilim verilmediğinden emin olun. Uyumsuzluktan doğan arızalardan satıcı firma sorumlu tutulamaz ve bu arızalar garanti kapsamında değerlendirilmez.",
+          "Şebeke bağlantısı, ürünün kullanıldığı ülkenin elektrik tesisat yönetmeliğine uygun bağlantı malzemeleriyle yapılmalıdır.",
+          "Kablo bağlantı noktalarını bağlantı klemensi ya da eriyen bantla mutlaka yalıtın.",
+          "Montajda yalnızca firmamızın belirlediği ek aparatları kullanın.",
+          "Ürünü elektrik kaçağı bulunan bir ortamda çalıştırmayın.",
+          "Ürünü kullanım amacı dışında kullanmayın. Usulüne uygun olmayan kullanımdan doğabilecek yaralanma ya da hasarlardan satıcı firma sorumlu değildir.",
+          "Ürün üzerinde tadilat, tamir, ayar ya da başka bir fiziksel müdahale yapmayın: maddi hasara yol açabilir ve ürün garantisini geçersiz kılar."
+        ]
+      },
+      {
+        "title": "Kullanım ve bakım",
+        "items": [
+          "Bir arıza olduğunda uzman yetkili servisimize başvurun. Ürüne yetkili teknik servisimiz dışında kimsenin müdahale etmesine izin vermeyin; aksi hâlde ürün tümüyle garanti kapsamı dışında kalır.",
+          "Ürünün dışarıdaki bükülgen kablosu ya da kordonu hasar görürse, tehlike yaratmaması için yetkili bir kişi tarafından değiştirilmelidir.",
+          "Çalışırken ürünün yüzeyi ısınır: dokunmadan önce enerjiyi kesin ve soğumasını bekleyin. Çalışan ürünün ışığına doğrudan bakmayın.",
+          "Temizlik için alkol, benzin ya da benzeri yanıcı maddeler kullanmayın.",
+          "Ürünü çocukların erişemeyeceği bir yerde ve kendi kutusu içinde saklayın."
+        ]
+      },
+      {
+        "title": "Garanti şartları",
+        "items": [
+          "Garanti süresi 2 yıldır ve fatura tarihinde başlar. Ürünün bütün parçaları garanti kapsamındadır.",
+          "Ürünün ayıplı olduğu anlaşılırsa tüketici, 6502 sayılı Tüketicinin Korunması Hakkında Kanun'un 11. maddesine göre a) ücretsiz onarım isteme ya da b) onarım yapılamadığında ürünün yenisiyle değiştirilmesini isteme hakkına sahiptir.",
+          "Ücretsiz onarım hakkı kullanıldığında satıcı; işçilik, değiştirilen parça ya da başka bir ad altında hiçbir ücret istemeden onarımı yaptırmakla yükümlüdür.",
+          "Garanti süresi içinde arızalanan ürünün tamirde geçirdiği süre garanti süresine eklenir; tamir süresi 20 iş gününü aşamaz.",
+          "Garanti kapsamı dışında kalan durumlar: kullanma kılavuzuna aykırı kullanımdan doğan arızalar; elektrikten ve kullanıcıdan kaynaklanan arızalar (elektrik kesintisi, voltaj dalgalanması, ürüne ait olmayan bir aksesuarın takılması ya da kullanılması zorunlu aksesuarların kullanılmaması gibi); yetkili servis dışında yapılan müdahaleler; etiketli ürünlerde garanti etiketinin hasar görmesi; ürünün dış yüzeyindeki kırık, çizik ve benzeri nedenlerle oluşan arızalar; tozlu, nemli, aşırı sıcak ya da soğuk ortamda kullanımdan doğan arızalar; sel, yangın, deprem, yıldırım düşmesi gibi doğal afetlerin yol açtığı arızalar."
+        ]
+      }
+    ],
+    "productSummary": "Bu ürün fatura tarihinden itibaren 2 yıl garantilidir. Elektrik bağlantısı yalnızca uzman personel tarafından, enerji kesikken yapılmalıdır.",
+    "productLink": "Teslim alma, montaj, kullanım uyarıları ve garanti şartlarının tamamı"
   }
 }
