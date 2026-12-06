@@ -40,6 +40,15 @@ const LEGACY_PAGES = [
   ['/en/contact-us', '/en/contact'],
 ];
 
+/**
+ * Mükerrer katalog kayıtları kaldırıldı (sahip kararı 2026-12-06, docs/seo/data-fixes.md): tr / en / ar adresleri
+ * asıl ürüne kalıcı yönlenir.
+ */
+const DUPLICATE_PRODUCTS = [
+  ['/products/recessed/md-601-1-100', '/products/recessed/md-160-1-100'],
+  ['/products/industrial-lighting/mps-300-30', '/products/industrial-lighting/mp-300-30'],
+].flatMap(([from, to]) => ['', '/en', '/ar'].map((l) => [`${l}${from}`, `${l}${to}`]));
+
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   images: {
@@ -48,7 +57,7 @@ const nextConfig = {
     remotePatterns: [{ protocol: 'https', hostname: 'images.unsplash.com' }],
   },
   async redirects() {
-    return LEGACY_PAGES.map(([source, destination]) => ({ source, destination, statusCode: 301 }));
+    return [...LEGACY_PAGES, ...DUPLICATE_PRODUCTS].map(([source, destination]) => ({ source, destination, statusCode: 301 }));
   },
   /**
    * /downloads/* dosyaları katalog kaynağının PDF / ZIP'leri: içlerinde kaynak marka ve alan adı yazıyor ve aynı dosyalar
