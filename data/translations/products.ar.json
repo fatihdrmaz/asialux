@@ -14128,5 +14128,637 @@
   "codes": [
    "MO 120"
   ]
+ },
+ "Eta serisi {code}: polikarbon etanj armatür": {
+  "text": "{code} من سلسلة Eta: وحدة إضاءة مانعة لتسرب الماء من البولي كربونات",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MJ 100"
+  ]
+ },
+ "Seçenekler: gövde siyah, beyaz ya da RAL; ışık 2700, 3000, 4000 ya da 6500 K. Önerilen alanlar: fabrika, otopark, tünel, garaj, şantiye, depo ve nemli, tozlu dış ortamlar.": {
+  "text": "الخيارات: الهيكل الأسود أو الأبيض أو RAL؛ الضوء 2700 أو 3000 أو 4000 أو 6500 K. المجالات المقترحة: المصانع ومواقف السيارات والأنفاق والجراجات ومواقع البناء والمستودعات والمناطق الخارجية الرطبة والمغبرة.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MJ 100"
+  ]
+ },
+ "Alüminyum etanj armatür {code} (Eta serisi)": {
+  "text": "وحدة إضاءة مانعة لتسرب الماء من الألومنيوم {code} (سلسلة Eta)",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MJ 101"
+  ]
+ },
+ "{code}, fabrika, otopark, tünel, garaj, şantiye, depo ve nemli, tozlu dış ortamlar için bir alüminyum etanj armatür. Gövde rengi siyah, beyaz ya da RAL; renk sıcaklığı 2700, 3000, 4000 ya da 6500 K.": {
+  "text": "{code} وحدة إضاءة مانعة لتسرب الماء من الألومنيوم مخصصة للاستخدام في المصانع ومواقف السيارات والأنفاق والجراجات ومواقع البناء والمستودعات والمناطق الخارجية الرطبة والمغبرة. لون الهيكل: الأسود أو الأبيض أو RAL؛ درجة حرارة اللون 2700 أو 3000 أو 4000 أو 6500 K.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MJ 101"
+  ]
+ },
+ "Eta serisi {code}: polikarbon ekstrüzyon etanj armatür": {
+  "text": "{code} من سلسلة Eta: وحدة إضاءة مانعة لتسرب الماء من البولي كربونات المبثوق",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MJ 102"
+  ]
+ },
+ "2700, 3000, 4000 ya da 6500 K renk sıcaklıklarından biriyle ışık veren {code}, fabrika, otopark, tünel, garaj, şantiye, depo ve nemli, tozlu dış ortamlar için hazırlanmış bir polikarbon ekstrüzyon etanj armatür. Gövde siyah, beyaz ya da RAL olarak üretilir.": {
+  "text": "{code} وحدة إضاءة مانعة لتسرب الماء من البولي كربونات المبثوق مُعدّة للاستخدام في المصانع ومواقف السيارات والأنفاق والجراجات ومواقع البناء والمستودعات والمناطق الخارجية الرطبة والمغبرة وتعطي ضوءاً بإحدى الدرجات 2700 أو 3000 أو 4000 أو 6500 K. يُصنع الهيكل باللون الأسود أو الأبيض أو RAL.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MJ 102"
+  ]
+ },
+ "Eta {code} · alüminyum etanj armatür": {
+  "text": "Eta {code} · وحدة إضاءة مانعة لتسرب الماء من الألومنيوم",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MJ 103"
+  ]
+ },
+ "Fabrika, otopark, tünel, garaj, şantiye, depo ve nemli, tozlu dış ortamlar gibi alanlarda kullanılan alüminyum etanj armatür. 2700, 3000, 4000 ya da 6500 K renk sıcaklıklarıyla, siyah, beyaz ya da RAL gövdeyle sunulur.": {
+  "text": "وحدة إضاءة مانعة لتسرب الماء من الألومنيوم تُستخدم في مجالات مثل المصانع ومواقف السيارات والأنفاق والجراجات ومواقع البناء والمستودعات والمناطق الخارجية الرطبة والمغبرة. تُقدَّم بدرجات حرارة لون 2700 أو 3000 أو 4000 أو 6500 K وهيكل الأسود أو الأبيض أو RAL.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MJ 103"
+  ]
+ },
+ "Endi {code} · yüksek tavan armatürü": {
+  "text": "Endi {code} · وحدة إضاءة للأسقف العالية",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MJ 106"
+  ]
+ },
+ "Kullanım alanları: fabrika, otopark, tünel, garaj, şantiye, depo ve nemli, tozlu dış ortamlar. {code} için gövde rengi seçenekleri siyah, beyaz ya da RAL, ışık rengi seçenekleri 2700, 3000, 4000 ya da 6500 K.": {
+  "text": "مجالات الاستخدام: المصانع ومواقف السيارات والأنفاق والجراجات ومواقع البناء والمستودعات والمناطق الخارجية الرطبة والمغبرة. خيارات لون الهيكل لـ {code}: الأسود أو الأبيض أو RAL؛ وخيارات لون الضوء: 2700 أو 3000 أو 4000 أو 6500 K.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MJ 106"
+  ]
+ },
+ "Endi serisi {code}: yüksek tavan armatürü": {
+  "text": "{code} من سلسلة Endi: وحدة إضاءة للأسقف العالية",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MJ 107"
+  ]
+ },
+ "Gövde siyah, beyaz ya da RAL, ışık 2700, 3000, 4000 ya da 6500 K seçeneklidir. {code}, fabrika, otopark, tünel, garaj, şantiye, depo ve nemli, tozlu dış ortamlar uygulamalarına yöneliktir.": {
+  "text": "الهيكل الأسود أو الأبيض أو RAL، والضوء 2700 أو 3000 أو 4000 أو 6500 K. {code} موجّه لتطبيقات المصانع ومواقف السيارات والأنفاق والجراجات ومواقع البناء والمستودعات والمناطق الخارجية الرطبة والمغبرة.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MJ 111"
+  ]
+ },
+ "{code}, Belinda tasarımlı yüksek tavan armatürü": {
+  "text": "{code}، وحدة إضاءة للأسقف العالية بتصميم Belinda",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MJ 108"
+  ]
+ },
+ "{code}, fabrika, otopark, tünel, garaj, şantiye, depo ve nemli, tozlu dış ortamlar için bir yüksek tavan armatürü. Gövde rengi siyah, beyaz ya da RAL; renk sıcaklığı 2700, 3000, 4000 ya da 6500 K.": {
+  "text": "{code} وحدة إضاءة للأسقف العالية مخصصة للاستخدام في المصانع ومواقف السيارات والأنفاق والجراجات ومواقع البناء والمستودعات والمناطق الخارجية الرطبة والمغبرة. لون الهيكل: الأسود أو الأبيض أو RAL؛ درجة حرارة اللون 2700 أو 3000 أو 4000 أو 6500 K.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MJ 108"
+  ]
+ },
+ "Belinda serisi {code}: yüksek tavan armatürü": {
+  "text": "{code} من سلسلة Belinda: وحدة إضاءة للأسقف العالية",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MJ 109"
+  ]
+ },
+ "2700, 3000, 4000 ya da 6500 K renk sıcaklıklarından biriyle ışık veren {code}, fabrika, otopark, tünel, garaj, şantiye, depo ve nemli, tozlu dış ortamlar için hazırlanmış bir yüksek tavan armatürü. Gövde siyah, beyaz ya da RAL olarak üretilir.": {
+  "text": "{code} وحدة إضاءة للأسقف العالية مُعدّة للاستخدام في المصانع ومواقف السيارات والأنفاق والجراجات ومواقع البناء والمستودعات والمناطق الخارجية الرطبة والمغبرة وتعطي ضوءاً بإحدى الدرجات 2700 أو 3000 أو 4000 أو 6500 K. يُصنع الهيكل باللون الأسود أو الأبيض أو RAL.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MJ 109"
+  ]
+ },
+ "Ronda serisi {code}: yüksek tavan armatürü": {
+  "text": "{code} من سلسلة Ronda: وحدة إضاءة للأسقف العالية",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MJ 110"
+  ]
+ },
+ "Fabrika, otopark, tünel, garaj, şantiye, depo ve nemli, tozlu dış ortamlar gibi alanlarda kullanılan yüksek tavan armatürü. 2700, 3000, 4000 ya da 6500 K renk sıcaklıklarıyla, siyah, beyaz ya da RAL gövdeyle sunulur.": {
+  "text": "وحدة إضاءة للأسقف العالية تُستخدم في مجالات مثل المصانع ومواقف السيارات والأنفاق والجراجات ومواقع البناء والمستودعات والمناطق الخارجية الرطبة والمغبرة. تُقدَّم بدرجات حرارة لون 2700 أو 3000 أو 4000 أو 6500 K وهيكل الأسود أو الأبيض أو RAL.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MJ 110"
+  ]
+ },
+ "Yüksek tavan armatürü {code} (Ronda serisi)": {
+  "text": "وحدة إضاءة للأسقف العالية {code} (سلسلة Ronda)",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MJ 111"
+  ]
+ },
+ "{code}, LED Bar tasarımlı alüminyum LED bar": {
+  "text": "{code}، شريط LED من الألومنيوم بتصميم LED Bar",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MJL 100"
+  ]
+ },
+ "2700, 3000, 4000 ya da 6500 K renk sıcaklıklarından biriyle ışık veren {code}, fabrika, otopark, tünel, garaj, şantiye, depo ve nemli, tozlu dış ortamlar gibi alanlar için hazırlanmış bir alüminyum LED bar. Gövde siyah, beyaz ya da RAL olarak üretilir.": {
+  "text": "{code} شريط LED من الألومنيوم مُعدّة للاستخدام في المصانع ومواقف السيارات والأنفاق والجراجات ومواقع البناء والمستودعات والمناطق الخارجية الرطبة والمغبرة وما شابهها وتعطي ضوءاً بإحدى الدرجات 2700 أو 3000 أو 4000 أو 6500 K. يُصنع الهيكل باللون الأسود أو الأبيض أو RAL.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MJL 100"
+  ]
+ },
+ "{code} — LED Bar ailesinden alüminyum LED bar": {
+  "text": "{code} — شريط LED من الألومنيوم من عائلة LED Bar",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MJL 102"
+  ]
+ },
+ "Gövde siyah, beyaz ya da RAL, ışık 2700, 3000, 4000 ya da 6500 K seçeneklidir. {code}, fabrika, otopark, tünel, garaj, şantiye, depo ve nemli, tozlu dış ortamlar gibi alanlar uygulamalarına yöneliktir.": {
+  "text": "الهيكل الأسود أو الأبيض أو RAL، والضوء 2700 أو 3000 أو 4000 أو 6500 K. {code} موجّه لتطبيقات المصانع ومواقف السيارات والأنفاق والجراجات ومواقع البناء والمستودعات والمناطق الخارجية الرطبة والمغبرة وما شابهها.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MJL 101"
+  ]
+ },
+ "{code}, fabrika, otopark, tünel, garaj, şantiye, depo ve nemli, tozlu dış ortamlar gibi alanlar için bir alüminyum LED bar. Gövde rengi siyah, beyaz ya da RAL; renk sıcaklığı 2700, 3000, 4000 ya da 6500 K.": {
+  "text": "{code} شريط LED من الألومنيوم مخصصة للاستخدام في المصانع ومواقف السيارات والأنفاق والجراجات ومواقع البناء والمستودعات والمناطق الخارجية الرطبة والمغبرة وما شابهها. لون الهيكل: الأسود أو الأبيض أو RAL؛ درجة حرارة اللون 2700 أو 3000 أو 4000 أو 6500 K.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MJL 102"
+  ]
+ },
+ "{code} — Dosia ailesinden sıva üstü panel aydınlatma": {
+  "text": "{code} — لوحة إضاءة مثبتة على السطح من عائلة Dosia",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MJ 104-300"
+  ]
+ },
+ "{code}, dekorasyon, mağaza, süpermarket ve konut için bir sıva üstü panel aydınlatma. Gövde rengi siyah, beyaz ya da RAL; renk sıcaklığı 2700, 3000, 4000 ya da 6500 K.": {
+  "text": "{code} لوحة إضاءة مثبتة على السطح مخصصة للاستخدام في الديكور والمتاجر والسوبرماركت والمنازل. لون الهيكل: الأسود أو الأبيض أو RAL؛ درجة حرارة اللون 2700 أو 3000 أو 4000 أو 6500 K.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MJ 104-300"
+  ]
+ },
+ "Dosia {code} · clip-in panel aydınlatma": {
+  "text": "Dosia {code} · لوحة إضاءة كليب إن",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MJ 106-300"
+  ]
+ },
+ "Seçenekler: gövde siyah, beyaz ya da RAL; ışık 2700, 3000, 4000 ya da 6500 K. Önerilen alanlar: dekorasyon, mağaza, süpermarket ve konut.": {
+  "text": "الخيارات: الهيكل الأسود أو الأبيض أو RAL؛ الضوء 2700 أو 3000 أو 4000 أو 6500 K. المجالات المقترحة: الديكور والمتاجر والسوبرماركت والمنازل.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MJ 106-300"
+  ]
+ },
+ "Dosia serisi {code}: clip-in panel aydınlatma": {
+  "text": "{code} من سلسلة Dosia: لوحة إضاءة كليب إن",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MJ 106-600"
+  ]
+ },
+ "2700, 3000, 4000 ya da 6500 K renk sıcaklıklarından biriyle ışık veren {code}, dekorasyon, mağaza, süpermarket ve konut için hazırlanmış bir clip-in panel aydınlatma. Gövde siyah, beyaz ya da RAL olarak üretilir.": {
+  "text": "{code} لوحة إضاءة كليب إن مُعدّة للاستخدام في الديكور والمتاجر والسوبرماركت والمنازل وتعطي ضوءاً بإحدى الدرجات 2700 أو 3000 أو 4000 أو 6500 K. يُصنع الهيكل باللون الأسود أو الأبيض أو RAL.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MJ 106-600"
+  ]
+ },
+ "{code} — Dosia ailesinden sıva altı panel aydınlatma": {
+  "text": "{code} — لوحة إضاءة مدمجة من عائلة Dosia",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MP 300-30"
+  ]
+ },
+ "Kullanım alanları: dekorasyon, mağaza, süpermarket ve konut. {code} için gövde rengi seçenekleri siyah, beyaz ya da RAL, ışık rengi seçenekleri 2700, 3000, 4000 ya da 6500 K.": {
+  "text": "مجالات الاستخدام: الديكور والمتاجر والسوبرماركت والمنازل. خيارات لون الهيكل لـ {code}: الأسود أو الأبيض أو RAL؛ وخيارات لون الضوء: 2700 أو 3000 أو 4000 أو 6500 K.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MJ 104-600"
+  ]
+ },
+ "{code}, Dosia tasarımlı sıva altı panel aydınlatma": {
+  "text": "{code}، لوحة إضاءة مدمجة بتصميم Dosia",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MJ 105-600"
+  ]
+ },
+ "Gövde siyah, beyaz ya da RAL, ışık 2700, 3000, 4000 ya da 6500 K seçeneklidir. {code}, dekorasyon, mağaza, süpermarket ve konut uygulamalarına yöneliktir.": {
+  "text": "الهيكل الأسود أو الأبيض أو RAL، والضوء 2700 أو 3000 أو 4000 أو 6500 K. {code} موجّه لتطبيقات الديكور والمتاجر والسوبرماركت والمنازل.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MJ 105-600"
+  ]
+ },
+ "Sıva altı panel aydınlatma {code} (Dosia serisi)": {
+  "text": "لوحة إضاءة مدمجة {code} (سلسلة Dosia)",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MJ 105-300"
+  ]
+ },
+ "Dekorasyon, mağaza, süpermarket ve konut gibi alanlarda kullanılan sıva altı panel aydınlatma. 2700, 3000, 4000 ya da 6500 K renk sıcaklıklarıyla, siyah, beyaz ya da RAL gövdeyle sunulur.": {
+  "text": "لوحة إضاءة مدمجة تُستخدم في مجالات مثل الديكور والمتاجر والسوبرماركت والمنازل. تُقدَّم بدرجات حرارة لون 2700 أو 3000 أو 4000 أو 6500 K وهيكل الأسود أو الأبيض أو RAL.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MJ 105-300"
+  ]
+ },
+ "Sıva üstü panel aydınlatma {code} (Dosia serisi)": {
+  "text": "لوحة إضاءة مثبتة على السطح {code} (سلسلة Dosia)",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MJ 104-600"
+  ]
+ },
+ "Sağ ok işaretli sıva üstü acil aydınlatma ve yönlendirme armatürü {code} (Yamas)": {
+  "text": "وحدة إضاءة طوارئ وإرشاد مثبتة على السطح {code} (Yamas) بإشارة سهم إلى اليمين",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MX 100"
+  ]
+ },
+ "{code} sıva üstü uygulanan bir acil aydınlatma ve yönlendirme armatürüdür. Pilleri sürekli şarj yöntemiyle dolu ve hazır bekleyen armatür, bataryasını ve güç kaynağını kendi içinde barındırır. Ekonomik ve standartlara uygun bir işaretleme çözümüdür; tavan montajı ve sıva altı uygulama mümkündür. Plastik parçaların tamamı gerekli alev almazlık koşullarına uygundur.": {
+  "text": "{code} وحدة إضاءة طوارئ وإرشاد مثبتة على السطح. تبقى بطارياتها ممتلئة وجاهزة بفضل الشحن المستمر، وتضم الوحدة بطاريتها ومزود طاقتها بداخلها. إنها حل لافتات اقتصادي ومطابق للمعايير؛ ويمكن تركيبها على السقف أو بشكل مدمج. جميع الأجزاء البلاستيكية مطابقة لشروط مقاومة الاشتعال المطلوبة.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MX 100"
+  ]
+ },
+ "Sol ok işaretli sıva üstü acil aydınlatma ve yönlendirme armatürü {code} (Yamas)": {
+  "text": "وحدة إضاءة طوارئ وإرشاد مثبتة على السطح {code} (Yamas) بإشارة سهم إلى اليسار",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MX 101"
+  ]
+ },
+ "{code} sıva üstü uygulanan bir acil aydınlatma ve yönlendirme armatürüdür. Ekonomik ve standartlara uygun bir işaretleme çözümüdür; tavan montajı ve sıva altı uygulama mümkündür. Bataryası ve güç kaynağı gövdesinin içinde olan bağımsız bir armatürdür; sürekli (continuous) şarj yöntemiyle pillerini her an dolu ve hazır tutar. Plastik parçaların tamamı gerekli alev almazlık koşullarına uygundur.": {
+  "text": "{code} وحدة إضاءة طوارئ وإرشاد مثبتة على السطح. إنها حل لافتات اقتصادي ومطابق للمعايير؛ ويمكن تركيبها على السقف أو بشكل مدمج. وحدة مستقلة تضم البطارية ومزود الطاقة داخل الهيكل؛ وتحافظ طريقة الشحن المستمر على البطاريات ممتلئة وجاهزة دائماً. جميع الأجزاء البلاستيكية مطابقة لشروط مقاومة الاشتعال المطلوبة.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MX 101"
+  ]
+ },
+ "{code} — sıva üstü acil yönlendirme armatürü (Yamas) · yukarı ok": {
+  "text": "{code} — وحدة إرشاد طوارئ مثبتة على السطح (Yamas) · سهم إلى الأعلى",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MX 102"
+  ]
+ },
+ "{code} sıva üstü uygulanan bir acil aydınlatma ve yönlendirme armatürüdür. Bataryası ve güç kaynağı gövdesinin içinde olan bağımsız bir armatürdür; sürekli (continuous) şarj yöntemiyle pillerini her an dolu ve hazır tutar. Standartlara uygun, ekonomik işaretleme hedefiyle tasarlanan armatür tavan montajında ve sıva altı uygulamalarda kullanılabilir. Tüm plastik ekipmanı gerekli alev almazlık koşullarını sağlar.": {
+  "text": "{code} وحدة إضاءة طوارئ وإرشاد مثبتة على السطح. وحدة مستقلة تضم البطارية ومزود الطاقة داخل الهيكل؛ وتحافظ طريقة الشحن المستمر على البطاريات ممتلئة وجاهزة دائماً. صُممت لتوفير لافتات اقتصادية مطابقة للمعايير، ويمكن استخدامها للتركيب على السقف وفي التطبيقات المدمجة. تستوفي جميع المكونات البلاستيكية شروط مقاومة الاشتعال المطلوبة.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MX 102"
+  ]
+ },
+ "{code} — sıva üstü acil yönlendirme armatürü (Yamas) · aşağı ok": {
+  "text": "{code} — وحدة إرشاد طوارئ مثبتة على السطح (Yamas) · سهم إلى الأسفل",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MX 103"
+  ]
+ },
+ "{code} sıva üstü uygulanan bir acil aydınlatma ve yönlendirme armatürüdür. Batarya ve güç kaynağını içeren bağımsız yapısı, sürekli şarjla pillerin her zaman hazır kalmasını sağlar. Ekonomik ve standartlara uygun bir işaretleme çözümüdür; tavan montajı ve sıva altı uygulama mümkündür. Kullanılan plastik ekipman, gereken alev almazlık koşullarını karşılar.": {
+  "text": "{code} وحدة إضاءة طوارئ وإرشاد مثبتة على السطح. يضمن تصميمها المستقل المزود بالبطارية ومزود الطاقة، مع الشحن المستمر، أن تبقى البطاريات جاهزة دائماً. إنها حل لافتات اقتصادي ومطابق للمعايير؛ ويمكن تركيبها على السقف أو بشكل مدمج. تلبي المكونات البلاستيكية المستخدمة متطلبات مقاومة الاشتعال اللازمة.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MX 103"
+  ]
+ },
+ "EXIT / ÇIKIŞ işaretli sıva üstü acil aydınlatma ve yönlendirme armatürü {code} (Yamas)": {
+  "text": "وحدة إضاءة طوارئ وإرشاد مثبتة على السطح {code} (Yamas) بإشارة EXIT ثنائية اللغة",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MX 104"
+  ]
+ },
+ "{code} sıva üstü uygulanan bir acil aydınlatma ve yönlendirme armatürüdür. Batarya ve güç kaynağını içeren bağımsız yapısı, sürekli şarjla pillerin her zaman hazır kalmasını sağlar. Tavana monte edilebilen ve sıva altı uygulanabilen armatür, standartlara uygun ve ekonomik işaretleme için tasarlandı. Tüm plastik ekipmanı gerekli alev almazlık koşullarını sağlar.": {
+  "text": "{code} وحدة إضاءة طوارئ وإرشاد مثبتة على السطح. يضمن تصميمها المستقل المزود بالبطارية ومزود الطاقة، مع الشحن المستمر، أن تبقى البطاريات جاهزة دائماً. صُممت الوحدة القابلة للتركيب على السقف أو بشكل مدمج لتوفير لافتات اقتصادية مطابقة للمعايير. تستوفي جميع المكونات البلاستيكية شروط مقاومة الاشتعال المطلوبة.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MX 104"
+  ]
+ },
+ "{code} — sıva üstü acil yönlendirme armatürü (Yamas) · EXIT": {
+  "text": "{code} — وحدة إرشاد طوارئ مثبتة على السطح (Yamas) · EXIT",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MX 105"
+  ]
+ },
+ "{code} sıva üstü uygulanan bir acil aydınlatma ve yönlendirme armatürüdür. Tüm plastik ekipmanı gerekli alev almazlık koşullarını sağlar. Batarya ve güç kaynağını içeren bağımsız yapısı, sürekli şarjla pillerin her zaman hazır kalmasını sağlar. Standartlara uygun, ekonomik işaretleme hedefiyle tasarlanan armatür tavan montajında ve sıva altı uygulamalarda kullanılabilir.": {
+  "text": "{code} وحدة إضاءة طوارئ وإرشاد مثبتة على السطح. تستوفي جميع المكونات البلاستيكية شروط مقاومة الاشتعال المطلوبة. يضمن تصميمها المستقل المزود بالبطارية ومزود الطاقة، مع الشحن المستمر، أن تبقى البطاريات جاهزة دائماً. صُممت لتوفير لافتات اقتصادية مطابقة للمعايير، ويمكن استخدامها للتركيب على السقف وفي التطبيقات المدمجة.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MX 105"
+  ]
+ },
+ "Yamas serisi {code}: sıva üstü acil aydınlatma ve yönlendirme armatürü, yangın çıkışı işaretli": {
+  "text": "{code} من سلسلة Yamas: وحدة إضاءة طوارئ وإرشاد مثبتة على السطح بإشارة مخرج الحريق",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MX 106"
+  ]
+ },
+ "{code} sıva üstü uygulanan bir acil aydınlatma ve yönlendirme armatürüdür. Standartlara uygun, ekonomik işaretleme hedefiyle tasarlanan armatür tavan montajında ve sıva altı uygulamalarda kullanılabilir. Pilleri sürekli şarj yöntemiyle dolu ve hazır bekleyen armatür, bataryasını ve güç kaynağını kendi içinde barındırır. Kullanılan plastik ekipman, gereken alev almazlık koşullarını karşılar.": {
+  "text": "{code} وحدة إضاءة طوارئ وإرشاد مثبتة على السطح. صُممت لتوفير لافتات اقتصادية مطابقة للمعايير، ويمكن استخدامها للتركيب على السقف وفي التطبيقات المدمجة. تبقى بطارياتها ممتلئة وجاهزة بفضل الشحن المستمر، وتضم الوحدة بطاريتها ومزود طاقتها بداخلها. تلبي المكونات البلاستيكية المستخدمة متطلبات مقاومة الاشتعال اللازمة.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MX 106"
+  ]
+ },
+ "{code} — sarkıt acil yönlendirme armatürü (Yamas) · sağ ok": {
+  "text": "{code} — وحدة إرشاد طوارئ معلّقة (Yamas) · سهم إلى اليمين",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MX 200"
+  ]
+ },
+ "{code} sarkıt uygulanan bir acil aydınlatma ve yönlendirme armatürüdür. Kullanılan plastik ekipman, gereken alev almazlık koşullarını karşılar. Bataryası ve güç kaynağı gövdesinin içinde olan bağımsız bir armatürdür; sürekli (continuous) şarj yöntemiyle pillerini her an dolu ve hazır tutar. Tavana monte edilebilen ve sıva altı uygulanabilen armatür, standartlara uygun ve ekonomik işaretleme için tasarlandı.": {
+  "text": "{code} وحدة إضاءة طوارئ وإرشاد معلّقة. تلبي المكونات البلاستيكية المستخدمة متطلبات مقاومة الاشتعال اللازمة. وحدة مستقلة تضم البطارية ومزود الطاقة داخل الهيكل؛ وتحافظ طريقة الشحن المستمر على البطاريات ممتلئة وجاهزة دائماً. صُممت الوحدة القابلة للتركيب على السقف أو بشكل مدمج لتوفير لافتات اقتصادية مطابقة للمعايير.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MX 200"
+  ]
+ },
+ "Yamas serisi {code}: sarkıt acil aydınlatma ve yönlendirme armatürü, sol ok işaretli": {
+  "text": "{code} من سلسلة Yamas: وحدة إضاءة طوارئ وإرشاد معلّقة بإشارة سهم إلى اليسار",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MX 201"
+  ]
+ },
+ "{code} sarkıt uygulanan bir acil aydınlatma ve yönlendirme armatürüdür. Tavana monte edilebilen ve sıva altı uygulanabilen armatür, standartlara uygun ve ekonomik işaretleme için tasarlandı. Pilleri sürekli şarj yöntemiyle dolu ve hazır bekleyen armatür, bataryasını ve güç kaynağını kendi içinde barındırır. Kullanılan plastik ekipman, gereken alev almazlık koşullarını karşılar.": {
+  "text": "{code} وحدة إضاءة طوارئ وإرشاد معلّقة. صُممت الوحدة القابلة للتركيب على السقف أو بشكل مدمج لتوفير لافتات اقتصادية مطابقة للمعايير. تبقى بطارياتها ممتلئة وجاهزة بفضل الشحن المستمر، وتضم الوحدة بطاريتها ومزود طاقتها بداخلها. تلبي المكونات البلاستيكية المستخدمة متطلبات مقاومة الاشتعال اللازمة.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MX 201"
+  ]
+ },
+ "Yamas serisi {code}: sarkıt acil aydınlatma ve yönlendirme armatürü, yukarı ok işaretli": {
+  "text": "{code} من سلسلة Yamas: وحدة إضاءة طوارئ وإرشاد معلّقة بإشارة سهم إلى الأعلى",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MX 202"
+  ]
+ },
+ "{code} sarkıt uygulanan bir acil aydınlatma ve yönlendirme armatürüdür. Ekonomik ve standartlara uygun bir işaretleme çözümüdür; tavan montajı ve sıva altı uygulama mümkündür. Batarya ve güç kaynağını içeren bağımsız yapısı, sürekli şarjla pillerin her zaman hazır kalmasını sağlar. Plastik parçaların tamamı gerekli alev almazlık koşullarına uygundur.": {
+  "text": "{code} وحدة إضاءة طوارئ وإرشاد معلّقة. إنها حل لافتات اقتصادي ومطابق للمعايير؛ ويمكن تركيبها على السقف أو بشكل مدمج. يضمن تصميمها المستقل المزود بالبطارية ومزود الطاقة، مع الشحن المستمر، أن تبقى البطاريات جاهزة دائماً. جميع الأجزاء البلاستيكية مطابقة لشروط مقاومة الاشتعال المطلوبة.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MX 202"
+  ]
+ },
+ "{code} — sarkıt acil yönlendirme armatürü (Yamas) · aşağı ok": {
+  "text": "{code} — وحدة إرشاد طوارئ معلّقة (Yamas) · سهم إلى الأسفل",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MX 203"
+  ]
+ },
+ "{code} sarkıt uygulanan bir acil aydınlatma ve yönlendirme armatürüdür. Ekonomik ve standartlara uygun bir işaretleme çözümüdür; tavan montajı ve sıva altı uygulama mümkündür. Pilleri sürekli şarj yöntemiyle dolu ve hazır bekleyen armatür, bataryasını ve güç kaynağını kendi içinde barındırır. Kullanılan plastik ekipman, gereken alev almazlık koşullarını karşılar.": {
+  "text": "{code} وحدة إضاءة طوارئ وإرشاد معلّقة. إنها حل لافتات اقتصادي ومطابق للمعايير؛ ويمكن تركيبها على السقف أو بشكل مدمج. تبقى بطارياتها ممتلئة وجاهزة بفضل الشحن المستمر، وتضم الوحدة بطاريتها ومزود طاقتها بداخلها. تلبي المكونات البلاستيكية المستخدمة متطلبات مقاومة الاشتعال اللازمة.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MX 203"
+  ]
+ },
+ "{code} — sarkıt acil yönlendirme armatürü (Yamas) · EXIT / ÇIKIŞ": {
+  "text": "{code} — وحدة إرشاد طوارئ معلّقة (Yamas) · EXIT ثنائية اللغة",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MX 204"
+  ]
+ },
+ "{code} sarkıt uygulanan bir acil aydınlatma ve yönlendirme armatürüdür. Pilleri sürekli şarj yöntemiyle dolu ve hazır bekleyen armatür, bataryasını ve güç kaynağını kendi içinde barındırır. Standartlara uygun, ekonomik işaretleme hedefiyle tasarlanan armatür tavan montajında ve sıva altı uygulamalarda kullanılabilir. Plastik parçaların tamamı gerekli alev almazlık koşullarına uygundur.": {
+  "text": "{code} وحدة إضاءة طوارئ وإرشاد معلّقة. تبقى بطارياتها ممتلئة وجاهزة بفضل الشحن المستمر، وتضم الوحدة بطاريتها ومزود طاقتها بداخلها. صُممت لتوفير لافتات اقتصادية مطابقة للمعايير، ويمكن استخدامها للتركيب على السقف وفي التطبيقات المدمجة. جميع الأجزاء البلاستيكية مطابقة لشروط مقاومة الاشتعال المطلوبة.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MX 204"
+  ]
+ },
+ "{code} — sarkıt acil yönlendirme armatürü (Yamas) · EXIT": {
+  "text": "{code} — وحدة إرشاد طوارئ معلّقة (Yamas) · EXIT",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MX 205"
+  ]
+ },
+ "{code} sarkıt uygulanan bir acil aydınlatma ve yönlendirme armatürüdür. Tavana monte edilebilen ve sıva altı uygulanabilen armatür, standartlara uygun ve ekonomik işaretleme için tasarlandı. Batarya ve güç kaynağını içeren bağımsız yapısı, sürekli şarjla pillerin her zaman hazır kalmasını sağlar. Plastik parçaların tamamı gerekli alev almazlık koşullarına uygundur.": {
+  "text": "{code} وحدة إضاءة طوارئ وإرشاد معلّقة. صُممت الوحدة القابلة للتركيب على السقف أو بشكل مدمج لتوفير لافتات اقتصادية مطابقة للمعايير. يضمن تصميمها المستقل المزود بالبطارية ومزود الطاقة، مع الشحن المستمر، أن تبقى البطاريات جاهزة دائماً. جميع الأجزاء البلاستيكية مطابقة لشروط مقاومة الاشتعال المطلوبة.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MX 205"
+  ]
+ },
+ "Yamas serisi {code}: sarkıt acil aydınlatma ve yönlendirme armatürü, yangın çıkışı işaretli": {
+  "text": "{code} من سلسلة Yamas: وحدة إضاءة طوارئ وإرشاد معلّقة بإشارة مخرج الحريق",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MX 206"
+  ]
+ },
+ "{code} sarkıt uygulanan bir acil aydınlatma ve yönlendirme armatürüdür. Standartlara uygun, ekonomik işaretleme hedefiyle tasarlanan armatür tavan montajında ve sıva altı uygulamalarda kullanılabilir. Batarya ve güç kaynağını içeren bağımsız yapısı, sürekli şarjla pillerin her zaman hazır kalmasını sağlar. Plastik parçaların tamamı gerekli alev almazlık koşullarına uygundur.": {
+  "text": "{code} وحدة إضاءة طوارئ وإرشاد معلّقة. صُممت لتوفير لافتات اقتصادية مطابقة للمعايير، ويمكن استخدامها للتركيب على السقف وفي التطبيقات المدمجة. يضمن تصميمها المستقل المزود بالبطارية ومزود الطاقة، مع الشحن المستمر، أن تبقى البطاريات جاهزة دائماً. جميع الأجزاء البلاستيكية مطابقة لشروط مقاومة الاشتعال المطلوبة.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MX 206"
+  ]
+ },
+ "{code} — sıva altı acil yönlendirme armatürü (Yamas) · sağ ok": {
+  "text": "{code} — وحدة إرشاد طوارئ مدمجة (Yamas) · سهم إلى اليمين",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MX 300"
+  ]
+ },
+ "{code} sıva altı uygulanan bir acil aydınlatma ve yönlendirme armatürüdür. Pilleri sürekli şarj yöntemiyle dolu ve hazır bekleyen armatür, bataryasını ve güç kaynağını kendi içinde barındırır. Tavana monte edilebilen ve sıva altı uygulanabilen armatür, standartlara uygun ve ekonomik işaretleme için tasarlandı. Plastik parçaların tamamı gerekli alev almazlık koşullarına uygundur.": {
+  "text": "{code} وحدة إضاءة طوارئ وإرشاد مدمجة. تبقى بطارياتها ممتلئة وجاهزة بفضل الشحن المستمر، وتضم الوحدة بطاريتها ومزود طاقتها بداخلها. صُممت الوحدة القابلة للتركيب على السقف أو بشكل مدمج لتوفير لافتات اقتصادية مطابقة للمعايير. جميع الأجزاء البلاستيكية مطابقة لشروط مقاومة الاشتعال المطلوبة.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MX 300"
+  ]
+ },
+ "{code} — sıva altı acil yönlendirme armatürü (Yamas) · sol ok": {
+  "text": "{code} — وحدة إرشاد طوارئ مدمجة (Yamas) · سهم إلى اليسار",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MX 301"
+  ]
+ },
+ "{code} sıva altı uygulanan bir acil aydınlatma ve yönlendirme armatürüdür. Bataryası ve güç kaynağı gövdesinin içinde olan bağımsız bir armatürdür; sürekli (continuous) şarj yöntemiyle pillerini her an dolu ve hazır tutar. Ekonomik ve standartlara uygun bir işaretleme çözümüdür; tavan montajı ve sıva altı uygulama mümkündür. Kullanılan plastik ekipman, gereken alev almazlık koşullarını karşılar.": {
+  "text": "{code} وحدة إضاءة طوارئ وإرشاد مدمجة. وحدة مستقلة تضم البطارية ومزود الطاقة داخل الهيكل؛ وتحافظ طريقة الشحن المستمر على البطاريات ممتلئة وجاهزة دائماً. إنها حل لافتات اقتصادي ومطابق للمعايير؛ ويمكن تركيبها على السقف أو بشكل مدمج. تلبي المكونات البلاستيكية المستخدمة متطلبات مقاومة الاشتعال اللازمة.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MX 301"
+  ]
+ },
+ "Yukarı ok işaretli sıva altı acil aydınlatma ve yönlendirme armatürü {code} (Yamas)": {
+  "text": "وحدة إضاءة طوارئ وإرشاد مدمجة {code} (Yamas) بإشارة سهم إلى الأعلى",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MX 302"
+  ]
+ },
+ "{code} sıva altı uygulanan bir acil aydınlatma ve yönlendirme armatürüdür. Tüm plastik ekipmanı gerekli alev almazlık koşullarını sağlar. Batarya ve güç kaynağını içeren bağımsız yapısı, sürekli şarjla pillerin her zaman hazır kalmasını sağlar. Ekonomik ve standartlara uygun bir işaretleme çözümüdür; tavan montajı ve sıva altı uygulama mümkündür.": {
+  "text": "{code} وحدة إضاءة طوارئ وإرشاد مدمجة. تستوفي جميع المكونات البلاستيكية شروط مقاومة الاشتعال المطلوبة. يضمن تصميمها المستقل المزود بالبطارية ومزود الطاقة، مع الشحن المستمر، أن تبقى البطاريات جاهزة دائماً. إنها حل لافتات اقتصادي ومطابق للمعايير؛ ويمكن تركيبها على السقف أو بشكل مدمج.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MX 302"
+  ]
+ },
+ "Aşağı ok işaretli sıva altı acil aydınlatma ve yönlendirme armatürü {code} (Yamas)": {
+  "text": "وحدة إضاءة طوارئ وإرشاد مدمجة {code} (Yamas) بإشارة سهم إلى الأسفل",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MX 303"
+  ]
+ },
+ "{code} sıva altı uygulanan bir acil aydınlatma ve yönlendirme armatürüdür. Tavana monte edilebilen ve sıva altı uygulanabilen armatür, standartlara uygun ve ekonomik işaretleme için tasarlandı. Bataryası ve güç kaynağı gövdesinin içinde olan bağımsız bir armatürdür; sürekli (continuous) şarj yöntemiyle pillerini her an dolu ve hazır tutar. Plastik parçaların tamamı gerekli alev almazlık koşullarına uygundur.": {
+  "text": "{code} وحدة إضاءة طوارئ وإرشاد مدمجة. صُممت الوحدة القابلة للتركيب على السقف أو بشكل مدمج لتوفير لافتات اقتصادية مطابقة للمعايير. وحدة مستقلة تضم البطارية ومزود الطاقة داخل الهيكل؛ وتحافظ طريقة الشحن المستمر على البطاريات ممتلئة وجاهزة دائماً. جميع الأجزاء البلاستيكية مطابقة لشروط مقاومة الاشتعال المطلوبة.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MX 303"
+  ]
+ },
+ "EXIT / ÇIKIŞ işaretli sıva altı acil aydınlatma ve yönlendirme armatürü {code} (Yamas)": {
+  "text": "وحدة إضاءة طوارئ وإرشاد مدمجة {code} (Yamas) بإشارة EXIT ثنائية اللغة",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MX 304"
+  ]
+ },
+ "{code} sıva altı uygulanan bir acil aydınlatma ve yönlendirme armatürüdür. Kullanılan plastik ekipman, gereken alev almazlık koşullarını karşılar. Batarya ve güç kaynağını içeren bağımsız yapısı, sürekli şarjla pillerin her zaman hazır kalmasını sağlar. Standartlara uygun, ekonomik işaretleme hedefiyle tasarlanan armatür tavan montajında ve sıva altı uygulamalarda kullanılabilir.": {
+  "text": "{code} وحدة إضاءة طوارئ وإرشاد مدمجة. تلبي المكونات البلاستيكية المستخدمة متطلبات مقاومة الاشتعال اللازمة. يضمن تصميمها المستقل المزود بالبطارية ومزود الطاقة، مع الشحن المستمر، أن تبقى البطاريات جاهزة دائماً. صُممت لتوفير لافتات اقتصادية مطابقة للمعايير، ويمكن استخدامها للتركيب على السقف وفي التطبيقات المدمجة.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MX 304"
+  ]
+ },
+ "EXIT işaretli sıva altı acil aydınlatma ve yönlendirme armatürü {code} (Yamas)": {
+  "text": "وحدة إضاءة طوارئ وإرشاد مدمجة {code} (Yamas) بإشارة EXIT",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MX 305"
+  ]
+ },
+ "{code} sıva altı uygulanan bir acil aydınlatma ve yönlendirme armatürüdür. Standartlara uygun, ekonomik işaretleme hedefiyle tasarlanan armatür tavan montajında ve sıva altı uygulamalarda kullanılabilir. Bataryası ve güç kaynağı gövdesinin içinde olan bağımsız bir armatürdür; sürekli (continuous) şarj yöntemiyle pillerini her an dolu ve hazır tutar. Kullanılan plastik ekipman, gereken alev almazlık koşullarını karşılar.": {
+  "text": "{code} وحدة إضاءة طوارئ وإرشاد مدمجة. صُممت لتوفير لافتات اقتصادية مطابقة للمعايير، ويمكن استخدامها للتركيب على السقف وفي التطبيقات المدمجة. وحدة مستقلة تضم البطارية ومزود الطاقة داخل الهيكل؛ وتحافظ طريقة الشحن المستمر على البطاريات ممتلئة وجاهزة دائماً. تلبي المكونات البلاستيكية المستخدمة متطلبات مقاومة الاشتعال اللازمة.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MX 305"
+  ]
+ },
+ "{code} — sıva altı acil yönlendirme armatürü (Yamas)": {
+  "text": "{code} — وحدة إرشاد طوارئ مدمجة (Yamas)",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MX 306"
+  ]
+ },
+ "{code} sıva altı uygulanan bir acil aydınlatma ve yönlendirme armatürüdür. Kullanılan plastik ekipman, gereken alev almazlık koşullarını karşılar. Batarya ve güç kaynağını içeren bağımsız yapısı, sürekli şarjla pillerin her zaman hazır kalmasını sağlar. Tavana monte edilebilen ve sıva altı uygulanabilen armatür, standartlara uygun ve ekonomik işaretleme için tasarlandı.": {
+  "text": "{code} وحدة إضاءة طوارئ وإرشاد مدمجة. تلبي المكونات البلاستيكية المستخدمة متطلبات مقاومة الاشتعال اللازمة. يضمن تصميمها المستقل المزود بالبطارية ومزود الطاقة، مع الشحن المستمر، أن تبقى البطاريات جاهزة دائماً. صُممت الوحدة القابلة للتركيب على السقف أو بشكل مدمج لتوفير لافتات اقتصادية مطابقة للمعايير.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MX 306"
+  ]
  }
 }
