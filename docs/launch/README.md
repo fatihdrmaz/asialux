@@ -13,17 +13,18 @@ Akış: form (istemci doğrulaması) → reCAPTCHA v3 token (`contact_form`) →
 şirkete e-posta (Yanıtla = gönderen) → gönderene otomatik yanıt (dilinde; başarısızsa yalnız kayda düşer).
 reCAPTCHA betiği artık yalnız `/contact` sayfasında yükleniyor.
 
-| Ortam değişkeni | Gerekli | Production'da |
-| --- | --- | --- |
-| `SMTP_HOST`, `SMTP_USER`, `SMTP_PASS` | evet | **tanımlı** (canlı API, boş istekte "SMTP ayarları eksik" yerine doğrulama hatası döndü; e-posta gönderilmedi) |
-| `SMTP_PORT` | hayır (587) | CLI ile doğrulanamadı |
-| `CONTACT_EMAIL` | hayır (yoksa `SMTP_USER`) | CLI ile doğrulanamadı |
-| `NEXT_PUBLIC_RECAPTCHA_SITE_KEY` | evet | **tanımlı** (canlı JS paketinde site anahtarı var) |
-| `RECAPTCHA_SECRET_KEY` | evet | CLI ile doğrulanamadı (yoksa sunucu doğrulamayı atlar, form yine çalışır) |
-| `NEXT_PUBLIC_SITE_URL` | önerilir | **tanımlı** (canonical `https://www.asialux.com.tr`) |
-| `DOCUMENT_ORIGIN` | hayır | indirme dosyaları için; yoksa varsayılan kaynak |
+Sahip Vercel panelinden doğruladı (2026-12-06): aşağıdaki sekiz değişken **All Environments** için tanımlı.
+Değerler hiçbir yerde okunmadı / yazdırılmadı.
 
-Vercel CLI bu makinede oturumsuz olduğu için adlar CLI'dan okunamadı; değer hiçbir yerde okunmadı / yazdırılmadı.
+| Ortam değişkeni | Gerekli | Durum |
+| --- | --- | --- |
+| `SMTP_HOST`, `SMTP_USER`, `SMTP_PASS` | evet | tanımlı |
+| `SMTP_PORT` | hayır (varsayılan 587) | tanımlı |
+| `CONTACT_EMAIL` | hayır (yoksa `SMTP_USER`) | tanımlı |
+| `RECAPTCHA_SECRET_KEY` | evet | tanımlı. **Not:** Vercel'de "Needs Attention" rozeti var (büyük olasılıkla Sensitive işaretli değil). Engel değil; isteğe bağlı olarak değişken Sensitive olarak yeniden kaydedilebilir. |
+| `NEXT_PUBLIC_RECAPTCHA_SITE_KEY` | evet | tanımlı |
+| `NEXT_PUBLIC_SITE_URL` | önerilir | tanımlı (canonical `https://www.asialux.com.tr`) |
+| `DOCUMENT_ORIGIN` | hayır | indirme dosyaları için; yoksa varsayılan kaynak |
 
 ### Sahibin yayın sonrası tek test adımı
 
