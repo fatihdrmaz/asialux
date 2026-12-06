@@ -8184,5 +8184,842 @@
    "MX 305",
    "MX 306"
   ]
+ },
+ "Asialux LANZO Serisi Ledli Ray Spot Armatür {code} | 8W – 10W": {
+  "text": "Asialux LANZO Series LED Track Spot Luminaire {code} | 8W – 10W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MR 1020-60"
+  ]
+ },
+ "ZENA SERİSİ {code} RAY SPOT": {
+  "text": "ZENA SERIES {code} TRACK SPOT",
+  "status": "machine",
+  "field": "name",
+  "codes": [
+   "MR 1021-100"
+  ]
+ },
+ "Asialux Zena Serisi Ray Spot Armatür {code} | 20W – 27W": {
+  "text": "Asialux Zena Series Track Spot Luminaire {code} | 20W – 27W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MR 1021-100"
+  ]
+ },
+ "Yüksek saflıkta aluminyum reflektör": {
+  "text": "High-purity aluminium reflector",
+  "status": "machine",
+  "field": "feature",
+  "codes": [
+   "MR 1021-100",
+   "MD 121-2-60",
+   "MD 164-55",
+   "MD 165-55",
+   "MD 170",
+   "MD 171"
+  ]
+ },
+ "Işık Açısı": {
+  "text": "Beam angle",
+  "status": "machine",
+  "field": "spec",
+  "codes": [
+   "MR 1021-100",
+   "MS 630",
+   "MS 650",
+   "MS 702",
+   "MD 121-2-60",
+   "MD 126",
+   "MD 151-1",
+   "MD 151-2",
+   "MD 151-5",
+   "MD 151-6",
+   "MD 164-55",
+   "MD 165-55",
+   "MD 170",
+   "MD 171",
+   "MD 603",
+   "MD 1002",
+   "MD 1003"
+  ]
+ },
+ "GRADO SERİSİ {code} RAY SPOT": {
+  "text": "GRADO SERIES {code} TRACK SPOT",
+  "status": "machine",
+  "field": "name",
+  "codes": [
+   "MR 1070"
+  ]
+ },
+ "Asialux Grado Serisi Ray Spot Armatür {code} | 10W – 12W – 15W – 20W – 33W – 40W": {
+  "text": "Asialux Grado Series Track Spot Luminaire {code} | 10W – 12W – 15W – 20W – 33W – 40W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MR 1070"
+  ]
+ },
+ "Asialux Tinta Serisi Sıva Üstü Armatür {code} | 10W - GU10": {
+  "text": "Asialux Tinta Series Surface-Mounted Luminaire {code} | 10W – GU10",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MS 630"
+  ]
+ },
+ "Alüminyum gövde ve reflektör": {
+  "text": "Aluminium body and reflector",
+  "status": "machine",
+  "field": "feature",
+  "codes": [
+   "MS 630",
+   "MD 126"
+  ]
+ },
+ "Asialux Rekta Serisi Sıva Üstü Armatür {code} | 3W – 6W – 9W": {
+  "text": "Asialux Rekta Series Surface-Mounted Luminaire {code} | 3W – 6W – 9W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MS 650"
+  ]
+ },
+ "Asialux Shain Serisi Sıva Üstü Armatür {code} | 10W – 15W – 20W – 30W – 40W": {
+  "text": "Asialux Shain Series Surface-Mounted Luminaire {code} | 10W – 15W – 20W – 30W – 40W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MS 702"
+  ]
+ },
+ "ALBA SERİSİ {code} SIVA ALTI SPOT": {
+  "text": "ALBA SERIES {code} RECESSED SPOT",
+  "status": "machine",
+  "field": "name",
+  "codes": [
+   "MD 121-2-60"
+  ]
+ },
+ "Asialux Alba Serisi Sıva Altı Armatür {code} | 20W – GU10": {
+  "text": "Asialux Alba Series Recessed Luminaire {code} | 20W – GU10",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MD 121-2-60"
+  ]
+ },
+ "Kesim Ölçüsü": {
+  "text": "Cut-out size",
+  "status": "machine",
+  "field": "spec",
+  "codes": [
+   "MD 121-2-60",
+   "MD 126",
+   "MD 151-1",
+   "MD 151-2",
+   "MD 151-3",
+   "MD 151-4",
+   "MD 151-5",
+   "MD 151-6",
+   "MD 164-55",
+   "MD 165-55",
+   "MD 170",
+   "MD 171",
+   "MD 603",
+   "MD 1002",
+   "MD 1003"
+  ]
+ },
+ "Asialux Liva Serisi Sıva Altı Armatür {code} | 8W – 15W – 20W": {
+  "text": "Asialux Liva Series Recessed Luminaire {code} | 8W – 15W – 20W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MD 126"
+  ]
+ },
+ "Asialux Noya Serisi Sıva Altı Armatür {code} | 12W": {
+  "text": "Asialux Noya Series Recessed Luminaire {code} | 12W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MD 151-1"
+  ]
+ },
+ "Asialux Noya Serisi Sıva Altı Armatür {code} | 15W": {
+  "text": "Asialux Noya Series Recessed Luminaire {code} | 15W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MD 151-2"
+  ]
+ },
+ "Asialux Noya Serisi Sıva Altı Armatür {code} | 20W": {
+  "text": "Asialux Noya Series Recessed Luminaire {code} | 20W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MD 151-3"
+  ]
+ },
+ "Asialux Noya Serisi Sıva Altı Armatür {code} | 27W": {
+  "text": "Asialux Noya Series Recessed Luminaire {code} | 27W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MD 151-4"
+  ]
+ },
+ "Asialux Noya Serisi Sıva Altı Armatür {code} | 33W": {
+  "text": "Asialux Noya Series Recessed Luminaire {code} | 33W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MD 151-5"
+  ]
+ },
+ "Asialux Noya Serisi Sıva Altı Armatür {code} | 38W": {
+  "text": "Asialux Noya Series Recessed Luminaire {code} | 38W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MD 151-6"
+  ]
+ },
+ "Asialux Luna Serisi Sıva Altı Armatür {code} | 10W": {
+  "text": "Asialux Luna Series Recessed Luminaire {code} | 10W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MD 164-55",
+   "MD 165-55"
+  ]
+ },
+ "Asialux Reta Serisi Sıva Altı Armatür {code} | 10W – 12W – 15W – 20W – 27W – 38W": {
+  "text": "Asialux Reta Series Recessed Luminaire {code} | 10W – 12W – 15W – 20W – 27W – 38W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MD 170"
+  ]
+ },
+ "Asialux Diara Serisi Sıva Altı Armatür {code} | 10W – 12W – 15W – 20W – 27W – 38W": {
+  "text": "Asialux Diara Series Recessed Luminaire {code} | 10W – 12W – 15W – 20W – 27W – 38W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MD 171"
+  ]
+ },
+ "Asialux Lena Serisi Sıva Altı Armatür {code} | 32W": {
+  "text": "Asialux Lena Series Recessed Luminaire {code} | 32W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MD 603"
+  ]
+ },
+ "Difüzör": {
+  "text": "Diffuser",
+  "status": "machine",
+  "field": "feature",
+  "codes": [
+   "MD 603"
+  ]
+ },
+ "Opal Difüzör": {
+  "text": "Opal diffuser",
+  "status": "machine",
+  "field": "feature",
+  "codes": [
+   "MD 603"
+  ]
+ },
+ "Asialux Viggo Serisi Sıva Altı Armatür {code} | 8W – 10W – 12W – 15W": {
+  "text": "Asialux Viggo Series Recessed Luminaire {code} | 8W – 10W – 12W – 15W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MD 1002"
+  ]
+ },
+ "Alüminyum gövde ve optik lens": {
+  "text": "Aluminium body and optical lens",
+  "status": "machine",
+  "field": "feature",
+  "codes": [
+   "MD 1002"
+  ]
+ },
+ "Krom Reflektör": {
+  "text": "Chrome reflector",
+  "status": "machine",
+  "field": "feature",
+  "codes": [
+   "MD 1002"
+  ]
+ },
+ "Asialux Voko Serisi Sıva Altı Armatür {code} | 5W – 12W – 20W – 35W": {
+  "text": "Asialux Voko Series Recessed Luminaire {code} | 5W – 12W – 20W – 35W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MD 1003"
+  ]
+ },
+ "Asialux Nora Serisi Sıva Üstü Lineer Armatür {code} | 32W": {
+  "text": "Asialux Nora Series Surface-Mounted Linear Luminaire {code} | 32W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MS 620",
+   "MS 621"
+  ]
+ },
+ "Kazıklı": {
+  "text": "Spike-mounted",
+  "status": "machine",
+  "field": "feature",
+  "codes": [
+   "MO 120"
+  ]
+ },
+ "Asialux Dorika Serisi Dış Mekan Armatür {code} | 5W": {
+  "text": "Asialux Dorika Series Outdoor Luminaire {code} | 5W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MO 201"
+  ]
+ },
+ "Balkonlar ve verandalar": {
+  "text": "Balconies and verandas",
+  "status": "machine",
+  "field": "usageArea",
+  "codes": [
+   "MO 201",
+   "MO 202",
+   "MO 203",
+   "MO 205",
+   "MO 206",
+   "MO 207",
+   "MO 208",
+   "MO 209",
+   "MO 210",
+   "MO 210-1",
+   "MO 211",
+   "MO 212",
+   "MO 213",
+   "MO 214",
+   "MO 215",
+   "MO 216",
+   "MO 217",
+   "MO 218",
+   "MO 219",
+   "MO 220",
+   "MO 221",
+   "MO 222",
+   "MO 223",
+   "MO 224",
+   "MO 225",
+   "MO 226",
+   "MO 227"
+  ]
+ },
+ "Bahçe ve teraslar": {
+  "text": "Gardens and terraces",
+  "status": "machine",
+  "field": "usageArea",
+  "codes": [
+   "MO 201",
+   "MO 202",
+   "MO 203",
+   "MO 205",
+   "MO 206",
+   "MO 207",
+   "MO 208",
+   "MO 209",
+   "MO 210",
+   "MO 210-1",
+   "MO 211",
+   "MO 212",
+   "MO 213",
+   "MO 214",
+   "MO 215",
+   "MO 216",
+   "MO 217",
+   "MO 218",
+   "MO 219",
+   "MO 220",
+   "MO 221",
+   "MO 222",
+   "MO 223",
+   "MO 224",
+   "MO 225",
+   "MO 226",
+   "MO 227"
+  ]
+ },
+ "Giriş kapıları": {
+  "text": "Entrance doors",
+  "status": "machine",
+  "field": "usageArea",
+  "codes": [
+   "MO 201",
+   "MO 202",
+   "MO 203",
+   "MO 205",
+   "MO 206",
+   "MO 207",
+   "MO 208",
+   "MO 209",
+   "MO 210",
+   "MO 210-1",
+   "MO 211",
+   "MO 212",
+   "MO 213",
+   "MO 214",
+   "MO 215",
+   "MO 216",
+   "MO 217",
+   "MO 218",
+   "MO 219",
+   "MO 220",
+   "MO 221",
+   "MO 222",
+   "MO 223",
+   "MO 224",
+   "MO 225",
+   "MO 226",
+   "MO 227"
+  ]
+ },
+ "Asialux Dorika Serisi Dış Mekan Armatür {code} | 8W": {
+  "text": "Asialux Dorika Series Outdoor Luminaire {code} | 8W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MO 202"
+  ]
+ },
+ "Asialux Dorika Serisi Dış Mekan Aplik Armatür | {code}": {
+  "text": "Asialux Dorika Series Outdoor Wall Luminaire | {code}",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MO 203",
+   "MO 204",
+   "MO 204-1",
+   "MO 205",
+   "MO 206",
+   "MO 207",
+   "MO 208",
+   "MO 209",
+   "MO 209-1",
+   "MO 210",
+   "MO 210-1",
+   "MO 218",
+   "MO 219",
+   "MO 220",
+   "MO 221",
+   "MO 222",
+   "MO 223",
+   "MO 224",
+   "MO 225",
+   "MO 226",
+   "MO 227"
+  ]
+ },
+ "Şeffaf Cam": {
+  "text": "Clear glass",
+  "status": "machine",
+  "field": "feature",
+  "codes": [
+   "MO 205"
+  ]
+ },
+ "Asialux Dorika Serisi Dış Mekan Armatür | {code}": {
+  "text": "Asialux Dorika Series Outdoor Luminaire | {code}",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MO 211",
+   "MO 215"
+  ]
+ },
+ "Asialux Dorika Serisi Dış Mekan Armatür {code}": {
+  "text": "Asialux Dorika Series Outdoor Luminaire {code}",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MO 212",
+   "MO 213",
+   "MO 214",
+   "MO 216",
+   "MO 217"
+  ]
+ },
+ "Şeffaf Cam Detay": {
+  "text": "Clear glass detail",
+  "status": "machine",
+  "field": "feature",
+  "codes": [
+   "MO 217",
+   "MO 224",
+   "MO 242",
+   "MO 243",
+   "MO 244",
+   "MO 245"
+  ]
+ },
+ "Alüminyum Gövde": {
+  "text": "Aluminium body",
+  "status": "machine",
+  "field": "feature",
+  "codes": [
+   "MO 219"
+  ]
+ },
+ "Asialux Dorika Serisi Dış Mekan Lambader Armatür | {code}": {
+  "text": "Asialux Dorika Series Outdoor Post Luminaire | {code}",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MO 228",
+   "MO 229",
+   "MO 230",
+   "MO 231",
+   "MO 232",
+   "MO 233",
+   "MO 234",
+   "MO 235",
+   "MO 236",
+   "MO 237",
+   "MO 238",
+   "MO 239",
+   "MO 240",
+   "MO 241",
+   "MO 242",
+   "MO 243",
+   "MO 244",
+   "MO 245",
+   "MO 246",
+   "MO 247"
+  ]
+ },
+ "Bahçeler ve peyzaj alanları": {
+  "text": "Gardens and landscaped areas",
+  "status": "machine",
+  "field": "usageArea",
+  "codes": [
+   "MO 228",
+   "MO 229",
+   "MO 230",
+   "MO 231",
+   "MO 232",
+   "MO 233",
+   "MO 234",
+   "MO 235",
+   "MO 236",
+   "MO 237",
+   "MO 238",
+   "MO 239",
+   "MO 240",
+   "MO 241",
+   "MO 242",
+   "MO 243",
+   "MO 244",
+   "MO 245",
+   "MO 246",
+   "MO 247",
+   "MO 248",
+   "MO 248-2",
+   "MO 248-3"
+  ]
+ },
+ "Yürüyüş yolları": {
+  "text": "Walkways",
+  "status": "machine",
+  "field": "usageArea",
+  "codes": [
+   "MO 228",
+   "MO 229",
+   "MO 230",
+   "MO 231",
+   "MO 232",
+   "MO 233",
+   "MO 234",
+   "MO 235",
+   "MO 236",
+   "MO 237",
+   "MO 238",
+   "MO 239",
+   "MO 240",
+   "MO 241",
+   "MO 242",
+   "MO 243",
+   "MO 244",
+   "MO 245",
+   "MO 246",
+   "MO 247",
+   "MO 248",
+   "MO 248-2",
+   "MO 248-3"
+  ]
+ },
+ "Parklar ve yeşil alanlar": {
+  "text": "Parks and green spaces",
+  "status": "machine",
+  "field": "usageArea",
+  "codes": [
+   "MO 228",
+   "MO 229",
+   "MO 230",
+   "MO 231",
+   "MO 232",
+   "MO 233",
+   "MO 234",
+   "MO 235",
+   "MO 236",
+   "MO 237",
+   "MO 238",
+   "MO 239",
+   "MO 240",
+   "MO 241",
+   "MO 242",
+   "MO 243",
+   "MO 244",
+   "MO 245",
+   "MO 246",
+   "MO 247",
+   "MO 248",
+   "MO 248-2",
+   "MO 248-3"
+  ]
+ },
+ "Site ve bina girişleri": {
+  "text": "Residential complex and building entrances",
+  "status": "machine",
+  "field": "usageArea",
+  "codes": [
+   "MO 228",
+   "MO 229",
+   "MO 230",
+   "MO 231",
+   "MO 232",
+   "MO 233",
+   "MO 234",
+   "MO 235",
+   "MO 236",
+   "MO 237",
+   "MO 238",
+   "MO 239",
+   "MO 240",
+   "MO 241",
+   "MO 242",
+   "MO 243",
+   "MO 244",
+   "MO 245",
+   "MO 246",
+   "MO 247",
+   "MO 248",
+   "MO 248-2",
+   "MO 248-3"
+  ]
+ },
+ "Villa ve konut çevreleri": {
+  "text": "Villa and residential surroundings",
+  "status": "machine",
+  "field": "usageArea",
+  "codes": [
+   "MO 228",
+   "MO 229",
+   "MO 230",
+   "MO 231",
+   "MO 232",
+   "MO 233",
+   "MO 234",
+   "MO 235",
+   "MO 236",
+   "MO 237",
+   "MO 238",
+   "MO 239",
+   "MO 240",
+   "MO 241",
+   "MO 242",
+   "MO 243",
+   "MO 244",
+   "MO 245",
+   "MO 246",
+   "MO 247",
+   "MO 248",
+   "MO 248-2",
+   "MO 248-3"
+  ]
+ },
+ "Teraslar ve açık alanlar": {
+  "text": "Terraces and open areas",
+  "status": "machine",
+  "field": "usageArea",
+  "codes": [
+   "MO 228",
+   "MO 229",
+   "MO 230",
+   "MO 231",
+   "MO 232",
+   "MO 233",
+   "MO 234",
+   "MO 235",
+   "MO 236",
+   "MO 237",
+   "MO 238",
+   "MO 239",
+   "MO 240",
+   "MO 241",
+   "MO 242",
+   "MO 243",
+   "MO 244",
+   "MO 245",
+   "MO 246",
+   "MO 247",
+   "MO 248",
+   "MO 248-2",
+   "MO 248-3"
+  ]
+ },
+ "Otel ve sosyal tesislerin dış mekanları": {
+  "text": "Outdoor areas of hotels and social facilities",
+  "status": "machine",
+  "field": "usageArea",
+  "codes": [
+   "MO 228",
+   "MO 229",
+   "MO 230",
+   "MO 231",
+   "MO 232",
+   "MO 233",
+   "MO 234",
+   "MO 235",
+   "MO 236",
+   "MO 237",
+   "MO 238",
+   "MO 239",
+   "MO 240",
+   "MO 241",
+   "MO 242",
+   "MO 243",
+   "MO 244",
+   "MO 245",
+   "MO 246",
+   "MO 247",
+   "MO 248",
+   "MO 248-2",
+   "MO 248-3"
+  ]
+ },
+ "Dekoratif çevre aydınlatmaları": {
+  "text": "Decorative ambient lighting",
+  "status": "machine",
+  "field": "usageArea",
+  "codes": [
+   "MO 228",
+   "MO 229",
+   "MO 230",
+   "MO 231",
+   "MO 232",
+   "MO 233",
+   "MO 234",
+   "MO 235",
+   "MO 236",
+   "MO 237",
+   "MO 238",
+   "MO 239",
+   "MO 240",
+   "MO 241",
+   "MO 242",
+   "MO 243",
+   "MO 244",
+   "MO 245",
+   "MO 246",
+   "MO 247",
+   "MO 248",
+   "MO 248-2",
+   "MO 248-3"
+  ]
+ },
+ "Asialux Dorika Serisi Dış Mekan Bahçe Armatür | {code}": {
+  "text": "Asialux Dorika Series Outdoor Garden Luminaire | {code}",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MO 248",
+   "MO 248-2",
+   "MO 248-3"
+  ]
+ },
+ "Tamperli cam": {
+  "text": "Tempered glass",
+  "status": "machine",
+  "field": "feature",
+  "codes": [
+   "MR 1021-100",
+   "MS 630",
+   "MD 121-2-60",
+   "MD 164-55",
+   "MD 165-55",
+   "MD 170",
+   "MD 171"
+  ]
+ },
+ "Ayarlanabilir optik lens": {
+  "text": "Adjustable optical lens",
+  "status": "machine",
+  "field": "feature",
+  "codes": [
+   "MR 1070"
+  ]
+ },
+ "Optik lens": {
+  "text": "Optical lens",
+  "status": "machine",
+  "field": "feature",
+  "codes": [
+   "MS 650",
+   "MS 702",
+   "MD 151-1",
+   "MD 151-2",
+   "MD 151-3",
+   "MD 151-4",
+   "MD 151-5",
+   "MD 151-6",
+   "MD 1003"
+  ]
+ },
+ "Asialux Dorika Serisi Dış Mekan Bahçe Armatür | {code} | Ø60": {
+  "text": "Asialux Dorika Series Outdoor Garden Luminaire | {code} | Ø60",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MO 250-1"
+  ]
+ },
+ "Asialux Dorika Serisi Dış Mekan Bahçe Armatür | {code} | Ø50": {
+  "text": "Asialux Dorika Series Outdoor Garden Luminaire | {code} | Ø50",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MO 250-2"
+  ]
+ },
+ "Asialux Dorika Serisi Dış Mekan Bahçe Armatür | {code} | Ø30": {
+  "text": "Asialux Dorika Series Outdoor Garden Luminaire | {code} | Ø30",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MO 250-3"
+  ]
  }
 }
