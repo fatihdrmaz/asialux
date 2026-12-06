@@ -1454,5 +1454,565 @@
   "emergency-lighting/mx-306": {
     "subtitle": "MX 306 — sıva altı acil yönlendirme armatürü (Yamas)",
     "description": "MX 306 sıva altı uygulanan bir acil aydınlatma ve yönlendirme armatürüdür. Kullanılan plastik ekipman, gereken alev almazlık koşullarını karşılar. Batarya ve güç kaynağını içeren bağımsız yapısı, sürekli şarjla pillerin her zaman hazır kalmasını sağlar. Tavana monte edilebilen ve sıva altı uygulanabilen armatür, standartlara uygun ve ekonomik işaretleme için tasarlandı."
+  },
+  "wall-light/me-1000": {
+    "subtitle": "ME 1000 — Özel Koleksiyon modern duvar apliği",
+    "description": "Özel Koleksiyon'a ait modern duvar apliği ME 1000, Asialux armatürüdür. Konutlarda ve ticari mekânlarda dekoratif bir ışık çözümüdür. Kullanım alanları: dekorasyon, mağaza, süpermarket ve konut. Yapı: metal kaplamalı gövde, elektrostatik toz boya ve vernik kaplama; duy 1 x E27; koruma sınıfı IP20."
+  },
+  "wall-light/me-150": {
+    "subtitle": "Özel Koleksiyon modern duvar apliği · ME 150",
+    "description": "Bir Özel Koleksiyon modern duvar apliği armatürü: ME 150. Konut ve ticari mekânlarda dekoratif aydınlatma sağlar. 1 x E27 ampulle çalışır. Gövdede metal kaplamalı gövde, elektrostatik toz boya ve vernik kaplama kullanılır. Koruma sınıfı IP20. Dekorasyon, mağaza, süpermarket ve konut uygulamalarında kullanılır."
+  },
+  "wall-light/me-152": {
+    "subtitle": "Modern duvar apliği ME 152 (Özel Koleksiyon)",
+    "description": "Asialux'un Özel Koleksiyon serisinde yer alan modern duvar apliği modeli ME 152. Konut ve ticari mekânlarda dekoratif aydınlatma sağlar. Dekorasyon, mağaza, süpermarket ve konut mekânları için düşünülmüştür. IP20 koruma sınıfındadır. Metal kaplamalı gövde, elektrostatik toz boya ve vernik kaplama ile üretilir. Duy tipi: 1 x E27."
+  },
+  "wall-light/me-153": {
+    "subtitle": "Modern duvar apliği ME 153 (Özel Koleksiyon)",
+    "description": "ME 153: Özel Koleksiyon serisinden bir modern duvar apliği. Konutlarda ve ticari mekânlarda dekoratif bir ışık çözümüdür. Dekorasyon, mağaza, süpermarket ve konut projelerinde yer alır. IP20 koruma sınıfındadır. Metal kaplamalı gövde, elektrostatik toz boya ve vernik kaplama ile üretilir. Duy tipi: 1 x E27."
+  },
+  "wall-light/me-153-1": {
+    "subtitle": "Özel Koleksiyon'dan ME 153-1: modern duvar apliği",
+    "description": "Özel Koleksiyon içinde ME 153-1 kodlu bir modern duvar apliği seçeneği. Konut ve ticari mekânlarda dekoratif aydınlatma sağlar. Yapı: metal kaplamalı gövde, elektrostatik toz boya ve vernik kaplama; duy 1 x E27; koruma sınıfı IP20. Dekorasyon, mağaza, süpermarket ve konut mekânları için düşünülmüştür."
+  },
+  "wall-light/me-154": {
+    "subtitle": "ME 154: Özel Koleksiyon'dan modern duvar apliği",
+    "description": "Asialux'un Özel Koleksiyon serisinde yer alan modern duvar apliği modeli ME 154. Konut ve ticari mekânlarda dekoratif aydınlatma sağlar. Kullanım alanları: dekorasyon, mağaza, süpermarket ve konut. Yapı: metal kaplamalı gövde, elektrostatik toz boya ve vernik kaplama; duy 1 x E27; koruma sınıfı IP20."
+  },
+  "wall-light/me-155": {
+    "subtitle": "Modern duvar apliği ME 155 (Özel Koleksiyon)",
+    "description": "ME 155 kodlu modern duvar apliği, Özel Koleksiyon serisindendir. Konutlarda ve ticari mekânlarda dekoratif bir ışık çözümüdür. 1 x E27 ampulle çalışır. Gövdede metal kaplamalı gövde, elektrostatik toz boya ve vernik kaplama kullanılır. Koruma sınıfı IP20. Kullanım alanları: dekorasyon, mağaza, süpermarket ve konut."
+  },
+  "wall-light/me-156": {
+    "subtitle": "Özel Koleksiyon modern duvar apliği · ME 156",
+    "description": "ME 156, Özel Koleksiyon'un modern duvar apliği modellerinden biridir. Konut ve ticari mekânlarda dekoratif aydınlatma sağlar. Dekorasyon, mağaza, süpermarket ve konut uygulamalarında kullanılır. Yapı: metal kaplamalı gövde, elektrostatik toz boya ve vernik kaplama; duy 1 x E27; koruma sınıfı IP20."
+  },
+  "wall-light/me-158": {
+    "subtitle": "ME 158: Özel Koleksiyon'dan modern duvar apliği",
+    "description": "Bir Özel Koleksiyon modern duvar apliği armatürü: ME 158. Konut ve ticari mekânlarda dekoratif aydınlatma sağlar. Kullanım alanları: dekorasyon, mağaza, süpermarket ve konut. IP20 koruma sınıfındadır. Metal kaplamalı gövde, elektrostatik toz boya ve vernik kaplama ile üretilir. Duy tipi: 1 x E27."
+  },
+  "wall-light/me-159": {
+    "subtitle": "ME 159: Özel Koleksiyon'dan modern duvar apliği",
+    "description": "Modern duvar apliği grubundaki Özel Koleksiyon modeli ME 159. Konutlarda ve ticari mekânlarda dekoratif bir ışık çözümüdür. Dekorasyon, mağaza, süpermarket ve konut projelerinde yer alır. Yapı: metal kaplamalı gövde, elektrostatik toz boya ve vernik kaplama; duy 1 x E27; koruma sınıfı IP20."
+  },
+  "wall-light/me-160": {
+    "subtitle": "ME 160 · modern duvar apliği, Özel Koleksiyon",
+    "description": "Özel Koleksiyon içinde ME 160 kodlu bir modern duvar apliği seçeneği. Konut ve ticari mekânlarda dekoratif aydınlatma sağlar. IP20 koruma sınıfındadır. Metal kaplamalı gövde, elektrostatik toz boya ve vernik kaplama ile üretilir. Duy tipi: 1 x E27. Dekorasyon, mağaza, süpermarket ve konut uygulamalarında kullanılır."
+  },
+  "wall-light/me-161": {
+    "subtitle": "Özel Koleksiyon'dan ME 161: modern duvar apliği",
+    "description": "ME 161: Özel Koleksiyon serisinden bir modern duvar apliği. Konutlarda ve ticari mekânlarda dekoratif bir ışık çözümüdür. Yapı: metal kaplamalı gövde, elektrostatik toz boya ve vernik kaplama; duy 1 x E27; koruma sınıfı IP20. Dekorasyon, mağaza, süpermarket ve konut uygulamalarında kullanılır."
+  },
+  "wall-light/me-162": {
+    "subtitle": "ME 162: Özel Koleksiyon'dan modern duvar apliği",
+    "description": "Özel Koleksiyon içinde ME 162 kodlu bir modern duvar apliği seçeneği. Konut ve ticari mekânlarda dekoratif aydınlatma sağlar. Dekorasyon, mağaza, süpermarket ve konut projelerinde yer alır. 1 x E27 ampulle çalışır. Gövdede metal kaplamalı gövde, elektrostatik toz boya ve vernik kaplama kullanılır. Koruma sınıfı IP20."
+  },
+  "wall-light/me-163": {
+    "subtitle": "Özel Koleksiyon'dan ME 163: modern duvar apliği",
+    "description": "Modern duvar apliği grubundaki Özel Koleksiyon modeli ME 163. Konutlarda ve ticari mekânlarda dekoratif bir ışık çözümüdür. IP20 koruma sınıfındadır. Metal kaplamalı gövde, elektrostatik toz boya ve vernik kaplama ile üretilir. Duy tipi: 1 x E27. Dekorasyon, mağaza, süpermarket ve konut mekânları için düşünülmüştür."
+  },
+  "wall-light/me-164": {
+    "subtitle": "Özel Koleksiyon'dan ME 164: modern duvar apliği",
+    "description": "ME 164, Özel Koleksiyon'un modern duvar apliği modellerinden biridir. Konut ve ticari mekânlarda dekoratif aydınlatma sağlar. Kullanım alanları: dekorasyon, mağaza, süpermarket ve konut. 1 x E27 ampulle çalışır. Gövdede metal kaplamalı gövde, elektrostatik toz boya ve vernik kaplama kullanılır. Koruma sınıfı IP20."
+  },
+  "wall-light/me-165": {
+    "subtitle": "Özel Koleksiyon modern duvar apliği · ME 165",
+    "description": "ME 165: Özel Koleksiyon serisinden bir modern duvar apliği. Konutlarda ve ticari mekânlarda dekoratif bir ışık çözümüdür. Dekorasyon, mağaza, süpermarket ve konut mekânları için düşünülmüştür. 1 x E27 ampulle çalışır. Gövdede metal kaplamalı gövde, elektrostatik toz boya ve vernik kaplama kullanılır. Koruma sınıfı IP20."
+  },
+  "wall-light/me-166": {
+    "subtitle": "ME 166 · modern duvar apliği, Özel Koleksiyon",
+    "description": "ME 166 kodlu modern duvar apliği, Özel Koleksiyon serisindendir. Konutlarda ve ticari mekânlarda dekoratif bir ışık çözümüdür. Dekorasyon, mağaza, süpermarket ve konut mekânları için düşünülmüştür. Yapı: metal kaplamalı gövde, elektrostatik toz boya ve vernik kaplama; duy 1 x E27; koruma sınıfı IP20."
+  },
+  "wall-light/me-171": {
+    "subtitle": "Özel Koleksiyon'dan ME 171: modern duvar apliği",
+    "description": "Bir Özel Koleksiyon modern duvar apliği armatürü: ME 171. Konut ve ticari mekânlarda dekoratif aydınlatma sağlar. Yapı: metal kaplamalı gövde, elektrostatik toz boya ve vernik kaplama; duy 1 x E27; koruma sınıfı IP20. Kullanım alanları: dekorasyon, mağaza, süpermarket ve konut."
+  },
+  "wall-light/me-172": {
+    "subtitle": "Özel Koleksiyon'dan ME 172: modern duvar apliği",
+    "description": "ME 172 kodlu modern duvar apliği, Özel Koleksiyon serisindendir. Konutlarda ve ticari mekânlarda dekoratif bir ışık çözümüdür. Kullanım alanları: dekorasyon, mağaza, süpermarket ve konut. IP20 koruma sınıfındadır. Metal kaplamalı gövde, elektrostatik toz boya ve vernik kaplama ile üretilir. Duy tipi: 1 x E27."
+  },
+  "wall-light/me-173": {
+    "subtitle": "ME 173 · modern duvar apliği, Özel Koleksiyon",
+    "description": "Asialux'un Özel Koleksiyon serisinde yer alan modern duvar apliği modeli ME 173. Konut ve ticari mekânlarda dekoratif aydınlatma sağlar. 1 x E27 ampulle çalışır. Gövdede metal kaplamalı gövde, elektrostatik toz boya ve vernik kaplama kullanılır. Koruma sınıfı IP20. Kullanım alanları: dekorasyon, mağaza, süpermarket ve konut."
+  },
+  "wall-light/me-175": {
+    "subtitle": "Modern duvar apliği ME 175 (Özel Koleksiyon)",
+    "description": "ME 175, Özel Koleksiyon'un modern duvar apliği modellerinden biridir. Konut ve ticari mekânlarda dekoratif aydınlatma sağlar. IP20 koruma sınıfındadır. Metal kaplamalı gövde, elektrostatik toz boya ve vernik kaplama ile üretilir. Duy tipi: 1 x E27. Kullanım alanları: dekorasyon, mağaza, süpermarket ve konut."
+  },
+  "wall-light/me-177": {
+    "subtitle": "ME 177: Özel Koleksiyon'dan modern duvar apliği",
+    "description": "Modern duvar apliği grubundaki Özel Koleksiyon modeli ME 177. Konutlarda ve ticari mekânlarda dekoratif bir ışık çözümüdür. Kullanım alanları: dekorasyon, mağaza, süpermarket ve konut. 1 x E27 ampulle çalışır. Gövdede metal kaplamalı gövde, elektrostatik toz boya ve vernik kaplama kullanılır. Koruma sınıfı IP20."
+  },
+  "wall-light/me-188": {
+    "subtitle": "Özel Koleksiyon'dan ME 188: modern duvar apliği",
+    "description": "Özel Koleksiyon'a ait modern duvar apliği ME 188, Asialux armatürüdür. Konutlarda ve ticari mekânlarda dekoratif bir ışık çözümüdür. Dekorasyon, mağaza, süpermarket ve konut projelerinde yer alır. 1 x E27 ampulle çalışır. Gövdede metal kaplamalı gövde, elektrostatik toz boya ve vernik kaplama kullanılır. Koruma sınıfı IP20."
+  },
+  "wall-light/me-240": {
+    "subtitle": "ME 240 — Özel Koleksiyon modern duvar apliği",
+    "description": "Özel Koleksiyon'a ait modern duvar apliği ME 240, Asialux armatürüdür. Konutlarda ve ticari mekânlarda dekoratif bir ışık çözümüdür. Dekorasyon, mağaza, süpermarket ve konut mekânları için düşünülmüştür. IP20 koruma sınıfındadır. Metal kaplamalı gövde, elektrostatik toz boya ve vernik kaplama ile üretilir. Duy tipi: 1 x E27."
+  },
+  "wall-light/me-324": {
+    "subtitle": "Modern duvar apliği ME 324 (Özel Koleksiyon)",
+    "description": "Bir Özel Koleksiyon modern duvar apliği armatürü: ME 324. Konut ve ticari mekânlarda dekoratif aydınlatma sağlar. Dekorasyon, mağaza, süpermarket ve konut mekânları için düşünülmüştür. Yapı: metal kaplamalı gövde, elektrostatik toz boya ve vernik kaplama; duy 1 x E27; koruma sınıfı IP20."
+  },
+  "wall-light/me-325": {
+    "subtitle": "Modern duvar apliği ME 325 (Özel Koleksiyon)",
+    "description": "Özel Koleksiyon içinde ME 325 kodlu bir modern duvar apliği seçeneği. Konut ve ticari mekânlarda dekoratif aydınlatma sağlar. Dekorasyon, mağaza, süpermarket ve konut projelerinde yer alır. Yapı: metal kaplamalı gövde, elektrostatik toz boya ve vernik kaplama; duy 1 x E27; koruma sınıfı IP20."
+  },
+  "wall-light/me-326": {
+    "subtitle": "Modern duvar apliği ME 326 (Özel Koleksiyon)",
+    "description": "Modern duvar apliği grubundaki Özel Koleksiyon modeli ME 326. Konutlarda ve ticari mekânlarda dekoratif bir ışık çözümüdür. Yapı: metal kaplamalı gövde, elektrostatik toz boya ve vernik kaplama; duy 1 x E27; koruma sınıfı IP20. Kullanım alanları: dekorasyon, mağaza, süpermarket ve konut."
+  },
+  "wall-light/me-327": {
+    "subtitle": "Modern duvar apliği ME 327 (Özel Koleksiyon)",
+    "description": "Bir Özel Koleksiyon modern duvar apliği armatürü: ME 327. Konut ve ticari mekânlarda dekoratif aydınlatma sağlar. IP20 koruma sınıfındadır. Metal kaplamalı gövde, elektrostatik toz boya ve vernik kaplama ile üretilir. Duy tipi: 1 x E27. Dekorasyon, mağaza, süpermarket ve konut mekânları için düşünülmüştür."
+  },
+  "wall-light/me-328": {
+    "subtitle": "Modern duvar apliği ME 328 (Özel Koleksiyon)",
+    "description": "Özel Koleksiyon içinde ME 328 kodlu bir modern duvar apliği seçeneği. Konut ve ticari mekânlarda dekoratif aydınlatma sağlar. 1 x E27 ampulle çalışır. Gövdede metal kaplamalı gövde, elektrostatik toz boya ve vernik kaplama kullanılır. Koruma sınıfı IP20. Dekorasyon, mağaza, süpermarket ve konut mekânları için düşünülmüştür."
+  },
+  "wall-light/me-330": {
+    "subtitle": "Modern duvar apliği ME 330 (Özel Koleksiyon)",
+    "description": "Modern duvar apliği grubundaki Özel Koleksiyon modeli ME 330. Konutlarda ve ticari mekânlarda dekoratif bir ışık çözümüdür. Dekorasyon, mağaza, süpermarket ve konut uygulamalarında kullanılır. IP20 koruma sınıfındadır. Metal kaplamalı gövde, elektrostatik toz boya ve vernik kaplama ile üretilir. Duy tipi: 1 x E27."
+  },
+  "wall-light/me-331": {
+    "subtitle": "ME 331 · modern duvar apliği, Özel Koleksiyon",
+    "description": "Modern duvar apliği grubundaki Özel Koleksiyon modeli ME 331. Konutlarda ve ticari mekânlarda dekoratif bir ışık çözümüdür. 1 x E27 ampulle çalışır. Gövdede metal kaplamalı gövde, elektrostatik toz boya ve vernik kaplama kullanılır. Koruma sınıfı IP20. Dekorasyon, mağaza, süpermarket ve konut mekânları için düşünülmüştür."
+  },
+  "wall-light/me-334": {
+    "subtitle": "Özel Koleksiyon modern duvar apliği · ME 334",
+    "description": "Asialux'un Özel Koleksiyon serisinde yer alan modern duvar apliği modeli ME 334. Konut ve ticari mekânlarda dekoratif aydınlatma sağlar. Yapı: metal kaplamalı gövde, elektrostatik toz boya ve vernik kaplama; duy 1 x E27; koruma sınıfı IP20. Dekorasyon, mağaza, süpermarket ve konut mekânları için düşünülmüştür."
+  },
+  "wall-light/me-335": {
+    "subtitle": "ME 335 · modern duvar apliği, Özel Koleksiyon",
+    "description": "Asialux'un Özel Koleksiyon serisinde yer alan modern duvar apliği modeli ME 335. Konut ve ticari mekânlarda dekoratif aydınlatma sağlar. Dekorasyon, mağaza, süpermarket ve konut projelerinde yer alır. Yapı: metal kaplamalı gövde, elektrostatik toz boya ve vernik kaplama; duy 1 x E27; koruma sınıfı IP20."
+  },
+  "wall-light/me-748": {
+    "subtitle": "ME 748: Özel Koleksiyon'dan modern duvar apliği",
+    "description": "Bir Özel Koleksiyon modern duvar apliği armatürü: ME 748. Konut ve ticari mekânlarda dekoratif aydınlatma sağlar. Dekorasyon, mağaza, süpermarket ve konut mekânları için düşünülmüştür. 1 x E27 ampulle çalışır. Gövdede metal kaplamalı gövde, elektrostatik toz boya ve vernik kaplama kullanılır. Koruma sınıfı IP20."
+  },
+  "wall-light/me-749": {
+    "subtitle": "ME 749: Özel Koleksiyon'dan modern duvar apliği",
+    "description": "Asialux'un Özel Koleksiyon serisinde yer alan modern duvar apliği modeli ME 749. Konut ve ticari mekânlarda dekoratif aydınlatma sağlar. IP20 koruma sınıfındadır. Metal kaplamalı gövde, elektrostatik toz boya ve vernik kaplama ile üretilir. Duy tipi: 1 x E27. Dekorasyon, mağaza, süpermarket ve konut projelerinde yer alır."
+  },
+  "wall-light/me-751": {
+    "subtitle": "Özel Koleksiyon modern duvar apliği · ME 751",
+    "description": "Özel Koleksiyon içinde ME 751 kodlu bir modern duvar apliği seçeneği. Konut ve ticari mekânlarda dekoratif aydınlatma sağlar. Dekorasyon, mağaza, süpermarket ve konut mekânları için düşünülmüştür. IP20 koruma sınıfındadır. Metal kaplamalı gövde, elektrostatik toz boya ve vernik kaplama ile üretilir. Duy tipi: 1 x E27."
+  },
+  "wall-light/me-753": {
+    "subtitle": "ME 753: Özel Koleksiyon'dan modern duvar apliği",
+    "description": "ME 753 kodlu modern duvar apliği, Özel Koleksiyon serisindendir. Konutlarda ve ticari mekânlarda dekoratif bir ışık çözümüdür. Yapı: metal kaplamalı gövde, elektrostatik toz boya ve vernik kaplama; duy 1 x E27; koruma sınıfı IP20. Dekorasyon, mağaza, süpermarket ve konut projelerinde yer alır."
+  },
+  "wall-light/me-754": {
+    "subtitle": "ME 754 · modern duvar apliği, Özel Koleksiyon",
+    "description": "ME 754, Özel Koleksiyon'un modern duvar apliği modellerinden biridir. Konut ve ticari mekânlarda dekoratif aydınlatma sağlar. Yapı: metal kaplamalı gövde, elektrostatik toz boya ve vernik kaplama; duy 1 x E27; koruma sınıfı IP20. Dekorasyon, mağaza, süpermarket ve konut projelerinde yer alır."
+  },
+  "wall-light/me-755": {
+    "subtitle": "Özel Koleksiyon'dan ME 755: modern duvar apliği",
+    "description": "Asialux'un Özel Koleksiyon serisinde yer alan modern duvar apliği modeli ME 755. Konut ve ticari mekânlarda dekoratif aydınlatma sağlar. Dekorasyon, mağaza, süpermarket ve konut mekânları için düşünülmüştür. 1 x E27 ampulle çalışır. Gövdede metal kaplamalı gövde, elektrostatik toz boya ve vernik kaplama kullanılır. Koruma sınıfı IP20."
+  },
+  "wall-light/me-756": {
+    "subtitle": "ME 756 · modern duvar apliği, Özel Koleksiyon",
+    "description": "ME 756, Özel Koleksiyon'un modern duvar apliği modellerinden biridir. Konut ve ticari mekânlarda dekoratif aydınlatma sağlar. Dekorasyon, mağaza, süpermarket ve konut mekânları için düşünülmüştür. 1 x E27 ampulle çalışır. Gövdede metal kaplamalı gövde, elektrostatik toz boya ve vernik kaplama kullanılır. Koruma sınıfı IP20."
+  },
+  "wall-light/me-757": {
+    "subtitle": "ME 757 · modern duvar apliği, Özel Koleksiyon",
+    "description": "ME 757: Özel Koleksiyon serisinden bir modern duvar apliği. Konutlarda ve ticari mekânlarda dekoratif bir ışık çözümüdür. 1 x E27 ampulle çalışır. Gövdede metal kaplamalı gövde, elektrostatik toz boya ve vernik kaplama kullanılır. Koruma sınıfı IP20. Dekorasyon, mağaza, süpermarket ve konut projelerinde yer alır."
+  },
+  "wall-light/me-780": {
+    "subtitle": "Özel Koleksiyon modern duvar apliği · ME 780",
+    "description": "Özel Koleksiyon içinde ME 780 kodlu bir modern duvar apliği seçeneği. Konut ve ticari mekânlarda dekoratif aydınlatma sağlar. Kullanım alanları: dekorasyon, mağaza, süpermarket ve konut. Yapı: metal kaplamalı gövde, elektrostatik toz boya ve vernik kaplama; duy 1 x E27; koruma sınıfı IP20."
+  },
+  "wall-light/me-909": {
+    "subtitle": "Modern duvar apliği ME 909 (Özel Koleksiyon)",
+    "description": "Özel Koleksiyon'a ait modern duvar apliği ME 909, Asialux armatürüdür. Konutlarda ve ticari mekânlarda dekoratif bir ışık çözümüdür. Dekorasyon, mağaza, süpermarket ve konut projelerinde yer alır. Yapı: metal kaplamalı gövde, elektrostatik toz boya ve vernik kaplama; duy 1 x E27; koruma sınıfı IP20."
+  },
+  "wall-light/me-990": {
+    "subtitle": "ME 990 · modern duvar apliği, Özel Koleksiyon",
+    "description": "Bir Özel Koleksiyon modern duvar apliği armatürü: ME 990. Konut ve ticari mekânlarda dekoratif aydınlatma sağlar. Kullanım alanları: dekorasyon, mağaza, süpermarket ve konut. 1 x E27 ampulle çalışır. Gövdede metal kaplamalı gövde, elektrostatik toz boya ve vernik kaplama kullanılır. Koruma sınıfı IP20."
+  },
+  "wall-light/me-991": {
+    "subtitle": "Modern duvar apliği ME 991 (Özel Koleksiyon)",
+    "description": "Özel Koleksiyon'a ait modern duvar apliği ME 991, Asialux armatürüdür. Konutlarda ve ticari mekânlarda dekoratif bir ışık çözümüdür. 1 x E27 ampulle çalışır. Gövdede metal kaplamalı gövde, elektrostatik toz boya ve vernik kaplama kullanılır. Koruma sınıfı IP20. Dekorasyon, mağaza, süpermarket ve konut uygulamalarında kullanılır."
+  },
+  "wall-light/me-992": {
+    "subtitle": "Modern duvar apliği ME 992 (Özel Koleksiyon)",
+    "description": "Özel Koleksiyon'a ait modern duvar apliği ME 992, Asialux armatürüdür. Konutlarda ve ticari mekânlarda dekoratif bir ışık çözümüdür. IP20 koruma sınıfındadır. Metal kaplamalı gövde, elektrostatik toz boya ve vernik kaplama ile üretilir. Duy tipi: 1 x E27. Dekorasyon, mağaza, süpermarket ve konut projelerinde yer alır."
+  },
+  "wall-light/me-993": {
+    "subtitle": "Özel Koleksiyon modern duvar apliği · ME 993",
+    "description": "Bir Özel Koleksiyon modern duvar apliği armatürü: ME 993. Konut ve ticari mekânlarda dekoratif aydınlatma sağlar. Dekorasyon, mağaza, süpermarket ve konut projelerinde yer alır. IP20 koruma sınıfındadır. Metal kaplamalı gövde, elektrostatik toz boya ve vernik kaplama ile üretilir. Duy tipi: 1 x E27."
+  },
+  "wall-light/me-994": {
+    "subtitle": "ME 994: Özel Koleksiyon'dan modern duvar apliği",
+    "description": "Özel Koleksiyon'a ait modern duvar apliği ME 994, Asialux armatürüdür. Konutlarda ve ticari mekânlarda dekoratif bir ışık çözümüdür. Dekorasyon, mağaza, süpermarket ve konut uygulamalarında kullanılır. IP20 koruma sınıfındadır."
+  },
+  "wall-light/me-995": {
+    "subtitle": "ME 995 · modern duvar apliği, Özel Koleksiyon",
+    "description": "ME 995: Özel Koleksiyon serisinden bir modern duvar apliği. Konutlarda ve ticari mekânlarda dekoratif bir ışık çözümüdür. Dekorasyon, mağaza, süpermarket ve konut projelerinde yer alır. Yapı: metal kaplamalı gövde, elektrostatik toz boya ve vernik kaplama; duy 1 x E27; koruma sınıfı IP20."
+  },
+  "wall-light/me-996": {
+    "subtitle": "ME 996 · modern duvar apliği, Özel Koleksiyon",
+    "description": "Bir Özel Koleksiyon modern duvar apliği armatürü: ME 996. Konut ve ticari mekânlarda dekoratif aydınlatma sağlar. Yapı: metal kaplamalı gövde, elektrostatik toz boya ve vernik kaplama; duy 1 x E27; koruma sınıfı IP20. Dekorasyon, mağaza, süpermarket ve konut uygulamalarında kullanılır."
+  },
+  "wall-light/me-997": {
+    "subtitle": "Özel Koleksiyon'dan ME 997: modern duvar apliği",
+    "description": "Modern duvar apliği grubundaki Özel Koleksiyon modeli ME 997. Konutlarda ve ticari mekânlarda dekoratif bir ışık çözümüdür. Yapı: metal kaplamalı gövde, elektrostatik toz boya ve vernik kaplama; duy 1 x E27; koruma sınıfı IP20. Dekorasyon, mağaza, süpermarket ve konut mekânları için düşünülmüştür."
+  },
+  "wall-light/me-998": {
+    "subtitle": "Özel Koleksiyon'dan ME 998: modern duvar apliği",
+    "description": "ME 998, Özel Koleksiyon'un modern duvar apliği modellerinden biridir. Konut ve ticari mekânlarda dekoratif aydınlatma sağlar. Kullanım alanları: dekorasyon, mağaza, süpermarket ve konut. Yapı: metal kaplamalı gövde, elektrostatik toz boya ve vernik kaplama; duy 1 x E27; koruma sınıfı IP20."
+  },
+  "wall-light/me-999": {
+    "subtitle": "ME 999: Özel Koleksiyon'dan modern duvar apliği",
+    "description": "Bir Özel Koleksiyon modern duvar apliği armatürü: ME 999. Konut ve ticari mekânlarda dekoratif aydınlatma sağlar. Dekorasyon, mağaza, süpermarket ve konut projelerinde yer alır. Yapı: metal kaplamalı gövde, elektrostatik toz boya ve vernik kaplama; duy 1 x E27; koruma sınıfı IP20."
+  },
+  "pendant/ms-150": {
+    "subtitle": "MS 150 — Özel Koleksiyon sarkıt",
+    "description": "Sarkıt grubundaki Özel Koleksiyon modeli MS 150. Beyaz, bakır, altın, gümüş ya da RAL / istediğiniz renk gövde seçenekleriyle sipariş edilebilir. Kullanım alanları: dekorasyon, mağaza, süpermarket ve konut. Işık rengi 2700, 3000, 4000 ya da 6500 K arasından seçilir."
+  },
+  "pendant/ms-150-2": {
+    "subtitle": "MS 150-2 · sarkıt, Özel Koleksiyon",
+    "description": "Asialux'un Özel Koleksiyon serisinde yer alan sarkıt modeli MS 150-2. Gövde rengi: beyaz, bakır, altın, gümüş ya da RAL / istediğiniz renk. Renk sıcaklığı seçenekleri 2700, 3000, 4000 ya da 6500 K. Dekorasyon, mağaza, süpermarket ve konut uygulamalarında kullanılır."
+  },
+  "pendant/ms-151": {
+    "subtitle": "MS 151 · sarkıt, Özel Koleksiyon",
+    "description": "Özel Koleksiyon içinde MS 151 kodlu bir sarkıt seçeneği. Seçenekler: gövde beyaz, bakır, altın, gümüş ya da RAL / istediğiniz renk; ışık 2700, 3000, 4000 ya da 6500 K. Dekorasyon, mağaza, süpermarket ve konut mekânları için düşünülmüştür."
+  },
+  "pendant/ms-156": {
+    "subtitle": "MS 156 — Özel Koleksiyon sarkıt",
+    "description": "MS 156: Özel Koleksiyon serisinden bir sarkıt. Dekorasyon, mağaza, süpermarket ve konut projelerinde yer alır. Gövde beyaz, bakır, altın, gümüş ya da RAL / istediğiniz renk olarak hazırlanır. 2700, 3000, 4000 ya da 6500 K renk sıcaklıklarında ışık verir."
+  },
+  "pendant/ms-157": {
+    "subtitle": "Özel Koleksiyon'dan MS 157: sarkıt",
+    "description": "MS 157, Özel Koleksiyon'un sarkıt modellerinden biridir. Dekorasyon, mağaza, süpermarket ve konut uygulamalarında kullanılır. Renk sıcaklığı seçenekleri 2700, 3000, 4000 ya da 6500 K. Gövde rengi: beyaz, bakır, altın, gümüş ya da RAL / istediğiniz renk."
+  },
+  "pendant/ms-158": {
+    "subtitle": "Özel Koleksiyon'dan MS 158: sarkıt",
+    "description": "Asialux'un Özel Koleksiyon serisinde yer alan sarkıt modeli MS 158. Dekorasyon, mağaza, süpermarket ve konut mekânları için düşünülmüştür. Seçenekler: gövde beyaz, bakır, altın, gümüş ya da RAL / istediğiniz renk; ışık 2700, 3000, 4000 ya da 6500 K."
+  },
+  "pendant/ms-162-1": {
+    "subtitle": "MS 162-1: Özel Koleksiyon'dan sarkıt",
+    "description": "Asialux'un Özel Koleksiyon serisinde yer alan sarkıt modeli MS 162-1. Işık rengi 2700, 3000, 4000 ya da 6500 K arasından seçilir. Kullanım alanları: dekorasyon, mağaza, süpermarket ve konut. Beyaz, bakır, altın, gümüş ya da RAL / istediğiniz renk gövde seçenekleriyle sipariş edilebilir."
+  },
+  "pendant/ms-162-2": {
+    "subtitle": "Sarkıt MS 162-2 (Özel Koleksiyon)",
+    "description": "Asialux'un Özel Koleksiyon serisinde yer alan sarkıt modeli MS 162-2. 2700, 3000, 4000 ya da 6500 K renk sıcaklıklarında ışık verir. Gövde beyaz, bakır, altın, gümüş ya da RAL / istediğiniz renk olarak hazırlanır. Dekorasyon, mağaza, süpermarket ve konut projelerinde yer alır."
+  },
+  "pendant/ms-162-3": {
+    "subtitle": "MS 162-3 — Özel Koleksiyon sarkıt",
+    "description": "Özel Koleksiyon'a ait sarkıt MS 162-3, Asialux armatürüdür. Dekorasyon, mağaza, süpermarket ve konut mekânları için düşünülmüştür. Seçenekler: gövde beyaz, bakır, altın, gümüş ya da RAL / istediğiniz renk; ışık 2700, 3000, 4000 ya da 6500 K."
+  },
+  "pendant/ms-170": {
+    "subtitle": "Özel Koleksiyon sarkıt · MS 170",
+    "description": "Özel Koleksiyon içinde MS 170 kodlu bir sarkıt seçeneği. Gövde rengi: beyaz, bakır, altın, gümüş ya da RAL / istediğiniz renk. Renk sıcaklığı seçenekleri 2700, 3000, 4000 ya da 6500 K. Dekorasyon, mağaza, süpermarket ve konut uygulamalarında kullanılır."
+  },
+  "pendant/ms-172": {
+    "subtitle": "Özel Koleksiyon'dan MS 172: sarkıt",
+    "description": "MS 172, Özel Koleksiyon'un sarkıt modellerinden biridir. Seçenekler: gövde beyaz, bakır, altın, gümüş ya da RAL / istediğiniz renk; ışık 2700, 3000, 4000 ya da 6500 K. Dekorasyon, mağaza, süpermarket ve konut mekânları için düşünülmüştür."
+  },
+  "pendant/ms-173": {
+    "subtitle": "MS 173: Özel Koleksiyon'dan sarkıt",
+    "description": "Özel Koleksiyon'a ait sarkıt MS 173, Asialux armatürüdür. Gövde rengi: beyaz, bakır, altın, gümüş ya da RAL / istediğiniz renk. Renk sıcaklığı seçenekleri 2700, 3000, 4000 ya da 6500 K. Dekorasyon, mağaza, süpermarket ve konut uygulamalarında kullanılır."
+  },
+  "pendant/ms-174": {
+    "subtitle": "MS 174 — Özel Koleksiyon sarkıt",
+    "description": "Özel Koleksiyon'a ait sarkıt MS 174, Asialux armatürüdür. Işık rengi 2700, 3000, 4000 ya da 6500 K arasından seçilir. Kullanım alanları: dekorasyon, mağaza, süpermarket ve konut. Beyaz, bakır, altın, gümüş ya da RAL / istediğiniz renk gövde seçenekleriyle sipariş edilebilir."
+  },
+  "pendant/ms-174-1": {
+    "subtitle": "Özel Koleksiyon'dan MS 174-1: sarkıt",
+    "description": "Özel Koleksiyon içinde MS 174-1 kodlu bir sarkıt seçeneği. 2700, 3000, 4000 ya da 6500 K renk sıcaklıklarında ışık verir. Gövde beyaz, bakır, altın, gümüş ya da RAL / istediğiniz renk olarak hazırlanır. Dekorasyon, mağaza, süpermarket ve konut projelerinde yer alır."
+  },
+  "pendant/ms-181": {
+    "subtitle": "MS 181 · sarkıt, Özel Koleksiyon",
+    "description": "Özel Koleksiyon içinde MS 181 kodlu bir sarkıt seçeneği. Dekorasyon, mağaza, süpermarket ve konut uygulamalarında kullanılır. Renk sıcaklığı seçenekleri 2700, 3000, 4000 ya da 6500 K. Gövde rengi: beyaz, bakır, altın, gümüş ya da RAL / istediğiniz renk."
+  },
+  "pendant/ms-187": {
+    "subtitle": "MS 187: Özel Koleksiyon'dan sarkıt",
+    "description": "Sarkıt grubundaki Özel Koleksiyon modeli MS 187. Dekorasyon, mağaza, süpermarket ve konut mekânları için düşünülmüştür. Seçenekler: gövde beyaz, bakır, altın, gümüş ya da RAL / istediğiniz renk; ışık 2700, 3000, 4000 ya da 6500 K."
+  },
+  "pendant/ms-188": {
+    "subtitle": "Sarkıt MS 188 (Özel Koleksiyon)",
+    "description": "Bir Özel Koleksiyon sarkıt armatürü: MS 188. Seçenekler: gövde beyaz, bakır, altın, gümüş ya da RAL / istediğiniz renk; ışık 2700, 3000, 4000 ya da 6500 K. Dekorasyon, mağaza, süpermarket ve konut mekânları için düşünülmüştür."
+  },
+  "pendant/ms-189": {
+    "subtitle": "Özel Koleksiyon sarkıt · MS 189",
+    "description": "Özel Koleksiyon'a ait sarkıt MS 189, Asialux armatürüdür. Dekorasyon, mağaza, süpermarket ve konut uygulamalarında kullanılır. Renk sıcaklığı seçenekleri 2700, 3000, 4000 ya da 6500 K. Gövde rengi: beyaz, bakır, altın, gümüş ya da RAL / istediğiniz renk."
+  },
+  "pendant/ms-198": {
+    "subtitle": "Özel Koleksiyon sarkıt · MS 198",
+    "description": "Özel Koleksiyon'a ait sarkıt MS 198, Asialux armatürüdür. 2700, 3000, 4000 ya da 6500 K renk sıcaklıklarında ışık verir. Gövde beyaz, bakır, altın, gümüş ya da RAL / istediğiniz renk olarak hazırlanır. Dekorasyon, mağaza, süpermarket ve konut projelerinde yer alır."
+  },
+  "pendant/ms-199": {
+    "subtitle": "Sarkıt MS 199 (Özel Koleksiyon)",
+    "description": "Özel Koleksiyon içinde MS 199 kodlu bir sarkıt seçeneği. Işık rengi 2700, 3000, 4000 ya da 6500 K arasından seçilir. Kullanım alanları: dekorasyon, mağaza, süpermarket ve konut. Beyaz, bakır, altın, gümüş ya da RAL / istediğiniz renk gövde seçenekleriyle sipariş edilebilir."
+  },
+  "pendant/ms-200": {
+    "subtitle": "Özel Koleksiyon'dan MS 200: sarkıt",
+    "description": "MS 200, Özel Koleksiyon'un sarkıt modellerinden biridir. Işık rengi 2700, 3000, 4000 ya da 6500 K arasından seçilir. Kullanım alanları: dekorasyon, mağaza, süpermarket ve konut. Beyaz, bakır, altın, gümüş ya da RAL / istediğiniz renk gövde seçenekleriyle sipariş edilebilir."
+  },
+  "pendant/ms-218": {
+    "subtitle": "MS 218 · sarkıt, Özel Koleksiyon",
+    "description": "MS 218, Özel Koleksiyon'un sarkıt modellerinden biridir. Gövde rengi: beyaz, bakır, altın, gümüş ya da RAL / istediğiniz renk. Renk sıcaklığı seçenekleri 2700, 3000, 4000 ya da 6500 K. Dekorasyon, mağaza, süpermarket ve konut uygulamalarında kullanılır."
+  },
+  "pendant/ms-225": {
+    "subtitle": "Özel Koleksiyon'dan MS 225: sarkıt",
+    "description": "Sarkıt grubundaki Özel Koleksiyon modeli MS 225. Gövde rengi: beyaz, bakır, altın, gümüş ya da RAL / istediğiniz renk. Renk sıcaklığı seçenekleri 2700, 3000, 4000 ya da 6500 K. Dekorasyon, mağaza, süpermarket ve konut uygulamalarında kullanılır."
+  },
+  "pendant/ms-236": {
+    "subtitle": "MS 236: Özel Koleksiyon'dan sarkıt",
+    "description": "MS 236 kodlu sarkıt, Özel Koleksiyon serisindendir. Seçenekler: gövde beyaz, bakır, altın, gümüş ya da RAL / istediğiniz renk; ışık 2700, 3000, 4000 ya da 6500 K. Dekorasyon, mağaza, süpermarket ve konut mekânları için düşünülmüştür."
+  },
+  "pendant/ms-245": {
+    "subtitle": "MS 245 · sarkıt, Özel Koleksiyon",
+    "description": "MS 245: Özel Koleksiyon serisinden bir sarkıt. Dekorasyon, mağaza, süpermarket ve konut mekânları için düşünülmüştür. Seçenekler: gövde beyaz, bakır, altın, gümüş ya da RAL / istediğiniz renk; ışık 2700, 3000, 4000 ya da 6500 K."
+  },
+  "pendant/ms-274": {
+    "subtitle": "MS 274: Özel Koleksiyon'dan sarkıt",
+    "description": "Özel Koleksiyon içinde MS 274 kodlu bir sarkıt seçeneği. Beyaz, bakır, altın, gümüş ya da RAL / istediğiniz renk gövde seçenekleriyle sipariş edilebilir. Kullanım alanları: dekorasyon, mağaza, süpermarket ve konut. Işık rengi 2700, 3000, 4000 ya da 6500 K arasından seçilir."
+  },
+  "pendant/ms-278": {
+    "subtitle": "MS 278: Özel Koleksiyon'dan sarkıt",
+    "description": "MS 278 kodlu sarkıt, Özel Koleksiyon serisindendir. Dekorasyon, mağaza, süpermarket ve konut uygulamalarında kullanılır. Renk sıcaklığı seçenekleri 2700, 3000, 4000 ya da 6500 K. Gövde rengi: beyaz, bakır, altın, gümüş ya da RAL / istediğiniz renk."
+  },
+  "pendant/ms-708": {
+    "subtitle": "MS 708: Özel Koleksiyon'dan sarkıt",
+    "description": "Sarkıt grubundaki Özel Koleksiyon modeli MS 708. 2700, 3000, 4000 ya da 6500 K renk sıcaklıklarında ışık verir. Gövde beyaz, bakır, altın, gümüş ya da RAL / istediğiniz renk olarak hazırlanır. Dekorasyon, mağaza, süpermarket ve konut projelerinde yer alır."
+  },
+  "pendant/ms-709": {
+    "subtitle": "MS 709 · sarkıt, Özel Koleksiyon",
+    "description": "MS 709, Özel Koleksiyon'un sarkıt modellerinden biridir. 2700, 3000, 4000 ya da 6500 K renk sıcaklıklarında ışık verir. Gövde beyaz, bakır, altın, gümüş ya da RAL / istediğiniz renk olarak hazırlanır. Dekorasyon, mağaza, süpermarket ve konut projelerinde yer alır."
+  },
+  "pendant/ms-724": {
+    "subtitle": "Özel Koleksiyon sarkıt · MS 724",
+    "description": "Özel Koleksiyon içinde MS 724 kodlu bir sarkıt seçeneği. Dekorasyon, mağaza, süpermarket ve konut mekânları için düşünülmüştür. Seçenekler: gövde beyaz, bakır, altın, gümüş ya da RAL / istediğiniz renk; ışık 2700, 3000, 4000 ya da 6500 K."
+  },
+  "pendant/ms-725": {
+    "subtitle": "Sarkıt MS 725 (Özel Koleksiyon)",
+    "description": "Bir Özel Koleksiyon sarkıt armatürü: MS 725. Gövde rengi: beyaz, bakır, altın, gümüş ya da RAL / istediğiniz renk. Renk sıcaklığı seçenekleri 2700, 3000, 4000 ya da 6500 K. Dekorasyon, mağaza, süpermarket ve konut uygulamalarında kullanılır."
+  },
+  "pendant/ms-726": {
+    "subtitle": "Sarkıt MS 726 (Özel Koleksiyon)",
+    "description": "MS 726: Özel Koleksiyon serisinden bir sarkıt. Dekorasyon, mağaza, süpermarket ve konut uygulamalarında kullanılır. Renk sıcaklığı seçenekleri 2700, 3000, 4000 ya da 6500 K. Gövde rengi: beyaz, bakır, altın, gümüş ya da RAL / istediğiniz renk."
+  },
+  "pendant/ms-727": {
+    "subtitle": "Özel Koleksiyon'dan MS 727: sarkıt",
+    "description": "Asialux'un Özel Koleksiyon serisinde yer alan sarkıt modeli MS 727. Dekorasyon, mağaza, süpermarket ve konut uygulamalarında kullanılır. Renk sıcaklığı seçenekleri 2700, 3000, 4000 ya da 6500 K. Gövde rengi: beyaz, bakır, altın, gümüş ya da RAL / istediğiniz renk."
+  },
+  "pendant/ms-729": {
+    "subtitle": "MS 729 · sarkıt, Özel Koleksiyon",
+    "description": "Özel Koleksiyon'a ait sarkıt MS 729, Asialux armatürüdür. Beyaz, bakır, altın, gümüş ya da RAL / istediğiniz renk gövde seçenekleriyle sipariş edilebilir. Kullanım alanları: dekorasyon, mağaza, süpermarket ve konut. Işık rengi 2700, 3000, 4000 ya da 6500 K arasından seçilir."
+  },
+  "pendant/ms-730": {
+    "subtitle": "Özel Koleksiyon'dan MS 730: sarkıt",
+    "description": "MS 730: Özel Koleksiyon serisinden bir sarkıt. Beyaz, bakır, altın, gümüş ya da RAL / istediğiniz renk gövde seçenekleriyle sipariş edilebilir. Kullanım alanları: dekorasyon, mağaza, süpermarket ve konut. Işık rengi 2700, 3000, 4000 ya da 6500 K arasından seçilir."
+  },
+  "pendant/ms-736": {
+    "subtitle": "MS 736: Özel Koleksiyon'dan sarkıt",
+    "description": "Özel Koleksiyon içinde MS 736 kodlu bir sarkıt seçeneği. Dekorasyon, mağaza, süpermarket ve konut projelerinde yer alır. Gövde beyaz, bakır, altın, gümüş ya da RAL / istediğiniz renk olarak hazırlanır. 2700, 3000, 4000 ya da 6500 K renk sıcaklıklarında ışık verir."
+  },
+  "pendant/ms-749": {
+    "subtitle": "Özel Koleksiyon'dan MS 749: sarkıt",
+    "description": "Özel Koleksiyon'a ait sarkıt MS 749, Asialux armatürüdür. Seçenekler: gövde beyaz, bakır, altın, gümüş ya da RAL / istediğiniz renk; ışık 2700, 3000, 4000 ya da 6500 K. Dekorasyon, mağaza, süpermarket ve konut mekânları için düşünülmüştür."
+  },
+  "pendant/ms-749-1": {
+    "subtitle": "Özel Koleksiyon sarkıt · MS 749-1",
+    "description": "MS 749-1, Özel Koleksiyon'un sarkıt modellerinden biridir. Dekorasyon, mağaza, süpermarket ve konut mekânları için düşünülmüştür. Seçenekler: gövde beyaz, bakır, altın, gümüş ya da RAL / istediğiniz renk; ışık 2700, 3000, 4000 ya da 6500 K."
+  },
+  "pendant/ms-754": {
+    "subtitle": "Özel Koleksiyon'dan MS 754: sarkıt",
+    "description": "MS 754: Özel Koleksiyon serisinden bir sarkıt. Seçenekler: gövde beyaz, bakır, altın, gümüş ya da RAL / istediğiniz renk; ışık 2700, 3000, 4000 ya da 6500 K. Dekorasyon, mağaza, süpermarket ve konut mekânları için düşünülmüştür."
+  },
+  "pendant/ms-755": {
+    "subtitle": "Sarkıt MS 755 (Özel Koleksiyon)",
+    "description": "Sarkıt grubundaki Özel Koleksiyon modeli MS 755. Dekorasyon, mağaza, süpermarket ve konut uygulamalarında kullanılır. Renk sıcaklığı seçenekleri 2700, 3000, 4000 ya da 6500 K. Gövde rengi: beyaz, bakır, altın, gümüş ya da RAL / istediğiniz renk."
+  },
+  "pendant/ms-759": {
+    "subtitle": "Özel Koleksiyon'dan MS 759: sarkıt",
+    "description": "Özel Koleksiyon'a ait sarkıt MS 759, Asialux armatürüdür. Dekorasyon, mağaza, süpermarket ve konut projelerinde yer alır. Gövde beyaz, bakır, altın, gümüş ya da RAL / istediğiniz renk olarak hazırlanır. 2700, 3000, 4000 ya da 6500 K renk sıcaklıklarında ışık verir."
+  },
+  "pendant/ms-763": {
+    "subtitle": "MS 763 · sarkıt, Özel Koleksiyon",
+    "description": "MS 763, Özel Koleksiyon'un sarkıt modellerinden biridir. Beyaz, bakır, altın, gümüş ya da RAL / istediğiniz renk gövde seçenekleriyle sipariş edilebilir. Kullanım alanları: dekorasyon, mağaza, süpermarket ve konut. Işık rengi 2700, 3000, 4000 ya da 6500 K arasından seçilir."
+  },
+  "pendant/ms-765": {
+    "subtitle": "MS 765: Özel Koleksiyon'dan sarkıt",
+    "description": "MS 765 kodlu sarkıt, Özel Koleksiyon serisindendir. Işık rengi 2700, 3000, 4000 ya da 6500 K arasından seçilir. Kullanım alanları: dekorasyon, mağaza, süpermarket ve konut. Beyaz, bakır, altın, gümüş ya da RAL / istediğiniz renk gövde seçenekleriyle sipariş edilebilir."
+  },
+  "pendant/ms-766": {
+    "subtitle": "Özel Koleksiyon'dan MS 766: sarkıt",
+    "description": "Bir Özel Koleksiyon sarkıt armatürü: MS 766. Dekorasyon, mağaza, süpermarket ve konut uygulamalarında kullanılır. Renk sıcaklığı seçenekleri 2700, 3000, 4000 ya da 6500 K. Gövde rengi: beyaz, bakır, altın, gümüş ya da RAL / istediğiniz renk."
+  },
+  "pendant/ms-767": {
+    "subtitle": "Özel Koleksiyon'dan MS 767: sarkıt",
+    "description": "MS 767 kodlu sarkıt, Özel Koleksiyon serisindendir. Dekorasyon, mağaza, süpermarket ve konut mekânları için düşünülmüştür. Seçenekler: gövde beyaz, bakır, altın, gümüş ya da RAL / istediğiniz renk; ışık 2700, 3000, 4000 ya da 6500 K."
+  },
+  "pendant/ms-768": {
+    "subtitle": "Özel Koleksiyon'dan MS 768: sarkıt",
+    "description": "MS 768, Özel Koleksiyon'un sarkıt modellerinden biridir. Dekorasyon, mağaza, süpermarket ve konut projelerinde yer alır. Gövde beyaz, bakır, altın, gümüş ya da RAL / istediğiniz renk olarak hazırlanır. 2700, 3000, 4000 ya da 6500 K renk sıcaklıklarında ışık verir."
+  },
+  "pendant/ms-769-1": {
+    "subtitle": "Özel Koleksiyon'dan MS 769-1: sarkıt",
+    "description": "MS 769-1: Özel Koleksiyon serisinden bir sarkıt. 2700, 3000, 4000 ya da 6500 K renk sıcaklıklarında ışık verir. Gövde beyaz, bakır, altın, gümüş ya da RAL / istediğiniz renk olarak hazırlanır. Dekorasyon, mağaza, süpermarket ve konut projelerinde yer alır."
+  },
+  "pendant/ms-769-2": {
+    "subtitle": "Sarkıt MS 769-2 (Özel Koleksiyon)",
+    "description": "Bir Özel Koleksiyon sarkıt armatürü: MS 769-2. Işık rengi 2700, 3000, 4000 ya da 6500 K arasından seçilir. Kullanım alanları: dekorasyon, mağaza, süpermarket ve konut. Beyaz, bakır, altın, gümüş ya da RAL / istediğiniz renk gövde seçenekleriyle sipariş edilebilir."
+  },
+  "pendant/ms-800": {
+    "subtitle": "Sarkıt MS 800 (Özel Koleksiyon)",
+    "description": "MS 800: Özel Koleksiyon serisinden bir sarkıt. Işık rengi 2700, 3000, 4000 ya da 6500 K arasından seçilir. Kullanım alanları: dekorasyon, mağaza, süpermarket ve konut. Beyaz, bakır, altın, gümüş ya da RAL / istediğiniz renk gövde seçenekleriyle sipariş edilebilir."
+  },
+  "pendant/ms-801": {
+    "subtitle": "Özel Koleksiyon'dan MS 801: sarkıt",
+    "description": "Asialux'un Özel Koleksiyon serisinde yer alan sarkıt modeli MS 801. Dekorasyon, mağaza, süpermarket ve konut projelerinde yer alır. Gövde beyaz, bakır, altın, gümüş ya da RAL / istediğiniz renk olarak hazırlanır. 2700, 3000, 4000 ya da 6500 K renk sıcaklıklarında ışık verir."
+  },
+  "pendant/ms-802": {
+    "subtitle": "MS 802 · sarkıt, Özel Koleksiyon",
+    "description": "Asialux'un Özel Koleksiyon serisinde yer alan sarkıt modeli MS 802. Beyaz, bakır, altın, gümüş ya da RAL / istediğiniz renk gövde seçenekleriyle sipariş edilebilir. Kullanım alanları: dekorasyon, mağaza, süpermarket ve konut. Işık rengi 2700, 3000, 4000 ya da 6500 K arasından seçilir."
+  },
+  "pendant/ms-904": {
+    "subtitle": "Özel Koleksiyon sarkıt · MS 904",
+    "description": "MS 904: Özel Koleksiyon serisinden bir sarkıt. Gövde rengi: beyaz, bakır, altın, gümüş ya da RAL / istediğiniz renk. Renk sıcaklığı seçenekleri 2700, 3000, 4000 ya da 6500 K. Dekorasyon, mağaza, süpermarket ve konut uygulamalarında kullanılır."
+  },
+  "pendant/ms-905": {
+    "subtitle": "Özel Koleksiyon'dan MS 905: sarkıt",
+    "description": "MS 905 kodlu sarkıt, Özel Koleksiyon serisindendir. Gövde rengi: beyaz, bakır, altın, gümüş ya da RAL / istediğiniz renk. Renk sıcaklığı seçenekleri 2700, 3000, 4000 ya da 6500 K. Dekorasyon, mağaza, süpermarket ve konut uygulamalarında kullanılır."
+  },
+  "pendant/ms-906": {
+    "subtitle": "Sarkıt MS 906 (Özel Koleksiyon)",
+    "description": "Sarkıt grubundaki Özel Koleksiyon modeli MS 906. Seçenekler: gövde beyaz, bakır, altın, gümüş ya da RAL / istediğiniz renk; ışık 2700, 3000, 4000 ya da 6500 K. Dekorasyon, mağaza, süpermarket ve konut mekânları için düşünülmüştür."
+  },
+  "pendant/ms-908-1": {
+    "subtitle": "Özel Koleksiyon'dan MS 908-1: sarkıt",
+    "description": "Bir Özel Koleksiyon sarkıt armatürü: MS 908-1. Dekorasyon, mağaza, süpermarket ve konut mekânları için düşünülmüştür. Seçenekler: gövde beyaz, bakır, altın, gümüş ya da RAL / istediğiniz renk; ışık 2700, 3000, 4000 ya da 6500 K."
+  },
+  "pendant/ms-909": {
+    "subtitle": "MS 909 · modern sarkıt, Özel Koleksiyon",
+    "description": "Asialux'un Özel Koleksiyon serisinde yer alan modern sarkıt modeli MS 909. Seçenekler: gövde beyaz, bakır, altın, gümüş ya da RAL / istediğiniz renk; ışık 2700, 3000, 4000 ya da 6500 K. Dekorasyon, mağaza, süpermarket ve konut mekânları için düşünülmüştür."
+  },
+  "pendant/ms-909-1": {
+    "subtitle": "Modern sarkıt MS 909-1 (Özel Koleksiyon)",
+    "description": "Bir Özel Koleksiyon modern sarkıt armatürü: MS 909-1. Beyaz, bakır, altın, gümüş ya da RAL / istediğiniz renk gövde seçenekleriyle sipariş edilebilir. Kullanım alanları: dekorasyon, mağaza, süpermarket ve konut. Işık rengi 2700, 3000, 4000 ya da 6500 K arasından seçilir."
+  },
+  "pendant/ms-910": {
+    "subtitle": "Modern sarkıt MS 910 (Özel Koleksiyon)",
+    "description": "Bir Özel Koleksiyon modern sarkıt armatürü: MS 910. 2700, 3000, 4000 ya da 6500 K renk sıcaklıklarında ışık verir. Gövde beyaz, bakır, altın, gümüş ya da RAL / istediğiniz renk olarak hazırlanır. Dekorasyon, mağaza, süpermarket ve konut projelerinde yer alır."
+  },
+  "pendant/ms-911": {
+    "subtitle": "MS 911: Özel Koleksiyon'dan modern sarkıt",
+    "description": "MS 911 kodlu modern sarkıt, Özel Koleksiyon serisindendir. 2700, 3000, 4000 ya da 6500 K renk sıcaklıklarında ışık verir. Gövde beyaz, bakır, altın, gümüş ya da RAL / istediğiniz renk olarak hazırlanır. Dekorasyon, mağaza, süpermarket ve konut projelerinde yer alır."
+  },
+  "pendant/ms-912": {
+    "subtitle": "MS 912: Özel Koleksiyon'dan sarkıt",
+    "description": "Bir Özel Koleksiyon sarkıt armatürü: MS 912. Beyaz, bakır, altın, gümüş ya da RAL / istediğiniz renk gövde seçenekleriyle sipariş edilebilir. Kullanım alanları: dekorasyon, mağaza, süpermarket ve konut. Işık rengi 2700, 3000, 4000 ya da 6500 K arasından seçilir."
+  },
+  "pendant/ms-913": {
+    "subtitle": "Sarkıt MS 913 (Özel Koleksiyon)",
+    "description": "MS 913 kodlu sarkıt, Özel Koleksiyon serisindendir. Dekorasyon, mağaza, süpermarket ve konut projelerinde yer alır. Gövde beyaz, bakır, altın, gümüş ya da RAL / istediğiniz renk olarak hazırlanır. 2700, 3000, 4000 ya da 6500 K renk sıcaklıklarında ışık verir."
+  },
+  "pendant/ms-915": {
+    "subtitle": "Özel Koleksiyon'dan MS 915: sarkıt",
+    "description": "Sarkıt grubundaki Özel Koleksiyon modeli MS 915. Işık rengi 2700, 3000, 4000 ya da 6500 K arasından seçilir. Kullanım alanları: dekorasyon, mağaza, süpermarket ve konut. Beyaz, bakır, altın, gümüş ya da RAL / istediğiniz renk gövde seçenekleriyle sipariş edilebilir."
+  },
+  "lamp-shade/me-147": {
+    "subtitle": "ME 147: Özel Koleksiyon'dan masa lambası",
+    "description": "Özel Koleksiyon'a ait masa lambası ME 147, Asialux armatürüdür. Masa lambası ve lambader grubundadır. 2700, 3000, 4000 ya da 6500 K renk sıcaklıklarında ışık verir. Gövde siyah, beyaz ya da RAL olarak hazırlanır. Dekorasyon, mağaza, süpermarket ve konut projelerinde yer alır."
+  },
+  "lamp-shade/me-149": {
+    "subtitle": "ME 149 · lambader, Özel Koleksiyon",
+    "description": "ME 149: Özel Koleksiyon serisinden bir lambader. Masa lambası ve lambader grubundadır. Seçenekler: gövde siyah, beyaz ya da RAL; ışık 2700, 3000, 4000 ya da 6500 K. Dekorasyon, mağaza, süpermarket ve konut mekânları için düşünülmüştür."
+  },
+  "lamp-shade/me-168": {
+    "subtitle": "ME 168 — Özel Koleksiyon masa lambası",
+    "description": "Asialux'un Özel Koleksiyon serisinde yer alan masa lambası modeli ME 168. Masa lambası ve lambader grubundadır. Duy 1 x E27. Işık rengi 2700, 3000, 4000 ya da 6500 K arasından seçilir. Kullanım alanları: dekorasyon, mağaza, süpermarket ve konut. Siyah, beyaz ya da RAL gövde seçenekleriyle sipariş edilebilir."
+  },
+  "lamp-shade/me-169": {
+    "subtitle": "ME 169 — Özel Koleksiyon lambader",
+    "description": "Özel Koleksiyon içinde ME 169 kodlu bir lambader seçeneği. Masa lambası ve lambader grubundadır. Dekorasyon, mağaza, süpermarket ve konut projelerinde yer alır. Gövde siyah, beyaz ya da RAL olarak hazırlanır. 2700, 3000, 4000 ya da 6500 K renk sıcaklıklarında ışık verir."
+  },
+  "lamp-shade/me-170": {
+    "subtitle": "ME 170 · lambader, Özel Koleksiyon",
+    "description": "ME 170 kodlu lambader, Özel Koleksiyon serisindendir. Masa lambası ve lambader grubundadır. Siyah, beyaz ya da RAL gövde seçenekleriyle sipariş edilebilir. Kullanım alanları: dekorasyon, mağaza, süpermarket ve konut. Işık rengi 2700, 3000, 4000 ya da 6500 K arasından seçilir."
+  },
+  "lamp-shade/me-176": {
+    "subtitle": "Masa lambası ME 176 (Özel Koleksiyon)",
+    "description": "Bir Özel Koleksiyon masa lambası armatürü: ME 176. Masa lambası ve lambader grubundadır. Dekorasyon, mağaza, süpermarket ve konut uygulamalarında kullanılır. Renk sıcaklığı seçenekleri 2700, 3000, 4000 ya da 6500 K. Gövde rengi: siyah, beyaz ya da RAL. 1 x E27 ampulle çalışır."
+  },
+  "lamp-shade/me-177": {
+    "subtitle": "ME 177: Özel Koleksiyon'dan lambader",
+    "description": "Özel Koleksiyon içinde ME 177 kodlu bir lambader seçeneği. Masa lambası ve lambader grubundadır. 1 x E27 ampulle çalışır. Gövde rengi: siyah, beyaz ya da RAL. Renk sıcaklığı seçenekleri 2700, 3000, 4000 ya da 6500 K. Dekorasyon, mağaza, süpermarket ve konut uygulamalarında kullanılır."
+  },
+  "lamp-shade/me-179": {
+    "subtitle": "ME 179: Özel Koleksiyon'dan lambader",
+    "description": "Asialux'un Özel Koleksiyon serisinde yer alan lambader modeli ME 179. Masa lambası ve lambader grubundadır. Duy tipi: 1 x E27. Dekorasyon, mağaza, süpermarket ve konut mekânları için düşünülmüştür. Seçenekler: gövde siyah, beyaz ya da RAL; ışık 2700, 3000, 4000 ya da 6500 K."
+  },
+  "lamp-shade/me-181": {
+    "subtitle": "ME 181 — Özel Koleksiyon lambader",
+    "description": "Asialux'un Özel Koleksiyon serisinde yer alan lambader modeli ME 181. Masa lambası ve lambader grubundadır. Gövde rengi: siyah, beyaz ya da RAL. Renk sıcaklığı seçenekleri 2700, 3000, 4000 ya da 6500 K. Dekorasyon, mağaza, süpermarket ve konut uygulamalarında kullanılır."
+  },
+  "lamp-shade/me-185": {
+    "subtitle": "Özel Koleksiyon masa lambası · ME 185",
+    "description": "Özel Koleksiyon içinde ME 185 kodlu bir masa lambası seçeneği. Masa lambası ve lambader grubundadır. Dekorasyon, mağaza, süpermarket ve konut mekânları için düşünülmüştür. Seçenekler: gövde siyah, beyaz ya da RAL; ışık 2700, 3000, 4000 ya da 6500 K. 1 x E27 ampulle çalışır."
+  },
+  "lamp-shade/me-186": {
+    "subtitle": "ME 186: Özel Koleksiyon'dan lambader",
+    "description": "Özel Koleksiyon'a ait lambader ME 186, Asialux armatürüdür. Masa lambası ve lambader grubundadır. Işık rengi 2700, 3000, 4000 ya da 6500 K arasından seçilir. Kullanım alanları: dekorasyon, mağaza, süpermarket ve konut. Siyah, beyaz ya da RAL gövde seçenekleriyle sipariş edilebilir."
+  },
+  "lamp-shade/me-187": {
+    "subtitle": "ME 187: Özel Koleksiyon'dan masa lambası",
+    "description": "Asialux'un Özel Koleksiyon serisinde yer alan masa lambası modeli ME 187. Masa lambası ve lambader grubundadır. Dekorasyon, mağaza, süpermarket ve konut uygulamalarında kullanılır. Renk sıcaklığı seçenekleri 2700, 3000, 4000 ya da 6500 K. Gövde rengi: siyah, beyaz ya da RAL."
+  },
+  "lamp-shade/me-189": {
+    "subtitle": "Özel Koleksiyon'dan ME 189: masa lambası",
+    "description": "Özel Koleksiyon'a ait masa lambası ME 189, Asialux armatürüdür. Masa lambası ve lambader grubundadır. 2 x E14 ampulle çalışır. Dekorasyon, mağaza, süpermarket ve konut mekânları için düşünülmüştür. Seçenekler: gövde siyah, beyaz ya da RAL; ışık 2700, 3000, 4000 ya da 6500 K."
+  },
+  "lamp-shade/me-191": {
+    "subtitle": "Özel Koleksiyon'dan ME 191: masa lambası",
+    "description": "Özel Koleksiyon içinde ME 191 kodlu bir masa lambası seçeneği. Masa lambası ve lambader grubundadır. Duy tipi: 1 x E27. Dekorasyon, mağaza, süpermarket ve konut uygulamalarında kullanılır. Renk sıcaklığı seçenekleri 2700, 3000, 4000 ya da 6500 K. Gövde rengi: siyah, beyaz ya da RAL."
+  },
+  "lamp-shade/me-192": {
+    "subtitle": "ME 192 · masa lambası, Özel Koleksiyon",
+    "description": "Özel Koleksiyon'a ait masa lambası ME 192, Asialux armatürüdür. Masa lambası ve lambader grubundadır. Duy 1 x E27. Gövde rengi: siyah, beyaz ya da RAL. Renk sıcaklığı seçenekleri 2700, 3000, 4000 ya da 6500 K. Dekorasyon, mağaza, süpermarket ve konut uygulamalarında kullanılır."
+  },
+  "lamp-shade/me-193": {
+    "subtitle": "ME 193 — Özel Koleksiyon masa lambası",
+    "description": "Asialux'un Özel Koleksiyon serisinde yer alan masa lambası modeli ME 193. Masa lambası ve lambader grubundadır. 1 x E27 ampulle çalışır. 2700, 3000, 4000 ya da 6500 K renk sıcaklıklarında ışık verir. Gövde siyah, beyaz ya da RAL olarak hazırlanır. Dekorasyon, mağaza, süpermarket ve konut projelerinde yer alır."
+  },
+  "lamp-shade/me-194": {
+    "subtitle": "Özel Koleksiyon'dan ME 194: masa lambası",
+    "description": "ME 194, Özel Koleksiyon'un masa lambası modellerinden biridir. Masa lambası ve lambader grubundadır. 1 x E27 ampulle çalışır. Seçenekler: gövde siyah, beyaz ya da RAL; ışık 2700, 3000, 4000 ya da 6500 K. Dekorasyon, mağaza, süpermarket ve konut mekânları için düşünülmüştür."
+  },
+  "lamp-shade/me-198": {
+    "subtitle": "ME 198: Özel Koleksiyon'dan masa lambası",
+    "description": "Masa lambası grubundaki Özel Koleksiyon modeli ME 198. Masa lambası ve lambader grubundadır. Duy 1 x E27. Seçenekler: gövde siyah, beyaz ya da RAL; ışık 2700, 3000, 4000 ya da 6500 K. Dekorasyon, mağaza, süpermarket ve konut mekânları için düşünülmüştür."
+  },
+  "lamp-shade/me-199": {
+    "subtitle": "Masa lambası ME 199 (Özel Koleksiyon)",
+    "description": "Özel Koleksiyon içinde ME 199 kodlu bir masa lambası seçeneği. Masa lambası ve lambader grubundadır. 1 x E27 ampulle çalışır. Işık rengi 2700, 3000, 4000 ya da 6500 K arasından seçilir. Kullanım alanları: dekorasyon, mağaza, süpermarket ve konut. Siyah, beyaz ya da RAL gövde seçenekleriyle sipariş edilebilir."
+  },
+  "lamp-shade/me-202": {
+    "subtitle": "ME 202 — Özel Koleksiyon lambader",
+    "description": "Özel Koleksiyon'a ait lambader ME 202, Asialux armatürüdür. Masa lambası ve lambader grubundadır. GU10 ampulle çalışır. Dekorasyon, mağaza, süpermarket ve konut uygulamalarında kullanılır. Renk sıcaklığı seçenekleri 2700, 3000, 4000 ya da 6500 K. Gövde rengi: siyah, beyaz ya da RAL."
+  },
+  "lamp-shade/me-232": {
+    "subtitle": "Özel Koleksiyon lambader · ME 232",
+    "description": "ME 232, Özel Koleksiyon'un lambader modellerinden biridir. Masa lambası ve lambader grubundadır. Duy tipi: 1 x E27. 2700, 3000, 4000 ya da 6500 K renk sıcaklıklarında ışık verir. Gövde siyah, beyaz ya da RAL olarak hazırlanır. Dekorasyon, mağaza, süpermarket ve konut projelerinde yer alır."
+  },
+  "lamp-shade/me-234": {
+    "subtitle": "Özel Koleksiyon'dan ME 234: lambader",
+    "description": "Asialux'un Özel Koleksiyon serisinde yer alan lambader modeli ME 234. Masa lambası ve lambader grubundadır. Duy 1 x E27. Dekorasyon, mağaza, süpermarket ve konut projelerinde yer alır. Gövde siyah, beyaz ya da RAL olarak hazırlanır. 2700, 3000, 4000 ya da 6500 K renk sıcaklıklarında ışık verir."
+  },
+  "lamp-shade/me-239": {
+    "subtitle": "ME 239 — Özel Koleksiyon masa lambası",
+    "description": "Asialux'un Özel Koleksiyon serisinde yer alan masa lambası modeli ME 239. Masa lambası ve lambader grubundadır. 2 x E14 ampulle çalışır. Seçenekler: gövde siyah, beyaz ya da RAL; ışık 2700, 3000, 4000 ya da 6500 K. Dekorasyon, mağaza, süpermarket ve konut mekânları için düşünülmüştür."
+  },
+  "lamp-shade/me-300": {
+    "subtitle": "ME 300 · lambader, Özel Koleksiyon",
+    "description": "ME 300, Özel Koleksiyon'un lambader modellerinden biridir. Masa lambası ve lambader grubundadır. Dekorasyon, mağaza, süpermarket ve konut mekânları için düşünülmüştür. Seçenekler: gövde siyah, beyaz ya da RAL; ışık 2700, 3000, 4000 ya da 6500 K. Duy tipi: 1 x E27."
+  },
+  "lamp-shade/me-301": {
+    "subtitle": "ME 301 — Özel Koleksiyon lambader",
+    "description": "Lambader grubundaki Özel Koleksiyon modeli ME 301. Masa lambası ve lambader grubundadır. 1 x E27 ampulle çalışır. Dekorasyon, mağaza, süpermarket ve konut mekânları için düşünülmüştür. Seçenekler: gövde siyah, beyaz ya da RAL; ışık 2700, 3000, 4000 ya da 6500 K."
   }
 }
