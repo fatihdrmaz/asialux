@@ -6,6 +6,7 @@
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
 import { specLine, type ProductCardData } from "@/lib/catalog";
+import { productImg } from "@/lib/productImages";
 
 const AMBIENT = "radial-gradient(75% 70% at 50% 42%, rgb(var(--light-soft) / 0.5), rgb(var(--light-soft) / 0) 72%)";
 const CORE = "radial-gradient(26% 24% at 50% 42%, rgb(var(--light) / 0.7), rgb(var(--light) / 0) 70%)";
@@ -28,11 +29,14 @@ export default function ProductCard({
       <div className="relative isolate aspect-[4/5] overflow-hidden rounded-tile bg-cutout">
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
-          src={card.image}
+          {...productImg(card.image)}
+          // Izgara: mobil 2, md 3, lg 4 kolon (sayfa en fazla 1440 px)
+          sizes="(min-width: 1440px) 330px, (min-width: 1024px) 24vw, (min-width: 768px) 32vw, 50vw"
           alt=""
           width={600}
           height={750}
           loading={priority ? "eager" : "lazy"}
+          fetchPriority={priority ? "high" : undefined}
           decoding="async"
           className="absolute inset-0 h-full w-full object-cover transition-transform duration-[1100ms] ease-out-expo group-hover:scale-[1.045]"
         />

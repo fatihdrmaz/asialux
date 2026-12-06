@@ -45,3 +45,16 @@ next-env.d.ts
 
 # claude code (kişisel ayarlar)
 .claude/settings.local.json
+
+# Katalog WebP kopyaları: üretilir (scripts/build-product-webp.mjs, predev / prebuild)
+/public/images/products-web/
+
+# docs: ağır medya repoya girmez (ekran görüntüleri / videolar yerelde üretilir; md raporlar kalır)
+docs/**/*.webp
+docs/**/*.mp4
+docs/**/*.gif
+docs/**/*.png
+docs/**/*.jpg
+docs/**/*.jpeg
+docs/**/*.webm
+docs/**/*.mov

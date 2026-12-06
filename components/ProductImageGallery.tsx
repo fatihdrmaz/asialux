@@ -4,7 +4,7 @@ import { useCallback, useEffect, useState } from "react";
 import useEmblaCarousel from "embla-carousel-react";
 import { useLocale, useTranslations } from "next-intl";
 import { ChevronLeft, ChevronRight } from "lucide-react";
-import Image from "next/image";
+import { productImg, productVariant } from "@/lib/productImages";
 
 interface ProductImageGalleryProps {
   images: string[];
@@ -53,13 +53,18 @@ export default function ProductImageGallery({ images, alt }: ProductImageGallery
                 aria-roledescription="slide"
                 aria-label={`${i + 1} / ${images.length}`}
               >
-                <Image
-                  src={src}
+                {/* Katalog WebP kopyası (400 / 800); ilk görsel LCP: eager + yüksek öncelik */}
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img
+                  {...productImg(src)}
                   alt={i === 0 ? alt : `${alt} – ${i + 1}`}
-                  fill
-                  sizes="(min-width: 1024px) 55vw, 100vw"
-                  priority={i === 0}
-                  className="object-cover"
+                  sizes="(min-width: 1440px) 760px, (min-width: 1024px) 55vw, 100vw"
+                  width={800}
+                  height={800}
+                  loading={i === 0 ? "eager" : "lazy"}
+                  fetchPriority={i === 0 ? "high" : undefined}
+                  decoding="async"
+                  className="absolute inset-0 h-full w-full object-cover"
                   draggable={false}
                 />
               </div>
@@ -110,7 +115,7 @@ export default function ProductImageGallery({ images, alt }: ProductImageGallery
                 }`}
               >
                 {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img src={src} alt="" loading="lazy" decoding="async" width={160} height={160} className="absolute inset-0 h-full w-full object-cover" />
+                <img src={productVariant(src, 400)} alt="" loading="lazy" decoding="async" width={160} height={160} className="absolute inset-0 h-full w-full object-cover" />
               </button>
             </li>
           ))}

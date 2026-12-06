@@ -22,6 +22,7 @@ import { FEATURED_PRODUCT } from "@/data/home";
 import { PRODUCT_CATEGORY_IDS } from "@/data/products";
 import { PRODUCT_TOTAL } from "@/data/claims";
 import { localePath } from "@/lib/paths";
+import { productVariant } from "@/lib/productImages";
 
 const TOTAL_GROUPS = PRODUCT_CATEGORY_IDS.length;
 
@@ -34,7 +35,7 @@ function FeaturedCard() {
         <Link href={localePath(locale, `/products/${FEATURED_PRODUCT.category}/${FEATURED_PRODUCT.id}`)} className="group flex items-center gap-4 p-3 pe-6">
           <span className="relative block h-20 w-20 shrink-0 overflow-hidden rounded-2xl bg-cutout">
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src={FEATURED_PRODUCT.image} alt="" width={80} height={80} className="h-full w-full object-cover" />
+            <img src={productVariant(FEATURED_PRODUCT.image, 400)} alt="" width={80} height={80} className="h-full w-full object-cover" />
           </span>
           <span>
             <span className="block text-ui font-semibold" dir="ltr">

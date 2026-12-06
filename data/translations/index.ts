@@ -37,7 +37,3 @@ export function fromMemory(text: string | undefined, locale: TmLocale, code?: st
   if (!hit) return undefined;
   return code ? hit.text.replace(/\{code\}/g, code) : hit.text;
 }
-
-export function memory(locale: TmLocale): Record<string, TmEntry> {
-  return MEMORY[locale];
-}

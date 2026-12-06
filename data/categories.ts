@@ -2,8 +2,8 @@ import { PRODUCT_CATEGORY_IDS, getProductCountByCategory } from "@/data/products
 
 /**
  * public/images/categories/web/<ad>-{640,1200}.webp: ürün kesitleri, temiz tek ton zemin (#f4f3f5 = --cutout).
- * Kaynak PNG'ler public/images/categories/ altında; zemin grenini ve vinyeti temizleyen işlem
- * docs/design/phase-1/README.md'de anlatılıyor. Dış mekân kesiti MO 132 (JIWA) ürün fotoğrafından.
+ * Kaynak PNG'ler yayın klasöründen çıkarıldı (git geçmişinde: 60219b9); zemin grenini ve vinyeti temizleyen
+ * işlem docs/design/phase-1/README.md'de anlatılıyor. Dış mekân kesiti MO 132 (JIWA) ürün fotoğrafından.
  */
 export const CATEGORY_IMAGES: Record<string, string> = {
   "ray-spot": "ray-spot",

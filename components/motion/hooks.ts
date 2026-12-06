@@ -3,9 +3,6 @@
 import { useEffect, useState } from "react";
 import { useReducedMotion } from "framer-motion";
 
-/** Kolay geçiş: out-expo. CSS'teki --ease-out-expo ve Tailwind `ease-out-expo` ile aynı. */
-export const EASE_OUT_EXPO = [0.16, 1, 0.3, 1] as const;
-
 /**
  * Hydration-güvenli "hareket azaltma": ilk render'da (sunucu ve istemci) false,
  * mount sonrası tarayıcının gerçek tercihi. Böylece SSR çıktısı ile istemci eşleşir.

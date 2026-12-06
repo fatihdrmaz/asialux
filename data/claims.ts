@@ -37,8 +37,3 @@ export const CLAIMS = {
 export function claimKey(c: Claim): string {
   return c.verified || !c.fallback ? c.key : c.fallback;
 }
-
-/** Raporda listelenecek açık sorular */
-export const OPEN_CLAIMS = Object.values(CLAIMS as Record<string, Claim>)
-  .filter((c) => c.todo && !c.verified)
-  .map((c) => c.todo as string);

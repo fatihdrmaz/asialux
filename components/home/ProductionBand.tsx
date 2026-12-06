@@ -11,6 +11,7 @@ import { useLocale, useTranslations } from "next-intl";
 import { ArrowUpRight } from "lucide-react";
 import { CLAIMS, claimKey, type Claim } from "@/data/claims";
 import { localePath } from "@/lib/paths";
+import { productVariant } from "@/lib/productImages";
 
 function CodeChip({ href, img, code, meta, className = "" }: { href: string; img: string; code: string; meta: string; className?: string }) {
   return (
@@ -19,7 +20,7 @@ function CodeChip({ href, img, code, meta, className = "" }: { href: string; img
       className={`group absolute z-10 flex items-center gap-3 rounded-2xl bg-paper p-2 pe-4 text-ink shadow-float transition-transform duration-500 ease-out-expo hover:-translate-y-0.5 ${className}`}
     >
       {/* eslint-disable-next-line @next/next/no-img-element */}
-      <img src={img} alt="" width={48} height={48} loading="lazy" className="h-12 w-12 rounded-xl bg-cutout object-cover" />
+      <img src={productVariant(img, 400)} alt="" width={48} height={48} loading="lazy" className="h-12 w-12 rounded-xl bg-cutout object-cover" />
       <span className="min-w-0">
         <bdi className="block text-ui font-semibold tabular">{code}</bdi>
         <span className="block truncate text-label text-ink-600">{meta}</span>
