@@ -250,5 +250,753 @@
   "magnet/mrm-109": {
     "subtitle": "MRM 109 manyetik ray sarkıt: 4,5 W, 15°–60° reflektör seçenekleri",
     "description": "MRM 109, manyetik raya sarkıt olarak bağlanan 4,5 W'lık bir armatürdür. 15°, 30°, 45° ve 60° reflektör seçenekleri, metal gövde, IP20 koruma ve CRI > 90 renk sadakatiyle gelir."
+  },
+  "bronze-collection/mb-100-100": {
+    "subtitle": "Bronz serisinde MB 100-100: 20 ya da 30 W güçte LED eskitme bronz ray spot",
+    "description": "Yapısında alüminyum enjeksiyon gövde ve kafa ile yüksek saflıkta alüminyum reflektör bulunur; yüzey elektrostatik toz boyayla kaplanır. Özel Koleksiyon bronz serisinin bu modeli mağaza, ofis ve konut projelerinde yönlendirilebilir aydınlatma ve dekoratif bir çözüm sunar. Montaj elektronik balastla, soketli ya da rozanslı yapılır."
+  },
+  "bronze-collection/mb-100-60": {
+    "subtitle": "Bronz MB 100-60 · LED eskitme bronz ray spot",
+    "description": "Mağaza, ofis ve konut projelerinde hem yönlendirilebilir ışık hem dekoratif bir dokunuş için Özel Koleksiyon bronz serisinden seçilir. Dekorasyon, mağaza, süpermarket ve konut alanlarında kullanılan armatür elektronik balastla, soketli ya da rozanslı bağlanır. Yapısında alüminyum enjeksiyon gövde ve kafa ile yüksek saflıkta alüminyum reflektör bulunur; yüzey elektrostatik toz boyayla kaplanır."
+  },
+  "bronze-collection/mb-100-85": {
+    "subtitle": "MB 100-85 · Bronz serisi LED eskitme bronz ray spot",
+    "description": "Özel Koleksiyon bronz serisine ait armatür, mağaza, ofis ve konutlarda yönlendirilebilir aydınlatmayı dekoratif bir görünümle birleştirir. Montaj elektronik balastla, soketli ya da rozanslı yapılır. Armatürde alüminyum enjeksiyon gövde ve kafa, yüksek saflıkta alüminyum reflektör ve elektrostatik toz boya kullanılır."
+  },
+  "bronze-collection/mb-104-1": {
+    "subtitle": "LED eskitme bronz sıva altı spot MB 104-1 (Bronz serisi)",
+    "description": "Özel Koleksiyon bronz serisinin bu modeli mağaza, ofis ve konut projelerinde yönlendirilebilir aydınlatma ve dekoratif bir çözüm sunar. Elektronik balastla, soketli ya da rozanslı monte edilir. Dekorasyon, mağaza, süpermarket ve konut uygulamalarında kullanılır. Armatürde alüminyum enjeksiyon gövde ve kafa, yüksek saflıkta alüminyum reflektör ve elektrostatik toz boya kullanılır."
+  },
+  "bronze-collection/mb-104-2": {
+    "subtitle": "MB 104-2, Bronz tasarımlı LED eskitme bronz sıva altı spot",
+    "description": "Mid Power LED ya da GU10 ampul, alüminyum enjeksiyon gövde ve kafa, yüksek saflıkta alüminyum reflektör bir arada çalışır. Mağaza, ofis ve konut projelerinde hem yönlendirilebilir ışık hem dekoratif bir dokunuş için Özel Koleksiyon bronz serisinden seçilir. Bağlantı elektronik balastla, soketli ya da rozanslı."
+  },
+  "bronze-collection/mb-500": {
+    "subtitle": "LED eskitme bronz yarı sıva üstü spot MB 500 (Bronz serisi)",
+    "description": "Özel Koleksiyon bronz serisine ait armatür, mağaza, ofis ve konutlarda yönlendirilebilir aydınlatmayı dekoratif bir görünümle birleştirir. Dekorasyon, mağaza, süpermarket ve konut alanlarında kullanılan armatür elektronik balastla, soketli ya da rozanslı bağlanır. Alüminyum enjeksiyon gövde ve kafa ile yüksek saflıkta alüminyum reflektör kullanılarak üretilir; yüzeyi elektrostatik toz boyalıdır."
+  },
+  "bronze-collection/mb-506": {
+    "subtitle": "MB 506 — Bronz ailesinden LED eskitme bronz yarı sıva üstü spot",
+    "description": "Mid Power LED ya da GU10 ampul, alüminyum enjeksiyon gövde ve kafa, yüksek saflıkta alüminyum reflektör bir arada çalışır. Özel Koleksiyon bronz serisinin bu modeli mağaza, ofis ve konut projelerinde yönlendirilebilir aydınlatma ve dekoratif bir çözüm sunar."
+  },
+  "bronze-collection/mb-507": {
+    "subtitle": "Bronz serisi MB 507: LED eskitme bronz sıva üstü spot",
+    "description": "Mağaza, ofis ve konut projelerinde hem yönlendirilebilir ışık hem dekoratif bir dokunuş için Özel Koleksiyon bronz serisinden seçilir. Elektronik balastla, soketli ya da rozanslı monte edilir. Dekorasyon, mağaza, süpermarket ve konut uygulamalarında kullanılır. Alüminyum enjeksiyon gövde ve kafa, yüksek saflıkta alüminyum reflektör ve elektrostatik toz boya yüzey bir arada kullanılır."
+  },
+  "bronze-collection/mb-600-1": {
+    "subtitle": "Bronz serisi MB 600-1: LED eskitme bronz sıva üstü spot",
+    "description": "Özel Koleksiyon bronz serisine ait armatür, mağaza, ofis ve konutlarda yönlendirilebilir aydınlatmayı dekoratif bir görünümle birleştirir. Elektronik balastla, soketli ya da rozanslı monte edilir. Dekorasyon, mağaza, süpermarket ve konut uygulamalarında kullanılır. Mid Power LED ya da GU10 ampul, alüminyum enjeksiyon gövde ve kafa, yüksek saflıkta alüminyum reflektör bir arada çalışır."
+  },
+  "bronze-collection/mb-600-2": {
+    "subtitle": "Bronz çizgisinden MB 600-2: LED eskitme bronz sıva üstü spot",
+    "description": "Özel Koleksiyon bronz serisinin bu modeli mağaza, ofis ve konut projelerinde yönlendirilebilir aydınlatma ve dekoratif bir çözüm sunar. Alüminyum enjeksiyon gövde ve kafa ile yüksek saflıkta alüminyum reflektör kullanılarak üretilir; yüzeyi elektrostatik toz boyalıdır."
+  },
+  "recessed/md-107-1-118": {
+    "subtitle": "Alba çizgisinden MD 107-1-118: LED sıva altı spot, 20 ya da 27 W",
+    "description": "20 ya da 27 W güçte çalışan MD 107-1-118, 2380 ve 3150 lm ışık üretir. Armatür 800 mA – 925 mA sürücü akımıyla çalışır. Dekorasyon, mağaza, süpermarket ve konut projeleri için siyah, beyaz ya da RAL gövde rengi ve 2700, 3000, 4000 ve 6500 K renk sıcaklığı seçenekleri vardır."
+  },
+  "recessed/md-107-2-118": {
+    "subtitle": "MD 107-2-118 · Alba serisi LED sıva altı spot — 40 ya da 54 W",
+    "description": "Dekorasyon, mağaza, süpermarket ve konut projeleri için siyah, beyaz ya da RAL gövde rengi ve 2700, 3000, 4000 ve 6500 K renk sıcaklığı seçenekleri vardır. Işık akısı 4760 ve 6300 lm olan MD 107-2-118, 40 ya da 54 W güçle çalışır. Sürücü akımı 2×800 mA -2×925 mA."
+  },
+  "recessed/md-121-1-60": {
+    "subtitle": "LED sıva altı spot MD 121-1-60 (Alba serisi), 10 W",
+    "description": "MD 121-1-60, 10 W güç seçeneğinde 1165 lm ışık akısı sunar. Armatürde alüminyum enjeksiyon gövde ve kafa, yüksek saflıkta alüminyum reflektör ve elektrostatik toz boya kullanılır."
+  },
+  "recessed/md-121-2-60": {
+    "subtitle": "Alba MD 121-2-60 · 20 ya da 27 W sıva altı armatür",
+    "description": "2700, 3000, 4000 ve 6500 K renk sıcaklıklarından biri seçilebilir. MD 121-2-60, 1996 ve 2727 lm ışığını 20 ya da 27 W güçte üretir. Teknik değerler: kesim ölçüsü 120 x 250 mm; koruma sınıfı IP20; ışık açısı 30° – 45°; duy tipi GU10."
+  },
+  "recessed/md-121-3-60": {
+    "subtitle": "Alba çizgisinden MD 121-3-60: LED sıva altı spot, 30 W",
+    "description": "3495 lm ışık veren MD 121-3-60, 30 W olarak hazırlanır. Dekorasyon, mağaza, süpermarket ve konut alanlarında kullanılan armatür elektronik balastla, soketli ya da rozanslı bağlanır."
+  },
+  "recessed/md-122-1-60": {
+    "subtitle": "MD 122-1-60 · Alba serisi LED sıva altı spot — 10 W",
+    "description": "MD 122-1-60, 1165 lm ışığını 10 W güçte üretir. Dekorasyon, mağaza, süpermarket ve konut projeleri için siyah, beyaz ya da RAL gövde rengi ve 2700, 3000, 4000 ve 6500 K renk sıcaklığı seçenekleri vardır."
+  },
+  "recessed/md-122-2-60": {
+    "subtitle": "Alba çizgisinden MD 122-2-60: LED sıva altı spot, 20 W",
+    "description": "Armatürde alüminyum enjeksiyon gövde ve kafa, yüksek saflıkta alüminyum reflektör ve elektrostatik toz boya kullanılır. 2330 lm ışık veren MD 122-2-60, 20 W olarak hazırlanır."
+  },
+  "recessed/md-122-3-60": {
+    "subtitle": "MD 122-3-60 · Alba serisi LED sıva altı spot — 30 W",
+    "description": "Elektronik balastla, soketli ya da rozanslı monte edilir. Dekorasyon, mağaza, süpermarket ve konut uygulamalarında kullanılır. Işık akısı 3495 lm olan MD 122-3-60, 30 W güçle çalışır."
+  },
+  "recessed/md-800-185": {
+    "subtitle": "MD 800-185, Alvaro tasarımlı LED sıva altı armatür · 15, 20 ya da 27 W",
+    "description": "MD 800-185, 15, 20 ya da 27 W güç seçeneğinde 1615, 2380 ve 3150 lm ışık akısı sunar. LED driver ile monte edilir. Dekorasyon, mağaza, süpermarket ve konut uygulamalarında kullanılır."
+  },
+  "recessed/md-801-190": {
+    "subtitle": "MD 801-190 — Alvaro ailesinden LED sıva altı armatür, 15, 20 ya da 27 W",
+    "description": "Dekorasyon, mağaza, süpermarket ve konut alanlarında kullanılan armatür LED driver ile bağlanır. MD 801-190 için güç 15, 20 ya da 27 W, ışık akısı 1615, 2380 ve 3150 lm."
+  },
+  "recessed/md-125-100": {
+    "subtitle": "MD 125-100 · Ava serisi LED sıva altı spot — 20 ya da 27 W",
+    "description": "MD 125-100, 20 ya da 27 W güç seçeneğinde 2380 ve 3150 lm ışık akısı sunar. Sürücü akımı 500 mA – 800 mA. Yapısında alüminyum enjeksiyon gövde ve kafa ile yüksek saflıkta alüminyum reflektör bulunur; yüzey elektrostatik toz boyayla kaplanır."
+  },
+  "recessed/md-125-118": {
+    "subtitle": "MD 125-118 · Ava serisi LED sıva altı spot — 20, 27 ya da 38 W",
+    "description": "20, 27 ya da 38 W güçte çalışan MD 125-118, 2380, 3150 ve 4150 lm ışık üretir. Sürücü akımı seçenekleri 800 mA – 925 mA aralığındadır. Alüminyum enjeksiyon gövde ve kafa ile yüksek saflıkta alüminyum reflektör kullanılarak üretilir; yüzeyi elektrostatik toz boyalıdır."
+  },
+  "recessed/md-125-60": {
+    "subtitle": "Ava MD 125-60 · 10 W LED sıva altı spot",
+    "description": "Dekorasyon, mağaza, süpermarket ve konut alanlarında kullanılan armatür elektronik balastla, soketli ya da rozanslı bağlanır. MD 125-60, 1165 lm ışığını 10 W güçte üretir."
+  },
+  "recessed/md-125-85": {
+    "subtitle": "MD 125-85 — Ava ailesinden LED sıva altı spot, 15 ya da 20 W",
+    "description": "MD 125-85, 1615 ve 2380 lm ışığını 15 ya da 20 W güçte üretir. Armatür 350 mA – 500 mA sürücü akımıyla çalışır. Elektronik balastla, soketli ya da rozanslı monte edilir. Dekorasyon, mağaza, süpermarket ve konut uygulamalarında kullanılır."
+  },
+  "recessed/md-130-60": {
+    "subtitle": "Ava serisi MD 130-60: 10 W LED sıva altı spot",
+    "description": "Işık akısı 1165 lm olan MD 130-60, 10 W güçle çalışır. Yapısında alüminyum enjeksiyon gövde ve kafa ile yüksek saflıkta alüminyum reflektör bulunur; yüzey elektrostatik toz boyayla kaplanır."
+  },
+  "recessed/mbf-101": {
+    "subtitle": "MBF 101, Baffle tasarımlı LED baffle tavan armatürü · 2 W",
+    "description": "MBF 101, 2 W güç seçeneğinde 115 lm ışık akısı sunar. Elektrostatik toz boyalı alüminyum enjeksiyon gövde ve kafa, yüksek saflıkta alüminyum reflektör ile tamamlanır."
+  },
+  "recessed/mbf-102": {
+    "subtitle": "Baffle çizgisinden MBF 102: LED baffle tavan armatürü, 10 W",
+    "description": "Yapısında alüminyum enjeksiyon gövde ve kafa ile yüksek saflıkta alüminyum reflektör bulunur; yüzey elektrostatik toz boyayla kaplanır. MBF 102, 1165 lm ışığını 10 W güçte üretir."
+  },
+  "recessed/mbf-103": {
+    "subtitle": "Baffle serisi MBF 103: 10 W LED baffle tavan armatürü",
+    "description": "Elektrostatik toz boyalı alüminyum enjeksiyon gövde ve kafa, yüksek saflıkta alüminyum reflektör ile tamamlanır. MBF 103, 1165 lm ışığını 10 W güçte üretir."
+  },
+  "recessed/mbf100": {
+    "subtitle": "Baffle serisinde MBF100: 10 W güçte LED baffle tavan armatürü",
+    "description": "10 W güçte çalışan MBF100, 1165 lm ışık üretir. Gövde rengi siyah, beyaz ya da RAL; ışık 2700, 3000, 4000 ve 6500 K seçenekleriyle sunulur. Montaj elektronik balastla, soketli ya da rozanslı yapılır."
+  },
+  "recessed/md-621-4": {
+    "subtitle": "MD 621-4 — Bruna ailesinden LED sıva altı spot, 5.93 W",
+    "description": "Alüminyum gövde ve parlak bitişli reflektör kullanılarak üretilir; yüzeyi elektrostatik toz boyalıdır. Dekorasyon, mağaza, süpermarket ve konut alanlarında kullanılan armatür elektronik balastla, soketli ya da rozanslı bağlanır."
+  },
+  "recessed/md-621-7": {
+    "subtitle": "Bruna çizgisinden MD 621-7: LED sıva altı spot, 11.2 W",
+    "description": "Mid Power LED kaynak, alüminyum gövde, parlak bitişli reflektör bir arada çalışır. 2700, 3000, 4000 ve 6500 K renk sıcaklıklarından biri seçilebilir. Bağlantı elektronik balastla, soketli ya da rozanslı."
+  },
+  "recessed/md-622-1": {
+    "subtitle": "LED sıva altı spot MD 622-1 (Bruna serisi), 4 W",
+    "description": "Yapısında alüminyum enjeksiyon gövde ile yüksek saflıkta alüminyum reflektör bulunur; yüzey elektrostatik toz boyayla kaplanır. MD 622-1, 4 W güç seçeneğinde 280 lm ışık akısı sunar."
+  },
+  "recessed/md-622-3": {
+    "subtitle": "MD 622-3 — Bruna ailesinden LED sıva altı spot, 12 W",
+    "description": "830 lm ışık veren MD 622-3, 12 W olarak hazırlanır. Alüminyum enjeksiyon gövde ve yüksek saflıkta alüminyum reflektör kullanılarak üretilir; yüzeyi elektrostatik toz boyalıdır."
+  },
+  "recessed/md-622-4": {
+    "subtitle": "Bruna serisinde MD 622-4: 16 W güçte LED sıva altı spot",
+    "description": "1110 lm ışık veren MD 622-4, 16 W olarak hazırlanır. Alüminyum enjeksiyon gövde, yüksek saflıkta alüminyum reflektör ve elektrostatik toz boya yüzey bir arada kullanılır."
+  },
+  "recessed/md-622-5": {
+    "subtitle": "MD 622-5 — Bruna ailesinden LED sıva altı spot, 20 W",
+    "description": "1380 lm ışık veren MD 622-5, 20 W olarak hazırlanır. Armatürde alüminyum enjeksiyon gövde, yüksek saflıkta alüminyum reflektör ve elektrostatik toz boya kullanılır."
+  },
+  "recessed/md-171": {
+    "subtitle": "Diara serisinde MD 171: 10, 12, 15, 20, 27 ya da 38 W güçte sıva altı armatür",
+    "description": "998, 1158, 1620, 2100, 2134, 2727, 2754 ve 3770 lm ışık veren MD 171, 10, 12, 15, 20, 27 ya da 38 W olarak hazırlanır. Dekorasyon, mağaza, süpermarket ve konut alanlarında kullanılan armatür sade bir çözümdür. Teknik değerler: kesim ölçüsü 115 mm – 135 mm – 155 mm; koruma sınıfı IP20; ışık açısı 15° – 30° – 45° – 60°."
+  },
+  "recessed/md-161-1-100": {
+    "subtitle": "Dima serisi MD 161-1-100: 20 ya da 27 W LED sıva altı spot",
+    "description": "Elektronik balastla, soketli ya da rozanslı monte edilir. Dekorasyon, mağaza, süpermarket ve konut uygulamalarında kullanılır. MD 161-1-100 için güç 20 ya da 27 W, ışık akısı 2380 ve 3150 lm. Sürücü akımı 500 mA – 800 mA."
+  },
+  "recessed/md-161-1-118": {
+    "subtitle": "Dima çizgisinden MD 161-1-118: LED sıva altı spot, 20, 27 ya da 38 W",
+    "description": "Mid Power LED kaynak, alüminyum enjeksiyon gövde ve kafa, yüksek saflıkta alüminyum reflektör bir arada çalışır. MD 161-1-118 için güç 20, 27 ya da 38 W, ışık akısı 2380, 3150 ve 4150 lm. Sürücü akımı seçenekleri 800 mA – 925 mA aralığındadır."
+  },
+  "recessed/md-161-1-60": {
+    "subtitle": "Dima serisinde MD 161-1-60: 10 W güçte LED sıva altı spot",
+    "description": "MD 161-1-60, 1165 lm ışığını 10 W güçte üretir. 2700, 3000, 4000 ve 6500 K renk sıcaklıklarından biri seçilebilir. Bağlantı elektronik balastla, soketli ya da rozanslı."
+  },
+  "recessed/md-161-1-85": {
+    "subtitle": "MD 161-1-85 — Dima ailesinden LED sıva altı spot, 15 ya da 20 W",
+    "description": "Dekorasyon, mağaza, süpermarket ve konut projeleri için siyah, beyaz ya da RAL gövde rengi ve 2700, 3000, 4000 ve 6500 K renk sıcaklığı seçenekleri vardır. MD 161-1-85, 15 ya da 20 W güç seçeneğinde 1615 ve 2380 lm ışık akısı sunar. Armatür 350 mA – 500 mA sürücü akımıyla çalışır."
+  },
+  "recessed/md-140": {
+    "subtitle": "LED sıva altı spot MD 140 (Dola serisi), 20 ya da 27 W",
+    "description": "Mid Power LED kaynak, alüminyum enjeksiyon gövde ve kafa, yüksek saflıkta alüminyum reflektör bir arada çalışır. 2380 ve 3150 lm ışık veren MD 140, 20 ya da 27 W olarak hazırlanır. Sürücü akımı seçenekleri 500 mA – 800 mA aralığındadır."
+  },
+  "recessed/md-104": {
+    "subtitle": "LED sıva altı spot MD 104 (Duass serisi), 10 W",
+    "description": "MD 104, 10 W güç seçeneğinde 1165 lm ışık akısı sunar. Montajı elektronik balastla, soketli ya da rozanslı yapılır; gövde rengi siyah, beyaz ya da RAL olarak seçilebilir."
+  },
+  "recessed/md-105": {
+    "subtitle": "MD 105, Duass tasarımlı LED sıva altı spot · 10 W",
+    "description": "MD 105, 10 W güç seçeneğinde 1165 lm ışık akısı sunar. Alüminyum enjeksiyon gövde ve kafa ile yüksek saflıkta alüminyum reflektör kullanılarak üretilir; yüzeyi elektrostatik toz boyalıdır."
+  },
+  "recessed/md-162-1-100": {
+    "subtitle": "Flein serisinde MD 162-1-100: 20 ya da 27 W güçte LED sıva altı spot",
+    "description": "MD 162-1-100, 20 ya da 27 W güç seçeneğinde 2380 ve 3150 lm ışık akısı sunar. Sürücü akımı seçenekleri 500 mA – 800 mA aralığındadır. Elektrostatik toz boyalı alüminyum enjeksiyon gövde ve kafa, yüksek saflıkta alüminyum reflektör ile tamamlanır."
+  },
+  "recessed/md-162-1-118": {
+    "subtitle": "Flein çizgisinden MD 162-1-118: LED sıva altı spot, 20, 27 ya da 38 W",
+    "description": "Elektrostatik toz boyalı alüminyum enjeksiyon gövde ve kafa, yüksek saflıkta alüminyum reflektör ile tamamlanır. 2380, 3150 ve 4150 lm ışık veren MD 162-1-118, 20, 27 ya da 38 W olarak hazırlanır. Armatür 800 mA – 925 mA sürücü akımıyla çalışır."
+  },
+  "recessed/md-162-1-60": {
+    "subtitle": "LED sıva altı spot MD 162-1-60 (Flein serisi), 10 W",
+    "description": "Yapısında alüminyum enjeksiyon gövde ve kafa ile yüksek saflıkta alüminyum reflektör bulunur; yüzey elektrostatik toz boyayla kaplanır. 1165 lm ışık veren MD 162-1-60, 10 W olarak hazırlanır."
+  },
+  "recessed/md-162-1-85": {
+    "subtitle": "MD 162-1-85 — Flein ailesinden LED sıva altı spot, 15 ya da 20 W",
+    "description": "Mid Power LED kaynak, alüminyum enjeksiyon gövde ve kafa, yüksek saflıkta alüminyum reflektör bir arada çalışır. Işık akısı 1615 ve 2380 lm olan MD 162-1-85, 15 ya da 20 W güçle çalışır. Sürücü akımı 350 mA – 500 mA."
+  },
+  "recessed/md-163-1-100": {
+    "subtitle": "LED sıva altı spot MD 163-1-100 (Ira serisi), 20 ya da 27 W",
+    "description": "Elektronik balastla, soketli ya da rozanslı monte edilir. Dekorasyon, mağaza, süpermarket ve konut uygulamalarında kullanılır. 20 ya da 27 W güçte çalışan MD 163-1-100, 2380 ve 3150 lm ışık üretir. Sürücü akımı 500 mA – 800 mA."
+  },
+  "recessed/md-163-1-118": {
+    "subtitle": "Ira çizgisinden MD 163-1-118: LED sıva altı spot, 20, 27 ya da 38 W",
+    "description": "Montajı elektronik balastla, soketli ya da rozanslı yapılır; gövde rengi siyah, beyaz ya da RAL olarak seçilebilir. 2380, 3150 ve 4150 lm ışık veren MD 163-1-118, 20, 27 ya da 38 W olarak hazırlanır. Sürücü akımı seçenekleri 800 mA – 925 mA aralığındadır."
+  },
+  "recessed/md-163-1-60": {
+    "subtitle": "MD 163-1-60, Ira tasarımlı LED sıva altı spot · 10 W",
+    "description": "Gövde rengi siyah, beyaz ya da RAL; ışık 2700, 3000, 4000 ve 6500 K seçenekleriyle sunulur. Montaj elektronik balastla, soketli ya da rozanslı yapılır. MD 163-1-60 için güç 10 W, ışık akısı 1165 lm."
+  },
+  "recessed/md-163-1-85": {
+    "subtitle": "MD 163-1-85, Ira tasarımlı LED sıva altı spot · 15 ya da 20 W",
+    "description": "Yapısında alüminyum enjeksiyon gövde ve kafa ile yüksek saflıkta alüminyum reflektör bulunur; yüzey elektrostatik toz boyayla kaplanır. MD 163-1-85, 15 ya da 20 W güç seçeneğinde 1615 ve 2380 lm ışık akısı sunar. Armatür 350 mA – 500 mA sürücü akımıyla çalışır."
+  },
+  "recessed/md-110-1-118": {
+    "subtitle": "Lara çizgisinden MD 110-1-118: LED sıva altı spot, 20, 27 ya da 38 W",
+    "description": "20, 27 ya da 38 W güçte çalışan MD 110-1-118, 2380, 3150 ve 4150 lm ışık üretir. Armatür 800 mA – 925 mA sürücü akımıyla çalışır. Elektronik balastla, soketli ya da rozanslı monte edilir. Dekorasyon, mağaza, süpermarket ve konut uygulamalarında kullanılır."
+  },
+  "recessed/md-110-1-60": {
+    "subtitle": "MD 110-1-60 — Lara ailesinden LED sıva altı spot, 10 W",
+    "description": "Alüminyum enjeksiyon gövde ve kafa, yüksek saflıkta alüminyum reflektör ve elektrostatik toz boya yüzey bir arada kullanılır. MD 110-1-60, 1165 lm ışığını 10 W güçte üretir."
+  },
+  "recessed/md-110-2-118": {
+    "subtitle": "Lara MD 110-2-118 · 40, 54 ya da 76 W LED sıva altı spot",
+    "description": "Alüminyum enjeksiyon gövde ve kafa, yüksek saflıkta alüminyum reflektör ve elektrostatik toz boya yüzey bir arada kullanılır. MD 110-2-118, 4760, 6300 ve 8300 lm ışığını 40, 54 ya da 76 W güçte üretir. Sürücü akımı 2×800 mA -2×925 mA."
+  },
+  "recessed/md-110-2-60": {
+    "subtitle": "LED sıva altı spot MD 110-2-60 (Lara serisi), 20 W",
+    "description": "20 W güçte çalışan MD 110-2-60, 2330 lm ışık üretir. Montajı elektronik balastla, soketli ya da rozanslı yapılır; gövde rengi siyah, beyaz ya da RAL olarak seçilebilir."
+  },
+  "recessed/md-110-3-118": {
+    "subtitle": "MD 110-3-118, Lara tasarımlı LED sıva altı spot · 60, 81 ya da 114 W",
+    "description": "60, 81 ya da 114 W güçte çalışan MD 110-3-118, 7140, 9450 ve 12450 lm ışık üretir. Sürücü akımı 3×800 mA -3×925 mA. Gövde rengi siyah, beyaz ya da RAL; ışık 2700, 3000, 4000 ve 6500 K seçenekleriyle sunulur. Montaj elektronik balastla, soketli ya da rozanslı yapılır."
+  },
+  "recessed/md-110-3-60": {
+    "subtitle": "MD 110-3-60 · Lara serisi LED sıva altı spot — 30 W",
+    "description": "3495 lm ışık veren MD 110-3-60, 30 W olarak hazırlanır. Alüminyum enjeksiyon gövde ve kafa, yüksek saflıkta alüminyum reflektör ve elektrostatik toz boya yüzey bir arada kullanılır."
+  },
+  "recessed/md-603": {
+    "subtitle": "MD 603, Lena tasarımlı sıva altı armatür · 32 W",
+    "description": "2944 lm ışık veren MD 603, 32 W olarak hazırlanır. Dekorasyon, mağaza, süpermarket ve konut alanlarında kullanılan armatür sade bir çözümdür. Kesim ölçüsü 55 x 990 mm; koruma sınıfı IP20; ışık açısı 120°."
+  },
+  "recessed/md-604": {
+    "subtitle": "Lena çizgisinden MD 604: LED sıva altı armatür, 32 W",
+    "description": "Elektrostatik toz boyalı alüminyum enjeksiyon gövde ve kafa, mat ya da opal pleksiglas seçenekleri ile tamamlanır. Işık akısı 2517 lm olan MD 604, 32 W güçle çalışır."
+  },
+  "recessed/md-605": {
+    "subtitle": "Lena serisinde MD 605: 34 W güçte LED sıva altı armatür",
+    "description": "Montajı LED driver ile yapılır; gövde rengi siyah, beyaz ya da RAL olarak seçilebilir. 2347 lm ışık veren MD 605, 34 W olarak hazırlanır."
+  },
+  "recessed/md-710-1-115": {
+    "subtitle": "Lena serisinde MD 710-1-115: 10 ya da 14 W güçte LED sıva altı armatür",
+    "description": "MD 710-1-115 için güç 10 ya da 14 W, ışık akısı 1130 ve 1500 lm. Armatürde alüminyum enjeksiyon gövde ve kafa, mat ya da opal pleksiglas seçenekleri ve elektrostatik toz boya kullanılır."
+  },
+  "recessed/md-710-2-170": {
+    "subtitle": "MD 710-2-170, Lena tasarımlı LED sıva altı armatür · 14 ya da 20 W",
+    "description": "14 ya da 20 W güçte çalışan MD 710-2-170, 1596 ve 2259 lm ışık üretir. Armatürde alüminyum enjeksiyon gövde ve kafa, mat ya da opal pleksiglas seçenekleri ve elektrostatik toz boya kullanılır."
+  },
+  "recessed/md-710-3-225": {
+    "subtitle": "Lena serisinde MD 710-3-225: 20 ya da 30 W güçte LED sıva altı armatür",
+    "description": "2259 ve 3343 lm ışık veren MD 710-3-225, 20 ya da 30 W olarak hazırlanır. Alüminyum enjeksiyon gövde ve kafa, mat ya da opal pleksiglas seçenekleri ve elektrostatik toz boya yüzey bir arada kullanılır."
+  },
+  "recessed/md-102-1-100": {
+    "subtitle": "LED sıva altı spot MD 102-1-100 (Linda serisi), 20 ya da 27 W",
+    "description": "MD 102-1-100, 20 ya da 27 W güç seçeneğinde 2380 ve 3150 lm ışık akısı sunar. Sürücü akımı seçenekleri 500 mA – 800 mA aralığındadır. Dekorasyon, mağaza, süpermarket ve konut alanlarında kullanılan armatür elektronik balastla, soketli ya da rozanslı bağlanır."
+  },
+  "recessed/md-102-1-118": {
+    "subtitle": "Linda MD 102-1-118 · 20, 27 ya da 38 W LED sıva altı spot",
+    "description": "Alüminyum enjeksiyon gövde ve kafa, yüksek saflıkta alüminyum reflektör ve elektrostatik toz boya yüzey bir arada kullanılır. Işık akısı 2380, 3150 ve 4150 lm olan MD 102-1-118, 20, 27 ya da 38 W güçle çalışır. Armatür 800 mA – 925 mA sürücü akımıyla çalışır."
+  },
+  "recessed/md-102-1-60": {
+    "subtitle": "Linda MD 102-1-60 · 10 W LED sıva altı spot",
+    "description": "Mid Power LED ya da GU10 ampul, alüminyum enjeksiyon gövde ve kafa, yüksek saflıkta alüminyum reflektör bir arada çalışır. Işık akısı 1165 lm olan MD 102-1-60, 10 W güçle çalışır."
+  },
+  "recessed/md-102-1-85": {
+    "subtitle": "Linda serisi MD 102-1-85: 15 ya da 20 W LED sıva altı spot",
+    "description": "Montajı elektronik balastla, soketli ya da rozanslı yapılır; gövde rengi siyah, beyaz ya da RAL olarak seçilebilir. Işık akısı 1615 ve 2380 lm olan MD 102-1-85, 15 ya da 20 W güçle çalışır. Armatür 350 mA – 500 mA sürücü akımıyla çalışır."
+  },
+  "recessed/md-103": {
+    "subtitle": "LED sıva altı spot MD 103 (Linda serisi), 10 W",
+    "description": "Mid Power LED ya da GU10 ampul, alüminyum enjeksiyon gövde ve kafa, yüksek saflıkta alüminyum reflektör bir arada çalışır. 10 W güçte çalışan MD 103, 980 lm ışık üretir."
+  },
+  "recessed/md-126": {
+    "subtitle": "MD 126 · Liva serisi sıva altı armatür — 8, 15 ya da 20 W",
+    "description": "MD 126 için güç 8, 15 ya da 20 W, ışık akısı 820, 1605, 2090 ve 2107 lm. Alüminyum gövde ve reflektör birlikte kullanılır. Kesim ölçüsü 55 mm – 75 mm – 90 mm – 100 mm; koruma sınıfı IP20; ışık açısı 24° – 36°."
+  },
+  "recessed/md-160-1-100": {
+    "subtitle": "Lora çizgisinden MD 160-1-100: LED sıva altı spot, 20 ya da 27 W",
+    "description": "MD 160-1-100 için güç 20 ya da 27 W, ışık akısı 2380 ve 3150 lm. Armatür 500 mA – 800 mA sürücü akımıyla çalışır. 2700, 3000, 4000 ve 6500 K renk sıcaklıklarından biri seçilebilir. Bağlantı elektronik balastla, soketli ya da rozanslı."
+  },
+  "recessed/md-160-1-118": {
+    "subtitle": "LED sıva altı spot MD 160-1-118 (Lora serisi), 20, 27 ya da 38 W",
+    "description": "2380, 3150 ve 4150 lm ışık veren MD 160-1-118, 20, 27 ya da 38 W olarak hazırlanır. Armatür 800 mA – 925 mA sürücü akımıyla çalışır. Dekorasyon, mağaza, süpermarket ve konut alanlarında kullanılan armatür elektronik balastla, soketli ya da rozanslı bağlanır."
+  },
+  "recessed/md-160-1-60": {
+    "subtitle": "Lora MD 160-1-60 · 10 W LED sıva altı spot",
+    "description": "Elektronik balastla, soketli ya da rozanslı monte edilir. Dekorasyon, mağaza, süpermarket ve konut uygulamalarında kullanılır. 1165 lm ışık veren MD 160-1-60, 10 W olarak hazırlanır."
+  },
+  "recessed/md-160-1-85": {
+    "subtitle": "Lora serisi MD 160-1-85: 15 ya da 20 W LED sıva altı spot",
+    "description": "1615 ve 2380 lm ışık veren MD 160-1-85, 15 ya da 20 W olarak hazırlanır. Sürücü akımı seçenekleri 350 mA – 500 mA aralığındadır. Gövde rengi siyah, beyaz ya da RAL; ışık 2700, 3000, 4000 ve 6500 K seçenekleriyle sunulur. Montaj elektronik balastla, soketli ya da rozanslı yapılır."
+  },
+  "recessed/md-164-55": {
+    "subtitle": "Luna MD 164-55 · 10 W sıva altı armatür",
+    "description": "MD 164-55, 998 lm ışığını 10 W güçte üretir. 2700, 3000, 4000 ve 6500 K renk sıcaklıklarından biri seçilebilir. Kesim ölçüsü 75 mm; koruma sınıfı IP20; ışık açısı 30° – 45°."
+  },
+  "recessed/md-119-1-100": {
+    "subtitle": "MD 119-1-100 — Mattia ailesinden LED sıva altı spot, 20 ya da 27 W",
+    "description": "20 ya da 27 W güçte çalışan MD 119-1-100, 2380 ve 3150 lm ışık üretir. Armatür 500 mA – 800 mA sürücü akımıyla çalışır. Dekorasyon, mağaza, süpermarket ve konut alanlarında kullanılan armatür elektronik balastla, soketli ya da rozanslı bağlanır."
+  },
+  "recessed/md-119-1-118": {
+    "subtitle": "Mattia serisinde MD 119-1-118: 20, 27 ya da 38 W güçte LED sıva altı spot",
+    "description": "MD 119-1-118, 2380, 3150 ve 4150 lm ışığını 20, 27 ya da 38 W güçte üretir. Sürücü akımı seçenekleri 800 mA – 925 mA aralığındadır. Gövde rengi siyah, beyaz ya da RAL; ışık 2700, 3000, 4000 ve 6500 K seçenekleriyle sunulur. Montaj elektronik balastla, soketli ya da rozanslı yapılır."
+  },
+  "recessed/md-119-1-60": {
+    "subtitle": "Mattia çizgisinden MD 119-1-60: LED sıva altı spot, 10 W",
+    "description": "1165 lm ışık veren MD 119-1-60, 10 W olarak hazırlanır. 2700, 3000, 4000 ve 6500 K renk sıcaklıklarından biri seçilebilir. Bağlantı elektronik balastla, soketli ya da rozanslı."
+  },
+  "recessed/md-119-1-85": {
+    "subtitle": "LED sıva altı spot MD 119-1-85 (Mattia serisi), 15 ya da 20 W",
+    "description": "1615 ve 2380 lm ışık veren MD 119-1-85, 15 ya da 20 W olarak hazırlanır. Sürücü akımı 350 mA – 500 mA. Alüminyum enjeksiyon gövde ve kafa, yüksek saflıkta alüminyum reflektör ve elektrostatik toz boya yüzey bir arada kullanılır."
+  },
+  "recessed/md-119-2-100": {
+    "subtitle": "MD 119-2-100 — Mattia ailesinden LED sıva altı spot, 40 ya da 54 W",
+    "description": "Işık akısı 4760 ve 6300 lm olan MD 119-2-100, 40 ya da 54 W güçle çalışır. Armatür 1050 mA – 1600 mA sürücü akımıyla çalışır. Armatürde alüminyum enjeksiyon gövde ve kafa, yüksek saflıkta alüminyum reflektör ve elektrostatik toz boya kullanılır."
+  },
+  "recessed/md-119-2-118": {
+    "subtitle": "MD 119-2-118 — Mattia ailesinden LED sıva altı spot, 40, 54 ya da 76 W",
+    "description": "MD 119-2-118, 4760, 6300 ve 8300 lm ışığını 40, 54 ya da 76 W güçte üretir. Armatür 2×800 mA -2×925 mA sürücü akımıyla çalışır. 2700, 3000, 4000 ve 6500 K renk sıcaklıklarından biri seçilebilir. Bağlantı elektronik balastla, soketli ya da rozanslı."
+  },
+  "recessed/md-119-2-60": {
+    "subtitle": "Mattia MD 119-2-60 · 20 W LED sıva altı spot",
+    "description": "Yapısında alüminyum enjeksiyon gövde ve kafa ile yüksek saflıkta alüminyum reflektör bulunur; yüzey elektrostatik toz boyayla kaplanır. MD 119-2-60 için güç 20 W, ışık akısı 2330 lm."
+  },
+  "recessed/md-119-2-85": {
+    "subtitle": "Mattia çizgisinden MD 119-2-85: LED sıva altı spot, 30 ya da 40 W",
+    "description": "Gövde rengi siyah, beyaz ya da RAL; ışık 2700, 3000, 4000 ve 6500 K seçenekleriyle sunulur. Montaj elektronik balastla, soketli ya da rozanslı yapılır. Işık akısı 3230 ve 4760 lm olan MD 119-2-85, 30 ya da 40 W güçle çalışır. Armatür 700mA – 1050mA sürücü akımıyla çalışır."
+  },
+  "recessed/md-119-3-60": {
+    "subtitle": "LED sıva altı spot MD 119-3-60 (Mattia serisi), 30 W",
+    "description": "30 W güçte çalışan MD 119-3-60, 3495 lm ışık üretir. 2700, 3000, 4000 ve 6500 K renk sıcaklıklarından biri seçilebilir. Bağlantı elektronik balastla, soketli ya da rozanslı."
+  },
+  "recessed/md-119-3-85": {
+    "subtitle": "LED sıva altı spot MD 119-3-85 (Mattia serisi), 45 ya da 60 W",
+    "description": "MD 119-3-85 için güç seçeneği 45 ya da 60 W. Alüminyum enjeksiyon gövde ve kafa, yüksek saflıkta alüminyum reflektör ve elektrostatik toz boya yüzey bir arada kullanılır."
+  },
+  "recessed/md-128-1-60": {
+    "subtitle": "LED sıva altı spot MD 128-1-60 (Mattia serisi), 10 W",
+    "description": "Armatürde alüminyum enjeksiyon gövde ve kafa, yüksek saflıkta alüminyum reflektör ve elektrostatik toz boya kullanılır. 10 W güçte çalışan MD 128-1-60, 1165 lm ışık üretir."
+  },
+  "recessed/md-129-1-60": {
+    "subtitle": "Mattia çizgisinden MD 129-1-60: LED sıva altı spot",
+    "description": "Alüminyum enjeksiyon gövde ve kafa, yüksek saflıkta alüminyum reflektör ve elektrostatik toz boya yüzey bir arada kullanılır. Gövde rengi siyah, beyaz ya da RAL; ışık 2700, 3000, 4000 ve 6500 K seçenekleriyle sunulur. Montaj elektronik balastla, soketli ya da rozanslı yapılır."
+  },
+  "recessed/md-010": {
+    "subtitle": "MD 010 — Minia ailesinden LED sıva altı spot, 3 W",
+    "description": "170 lm ışık veren MD 010, 3 W olarak hazırlanır. Alüminyum enjeksiyon gövde ve kafa ile özel lens kullanılarak üretilir; yüzeyi elektrostatik toz boyalıdır."
+  },
+  "recessed/md-011": {
+    "subtitle": "Minia MD 011 · 2 W LED sıva altı spot",
+    "description": "Elektrostatik toz boyalı alüminyum enjeksiyon gövde ve kafa, özel lens ile tamamlanır. MD 011, 2 W güç seçeneğinde 115 lm ışık akısı sunar."
+  },
+  "recessed/md-150-1": {
+    "subtitle": "MD 150-1 — Noya ailesinden LED sıva altı armatür, 12 W",
+    "description": "Mid Power LED kaynak, alüminyum enjeksiyon gövde ve kafa, yüksek saflıkta alüminyum reflektör bir arada çalışır. MD 150-1, 12 W güç seçeneğinde 1370 lm ışık akısı sunar."
+  },
+  "recessed/md-150-2": {
+    "subtitle": "MD 150-2 · Noya serisi LED sıva altı armatür — 15 W",
+    "description": "15 W güçte çalışan MD 150-2, 1570 lm ışık üretir. Elektrostatik toz boyalı alüminyum enjeksiyon gövde ve kafa, yüksek saflıkta alüminyum reflektör ile tamamlanır."
+  },
+  "recessed/md-150-3": {
+    "subtitle": "MD 150-3 — Noya ailesinden LED sıva altı armatür, 20 W",
+    "description": "20 W güçte çalışan MD 150-3, 2660 lm ışık üretir. Yapısında alüminyum enjeksiyon gövde ve kafa ile yüksek saflıkta alüminyum reflektör bulunur; yüzey elektrostatik toz boyayla kaplanır."
+  },
+  "recessed/md-150-4": {
+    "subtitle": "Noya çizgisinden MD 150-4: LED sıva altı armatür, 27 W",
+    "description": "MD 150-4 için güç 27 W, ışık akısı 3615 lm. Gövde rengi siyah, beyaz ya da RAL; ışık 2700, 3000, 4000 ve 6500 K seçenekleriyle sunulur. Montaj LED driver ile yapılır."
+  },
+  "recessed/md-150-5": {
+    "subtitle": "Noya serisinde MD 150-5: 33 W güçte LED sıva altı armatür",
+    "description": "Dekorasyon, mağaza, süpermarket ve konut alanlarında kullanılan armatür LED driver ile bağlanır. MD 150-5, 4082 lm ışığını 33 W güçte üretir."
+  },
+  "recessed/md-150-6": {
+    "subtitle": "MD 150-6, Noya tasarımlı LED sıva altı armatür · 38 W",
+    "description": "Elektrostatik toz boyalı alüminyum enjeksiyon gövde ve kafa, yüksek saflıkta alüminyum reflektör ile tamamlanır. 4615 lm ışık veren MD 150-6, 38 W olarak hazırlanır."
+  },
+  "recessed/md-151-1": {
+    "subtitle": "Noya serisi MD 151-1: 12 W sıva altı armatür",
+    "description": "MD 151-1 için güç 12 W, ışık akısı 1260 lm. Alüminyum gövde ve optik lens birlikte kullanılır. Kesim ölçüsü 75 mm; koruma sınıfı IP65; ışık açısı 55°."
+  },
+  "recessed/md-151-2": {
+    "subtitle": "Noya MD 151-2 · 15 W sıva altı armatür",
+    "description": "Gövde rengi beyaz olarak seçilebilir. 1530 lm ışık veren MD 151-2, 15 W olarak hazırlanır. Kesim ölçüsü 95 mm; koruma sınıfı IP65; ışık açısı 55°."
+  },
+  "recessed/md-151-3": {
+    "subtitle": "MD 151-3 — Noya ailesinden sıva altı armatür, 20 W",
+    "description": "Elektrostatik toz boyalı alüminyum gövde, optik lens ile tamamlanır. Işık akısı 2251 lm olan MD 151-3, 20 W güçle çalışır. Kesim ölçüsü 115 mm; koruma sınıfı IP65."
+  },
+  "recessed/md-151-4": {
+    "subtitle": "Noya MD 151-4 · 27 W sıva altı armatür",
+    "description": "MD 151-4, 27 W güç seçeneğinde 3058 lm ışık akısı sunar. Yapısında alüminyum gövde ile optik lens bulunur; yüzey elektrostatik toz boyayla kaplanır. Teknik değerler: kesim ölçüsü 135 mm; koruma sınıfı IP65."
+  },
+  "recessed/md-151-5": {
+    "subtitle": "Noya MD 151-5 · 33 W sıva altı armatür",
+    "description": "33 W güçte çalışan MD 151-5, 3531 lm ışık üretir. Dekorasyon, mağaza, süpermarket ve konut projeleri için beyaz gövde rengi ve 2700, 3000, 4000 ve 6500 K renk sıcaklığı seçenekleri vardır. Teknik değerler: kesim ölçüsü 175 mm; koruma sınıfı IP65; ışık açısı 55°."
+  },
+  "recessed/md-151-6": {
+    "subtitle": "MD 151-6 — Noya ailesinden sıva altı armatür, 38 W",
+    "description": "Armatürde alüminyum gövde, optik lens ve elektrostatik toz boya kullanılır. 38 W güçte çalışan MD 151-6, 4056 lm ışık üretir. Teknik değerler: kesim ölçüsü 200 mm; koruma sınıfı IP65; ışık açısı 55°."
+  },
+  "recessed/md-122-100": {
+    "subtitle": "Pana çizgisinden MD 122-100: LED sıva altı spot, 20 ya da 27 W",
+    "description": "MD 122-100, 2380 ve 3150 lm ışığını 20 ya da 27 W güçte üretir. Sürücü akımı 500 mA – 800 mA. Armatürde alüminyum enjeksiyon gövde ve kafa, yüksek saflıkta alüminyum reflektör ve elektrostatik toz boya kullanılır."
+  },
+  "recessed/md-122-118": {
+    "subtitle": "Pana çizgisinden MD 122-118: LED sıva altı spot, 20, 27 ya da 38 W",
+    "description": "MD 122-118, 20, 27 ya da 38 W güç seçeneğinde 2380, 3150 ve 4150 lm ışık akısı sunar. Sürücü akımı seçenekleri 800 mA – 925 mA aralığındadır. Armatürde alüminyum enjeksiyon gövde ve kafa, yüksek saflıkta alüminyum reflektör ve elektrostatik toz boya kullanılır."
+  },
+  "recessed/md-123-1-60": {
+    "subtitle": "LED sıva altı spot MD 123-1-60 (Pana serisi), 10 W",
+    "description": "Işık akısı 1165 lm olan MD 123-1-60, 10 W güçle çalışır. Alüminyum enjeksiyon gövde ve kafa, yüksek saflıkta alüminyum reflektör ve elektrostatik toz boya yüzey bir arada kullanılır."
+  },
+  "recessed/md-200-1-60": {
+    "subtitle": "Pana serisinde MD 200-1-60: 10 W güçte LED sıva altı spot",
+    "description": "Montajı elektronik balastla, soketli ya da rozanslı yapılır; gövde rengi siyah, beyaz ya da RAL olarak seçilebilir. MD 200-1-60, 1165 lm ışığını 10 W güçte üretir."
+  },
+  "recessed/md-200-2-60": {
+    "subtitle": "MD 200-2-60, Pana tasarımlı LED sıva altı spot · 20 W",
+    "description": "MD 200-2-60, 2330 lm ışığını 20 W güçte üretir. Alüminyum enjeksiyon gövde ve kafa ile yüksek saflıkta alüminyum reflektör kullanılarak üretilir; yüzeyi elektrostatik toz boyalıdır."
+  },
+  "recessed/md-165-55": {
+    "subtitle": "Quta serisi MD 165-55: 10 W sıva altı armatür",
+    "description": "Armatürde alüminyum gövde, yüksek saflıkta alüminyum reflektör ve tamperli cam ve elektrostatik toz boya kullanılır. MD 165-55, 998 lm ışığını 10 W güçte üretir. Teknik değerler: kesim ölçüsü 75 mm; koruma sınıfı IP20; ışık açısı 30° – 45°."
+  },
+  "recessed/md-170": {
+    "subtitle": "MD 170 · Reta serisi sıva altı armatür — 10, 12, 15, 20, 27 ya da 38 W",
+    "description": "2700, 3000, 4000 ve 6500 K renk sıcaklıklarından biri seçilebilir. MD 170, 998, 1158, 1620, 2100, 2134, 2727, 2754 ve 3770 lm ışığını 10, 12, 15, 20, 27 ya da 38 W güçte üretir. Kesim ölçüsü 155 x 155 mm – 135 x 135 mm – 115 x 115 mm; koruma sınıfı IP20; ışık açısı 15° – 30° – 45° – 60°."
+  },
+  "recessed/md-131-1-118": {
+    "subtitle": "Rona çizgisinden MD 131-1-118: LED sıva altı spot, 20, 27 ya da 38 W",
+    "description": "2700, 3000, 4000 ve 6500 K renk sıcaklıklarından biri seçilebilir. Bağlantı elektronik balastla, soketli ya da rozanslı. MD 131-1-118, 20, 27 ya da 38 W güç seçeneğinde 2380, 3150 ve 4150 lm ışık akısı sunar. Armatür 800 mA – 925 mA sürücü akımıyla çalışır."
+  },
+  "recessed/md-131-2-118": {
+    "subtitle": "Rona MD 131-2-118 · 40, 54 ya da 76 W LED sıva altı spot",
+    "description": "Gövde rengi siyah, beyaz ya da RAL; ışık 2700, 3000, 4000 ve 6500 K seçenekleriyle sunulur. Montaj elektronik balastla, soketli ya da rozanslı yapılır. 40, 54 ya da 76 W güçte çalışan MD 131-2-118, 4760, 6300 ve 8300 lm ışık üretir. Armatür 2×800 mA -2×925 mA sürücü akımıyla çalışır."
+  },
+  "recessed/md-131-3-118": {
+    "subtitle": "MD 131-3-118 · Rona serisi LED sıva altı spot — 60, 81 ya da 114 W",
+    "description": "MD 131-3-118, 60, 81 ya da 114 W güç seçeneğinde 7140, 9450 ve 12450 lm ışık akısı sunar. Sürücü akımı 3×800 mA -3×925 mA. Dekorasyon, mağaza, süpermarket ve konut projeleri için siyah, beyaz ya da RAL gövde rengi ve 2700, 3000, 4000 ve 6500 K renk sıcaklığı seçenekleri vardır."
+  },
+  "recessed/md-141": {
+    "subtitle": "Saturn çizgisinden MD 141: LED sıva altı spot, 20 ya da 27 W",
+    "description": "Armatürde alüminyum enjeksiyon gövde ve kafa, yüksek saflıkta alüminyum reflektör ve elektrostatik toz boya kullanılır. Işık akısı 2380 ve 3150 lm olan MD 141, 20 ya da 27 W güçle çalışır. Sürücü akımı seçenekleri 500 mA – 800 mA aralığındadır."
+  },
+  "recessed/md-101-1-100": {
+    "subtitle": "LED sıva altı spot MD 101-1-100 (Tesca serisi), 20 ya da 27 W",
+    "description": "Elektrostatik toz boyalı alüminyum enjeksiyon gövde ve kafa, yüksek saflıkta alüminyum reflektör ile tamamlanır. MD 101-1-100, 2380 ve 3150 lm ışığını 20 ya da 27 W güçte üretir. Armatür 500 mA – 800 mA sürücü akımıyla çalışır."
+  },
+  "recessed/md-101-1-118": {
+    "subtitle": "LED sıva altı spot MD 101-1-118 (Tesca serisi), 20, 27 ya da 38 W",
+    "description": "20, 27 ya da 38 W güçte çalışan MD 101-1-118, 2380, 3150 ve 4150 lm ışık üretir. Sürücü akımı 800 mA – 925 mA. Mid Power LED kaynak, alüminyum enjeksiyon gövde ve kafa, yüksek saflıkta alüminyum reflektör bir arada çalışır."
+  },
+  "recessed/md-101-1-60": {
+    "subtitle": "MD 101-1-60 · Tesca serisi LED sıva altı spot — 10 W",
+    "description": "Elektronik balastla, soketli ya da rozanslı monte edilir. Dekorasyon, mağaza, süpermarket ve konut uygulamalarında kullanılır. MD 101-1-60 için güç 10 W, ışık akısı 1165 lm."
+  },
+  "recessed/md-101-1-85": {
+    "subtitle": "LED sıva altı spot MD 101-1-85 (Tesca serisi), 15 ya da 20 W",
+    "description": "Armatürde alüminyum enjeksiyon gövde ve kafa, yüksek saflıkta alüminyum reflektör ve elektrostatik toz boya kullanılır. MD 101-1-85, 1615 ve 2380 lm ışığını 15 ya da 20 W güçte üretir. Sürücü akımı 350 mA – 500 mA."
+  },
+  "recessed/md-101-2-100": {
+    "subtitle": "LED sıva altı spot MD 101-2-100 (Tesca serisi), 40 ya da 54 W",
+    "description": "4760 ve 6300 lm ışık veren MD 101-2-100, 40 ya da 54 W olarak hazırlanır. Armatür 1050 mA – 1600 mA sürücü akımıyla çalışır. Elektrostatik toz boyalı alüminyum enjeksiyon gövde ve kafa, yüksek saflıkta alüminyum reflektör ile tamamlanır."
+  },
+  "recessed/md-101-2-118": {
+    "subtitle": "MD 101-2-118, Tesca tasarımlı LED sıva altı spot · 40, 54 ya da 76 W",
+    "description": "40, 54 ya da 76 W güçte çalışan MD 101-2-118, 4760, 6300 ve 8300 lm ışık üretir. Sürücü akımı seçenekleri 2×800 mA -2×925 mA aralığındadır. Montajı elektronik balastla, soketli ya da rozanslı yapılır; gövde rengi siyah, beyaz ya da RAL olarak seçilebilir."
+  },
+  "recessed/md-101-2-60": {
+    "subtitle": "Tesca MD 101-2-60 · 20 W LED sıva altı spot",
+    "description": "MD 101-2-60 için güç 20 W, ışık akısı 2330 lm. Dekorasyon, mağaza, süpermarket ve konut alanlarında kullanılan armatür elektronik balastla, soketli ya da rozanslı bağlanır."
+  },
+  "recessed/md-101-2-85": {
+    "subtitle": "Tesca serisinde MD 101-2-85: 30 ya da 40 W güçte LED sıva altı spot",
+    "description": "Mid Power LED kaynak, alüminyum enjeksiyon gövde ve kafa, yüksek saflıkta alüminyum reflektör bir arada çalışır. 30 ya da 40 W güçte çalışan MD 101-2-85, 3230 ve 4760 lm ışık üretir. Sürücü akımı 700mA – 1050mA."
+  },
+  "recessed/md-101-3-100": {
+    "subtitle": "LED sıva altı spot MD 101-3-100 (Tesca serisi), 60 ya da 81 W",
+    "description": "Armatürde alüminyum enjeksiyon gövde ve kafa, yüksek saflıkta alüminyum reflektör ve elektrostatik toz boya kullanılır. MD 101-3-100 için güç seçeneği 60 ya da 81 W. Sürücü akımı 1050 mA – 1600 mA."
+  },
+  "recessed/md-101-3-118": {
+    "subtitle": "MD 101-3-118 — Tesca ailesinden LED sıva altı spot, 60, 81 ya da 114 W",
+    "description": "Montajı elektronik balastla, soketli ya da rozanslı yapılır; gövde rengi siyah, beyaz ya da RAL olarak seçilebilir. Işık akısı 7140, 9450 ve 12450 lm olan MD 101-3-118, 60, 81 ya da 114 W güçle çalışır. Sürücü akımı seçenekleri 3×800 mA -3×925 mA aralığındadır."
+  },
+  "recessed/md-101-3-60": {
+    "subtitle": "MD 101-3-60 — Tesca ailesinden LED sıva altı spot, 30 W",
+    "description": "Alüminyum enjeksiyon gövde ve kafa ile yüksek saflıkta alüminyum reflektör kullanılarak üretilir; yüzeyi elektrostatik toz boyalıdır. MD 101-3-60 için güç 30 W, ışık akısı 3495 lm."
+  },
+  "recessed/md-101-3-85": {
+    "subtitle": "Tesca çizgisinden MD 101-3-85: LED sıva altı spot, 45 ya da 60 W",
+    "description": "Elektronik balastla, soketli ya da rozanslı monte edilir. Dekorasyon, mağaza, süpermarket ve konut uygulamalarında kullanılır. MD 101-3-85 için güç seçeneği 45 ya da 60 W."
+  },
+  "recessed/md-616-1": {
+    "subtitle": "MD 616-1 — Tinta ailesinden LED sıva altı spot, 10 W",
+    "description": "Armatürde alüminyum enjeksiyon gövde ve kafa, yüksek saflıkta alüminyum reflektör ve elektrostatik toz boya kullanılır. Işık akısı 1165 lm olan MD 616-1, 10 W güçle çalışır."
+  },
+  "recessed/md-616-2": {
+    "subtitle": "Tinta MD 616-2 · 20 W LED sıva altı spot",
+    "description": "Işık akısı 2330 lm olan MD 616-2, 20 W güçle çalışır. 2700, 3000, 4000 ve 6500 K renk sıcaklıklarından biri seçilebilir. Bağlantı elektronik balastla, soketli ya da rozanslı."
+  },
+  "recessed/md-617-1": {
+    "subtitle": "MD 617-1, Tinta tasarımlı LED sıva altı spot · 10 W",
+    "description": "Işık akısı 1165 lm olan MD 617-1, 10 W güçle çalışır. Dekorasyon, mağaza, süpermarket ve konut alanlarında kullanılan armatür elektronik balastla, soketli ya da rozanslı bağlanır."
+  },
+  "recessed/md-1000-100": {
+    "subtitle": "LED sıva altı spot MD 1000-100 (Viggo serisi), 15 ya da 20 W",
+    "description": "Işık akısı 960 ve 1280 lm olan MD 1000-100, 15 ya da 20 W güçle çalışır. Mid Power LED kaynak, alüminyum enjeksiyon gövde ve kafa, yüksek saflıkta alüminyum reflektör bir arada çalışır."
+  },
+  "recessed/md-1000-60": {
+    "subtitle": "MD 1000-60 — Viggo ailesinden LED sıva altı spot, 8 W",
+    "description": "Montajı elektronik balastla, soketli ya da rozanslı yapılır; gövde rengi siyah, beyaz ya da RAL olarak seçilebilir. 750 lm ışık veren MD 1000-60, 8 W olarak hazırlanır."
+  },
+  "recessed/md-1000-85": {
+    "subtitle": "LED sıva altı spot MD 1000-85 (Viggo serisi), 10 ya da 12 W",
+    "description": "MD 1000-85, 620 ve 750 lm ışığını 10 ya da 12 W güçte üretir. Mid Power LED kaynak, alüminyum enjeksiyon gövde ve kafa, yüksek saflıkta alüminyum reflektör bir arada çalışır."
+  },
+  "recessed/md-1001-100": {
+    "subtitle": "MD 1001-100, Viggo tasarımlı LED sıva altı spot · 15 ya da 20 W",
+    "description": "Dekorasyon, mağaza, süpermarket ve konut alanlarında kullanılan armatür elektronik balastla, soketli ya da rozanslı bağlanır. Işık akısı 960 ve 1280 lm olan MD 1001-100, 15 ya da 20 W güçle çalışır."
+  },
+  "recessed/md-1001-60": {
+    "subtitle": "LED sıva altı spot MD 1001-60 (Viggo serisi), 8 W",
+    "description": "Mid Power LED kaynak, alüminyum enjeksiyon gövde ve kafa, yüksek saflıkta alüminyum reflektör bir arada çalışır. 8 W güçte çalışan MD 1001-60, 750 lm ışık üretir."
+  },
+  "recessed/md-1001-85": {
+    "subtitle": "Viggo çizgisinden MD 1001-85: LED sıva altı spot, 10 ya da 12 W",
+    "description": "MD 1001-85 için güç 10 ya da 12 W, ışık akısı 620 ve 750 lm. Dekorasyon, mağaza, süpermarket ve konut alanlarında kullanılan armatür elektronik balastla, soketli ya da rozanslı bağlanır."
+  },
+  "recessed/md-1002": {
+    "subtitle": "Sıva altı armatür MD 1002 (Viggo serisi), 8, 10, 12 ya da 15 W",
+    "description": "MD 1002, 8, 10, 12 ya da 15 W güç seçeneğinde 596, 732, 852 ve 1110 lm ışık akısı sunar. Dekorasyon, mağaza, süpermarket ve konut uygulamalarında kullanılır. Kesim ölçüsü 55 mm – 75 mm – 95 mm; koruma sınıfı IP20; ışık açısı 30° – 36° – 60°."
+  },
+  "recessed/md-900-100": {
+    "subtitle": "MD 900-100, Viggo tasarımlı LED sıva altı spot · 20 ya da 27 W",
+    "description": "Işık akısı 2380 ve 3150 lm olan MD 900-100, 20 ya da 27 W güçle çalışır. Sürücü akımı 800 mA – 925 mA. Gövde rengi siyah, beyaz ya da RAL; ışık 2700, 3000, 4000 ve 6500 K seçenekleriyle sunulur. Montaj elektronik balastla, soketli ya da rozanslı yapılır."
+  },
+  "recessed/md-900-60": {
+    "subtitle": "Viggo çizgisinden MD 900-60: LED sıva altı spot, 10 W",
+    "description": "MD 900-60, 1165 lm ışığını 10 W güçte üretir. Elektronik balastla, soketli ya da rozanslı monte edilir. Dekorasyon, mağaza, süpermarket ve konut uygulamalarında kullanılır."
+  },
+  "recessed/md-900-85": {
+    "subtitle": "Viggo MD 900-85 · 15 ya da 20 W LED sıva altı spot",
+    "description": "Alüminyum enjeksiyon gövde ve kafa ile yüksek saflıkta alüminyum reflektör kullanılarak üretilir; yüzeyi elektrostatik toz boyalıdır. MD 900-85 için güç 15 ya da 20 W, ışık akısı 1615 ve 2380 lm. Armatür 350 mA – 500 mA sürücü akımıyla çalışır."
+  },
+  "recessed/md-901-1-60": {
+    "subtitle": "MD 901-1-60 · Viggo serisi LED sıva altı spot — 10 W",
+    "description": "MD 901-1-60, 10 W güç seçeneğinde 1165 lm ışık akısı sunar. Mid Power LED kaynak, alüminyum enjeksiyon gövde ve kafa, yüksek saflıkta alüminyum reflektör bir arada çalışır."
+  },
+  "recessed/md-901-100": {
+    "subtitle": "MD 901-100 — Viggo ailesinden LED sıva altı spot, 20 ya da 27 W",
+    "description": "20 ya da 27 W güçte çalışan MD 901-100, 2380 ve 3150 lm ışık üretir. Sürücü akımı seçenekleri 800 mA – 925 mA aralığındadır. Montajı elektronik balastla, soketli ya da rozanslı yapılır; gövde rengi siyah, beyaz ya da RAL olarak seçilebilir."
+  },
+  "recessed/md-901-2-100": {
+    "subtitle": "MD 901-2-100 · Viggo serisi LED sıva altı spot — 40 ya da 54 W",
+    "description": "MD 901-2-100 için güç 40 ya da 54 W, ışık akısı 4760 ve 6300 lm. Sürücü akımı 1050 mA – 1600 mA. Mid Power LED kaynak, alüminyum enjeksiyon gövde ve kafa, yüksek saflıkta alüminyum reflektör bir arada çalışır."
+  },
+  "recessed/md-901-2-60": {
+    "subtitle": "MD 901-2-60 — Viggo ailesinden LED sıva altı spot, 20 W",
+    "description": "Işık akısı 2330 lm olan MD 901-2-60, 20 W güçle çalışır. Elektrostatik toz boyalı alüminyum enjeksiyon gövde ve kafa, yüksek saflıkta alüminyum reflektör ile tamamlanır."
+  },
+  "recessed/md-901-2-85": {
+    "subtitle": "Viggo MD 901-2-85 · 40 ya da 54 W LED sıva altı spot",
+    "description": "40 ya da 54 W güçte çalışan MD 901-2-85, 4760 ve 6300 lm ışık üretir. Sürücü akımı 700mA – 1050mA. Elektrostatik toz boyalı alüminyum enjeksiyon gövde ve kafa, yüksek saflıkta alüminyum reflektör ile tamamlanır."
+  },
+  "recessed/md-901-85": {
+    "subtitle": "MD 901-85 · Viggo serisi LED sıva altı spot — 15 ya da 20 W",
+    "description": "Dekorasyon, mağaza, süpermarket ve konut alanlarında kullanılan armatür elektronik balastla, soketli ya da rozanslı bağlanır. MD 901-85, 1615 ve 2380 lm ışığını 15 ya da 20 W güçte üretir. Sürücü akımı seçenekleri 350 mA – 500 mA aralığındadır."
+  },
+  "recessed/md-902-100": {
+    "subtitle": "Viggo serisinde MD 902-100: 15 ya da 20 W güçte LED sıva altı spot",
+    "description": "Elektrostatik toz boyalı alüminyum enjeksiyon gövde ve kafa, yüksek saflıkta alüminyum reflektör ile tamamlanır. MD 902-100 için güç 15 ya da 20 W, ışık akısı 1875 ve 2500 lm."
+  },
+  "recessed/md-902-60": {
+    "subtitle": "Viggo serisinde MD 902-60: 8 W güçte LED sıva altı spot",
+    "description": "Armatürde alüminyum enjeksiyon gövde ve kafa, yüksek saflıkta alüminyum reflektör ve elektrostatik toz boya kullanılır. MD 902-60, 8 W güç seçeneğinde 750 lm ışık akısı sunar."
+  },
+  "recessed/md-902-85": {
+    "subtitle": "Viggo serisi MD 902-85: 10 ya da 12 W LED sıva altı spot",
+    "description": "MD 902-85, 1120 ve 1340 lm ışığını 10 ya da 12 W güçte üretir. Elektrostatik toz boyalı alüminyum enjeksiyon gövde ve kafa, yüksek saflıkta alüminyum reflektör ile tamamlanır."
+  },
+  "recessed/md-903-100": {
+    "subtitle": "LED sıva altı spot MD 903-100 (Viggo serisi), 15 ya da 20 W",
+    "description": "MD 903-100, 1875 ve 2500 lm ışığını 15 ya da 20 W güçte üretir. Dekorasyon, mağaza, süpermarket ve konut alanlarında kullanılan armatür elektronik balastla, soketli ya da rozanslı bağlanır."
+  },
+  "recessed/md-903-60": {
+    "subtitle": "MD 903-60 — Viggo ailesinden LED sıva altı spot, 8 W",
+    "description": "Alüminyum enjeksiyon gövde ve kafa ile yüksek saflıkta alüminyum reflektör kullanılarak üretilir; yüzeyi elektrostatik toz boyalıdır. 8 W güçte çalışan MD 903-60, 750 lm ışık üretir."
+  },
+  "recessed/md-903-85": {
+    "subtitle": "Viggo MD 903-85 · 10 ya da 12 W LED sıva altı spot",
+    "description": "Dekorasyon, mağaza, süpermarket ve konut alanlarında kullanılan armatür elektronik balastla, soketli ya da rozanslı bağlanır. Işık akısı 1120 ve 1340 lm olan MD 903-85, 10 ya da 12 W güçle çalışır."
+  },
+  "recessed/md-1003": {
+    "subtitle": "MD 1003 — Voko ailesinden sıva altı armatür, 5, 12, 20 ya da 35 W",
+    "description": "Yapısında alüminyum gövde ile optik lens bulunur; yüzey elektrostatik toz boyayla kaplanır. 517, 1170, 2121 ve 3465 lm ışık veren MD 1003, 5, 12, 20 ya da 35 W olarak hazırlanır. Kesim ölçüsü 30 mm – 45 mm – 65 mm – 85 mm; koruma sınıfı IP20; ışık açısı 35° – 55°."
+  },
+  "surface-mounted/ms-624": {
+    "subtitle": "MS 624 — Bruna ailesinden LED sıva üstü spot, 5 W",
+    "description": "Montajı elektronik balastla, soketli ya da rozanslı yapılır; gövde rengi siyah, beyaz ya da RAL olarak seçilebilir. MS 624, 515 lm ışığını 5 W güçte üretir."
+  },
+  "surface-mounted/ms-612-1-100": {
+    "subtitle": "MS 612-1-100, Carla tasarımlı LED sıva üstü spot · 20 ya da 30 W",
+    "description": "Montajı elektronik balastla, soketli ya da rozanslı yapılır; gövde rengi siyah, beyaz ya da RAL olarak seçilebilir. MS 612-1-100 için güç 20 ya da 30 W, ışık akısı 2295 ve 3055 lm. Sürücü akımı 500 mA – 800 mA."
+  },
+  "surface-mounted/ms-612-1-118": {
+    "subtitle": "Carla serisi MS 612-1-118: 30 ya da 40 W LED sıva üstü spot",
+    "description": "30 ya da 40 W güçte çalışan MS 612-1-118, 3087 ve 4050 lm ışık üretir. Sürücü akımı seçenekleri 800 mA – 925 mA aralığındadır. 2700, 3000, 4000 ve 6500 K renk sıcaklıklarından biri seçilebilir. Bağlantı elektronik balastla, soketli ya da rozanslı."
+  },
+  "surface-mounted/ms-612-1-60": {
+    "subtitle": "MS 612-1-60 — Carla ailesinden LED sıva üstü spot, 10 W",
+    "description": "Dekorasyon, mağaza, süpermarket ve konut alanlarında kullanılan armatür elektronik balastla, soketli ya da rozanslı bağlanır. MS 612-1-60, 10 W güç seçeneğinde çalışır."
+  },
+  "surface-mounted/ms-612-1-85": {
+    "subtitle": "LED sıva üstü spot MS 612-1-85 (Carla serisi), 15 ya da 20 W",
+    "description": "Elektrostatik toz boyalı alüminyum enjeksiyon gövde ve kafa, yüksek saflıkta alüminyum reflektör ile tamamlanır. MS 612-1-85 için güç 15 ya da 20 W, ışık akısı 1660 ve 2285 lm. Sürücü akımı seçenekleri 350 mA – 500 mA aralığındadır."
+  },
+  "surface-mounted/ms-612-2-100": {
+    "subtitle": "MS 612-2-100 — Carla ailesinden LED sıva üstü spot, 40 ya da 60 W",
+    "description": "4590 ve 6100 lm ışık veren MS 612-2-100, 40 ya da 60 W olarak hazırlanır. Sürücü akımı seçenekleri 1050 mA – 1600 mA aralığındadır. Elektronik balastla, soketli ya da rozanslı monte edilir. Dekorasyon, mağaza, süpermarket ve konut uygulamalarında kullanılır."
+  },
+  "surface-mounted/ms-612-2-118": {
+    "subtitle": "MS 612-2-118, Carla tasarımlı LED sıva üstü spot · 60 ya da 75 W",
+    "description": "2700, 3000, 4000 ve 6500 K renk sıcaklıklarından biri seçilebilir. Bağlantı elektronik balastla, soketli ya da rozanslı. Işık akısı 6175 ve 8070 lm olan MS 612-2-118, 60 ya da 75 W güçle çalışır. Armatür 2×800 mA -2×925 mA sürücü akımıyla çalışır."
+  },
+  "surface-mounted/ms-612-2-60": {
+    "subtitle": "Carla çizgisinden MS 612-2-60: LED sıva üstü spot, 20 W",
+    "description": "MS 612-2-60, 1960 lm ışığını 20 W güçte üretir. Yapısında alüminyum enjeksiyon gövde ve kafa ile yüksek saflıkta alüminyum reflektör bulunur; yüzey elektrostatik toz boyayla kaplanır."
+  },
+  "surface-mounted/ms-612-2-85": {
+    "subtitle": "Carla serisi MS 612-2-85: 30 ya da 40 W LED sıva üstü spot",
+    "description": "Armatürde alüminyum enjeksiyon gövde ve kafa, yüksek saflıkta alüminyum reflektör ve elektrostatik toz boya kullanılır. MS 612-2-85, 3320 ve 4570 lm ışığını 30 ya da 40 W güçte üretir."
+  },
+  "surface-mounted/ms-612-3-118": {
+    "subtitle": "LED sıva üstü spot MS 612-3-118 (Carla serisi), 90 ya da 115 W",
+    "description": "Montajı elektronik balastla, soketli ya da rozanslı yapılır; gövde rengi siyah, beyaz ya da RAL olarak seçilebilir. Işık akısı 9240 ve 12105 lm olan MS 612-3-118, 90 ya da 115 W güçle çalışır. Armatür 3×800 mA -3×925 mA sürücü akımıyla çalışır."
+  },
+  "surface-mounted/ms-612-3-60": {
+    "subtitle": "Carla serisinde MS 612-3-60: 30 W güçte LED sıva üstü spot",
+    "description": "2700, 3000, 4000 ve 6500 K renk sıcaklıklarından biri seçilebilir. Bağlantı elektronik balastla, soketli ya da rozanslı. 2900 lm ışık veren MS 612-3-60, 30 W olarak hazırlanır."
+  },
+  "surface-mounted/ms-500-1": {
+    "subtitle": "MS 500-1 — Nora ailesinden LED sıva üstü armatür, 10 ya da 14 W",
+    "description": "10 ya da 14 W güçte çalışan MS 500-1, 1130 ve 1500 lm ışık üretir. Elektronik balastla, soketli ya da rozanslı monte edilir. Dekorasyon, mağaza, süpermarket ve konut uygulamalarında kullanılır."
+  },
+  "surface-mounted/ms-500-2": {
+    "subtitle": "Nora çizgisinden MS 500-2: LED sıva üstü armatür, 14 ya da 20 W",
+    "description": "Dekorasyon, mağaza, süpermarket ve konut projeleri için siyah, beyaz ya da RAL gövde rengi ve 2700, 3000, 4000 ve 6500 K renk sıcaklığı seçenekleri vardır. MS 500-2 için güç 14 ya da 20 W, ışık akısı 1596 ve 2259 lm."
+  },
+  "surface-mounted/ms-500-3": {
+    "subtitle": "LED sıva üstü armatür MS 500-3 (Nora serisi), 20 ya da 30 W",
+    "description": "Mid Power LED kaynak, alüminyum enjeksiyon gövde ve kafa, mat ya da opal pleksiglas seçenekleri bir arada çalışır. Işık akısı 2259 ve 3343 lm olan MS 500-3, 20 ya da 30 W güçle çalışır."
+  },
+  "surface-mounted/ms-700-110": {
+    "subtitle": "LED sıva üstü spot MS 700-110 (Orna serisi), 15 W",
+    "description": "15 W güçte çalışan MS 700-110, 1615 lm ışık üretir. Mid Power LED kaynak, alüminyum enjeksiyon gövde ve kafa, yüksek saflıkta alüminyum reflektör bir arada çalışır."
+  },
+  "surface-mounted/ms-700-130": {
+    "subtitle": "MS 700-130, Orna tasarımlı LED sıva üstü spot · 30 W",
+    "description": "Alüminyum enjeksiyon gövde ve kafa, yüksek saflıkta alüminyum reflektör ve elektrostatik toz boya yüzey bir arada kullanılır. 3620 lm ışık veren MS 700-130, 30 W olarak hazırlanır."
+  },
+  "surface-mounted/ms-700-70": {
+    "subtitle": "MS 700-70 — Orna ailesinden LED sıva üstü spot, 10 W",
+    "description": "Alüminyum enjeksiyon gövde ve kafa ile yüksek saflıkta alüminyum reflektör kullanılarak üretilir; yüzeyi elektrostatik toz boyalıdır. 10 W güçte çalışan MS 700-70, 1180 lm ışık üretir."
+  },
+  "surface-mounted/ms-700-90": {
+    "subtitle": "MS 700-90 — Orna ailesinden LED sıva üstü spot, 12 W",
+    "description": "MS 700-90, 1380 lm ışığını 12 W güçte üretir. Elektrostatik toz boyalı alüminyum enjeksiyon gövde ve kafa, yüksek saflıkta alüminyum reflektör ile tamamlanır."
+  },
+  "surface-mounted/ms-701-110": {
+    "subtitle": "LED sıva üstü spot MS 701-110 (Orna serisi), 15 W",
+    "description": "1615 lm ışık veren MS 701-110, 15 W olarak hazırlanır. Elektronik balastla, soketli ya da rozanslı monte edilir. Dekorasyon, mağaza, süpermarket ve konut uygulamalarında kullanılır."
+  },
+  "surface-mounted/ms-701-70": {
+    "subtitle": "LED sıva üstü spot MS 701-70 (Orna serisi), 10 W",
+    "description": "Elektrostatik toz boyalı alüminyum enjeksiyon gövde ve kafa, yüksek saflıkta alüminyum reflektör ile tamamlanır. MS 701-70, 10 W güç seçeneğinde 31180 lm ışık akısı sunar."
+  },
+  "surface-mounted/ms-701-90": {
+    "subtitle": "MS 701-90 · Orna serisi LED sıva üstü spot — 12 W",
+    "description": "12 W güçte çalışan MS 701-90, 1380 lm ışık üretir. 2700, 3000, 4000 ve 6500 K renk sıcaklıklarından biri seçilebilir. Bağlantı elektronik balastla, soketli ya da rozanslı."
+  },
+  "surface-mounted/ms-613": {
+    "subtitle": "Puto MS 613 · LED sıva üstü spot",
+    "description": "Elektrostatik toz boyalı alüminyum enjeksiyon gövde ve kafa, yüksek saflıkta alüminyum reflektör ile tamamlanır. Dekorasyon, mağaza, süpermarket ve konut projeleri için siyah, beyaz ya da RAL gövde rengi ve 2700, 3000, 4000 ve 6500 K renk sıcaklığı seçenekleri vardır."
+  },
+  "surface-mounted/ms-614": {
+    "subtitle": "MS 614 · Puto serisi LED sıva üstü spot",
+    "description": "Alüminyum enjeksiyon gövde ve kafa ile yüksek saflıkta alüminyum reflektör kullanılarak üretilir; yüzeyi elektrostatik toz boyalıdır. Elektronik balastla, soketli ya da rozanslı monte edilir. Dekorasyon, mağaza, süpermarket ve konut uygulamalarında kullanılır."
+  },
+  "surface-mounted/ms-615": {
+    "subtitle": "MS 615 — Puto ailesinden LED sıva üstü spot",
+    "description": "Montajı elektronik balastla, soketli ya da rozanslı yapılır; gövde rengi siyah, beyaz ya da RAL olarak seçilebilir. GU10 ampul, alüminyum enjeksiyon gövde ve kafa, yüksek saflıkta alüminyum reflektör bir arada çalışır."
+  },
+  "surface-mounted/ms-615-1": {
+    "subtitle": "LED sıva üstü spot MS 615-1 (Puto serisi)",
+    "description": "Alüminyum enjeksiyon gövde ve kafa, yüksek saflıkta alüminyum reflektör ve elektrostatik toz boya yüzey bir arada kullanılır. 2700, 3000, 4000 ve 6500 K renk sıcaklıklarından biri seçilebilir. Bağlantı elektronik balastla, soketli ya da rozanslı."
+  },
+  "surface-mounted/ms-650": {
+    "subtitle": "MS 650, Rekta tasarımlı sıva üstü armatür · 3, 6 ya da 9 W",
+    "description": "Alüminyum gövde, optik lens ile tamamlanır. 3, 6 ya da 9 W güçte çalışan MS 650, 302, 606 ve 910 lm ışık üretir. Koruma sınıfı IP20; ışık açısı 30° – 45°."
+  },
+  "surface-mounted/ms-702": {
+    "subtitle": "Shain çizgisinden MS 702: sıva üstü armatür, 10, 15, 20, 30 ya da 40 W",
+    "description": "Işık akısı 1008, 1636, 2125, 2970 ve 3980 lm olan MS 702, 10, 15, 20, 30 ya da 40 W güçle çalışır. Dekorasyon, mağaza, süpermarket ve konut projeleri için siyah ya da beyaz gövde rengi ve 2700, 3000, 4000 ve 6500 K renk sıcaklığı seçenekleri vardır. Teknik değerler: koruma sınıfı IP65; ışık açısı 60°."
+  },
+  "surface-mounted/ms-1000-118": {
+    "subtitle": "MS 1000-118 · Shana serisi LED sıva üstü spot — 15 ya da 20 W",
+    "description": "MS 1000-118, 15 ya da 20 W güç seçeneğinde 1615 ve 2380 lm ışık akısı sunar. Elektrostatik toz boyalı alüminyum enjeksiyon gövde ve kafa, yüksek saflıkta alüminyum reflektör ile tamamlanır."
+  },
+  "surface-mounted/ms-1000-150": {
+    "subtitle": "Shana MS 1000-150 · 27 ya da 38 W LED sıva üstü spot",
+    "description": "Dekorasyon, mağaza, süpermarket ve konut alanlarında kullanılan armatür elektronik balastla, soketli ya da rozanslı bağlanır. Mid Power LED kaynak, alüminyum enjeksiyon gövde ve kafa, yüksek saflıkta alüminyum reflektör bir arada çalışır."
+  },
+  "surface-mounted/ms-1000-85": {
+    "subtitle": "Shana çizgisinden MS 1000-85: LED sıva üstü spot, 10 W",
+    "description": "Elektrostatik toz boyalı alüminyum enjeksiyon gövde ve kafa, yüksek saflıkta alüminyum reflektör ile tamamlanır. Işık akısı 1005 lm olan MS 1000-85, 10 W güçle çalışır."
+  },
+  "surface-mounted/ms-605-100": {
+    "subtitle": "Tina serisinde MS 605-100: 20 ya da 30 W güçte LED sıva üstü spot",
+    "description": "2351 ve 3163 lm ışık veren MS 605-100, 20 ya da 30 W olarak hazırlanır. Sürücü akımı seçenekleri 500 mA – 800 mA aralığındadır. Elektrostatik toz boyalı alüminyum enjeksiyon gövde ve kafa, yüksek saflıkta alüminyum reflektör ile tamamlanır."
+  },
+  "surface-mounted/ms-605-118": {
+    "subtitle": "LED sıva üstü spot MS 605-118 (Tina serisi), 30 ya da 40 W",
+    "description": "Montajı elektronik balastla, soketli ya da rozanslı yapılır; gövde rengi siyah, beyaz ya da RAL olarak seçilebilir. Işık akısı 3200 ve 4125 lm olan MS 605-118, 30 ya da 40 W güçle çalışır. Sürücü akımı 800 mA – 925 mA."
+  },
+  "surface-mounted/ms-605-60": {
+    "subtitle": "Tina serisi MS 605-60: 10 W LED sıva üstü spot",
+    "description": "Elektronik balastla, soketli ya da rozanslı monte edilir. Dekorasyon, mağaza, süpermarket ve konut uygulamalarında kullanılır. MS 605-60, 985 lm ışığını 10 W güçte üretir."
+  },
+  "surface-mounted/ms-616-1": {
+    "subtitle": "Tinta serisinde MS 616-1: LED sıva üstü spot",
+    "description": "Yapısında alüminyum enjeksiyon gövde ve kafa ile yüksek saflıkta alüminyum reflektör bulunur; yüzey elektrostatik toz boyayla kaplanır. 2700, 3000, 4000 ve 6500 K renk sıcaklıklarından biri seçilebilir. Bağlantı elektronik balastla, soketli ya da rozanslı."
+  },
+  "surface-mounted/ms-616-2": {
+    "subtitle": "Tinta serisi MS 616-2: LED sıva üstü spot",
+    "description": "Alüminyum enjeksiyon gövde ve kafa, yüksek saflıkta alüminyum reflektör ve elektrostatik toz boya yüzey bir arada kullanılır. Dekorasyon, mağaza, süpermarket ve konut alanlarında kullanılan armatür elektronik balastla, soketli ya da rozanslı bağlanır."
+  },
+  "surface-mounted/ms-617-1": {
+    "subtitle": "Tinta serisinde MS 617-1: 10 W güçte LED sıva üstü spot",
+    "description": "Alüminyum enjeksiyon gövde ve kafa ile yüksek saflıkta alüminyum reflektör kullanılarak üretilir; yüzeyi elektrostatik toz boyalıdır. Işık akısı 958 lm olan MS 617-1, 10 W güçle çalışır."
+  },
+  "surface-mounted/ms-617-2": {
+    "subtitle": "Tinta serisi MS 617-2: 10 W LED sıva üstü spot",
+    "description": "Elektrostatik toz boyalı alüminyum enjeksiyon gövde ve kafa, yüksek saflıkta alüminyum reflektör ile tamamlanır. MS 617-2 için güç 10 W, ışık akısı 958 lm."
+  },
+  "surface-mounted/ms-630": {
+    "subtitle": "MS 630 · Tinta serisi sıva üstü armatür — 10 W",
+    "description": "10 W güçte çalışan MS 630, 998 lm ışık üretir. Dekorasyon, mağaza, süpermarket ve konut uygulamalarında kullanılır. Koruma sınıfı IP20; ışık açısı 30° – 45°; duy tipi GU10."
   }
 }
