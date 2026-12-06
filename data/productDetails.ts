@@ -42,6 +42,8 @@ export interface ProductDetail {
   importantWarnings?: string[];
   /** Garanti şartları: başlık + maddeler veya paragraflar */
   warrantyTerms?: { title?: string; items: string[] };
+  /** Veri düzeltmesinde kullanılan kaynak (ürünün kendi kaynak kaydı / datasheet'i); bkz. docs/seo/data-fixes.md */
+  sourceRef?: string;
 }
 
 const ACIL_FOLDER = "acil-yonlendirme-lambalari";
@@ -1016,7 +1018,6 @@ const SCRAPED_KEY_ALIASES: Record<string, string> = {
   "recessed/md-125-100": "recessed/md-125-1-100",
   "recessed/md-122-100": "recessed/md-122-1-100",
   "recessed/md-122-118": "recessed/md-122-1-118",
-  "recessed/md-121-2-60": "recessed/md-122-2-60",
   // Lineer: Asialux lineer kategorisi sıva üstü URL’leri kullandığı için scraped key surface-mounted
   "linear/ms-503-400": "surface-mounted/ms-503-400",
   "linear/ms-503-500": "surface-mounted/ms-503-500",
@@ -1025,8 +1026,6 @@ const SCRAPED_KEY_ALIASES: Record<string, string> = {
   "linear/ms-504-600": "surface-mounted/ms-504-600",
   "linear/ms-504-700": "surface-mounted/ms-504-700",
   "linear/ms-619": "surface-mounted/ms-619",
-  "linear/ms-620": "surface-mounted/ms-619",
-  "linear/ms-621": "surface-mounted/ms-619",
   "linear/ms-622": "surface-mounted/ms-622",
   "linear/ms-623": "surface-mounted/ms-623",
   "linear/ms-660": "surface-mounted/ms-660",
@@ -1036,7 +1035,6 @@ const SCRAPED_KEY_ALIASES: Record<string, string> = {
   "magnet/mrm-101": "magnet/mrm-101-45",
   "magnet/mrm-104": "magnet/mrm-104-1",
   "magnet/mrm-105": "magnet/mrm-105-1",
-  "magnet/mrm-300-60": "magnet/mrm-109",
   // Endüstriyel DOSIA: slug → Asialux scraped key (isim/seri Asialux ile aynı)
   "industrial-lighting/mp-100-30": "industrial-lighting/mj-104-300",
   "industrial-lighting/mps-100-30": "industrial-lighting/mj-105-300",
@@ -1045,6 +1043,16 @@ const SCRAPED_KEY_ALIASES: Record<string, string> = {
   "industrial-lighting/mp-200-60": "industrial-lighting/mj-106-600",
   "industrial-lighting/mp-300-60": "industrial-lighting/mj-105-600",
 };
+
+/**
+ * Kaydı olmayan ürüne kategori şablonundan yalnız genel metin (montaj / güvenlik uyarıları, garanti) aktarılır.
+ * Alt başlık, açıklama, özellik, teknik değer, renk ve indirme dosyası ürüne özgüdür; başka üründen devralınmaz.
+ */
+function genericOnly(t?: ProductDetail): Partial<ProductDetail> | undefined {
+  if (!t) return undefined;
+  return { mountingSafetyWarnings: t.mountingSafetyWarnings, importantWarnings: t.importantWarnings, warrantyTerms: t.warrantyTerms };
+}
+const OUTDOOR_EXTRA_SPECS = new Set(["IP Koruma Sınıfı", "Işık Açısı", "Işık Kaynağı"]); // duy detailMap’te ("Duy")
 
 /** Label'a göre tekrarları kaldır (ilk geçen kalır) */
 function dedupeByLabel<T extends { label: string }>(items: T[]): T[] {
@@ -1183,17 +1191,11 @@ export function getProductDetail(
       .slice(0, 6)
       .map((p) => p.id);
 
-    // Ürünün kendi kazınmış kaydı varsa onu, yoksa MO 110 şablonunu baz al. Şablondan gelen metinlerde
-    // şablonun kodu ("MO 110") başka ürüne sızmasın diye ürünün koduyla değiştirilir.
+    // Ürünün kendi kaydı varsa o; yoksa MO 110 şablonundan YALNIZ genel metin (uyarı / garanti) alınır. Alt başlık,
+    // açıklama, teknik değer, renk ve indirme dosyası başka üründen devralınmaz (docs/seo/data-fixes.md).
     const own = scraped;
-    const rawTemplate = own ?? scrapedMap["outdoor/mo-110"];
-    const code = product?.code ?? base.code ?? "";
-    const swapCode = (t?: string) => (t && !own && code ? t.replace(/\bMO\s*110\b/g, code) : t);
-    const template = rawTemplate
-      ? { ...rawTemplate, subtitle: swapCode(rawTemplate.subtitle), description: swapCode(rawTemplate.description) }
-      : undefined;
+    const template = own ?? genericOnly(scrapedMap["outdoor/mo-110"]);
     const merged: ProductDetail = {
-      // Keep template's generic content only when base does not define it.
       ...(template ?? {}),
       ...base,
       id: productSlug,
@@ -1201,9 +1203,19 @@ export function getProductDetail(
       category: product?.category ?? base.category ?? "Dış Mekan",
       categorySlug: "outdoor",
       code: product?.code ?? base.code,
-      images: base.images ?? template?.images,
+      images: base.images ?? own?.images,
       relatedIds,
     };
+    // Yalnız kaynağı belgelenmiş kayıtlarda (sourceRef; docs/seo/data-fixes.md) kendi özellik / kullanım alanı / ek teknik
+    // satırlar gösterilir; eski kazınmış dış mekân kayıtlarının davranışı değişmez.
+    if (own?.sourceRef) {
+      // detailMap'teki boş diziler ürünün kendi kaydını ezmesin
+      if (!base.features?.length && own.features?.length) merged.features = own.features;
+      if (!base.usageAreas?.length && own.usageAreas?.length) merged.usageAreas = own.usageAreas;
+      // Teknik değerler detailMap'te (kaynak API); kendi kayıttan yalnız orada olmayan IP / ışık açısı / kaynak / duy eklenir
+      const extra = (own.technicalSpecs ?? []).filter((s) => OUTDOOR_EXTRA_SPECS.has(s.label));
+      merged.technicalSpecs = base.technicalSpecs?.length ? [...base.technicalSpecs, ...extra] : own.technicalSpecs ?? [];
+    }
     merged.features = dedupeByLabel(merged.features ?? []);
     merged.technicalSpecs = dedupeByLabel(merged.technicalSpecs ?? []);
 
@@ -1243,7 +1255,8 @@ export function getProductDetail(
       .slice(0, 6)
       .map((p) => p.id);
 
-    const template = scrapedMap["surface-mounted/ms-700-70"] ?? scrapedMap["surface-mounted/ms-612-1-100"];
+    // Şablondan yalnız genel uyarı / garanti metni; ürüne özgü alanlar başka üründen alınmaz
+    const template = genericOnly(scrapedMap["surface-mounted/ms-700-70"] ?? scrapedMap["surface-mounted/ms-612-1-100"]);
     const merged: ProductDetail = {
       ...base,
       ...(template ?? {}),
@@ -1252,7 +1265,7 @@ export function getProductDetail(
       category: product?.category ?? base.category ?? "Sıva Üstü",
       categorySlug: "surface-mounted",
       code: product?.code ?? base.code,
-      images: base.images ?? template?.images,
+      images: base.images,
       relatedIds,
     };
     merged.features = dedupeByLabel(merged.features ?? []);
@@ -1294,7 +1307,8 @@ export function getProductDetail(
       .slice(0, 6)
       .map((p) => p.id);
 
-    const template = scrapedMap["recessed/md-010"];
+    // Şablondan yalnız genel uyarı / garanti metni; ürüne özgü alanlar başka üründen alınmaz
+    const template = genericOnly(scrapedMap["recessed/md-010"]);
     const merged: ProductDetail = {
       ...base,
       ...(template ?? {}),
@@ -1303,7 +1317,7 @@ export function getProductDetail(
       category: product?.category ?? base.category ?? "Sıva Altı",
       categorySlug: "recessed",
       code: product?.code ?? base.code,
-      images: base.images ?? template?.images,
+      images: base.images,
       relatedIds,
     };
     merged.features = dedupeByLabel(merged.features ?? []);
