@@ -67,7 +67,7 @@ export default async function AboutPage({ params }: Props) {
             {t("storyTitle")}
           </h2>
         </div>
-        <div className="max-w-[62ch] space-y-5 text-pretty text-body text-ink-700 lg:col-span-7">
+        <div className="max-w-[52ch] space-y-5 text-pretty text-body text-ink-700 lg:col-span-7">
           <p>{t("storyP1")}</p>
           <p>{t("storyP2")}</p>
         </div>
@@ -84,7 +84,7 @@ export default async function AboutPage({ params }: Props) {
             {t("qualityTitle")}
           </h2>
           <p className="mt-6 max-w-[56ch] text-pretty text-title-lg font-semibold leading-snug">{t("qualityIntro")}</p>
-          <div className="mt-5 max-w-[62ch] space-y-5 text-pretty text-body text-ink-700">
+          <div className="mt-5 max-w-[52ch] space-y-5 text-pretty text-body text-ink-700">
             <p>{t("qualityP1")}</p>
             <p>{t("qualityP2")}</p>
           </div>
@@ -100,7 +100,7 @@ export default async function AboutPage({ params }: Props) {
             <h2 id="about-production" className="text-headline font-bold">
               {t("productionTitle")}
             </h2>
-            <div className="mt-6 max-w-[62ch] space-y-5 text-pretty text-body text-ink-700">
+            <div className="mt-6 max-w-[52ch] space-y-5 text-pretty text-body text-ink-700">
               <p>{t("productionP1")}</p>
               <p>{t("productionP2")}</p>
             </div>
