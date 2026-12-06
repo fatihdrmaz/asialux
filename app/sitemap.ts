@@ -10,7 +10,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   // lastmod yalnız gerçek tarihi bilinen sayfalarda (blog) verilir. Her derlemede "şimdi" yazmak Google'ın lastmod'a
   // güvenini düşürür; ürün / grup sayfaları için içerik tarihi tutulmadığından alan boş bırakılır.
 
-  const staticPaths = ["", "products", "about", "contact", "blog", "applications"];
+  const staticPaths = ["", "products", "about", "contact", "blog", "applications", "installation-safety-warranty"];
 
   for (const locale of locales) {
     const localePath = locale === "tr" ? "" : `/${locale}`;
