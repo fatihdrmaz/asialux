@@ -7,7 +7,7 @@ import ContactCard from "@/components/home/ContactCard";
 import JsonLd from "@/components/JsonLd";
 import { blogPosts, getPost, getPostContent } from "@/data/blog";
 import { formatDate, sized, srcSetFor } from "@/lib/images";
-import { getAlternates, getBaseUrl, social } from "@/lib/seo";
+import { breadcrumbLd, getAlternates, getBaseUrl, ORGANIZATION_ID, social } from "@/lib/seo";
 import { localePath } from "@/lib/paths";
 
 type Props = { params: { locale: string; slug: string } };
@@ -47,21 +47,30 @@ export default async function BlogPostPage({ params }: Props) {
   const minutes = Math.max(1, Math.round(words / 200));
   const others = blogPosts.filter((p) => p.slug !== slug).slice(0, 3);
   const base = getBaseUrl();
+  const postUrl = `${base}${localePath(locale, `/blog/${slug}`)}`;
   const ld = {
     "@context": "https://schema.org",
     "@type": "BlogPosting",
+    "@id": `${postUrl}#article`,
+    mainEntityOfPage: postUrl,
     headline: content.title,
     description: content.excerpt,
-    image: sized(post.image, 1200),
+    image: [sized(post.image, 1200)],
     datePublished: post.date,
+    dateModified: post.date,
     inLanguage: locale,
-    url: `${base}${localePath(locale, `/blog/${slug}`)}`,
-    publisher: { "@id": `${base}/#organization` },
+    url: postUrl,
+    author: { "@type": "Organization", name: "Asialux", url: `${base}/` },
+    publisher: { "@id": ORGANIZATION_ID() },
   };
+  const crumbsLd = breadcrumbLd(locale, [
+    { name: t("title"), path: "/blog" },
+    { name: content.title, path: `/blog/${slug}` },
+  ]);
 
   return (
     <>
-      <JsonLd data={ld} />
+      <JsonLd data={[ld, crumbsLd]} />
       <PageHeader
         navLabel={tn("breadcrumb")}
         crumbs={[{ href: localePath(locale, "/blog"), label: t("title") }, { label: content.title }]}

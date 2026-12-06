@@ -11,8 +11,9 @@ type Props = { params: { locale: string } };
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { locale } = params;
   const t = await getTranslations({ locale, namespace: "blog" });
+  const ts = await getTranslations({ locale, namespace: "seo" });
   const title = t("title");
-  const description = t("subtitle");
+  const description = ts("blogDescription");
   return { title, description, alternates: getAlternates("blog", locale), ...social(locale, "blog", { title, description }) };
 }
 

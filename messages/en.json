@@ -161,7 +161,8 @@
     "phoneValue2": "+90 533 781 65 05",
     "emailValue": "bilgi@asialux.com.tr",
     "company": "Company",
-    "follow": "Follow us"
+    "follow": "Follow us",
+    "languages": "Language"
   },
   "stats": {
     "countries": "Export countries",
@@ -441,5 +442,41 @@
     "allApplications": "All applications",
     "certificates": "Certificates",
     "count": "{count} products"
+  },
+  "seo": {
+    "homeTitle": "Asialux | Premium LED Luminaires & Architectural Lighting",
+    "productsTitle": "LED Luminaires – Product Catalogue",
+    "blogDescription": "Articles on lighting design, LED technology and choosing luminaires: offices, outdoor spaces, ceiling lighting and energy efficiency.",
+    "categoryDescSuffix": "Datasheets, 2D/3D drawings and project quotes.",
+    "productDescription": "{name}: specs, datasheet and 2D/3D drawings. Ask our technical team for a project quote.",
+    "productDescriptionNoDocs": "{name}: ask the Asialux technical team for technical details and a project quote.",
+    "categoryTitle": {
+      "raySpot": "LED Track Spotlights – Track Lighting Luminaires",
+      "surfaceMounted": "Surface-Mounted LED Spotlights & Downlights",
+      "recessed": "Recessed LED Spotlights & Downlights",
+      "wallLight": "LED Wall Lights – Indoor Wall Sconces",
+      "pendant": "Pendant Lights – Decorative LED Pendant Lighting",
+      "outdoor": "Outdoor LED Lighting – Wall, Garden & Façade Luminaires",
+      "linear": "Linear LED Lighting – Suspended & Surface Linear Luminaires",
+      "magnet": "Magnetic Track Lighting – Magnetic Track Spotlights",
+      "lampShade": "Table & Floor Lamps – Decorative Lighting",
+      "bronzeCollection": "Bronze Collection – Bronze-Body Track & Recessed Spotlights",
+      "industrialLighting": "Industrial LED Lighting – High Bay, Weatherproof & LED Bar",
+      "emergencyLighting": "Emergency Lighting & Exit Sign Luminaires"
+    },
+    "group": {
+      "raySpot": "Track Spotlight",
+      "surfaceMounted": "Surface-Mounted Spotlight",
+      "recessed": "Recessed Spotlight",
+      "wallLight": "Wall Light",
+      "pendant": "Pendant Light",
+      "outdoor": "Outdoor Light",
+      "linear": "Linear Light",
+      "magnet": "Magnetic Track Light",
+      "lampShade": "Table & Floor Lamp",
+      "bronzeCollection": "Bronze Collection",
+      "industrialLighting": "Industrial Light",
+      "emergencyLighting": "Emergency Light"
+    }
   }
 }

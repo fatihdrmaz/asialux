@@ -12,7 +12,8 @@ type Props = { params: { locale: string } };
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { locale } = params;
   const t = await getTranslations({ locale, namespace: "catalog" });
-  const title = t("productsTitle");
+  const ts = await getTranslations({ locale, namespace: "seo" });
+  const title = ts("productsTitle");
   const description = t("productsLead", { count: PRODUCT_TOTAL.label, groups: PRODUCT_CATEGORY_IDS.length });
   return {
     title,

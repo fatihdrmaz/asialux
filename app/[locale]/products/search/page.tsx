@@ -21,6 +21,8 @@ export async function generateMetadata({ params, searchParams }: Props): Promise
   const title = q ? t("searchResultsTitle", { query: q }) : t("searchTitle");
   return {
     title,
+    // İç arama sonuçları dizine alınmaz (ince / sonsuz varyasyonlu sayfa); ürün linkleri izlenir.
+    robots: { index: false, follow: true },
     alternates: getAlternates("products/search", locale),
     ...social(locale, "products/search", { title }),
   };

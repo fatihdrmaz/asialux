@@ -3,7 +3,9 @@
 /** Site footer: `surface` gri zemin; marka + iletişim, ürün grupları, kurumsal bağlantılar. */
 import Link from "next/link";
 import Image from "next/image";
+import { usePathname } from "next/navigation";
 import { useLocale, useTranslations } from "next-intl";
+import { locales } from "@/i18n";
 import { ArrowUpRight } from "lucide-react";
 import { CATEGORIES } from "@/data/categories";
 import { CONTACT, NAV, SOCIAL } from "@/data/site";
@@ -11,12 +13,18 @@ import { localePath } from "@/lib/paths";
 
 const linkCls = "text-ink-700 transition-colors hover:text-ink hover:underline";
 
+const LOCALE_NAMES: Record<string, string> = { tr: "Türkçe", en: "English", ar: "العربية" };
+
 export default function Footer() {
   const t = useTranslations("footer");
   const tn = useTranslations("nav");
   const tp = useTranslations("products");
   const locale = useLocale();
   const lp = (p: string) => localePath(locale, p);
+  // Bu sayfanın diğer dillerdeki karşılığı. Üst menüdeki dil seçici yalnız açılınca DOM'a girdiği için
+  // EN / AR sayfalarına sunucu HTML'inde taranabilir bir bağlantı yalnız buradan verilir (hreflang ile aynı adresler).
+  // Sunucuda varsayılan dil /tr/... olarak yeniden yazılır; önek her durumda atılır.
+  const barePath = (usePathname() ?? "/").replace(new RegExp(`^/(${locales.join("|")})(?=/|$)`), "") || "/";
 
   return (
     <footer className="bg-surface">
@@ -84,9 +92,28 @@ export default function Footer() {
         </div>
       </div>
       <div className="container-page">
-        <p className="border-t border-line py-6 text-label text-ink-600">
-          © {new Date().getFullYear()} Asialux. {t("rights")}
-        </p>
+        <div className="flex flex-col gap-3 border-t border-line py-6 text-label text-ink-600 sm:flex-row sm:items-center sm:justify-between">
+          <p>
+            © {new Date().getFullYear()} Asialux. {t("rights")}
+          </p>
+          <nav aria-label={t("languages")}>
+            <ul className="flex gap-4">
+              {locales.map((loc) => (
+                <li key={loc}>
+                  <a
+                    href={localePath(loc, barePath)}
+                    hrefLang={loc}
+                    lang={loc}
+                    aria-current={loc === locale ? "true" : undefined}
+                    className={loc === locale ? "font-medium text-ink" : linkCls}
+                  >
+                    {LOCALE_NAMES[loc]}
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </nav>
+        </div>
       </div>
     </footer>
   );

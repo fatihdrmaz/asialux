@@ -50,6 +50,14 @@ const nextConfig = {
   async redirects() {
     return LEGACY_PAGES.map(([source, destination]) => ({ source, destination, statusCode: 301 }));
   },
+  /**
+   * /downloads/* dosyaları katalog kaynağının PDF / ZIP'leri: içlerinde kaynak marka ve alan adı yazıyor ve aynı dosyalar
+   * kaynakta da yayında. Arama sonuçlarında asialux alan adıyla görünmesinler, sayfa sinyalini bölmesinler diye dizine
+   * alınmaz; ziyaretçi indirmeye devam eder. Ayrıntı: docs/seo/audit.md (P1).
+   */
+  async headers() {
+    return [{ source: '/downloads/:path*', headers: [{ key: 'X-Robots-Tag', value: 'noindex, nofollow' }] }];
+  },
   async rewrites() {
     return [
       {

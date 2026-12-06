@@ -10,21 +10,23 @@ import LightCompare from "@/components/home/LightCompare";
 import ProductionBand from "@/components/home/ProductionBand";
 import Reasons from "@/components/home/Reasons";
 import HomeBlogSection from "@/components/HomeBlogSection";
-import { getAlternates, getBaseUrl, social } from "@/lib/seo";
+import { getAlternates, getBaseUrl, social, ORGANIZATION_ID, WEBSITE_ID } from "@/lib/seo";
 import JsonLd from "@/components/JsonLd";
 import { PRODUCT_TOTAL } from "@/data/claims";
+import { CONTACT, POSTAL_ADDRESS, SOCIAL } from "@/data/site";
 
 type Props = { params: { locale: string } };
 
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { locale } = params;
-  const t = await getTranslations({ locale, namespace: "hero" });
   const th = await getTranslations({ locale, namespace: "home" });
-  const title = t("title");
+  const ts = await getTranslations({ locale, namespace: "seo" });
+  // Ana sayfa başlığı marka + ana terimlerle başlar ("| Asialux" şablonu eklenmez)
+  const title = ts("homeTitle");
   const description = th("heroLead", { count: PRODUCT_TOTAL.label });
   return {
-    title,
+    title: { absolute: title },
     description,
     alternates: getAlternates("", locale),
     ...social(locale, "", { title, description }),
@@ -39,24 +41,42 @@ export default async function Home({ params }: Props) {
   const organizationLd = {
     "@context": "https://schema.org",
     "@type": "Organization",
-    "@id": `${base}/#organization`,
+    "@id": ORGANIZATION_ID(),
     name: "Asialux",
+    alternateName: ["Asialux Aydınlatma", "Asialux Lighting"],
     url: base,
-    logo: `${base}/images/logo-w.webp`,
+    // Google logo kuralı: en az 112×112 px. logo-w.webp 405×70 olduğu için beyaz zeminli kare türevi kullanılır.
+    logo: { "@type": "ImageObject", url: `${base}/images/logo-square.png`, width: 480, height: 480 },
     description: "Premium LED lighting solutions: track spot, recessed, surface-mounted, pendant, outdoor and industrial lighting.",
-    sameAs: [
-      "https://instagram.com/asialux",
-      "https://facebook.com/asialux",
-      "https://linkedin.com/company/asialux",
+    foundingDate: "2022",
+    email: CONTACT.email,
+    telephone: CONTACT.phone.replace(/\s+/g, ""),
+    address: { "@type": "PostalAddress", ...POSTAL_ADDRESS },
+    contactPoint: [
+      {
+        "@type": "ContactPoint",
+        contactType: "sales",
+        telephone: CONTACT.phone.replace(/\s+/g, ""),
+        email: CONTACT.email,
+        availableLanguage: ["Turkish", "English", "Arabic"],
+      },
     ],
+    sameAs: SOCIAL.map((s) => s.href),
   };
   const websiteLd = {
     "@context": "https://schema.org",
     "@type": "WebSite",
+    "@id": WEBSITE_ID(),
     name: "Asialux",
-    url: base,
-    publisher: { "@id": `${base}/#organization` },
+    alternateName: ["Asialux Aydınlatma", "Asialux Lighting"],
+    url: `${base}/`,
+    publisher: { "@id": ORGANIZATION_ID() },
     inLanguage: ["tr", "en", "ar"],
+    potentialAction: {
+      "@type": "SearchAction",
+      target: { "@type": "EntryPoint", urlTemplate: `${base}/products/search?q={search_term_string}` },
+      "query-input": "required name=search_term_string",
+    },
   };
 
   return (
