@@ -17,45 +17,56 @@ import ProductColorOptions from "@/components/ProductColorOptions";
 import ProductWarningsAccordion from "@/components/ProductWarningsAccordion";
 import SetWhatsAppProductMessage from "@/components/SetWhatsAppProductMessage";
 import JsonLd from "@/components/JsonLd";
-import { getAlternates, getBaseUrl, social } from "@/lib/seo";
+import { breadcrumbLd, displayCase, getAlternates, getBaseUrl, ORGANIZATION_ID, social } from "@/lib/seo";
 
 const FALLBACK_IMAGE = "/images/categories/web/ray-spot-640.webp";
 
 type Props = { params: { locale: string; categorySlug: string; slug: string } };
 
-function truncateDescription(text: string | undefined, maxLen: number): string {
-  if (!text) return "";
-  const stripped = text.replace(/\s+/g, " ").trim();
-  if (stripped.length <= maxLen) return stripped;
-  return stripped.slice(0, maxLen - 3) + "...";
+/**
+ * Arama sonucu başlığı ve açıklaması (sayfa metni değişmez). Başlık: kod + ad, büyük harfler okunur biçimde
+ * ("LUCA SERİSİ | MR 1001 RAY SPOT" → "MR 1001 Luca Serisi Ray Spot"). Açıklama: ürün + grup + doküman / teklif cümlesi.
+ * Kazınmış açıklamalar kısa, tekrarlı ve bazı ürünlerde başka bir ürüne ait olduğu için (docs/seo/audit.md) kullanılmaz.
+ */
+async function productSeo(locale: string, categorySlug: string, slug: string) {
+  const detail = getProductDetail(categorySlug, slug, locale);
+  const product = getProductById(categorySlug, slug);
+  if (!detail && !product) return null;
+  const ts = await getTranslations({ locale, namespace: "seo" });
+  const tp = await getTranslations({ locale, namespace: "products" });
+  const name = detail?.name ?? product!.name;
+  const code = detail?.code ?? product?.code ?? "";
+  const rest = name.replace(code, " ").replace(/\|/g, " ").replace(/\s+/g, " ").trim();
+  const title = code && name.includes(code) ? `${code} ${displayCase(rest, locale)}`.trim() : displayCase(name.replace(/\s*\|\s*/g, " "), locale);
+  const key = categoryMessageKey(categorySlug);
+  const group = ts.has(`group.${key}` as never) ? ts(`group.${key}` as never) : tp(key as never);
+  const hasDocs = (detail?.downloads ?? []).some((d) => d.url);
+  // Ad grup adını zaten içeriyorsa ("… Ray Spot") parantez içinde tekrarlanmaz
+  const fold = (x: string) => x.toLocaleLowerCase(locale === "tr" ? "tr-TR" : "en-GB");
+  const label = fold(title).includes(fold(group)) ? title : `${title} (${group})`;
+  const description = ts(hasDocs ? "productDescription" : "productDescriptionNoDocs", { name: label });
+  return { detail, product, name, title, description };
 }
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { locale, categorySlug, slug } = params;
-  const detail = getProductDetail(categorySlug, slug, locale);
-  const product = getProductById(categorySlug, slug);
-  if (!detail && !product) return { title: "Product" };
-  const name = detail?.name ?? product!.name;
-  const description = truncateDescription(
-    detail?.description ?? detail?.subtitle ?? "",
-    160
-  );
+  const seo = await productSeo(locale, categorySlug, slug);
+  if (!seo) return { title: "Product" };
+  const { detail, product, name, title, description } = seo;
   const path = `products/${categorySlug}/${slug}`;
   const images = detail?.images ?? (product!.listImagePath ? [product!.listImagePath] : []);
   const base = getBaseUrl();
   const ogImages = images.slice(0, 4).map((src) => ({
     url: src.startsWith("http") ? src : `${base}${src}`,
-    width: 800,
-    height: 600,
     alt: name,
   }));
   return {
-    title: name,
-    description: description || name,
+    title,
+    description,
     alternates: getAlternates(path, locale),
     ...social(locale, path, {
-      title: name,
-      description: description || undefined,
+      title,
+      description,
       images: ogImages.length ? ogImages : undefined,
       type: "website",
     }),
@@ -135,16 +146,28 @@ export default async function ProductDetailPage({ params }: Props) {
   const productUrl = locale === "tr"
     ? `${baseUrl}/products/${categorySlug}/${slug}`
     : `${baseUrl}/${locale}/products/${categorySlug}/${slug}`;
+  const seo = await productSeo(locale, categorySlug, slug);
+  const productCode = detail?.code ?? product?.code;
+  // Fiyat olmadığı için Offer yok: Google ürün zengin sonucu (fiyat / stok) çıkmaz, Search Console "Ürün snippet'leri"
+  // raporunda "offers / review / aggregateRating eksik" uyarısı beklenir (docs/seo/search-console.md).
   const productLd = {
     "@context": "https://schema.org",
     "@type": "Product",
-    name,
-    description: truncateDescription(detail?.description ?? detail?.subtitle ?? "", 500),
+    "@id": `${productUrl}#product`,
+    name: seo?.title ?? name,
+    description: seo?.description,
     image: images.map((src) => (src.startsWith("http") ? src : `${baseUrl}${src}`)),
     url: productUrl,
+    ...(productCode ? { sku: productCode, mpn: productCode } : {}),
     category: categoryName,
     brand: { "@type": "Brand", name: "Asialux" },
+    manufacturer: { "@id": ORGANIZATION_ID() },
   };
+  const crumbsLd = breadcrumbLd(locale, [
+    { name: t("productsBreadcrumb"), path: "/products" },
+    { name: categoryName, path: `/products/${categorySlug}` },
+    { name: productCode ?? name, path: `/products/${categorySlug}/${slug}` },
+  ]);
 
   const keySpecs = getKeySpecs(detail);
   const waQuote = `https://wa.me/905337816505?text=${encodeURIComponent(t("whatsappQuoteWithName", { categoryName, productName: name }))}`;
@@ -166,7 +189,7 @@ export default async function ProductDetailPage({ params }: Props) {
 
   return (
     <div className="pt-header">
-      <JsonLd data={productLd} />
+      <JsonLd data={[productLd, crumbsLd]} />
       <SetWhatsAppProductMessage productName={name} categoryName={categoryName} />
 
       <nav aria-label={tn("breadcrumb")} className="container-page py-6">

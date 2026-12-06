@@ -161,7 +161,8 @@
     "phoneValue2": "+90 533 781 65 05",
     "emailValue": "bilgi@asialux.com.tr",
     "company": "الشركة",
-    "follow": "تابعونا"
+    "follow": "تابعونا",
+    "languages": "اللغة"
   },
   "stats": {
     "countries": "دول التصدير",
@@ -441,5 +442,41 @@
     "allApplications": "جميع التطبيقات",
     "certificates": "الشهادات",
     "count": "{count} منتج"
+  },
+  "seo": {
+    "homeTitle": "Asialux | وحدات إضاءة LED فاخرة وإضاءة معمارية",
+    "productsTitle": "وحدات إضاءة LED – كتالوج المنتجات",
+    "blogDescription": "مقالات حول تصميم الإضاءة وتقنية LED واختيار وحدات الإضاءة: المكاتب والمساحات الخارجية وإضاءة الأسقف وكفاءة الطاقة.",
+    "categoryDescSuffix": "نشرات فنية ورسومات ثنائية وثلاثية الأبعاد وعروض أسعار للمشاريع.",
+    "productDescription": "{name}: المواصفات والنشرة الفنية ورسومات 2D/3D. اطلب عرض سعر لمشروعك من فريقنا الفني.",
+    "productDescriptionNoDocs": "{name}: للمواصفات الفنية وعرض سعر لمشروعك، تواصل مع فريق Asialux الفني.",
+    "categoryTitle": {
+      "raySpot": "سبوت تراك LED – وحدات إضاءة المسار",
+      "surfaceMounted": "سبوتات وداونلايت LED مثبتة على السطح",
+      "recessed": "سبوتات وداونلايت LED مدمجة في السقف",
+      "wallLight": "إضاءة جدارية LED – أباليك داخلية",
+      "pendant": "إضاءة معلقة – ثريات وإضاءات LED ديكورية",
+      "outdoor": "إضاءة خارجية LED – للواجهات والحدائق والممرات",
+      "linear": "إضاءة LED خطية – وحدات معلقة وسطحية",
+      "magnet": "إضاءة المسار المغناطيسي – سبوتات مغناطيسية LED",
+      "lampShade": "أباجورات ومصابيح أرضية – إضاءة ديكورية",
+      "bronzeCollection": "المجموعة البرونزية – سبوتات بهيكل برونزي",
+      "industrialLighting": "إضاءة LED صناعية – هاي باي ووحدات مقاومة للماء",
+      "emergencyLighting": "إضاءة الطوارئ ولافتات الخروج"
+    },
+    "group": {
+      "raySpot": "سبوت تراك",
+      "surfaceMounted": "سبوت سطحي",
+      "recessed": "سبوت مدمج",
+      "wallLight": "إضاءة جدارية",
+      "pendant": "إضاءة معلقة",
+      "outdoor": "إضاءة خارجية",
+      "linear": "إضاءة خطية",
+      "magnet": "سبوت مسار مغناطيسي",
+      "lampShade": "أباجورات ومصابيح أرضية",
+      "bronzeCollection": "المجموعة البرونزية",
+      "industrialLighting": "إضاءة صناعية",
+      "emergencyLighting": "إضاءة الطوارئ"
+    }
   }
 }

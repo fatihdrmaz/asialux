@@ -161,7 +161,8 @@
     "phoneValue2": "+90 533 781 65 05",
     "emailValue": "bilgi@asialux.com.tr",
     "company": "Kurumsal",
-    "follow": "Takip edin"
+    "follow": "Takip edin",
+    "languages": "Dil"
   },
   "stats": {
     "countries": "Ülkeye ihracat",
@@ -441,5 +442,41 @@
     "allApplications": "Tüm uygulamalar",
     "certificates": "Sertifikalar",
     "count": "{count} ürün"
+  },
+  "seo": {
+    "homeTitle": "Asialux | Premium LED Armatür ve Mimari Aydınlatma",
+    "productsTitle": "LED Aydınlatma Armatürleri – Ürün Kataloğu",
+    "blogDescription": "Aydınlatma tasarımı, LED teknolojisi ve armatür seçimi üzerine yazılar: ofis, dış mekân, tavan aydınlatması ve enerji verimliliği.",
+    "categoryDescSuffix": "Datasheet, 2D/3D çizim ve proje teklifi.",
+    "productDescription": "{name}: teknik özellikler, datasheet ve 2D/3D çizimler. Proje teklifi için teknik ekibimize ulaşın.",
+    "productDescriptionNoDocs": "{name}: teknik bilgi ve proje teklifi için Asialux teknik ekibine ulaşın.",
+    "categoryTitle": {
+      "raySpot": "LED Ray Spot Armatürleri – Raylı Spot Aydınlatma",
+      "surfaceMounted": "Sıva Üstü LED Spot ve Downlight Armatürleri",
+      "recessed": "Sıva Altı LED Spot ve Downlight Armatürleri",
+      "wallLight": "LED Aplik Modelleri – İç Mekan Duvar Aydınlatması",
+      "pendant": "Sarkıt Aydınlatma ve Sarkıt Avize Modelleri",
+      "outdoor": "Dış Mekan LED Aydınlatma – Aplik, Bahçe ve Cephe Armatürleri",
+      "linear": "Lineer LED Aydınlatma – Sarkıt ve Sıva Üstü Lineer Armatür",
+      "magnet": "Magnet Ray Spot – Manyetik Ray Aydınlatma Sistemleri",
+      "lampShade": "Abajur ve Lambader Modelleri – Dekoratif Aydınlatma",
+      "bronzeCollection": "Bronz Koleksiyon – Bronz Gövdeli Ray Spot ve Spot Armatür",
+      "industrialLighting": "Endüstriyel LED Aydınlatma – Yüksek Tavan, Etanj ve LED Bar",
+      "emergencyLighting": "Acil Aydınlatma ve Exit Yönlendirme Armatürleri"
+    },
+    "group": {
+      "raySpot": "Ray Spot",
+      "surfaceMounted": "Sıva Üstü Spot",
+      "recessed": "Sıva Altı Spot",
+      "wallLight": "Aplik",
+      "pendant": "Sarkıt Aydınlatma",
+      "outdoor": "Dış Mekan Aydınlatma",
+      "linear": "Lineer Aydınlatma",
+      "magnet": "Magnet Ray Spot",
+      "lampShade": "Abajur ve Lambader",
+      "bronzeCollection": "Bronz Koleksiyon",
+      "industrialLighting": "Endüstriyel Aydınlatma",
+      "emergencyLighting": "Acil Aydınlatma"
+    }
   }
 }

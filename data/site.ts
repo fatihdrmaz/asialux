@@ -18,6 +18,18 @@ export const CONTACT = {
   email: "bilgi@asialux.com.tr",
 } as const;
 
+/**
+ * Yapısal veri (Organization) için adres: iletişim sayfası ve footer'daki adresle birebir aynı olmalı
+ * (messages: contact.addressValue). NAP tutarlılığı: docs/seo/action-plan.md.
+ */
+export const POSTAL_ADDRESS = {
+  streetAddress: "Bereketzade Mahallesi Okçumusa Cd. Yücel İş Merkezi No:13, Karaköy",
+  addressLocality: "Beyoğlu",
+  addressRegion: "İstanbul",
+  postalCode: "34421",
+  addressCountry: "TR",
+} as const;
+
 export function whatsappUrl(message?: string): string {
   const base = `https://wa.me/${CONTACT.whatsappNumber}`;
   return message ? `${base}?text=${encodeURIComponent(message)}` : base;

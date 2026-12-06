@@ -8,7 +8,7 @@ import JsonLd from "@/components/JsonLd";
 import { PRODUCT_CATEGORY_IDS, getProductsByCategory } from "@/data/products";
 import { CATEGORY_IMAGES, categoryMessageKey } from "@/data/categories";
 import { buildCards } from "@/lib/catalog";
-import { getAlternates, getBaseUrl, social } from "@/lib/seo";
+import { breadcrumbLd, getAlternates, getBaseUrl, social, WEBSITE_ID } from "@/lib/seo";
 import { localePath } from "@/lib/paths";
 
 type Props = { params: { locale: string; categorySlug: string } };
@@ -17,15 +17,18 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { locale, categorySlug } = params;
   const tp = await getTranslations({ locale, namespace: "products" });
   const tc = await getTranslations({ locale, namespace: "catalog" });
+  const ts = await getTranslations({ locale, namespace: "seo" });
   const key = categoryMessageKey(categorySlug);
   const title = tp(key as never);
-  const description = tc(`lead.${key}` as never, { count: getProductsByCategory(categorySlug).length });
+  // <title>: grup adı + arama terimleri (H1 kısa kalır); açıklama: grup girişi + doküman / teklif cümlesi
+  const seoTitle = ts.has(`categoryTitle.${key}` as never) ? ts(`categoryTitle.${key}` as never) : title;
+  const description = `${tc(`lead.${key}` as never, { count: getProductsByCategory(categorySlug).length })} ${ts("categoryDescSuffix")}`;
   return {
-    title,
+    title: seoTitle,
     description,
     alternates: getAlternates(`products/${categorySlug}`, locale),
     ...social(locale, `products/${categorySlug}`, {
-      title,
+      title: seoTitle,
       description,
       images: [{ url: `/images/categories/web/${CATEGORY_IMAGES[categorySlug]}-1200.webp`, width: 1200, height: 800, alt: title }],
     }),
@@ -53,6 +56,8 @@ export default async function CategoryProductsPage({ params }: Props) {
     "@type": "CollectionPage",
     name: title,
     url: `${base}${localePath(locale, `/products/${categorySlug}`)}`,
+    inLanguage: locale,
+    isPartOf: { "@id": WEBSITE_ID() },
     mainEntity: {
       "@type": "ItemList",
       numberOfItems: cards.length,
@@ -67,7 +72,15 @@ export default async function CategoryProductsPage({ params }: Props) {
 
   return (
     <>
-      <JsonLd data={listLd} />
+      <JsonLd
+        data={[
+          listLd,
+          breadcrumbLd(locale, [
+            { name: tn("products"), path: "/products" },
+            { name: title, path: `/products/${categorySlug}` },
+          ]),
+        ]}
+      />
       <SetWhatsAppCategoryMessage categoryName={title} />
       <PageHeader
         navLabel={tn("breadcrumb")}

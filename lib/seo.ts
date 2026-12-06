@@ -72,3 +72,62 @@ export function getLocaleUrl(path: string, locale: Locale): string {
   const localeSegment = locale === "tr" ? "" : `/${locale}`;
   return `${base}${localeSegment}${segment}`;
 }
+
+/* ------------------------------------------------------------------ */
+/* Başlık ve yapısal veri yardımcıları (SEO denetimi 2026-12-06, docs/seo/audit.md)  */
+/* ------------------------------------------------------------------ */
+
+/** Ürün kodu önekleri (MR, MD, MS, MRM, MJL …) ve teknik kısaltmalar büyük harf kalır. */
+const KEEP_UPPER = new Set(["LED", "COB", "SMD", "RAL", "CRI", "UGR", "DALI", "IP", "DC", "AC", "RGB", "RGBW", "CCT", "PC", "PMMA"]);
+const CODE_PREFIX = /^(MS|MD|ME|MO|MR|MX|MRM|MJ|MJL|MB|MBF|MP|MPS|MYT|MK|MH)$/;
+const LOWER_WORDS: Record<string, Set<string>> = { tr: new Set(["ve", "ile"]), en: new Set(["and", "with", "of", "for"]) };
+const TR_CHARS = /[İŞĞÇÖÜıışğçöü]/;
+
+/**
+ * Katalogdaki büyük harfli ürün adlarını arama sonucunda okunur kılar (yalnız <title> için; sayfa metni değişmez).
+ * "LUCA SERİSİ RAY SPOT" → "Luca Serisi Ray Spot". Rakam içeren sözcükler (kodlar, GU10, 3000K), kod önekleri ve
+ * bilinen kısaltmalar olduğu gibi kalır; karışık harfli sözcüklere dokunulmaz. Arapça metin değişmez.
+ */
+export function displayCase(text: string, locale: string): string {
+  // Katalog verisinde "İ" bazen "I" + birleşik nokta (U+0307) olarak yazılmış; önce tek karaktere indirgenir.
+  const normalized = text.normalize("NFC");
+  if (locale === "ar") return normalized;
+  const parts = normalized.split(/(\s+)/);
+  return parts
+    .map((w, i) => {
+      if (!/\p{Lu}/u.test(w) || /\d/.test(w)) return w;
+      // Seri adı (SERİSİ / SERIES'ten önceki sözcük) özel addır ve Latin yazılır: "DORIKA" → "Dorika" ("Dorıka" değil)
+      const isSeriesName = /^SER(İSİ|ISI|IES)$/.test(parts[i + 2] ?? "") && !TR_CHARS.test(w);
+      const lc = (locale === "tr" || TR_CHARS.test(w)) && !isSeriesName ? "tr-TR" : "en-GB";
+      if (w !== w.toLocaleUpperCase(lc)) return w;
+      if (KEEP_UPPER.has(w) || CODE_PREFIX.test(w)) return w;
+      const lower = w.toLocaleLowerCase(lc);
+      if (i > 0 && LOWER_WORDS[locale]?.has(lower)) return lower;
+      return lower.charAt(0).toLocaleUpperCase(lc) + lower.slice(1);
+    })
+    .join("");
+}
+
+/** Görünen içerik yolu (ekmek kırıntısı) → BreadcrumbList. `path` dil öneksiz ("/products/recessed"). */
+export function breadcrumbLd(locale: string, items: { name: string; path: string }[]) {
+  const base = getBaseUrl();
+  return {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: items.map((it, i) => ({
+      "@type": "ListItem",
+      position: i + 1,
+      name: it.name,
+      item: `${base}${localePrefixed(locale, it.path)}`,
+    })),
+  };
+}
+
+function localePrefixed(locale: string, path: string): string {
+  const p = path.startsWith("/") ? path : `/${path}`;
+  if (locale === "tr") return p;
+  return p === "/" ? `/${locale}` : `/${locale}${p}`;
+}
+
+export const ORGANIZATION_ID = () => `${getBaseUrl()}/#organization`;
+export const WEBSITE_ID = () => `${getBaseUrl()}/#website`;

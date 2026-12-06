@@ -7,7 +7,8 @@ import { blogPosts } from "@/data/blog";
 export default function sitemap(): MetadataRoute.Sitemap {
   const base = getBaseUrl();
   const entries: MetadataRoute.Sitemap = [];
-  const now = new Date();
+  // lastmod yalnız gerçek tarihi bilinen sayfalarda (blog) verilir. Her derlemede "şimdi" yazmak Google'ın lastmod'a
+  // güvenini düşürür; ürün / grup sayfaları için içerik tarihi tutulmadığından alan boş bırakılır.
 
   const staticPaths = ["", "products", "about", "contact", "blog", "applications"];
 
@@ -17,7 +18,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
       const url = path ? `${base}${localePath}/${path}` : `${base}${localePath || "/"}`;
       entries.push({
         url,
-        lastModified: now,
         changeFrequency: path === "" ? "weekly" : "monthly",
         priority: path === "" ? 1 : 0.9,
       });
@@ -29,7 +29,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     for (const categorySlug of PRODUCT_CATEGORY_IDS) {
       entries.push({
         url: `${base}${localePath}/products/${categorySlug}`,
-        lastModified: now,
         changeFrequency: "weekly",
         priority: 0.8,
       });
@@ -41,7 +40,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     for (const p of allProducts) {
       entries.push({
         url: `${base}${localePath}/products/${p.categorySlug}/${p.id}`,
-        lastModified: now,
         changeFrequency: "monthly",
         priority: 0.7,
       });
