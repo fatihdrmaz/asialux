@@ -13176,5 +13176,957 @@
   "codes": [
    "MS 630"
   ]
+ },
+ "Dış mekân LED projektör {code} (Dorika serisi)": {
+  "text": "كشاف LED خارجي {code} (سلسلة Dorika)",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MO 200"
+  ]
+ },
+ "{code}, 6 W güçte çalışır. Gövde rengi siyah, beyaz ya da RAL. Renk sıcaklığı 2700, 3000, 4000 ya da 6500 K.": {
+  "text": "يعمل {code} بقدرة 6 W. لون الهيكل: الأسود أو الأبيض أو RAL. درجة حرارة اللون: 2700 أو 3000 أو 4000 أو 6500 K.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MO 200"
+  ]
+ },
+ "Dorika serisinde {code}: dış mekân duvar apliği · 5 W": {
+  "text": "{code} في سلسلة Dorika: إضاءة جدارية خارجية · 5 W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MO 201"
+  ]
+ },
+ "{code}, 5 W güçte 380 lm ışık verir; ışık kaynağı COB LED. Balkon, veranda, bahçe, teras ve giriş kapıları için uygundur. Renk sıcaklığı 3000 K. IP54 koruma sınıfındaki armatürde alüminyum gövde kullanılır.": {
+  "text": "يعمل {code} بقدرة 5 W ويعطي 380 lm؛ مصدر الضوء COB LED. مناسب للاستخدام في الشرفات والفرندات والحدائق والتراسات والمداخل. درجة حرارة اللون: 3000 K. تستخدم الوحدة ذات درجة الحماية IP54 هيكل من الألومنيوم.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MO 201"
+  ]
+ },
+ "Dorika serisinde {code}: dış mekân duvar apliği · 8 W": {
+  "text": "{code} في سلسلة Dorika: إضاءة جدارية خارجية · 8 W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MO 217"
+  ]
+ },
+ "480 lm ışık akısıyla {code}, 8 W olarak sunulur; COB LED kaynak kullanır. Alüminyum gövde ile üretilir; koruma sınıfı IP54. Seçenekler: ışık 3000 K. Önerilen alanlar: balkon, veranda, bahçe, teras ve giriş kapıları.": {
+  "text": "بتدفق 480 lm يُقدَّم {code} بقدرة 8 W ويستخدم مصدر COB LED. يُصنع من هيكل من الألومنيوم، بدرجة حماية IP54. الخيارات: الضوء 3000 K. المجالات المقترحة: الشرفات والفرندات والحدائق والتراسات والمداخل.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MO 202"
+  ]
+ },
+ "{code}, Dorika tasarımlı dış mekân duvar apliği": {
+  "text": "{code}، إضاءة جدارية خارجية بتصميم Dorika",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MO 224"
+  ]
+ },
+ "Alüminyum gövde ile üretilir; koruma sınıfı IP54. 720 lm ışık akısıyla {code}, 12 W olarak sunulur; SMD LED kaynak kullanır. Işığını 3000 K tonunda veren armatür. Balkon, veranda, bahçe, teras ve giriş kapıları için düşünülmüştür.": {
+  "text": "يُصنع من هيكل من الألومنيوم، بدرجة حماية IP54. بتدفق 720 lm يُقدَّم {code} بقدرة 12 W ويستخدم مصدر SMD LED. تعطي الوحدة ضوءاً بدرجة 3000 K. وهي مخصصة للاستخدام في الشرفات والفرندات والحدائق والتراسات والمداخل.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MO 203"
+  ]
+ },
+ "{code} · Dorika serisi dış mekân duvar apliği — 2 x 3 W": {
+  "text": "{code} · إضاءة جدارية خارجية من سلسلة Dorika — 2 x 3 W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MO 204"
+  ]
+ },
+ "SMD LED kaynak ile çalışan {code}, 2 x 3 W güçte 480 lm üretir. Seçenekler: gövde siyah; ışık 3000 K. IP54 koruma sınıfındaki armatürde alüminyum gövde kullanılır.": {
+  "text": "يعمل {code} بمصدر SMD LED وينتج 480 lm بقدرة 2 x 3 W. الخيارات: الهيكل الأسود؛ الضوء 3000 K. تستخدم الوحدة ذات درجة الحماية IP54 هيكل من الألومنيوم.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MO 204"
+  ]
+ },
+ "{code} — Dorika ailesinden dış mekân duvar apliği": {
+  "text": "{code} — إضاءة جدارية خارجية من عائلة Dorika",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MO 227"
+  ]
+ },
+ "Koruma sınıfı IP54; alüminyum gövde ile tamamlanır. {code}, 4 W güçte 320 lm ışık verir; ışık kaynağı SMD LED. Seçenekler: gövde siyah; ışık 3000 K.": {
+  "text": "درجة الحماية IP54؛ يكتمل بـهيكل من الألومنيوم. يعمل {code} بقدرة 4 W ويعطي 320 lm؛ مصدر الضوء SMD LED. الخيارات: الهيكل الأسود؛ الضوء 3000 K.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MO 204-1"
+  ]
+ },
+ "Dış mekân duvar apliği {code} (Dorika serisi)": {
+  "text": "إضاءة جدارية خارجية {code} (سلسلة Dorika)",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MO 215"
+  ]
+ },
+ "Güç 16 W, ışık akısı 800 lm, ışık kaynağı COB LED. Alüminyum gövde ve şeffaf cam ile üretilir; koruma sınıfı IP54. Seçenekler: gövde siyah; ışık 3000 K. Önerilen alanlar: balkon, veranda, bahçe, teras ve giriş kapıları.": {
+  "text": "القدرة 16 W، والتدفق الضوئي 800 lm، ومصدر الضوء COB LED. يُصنع من هيكل من الألومنيوم مع زجاج شفاف، بدرجة حماية IP54. الخيارات: الهيكل الأسود؛ الضوء 3000 K. المجالات المقترحة: الشرفات والفرندات والحدائق والتراسات والمداخل.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MO 205"
+  ]
+ },
+ "COB LED kaynak ile çalışan {code}, 5 W güçte 280 lm üretir. Koruma sınıfı IP54; alüminyum gövde ile tamamlanır. Seçenekler: gövde siyah; ışık 3000 K. Önerilen alanlar: balkon, veranda, bahçe, teras ve giriş kapıları.": {
+  "text": "يعمل {code} بمصدر COB LED وينتج 280 lm بقدرة 5 W. درجة الحماية IP54؛ يكتمل بـهيكل من الألومنيوم. الخيارات: الهيكل الأسود؛ الضوء 3000 K. المجالات المقترحة: الشرفات والفرندات والحدائق والتراسات والمداخل.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MO 206"
+  ]
+ },
+ "Güç 8 W, ışık akısı 500 lm, ışık kaynağı SMD LED. Balkon, veranda, bahçe, teras ve giriş kapıları gibi alanlarda kullanılır; 3000 K renk sıcaklığında ışık verir. Gövde rengi seçeneği: siyah. Koruma sınıfı IP54; alüminyum gövde ile tamamlanır.": {
+  "text": "القدرة 8 W، والتدفق الضوئي 500 lm، ومصدر الضوء SMD LED. يُستخدم في مجالات مثل الشرفات والفرندات والحدائق والتراسات والمداخل ويعطي ضوءاً بدرجة 3000 K. خيارات الهيكل: الأسود. درجة الحماية IP54؛ يكتمل بـهيكل من الألومنيوم.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MO 207"
+  ]
+ },
+ "IP54 koruma sınıfındaki armatürde alüminyum gövde kullanılır. 340 lm ışık akısıyla {code}, 12 W olarak sunulur; COB LED kaynak kullanır. Balkon, veranda, bahçe, teras ve giriş kapıları için uygundur. Renk sıcaklığı 3000 K.": {
+  "text": "تستخدم الوحدة ذات درجة الحماية IP54 هيكل من الألومنيوم. بتدفق 340 lm يُقدَّم {code} بقدرة 12 W ويستخدم مصدر COB LED. مناسب للاستخدام في الشرفات والفرندات والحدائق والتراسات والمداخل. درجة حرارة اللون: 3000 K.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MO 208"
+  ]
+ },
+ "{code} · Dorika serisi dış mekân duvar apliği": {
+  "text": "{code} · إضاءة جدارية خارجية من سلسلة Dorika",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MO 220"
+  ]
+ },
+ "IP54 koruma sınıfındaki armatürde alüminyum gövde kullanılır. G9 duylu armatür balkon, veranda, bahçe, teras ve giriş kapıları için tasarlandı.": {
+  "text": "تستخدم الوحدة ذات درجة الحماية IP54 هيكل من الألومنيوم. صُممت الوحدة بحامل G9 للاستخدام في الشرفات والفرندات والحدائق والتراسات والمداخل.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MO 209"
+  ]
+ },
+ "IP54 koruma sınıfındaki armatürde alüminyum gövde kullanılır. Armatür G9 ampulle çalışır.": {
+  "text": "تستخدم الوحدة ذات درجة الحماية IP54 هيكل من الألومنيوم. تعمل الوحدة وتعمل بمصباح G9.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MO 209-1"
+  ]
+ },
+ "IP54 koruma sınıfındaki armatürde alüminyum gövde kullanılır. Armatür 2 x G9 ampulle çalışır. Balkon, veranda, bahçe, teras ve giriş kapıları için düşünülmüştür.": {
+  "text": "تستخدم الوحدة ذات درجة الحماية IP54 هيكل من الألومنيوم. تعمل الوحدة وتعمل بمصباح 2 x G9. وهي مخصصة للاستخدام في الشرفات والفرندات والحدائق والتراسات والمداخل.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MO 210"
+  ]
+ },
+ "Alüminyum gövde ile üretilir; koruma sınıfı IP54. Seçenekler: duy 2 x G9. Önerilen alanlar: balkon, veranda, bahçe, teras ve giriş kapıları.": {
+  "text": "يُصنع من هيكل من الألومنيوم، بدرجة حماية IP54. الخيارات: الحامل 2 x G9. المجالات المقترحة: الشرفات والفرندات والحدائق والتراسات والمداخل.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MO 210-1"
+  ]
+ },
+ "Dorika çizgisinden {code}: dış mekân duvar apliği": {
+  "text": "{code} من خط Dorika: إضاءة جدارية خارجية",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MO 214"
+  ]
+ },
+ "Balkon, veranda, bahçe, teras ve giriş kapıları gibi alanlarda kullanılır. G9 duy kullanır. IP54 koruma sınıfındaki armatürde alüminyum gövde, opal cam kullanılır.": {
+  "text": "يُستخدم في مجالات مثل الشرفات والفرندات والحدائق والتراسات والمداخل. يستخدم مصباح G9. تستخدم الوحدة ذات درجة الحماية IP54 هيكل من الألومنيوم وزجاج أوبال.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MO 211"
+  ]
+ },
+ "IP54 koruma sınıfındaki armatürde alüminyum gövde, opal cam kullanılır. Seçenekler: duy G9. Önerilen alanlar: balkon, veranda, bahçe, teras ve giriş kapıları.": {
+  "text": "تستخدم الوحدة ذات درجة الحماية IP54 هيكل من الألومنيوم وزجاج أوبال. الخيارات: الحامل G9. المجالات المقترحة: الشرفات والفرندات والحدائق والتراسات والمداخل.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MO 212"
+  ]
+ },
+ "Alüminyum gövde ve opal cam ile üretilir; koruma sınıfı IP54. Armatür G9 ampulle çalışır. Balkon, veranda, bahçe, teras ve giriş kapıları için düşünülmüştür.": {
+  "text": "يُصنع من هيكل من الألومنيوم مع زجاج أوبال، بدرجة حماية IP54. تعمل الوحدة وتعمل بمصباح G9. وهي مخصصة للاستخدام في الشرفات والفرندات والحدائق والتراسات والمداخل.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MO 213"
+  ]
+ },
+ "Koruma sınıfı IP54; alüminyum gövde, opal cam ile tamamlanır. G9 duylu armatür balkon, veranda, bahçe, teras ve giriş kapıları için tasarlandı. Siyah gövde seçeneği vardır.": {
+  "text": "درجة الحماية IP54؛ يكتمل بـهيكل من الألومنيوم وزجاج أوبال. صُممت الوحدة بحامل G9 للاستخدام في الشرفات والفرندات والحدائق والتراسات والمداخل. يتوفر الهيكل باللون الأسود.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MO 214"
+  ]
+ },
+ "Koruma sınıfı IP54; alüminyum gövde ile tamamlanır. COB LED kaynak ile çalışan {code}, 12 W güçte 600 lm üretir. Işığını 3000 K tonunda veren armatür. Balkon, veranda, bahçe, teras ve giriş kapıları için düşünülmüştür.": {
+  "text": "درجة الحماية IP54؛ يكتمل بـهيكل من الألومنيوم. يعمل {code} بمصدر COB LED وينتج 600 lm بقدرة 12 W. تعطي الوحدة ضوءاً بدرجة 3000 K. وهي مخصصة للاستخدام في الشرفات والفرندات والحدائق والتراسات والمداخل.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MO 215"
+  ]
+ },
+ "{code}, 6 W güçte 300 lm ışık verir; ışık kaynağı SMD LED. Armatür balkon, veranda, bahçe, teras ve giriş kapıları için tasarlandı. 3000 K ışık seçeneği vardır. Alüminyum gövde ile üretilir; koruma sınıfı IP54.": {
+  "text": "يعمل {code} بقدرة 6 W ويعطي 300 lm؛ مصدر الضوء SMD LED. صُممت الوحدة للاستخدام في الشرفات والفرندات والحدائق والتراسات والمداخل. ضوء 3000 K. يُصنع من هيكل من الألومنيوم، بدرجة حماية IP54.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MO 216"
+  ]
+ },
+ "580 lm ışık akısıyla {code}, 8 W olarak sunulur; COB LED kaynak kullanır. Balkon, veranda, bahçe, teras ve giriş kapıları için uygundur. Renk sıcaklığı 3000 K. Koruma sınıfı IP54; alüminyum gövde, şeffaf cam detay ile tamamlanır.": {
+  "text": "بتدفق 580 lm يُقدَّم {code} بقدرة 8 W ويستخدم مصدر COB LED. مناسب للاستخدام في الشرفات والفرندات والحدائق والتراسات والمداخل. درجة حرارة اللون: 3000 K. درجة الحماية IP54؛ يكتمل بـهيكل من الألومنيوم وتفصيل من الزجاج الشفاف.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MO 217"
+  ]
+ },
+ "Dorika serisi {code}: dış mekân duvar apliği, 6 W": {
+  "text": "{code} من سلسلة Dorika: إضاءة جدارية خارجية بقدرة 6 W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MO 218"
+  ]
+ },
+ "Alüminyum gövde ile üretilir; koruma sınıfı IP54. SMD LED kaynak ile çalışan {code}, 6 W güçte 480 lm üretir. Balkon, veranda, bahçe, teras ve giriş kapıları için uygundur. Renk sıcaklığı 3000 K.": {
+  "text": "يُصنع من هيكل من الألومنيوم، بدرجة حماية IP54. يعمل {code} بمصدر SMD LED وينتج 480 lm بقدرة 6 W. مناسب للاستخدام في الشرفات والفرندات والحدائق والتراسات والمداخل. درجة حرارة اللون: 3000 K.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MO 218"
+  ]
+ },
+ "SMD LED kaynak ile çalışan {code}, 5 W güçte 300 lm üretir. Balkon, veranda, bahçe, teras ve giriş kapıları gibi alanlarda kullanılır; 3000 K renk sıcaklığında ışık verir. Gövde rengi seçeneği: beyaz. Alüminyum gövde ile üretilir; koruma sınıfı IP54.": {
+  "text": "يعمل {code} بمصدر SMD LED وينتج 300 lm بقدرة 5 W. يُستخدم في مجالات مثل الشرفات والفرندات والحدائق والتراسات والمداخل ويعطي ضوءاً بدرجة 3000 K. خيارات الهيكل: الأبيض. يُصنع من هيكل من الألومنيوم، بدرجة حماية IP54.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MO 219"
+  ]
+ },
+ "Işık kaynağı SMD LED. Alüminyum gövde ile üretilir; koruma sınıfı IP54. Balkon, veranda, bahçe, teras ve giriş kapıları için uygundur. Gövde rengi beyaz. Renk sıcaklığı 3000 K.": {
+  "text": "مصدر الضوء: SMD LED. يُصنع من هيكل من الألومنيوم، بدرجة حماية IP54. مناسب للاستخدام في الشرفات والفرندات والحدائق والتراسات والمداخل. لون الهيكل: الأبيض. درجة حرارة اللون: 3000 K.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MO 220"
+  ]
+ },
+ "{code} · Dorika serisi dış mekân duvar apliği — 8 W": {
+  "text": "{code} · إضاءة جدارية خارجية من سلسلة Dorika — 8 W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MO 221"
+  ]
+ },
+ "Güç 8 W, ışık akısı 420 lm, ışık kaynağı SMD LED. IP54 koruma sınıfındaki armatürde alüminyum gövde kullanılır. Armatür balkon, veranda, bahçe, teras ve giriş kapıları için tasarlandı. 3000 K ışık seçeneği vardır.": {
+  "text": "القدرة 8 W، والتدفق الضوئي 420 lm، ومصدر الضوء SMD LED. تستخدم الوحدة ذات درجة الحماية IP54 هيكل من الألومنيوم. صُممت الوحدة للاستخدام في الشرفات والفرندات والحدائق والتراسات والمداخل. ضوء 3000 K.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MO 221"
+  ]
+ },
+ "Dorika {code} · dış mekân duvar apliği (4 W)": {
+  "text": "Dorika {code} · إضاءة جدارية خارجية (4 W)",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MO 222"
+  ]
+ },
+ "240 lm ışık akısıyla {code}, 4 W olarak sunulur; COB LED kaynak kullanır. Balkon, veranda, bahçe, teras ve giriş kapıları gibi alanlarda kullanılır; 3000 K renk sıcaklığında ışık verir. Alüminyum gövde ile üretilir; koruma sınıfı IP54.": {
+  "text": "بتدفق 240 lm يُقدَّم {code} بقدرة 4 W ويستخدم مصدر COB LED. يُستخدم في مجالات مثل الشرفات والفرندات والحدائق والتراسات والمداخل ويعطي ضوءاً بدرجة 3000 K. يُصنع من هيكل من الألومنيوم، بدرجة حماية IP54.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MO 222"
+  ]
+ },
+ "IP54 koruma sınıfındaki armatürde alüminyum gövde kullanılır. {code}, 12 W güçte 760 lm ışık verir; ışık kaynağı SMD LED. Işığını 3000 K tonunda veren armatür. Balkon, veranda, bahçe, teras ve giriş kapıları için düşünülmüştür.": {
+  "text": "تستخدم الوحدة ذات درجة الحماية IP54 هيكل من الألومنيوم. يعمل {code} بقدرة 12 W ويعطي 760 lm؛ مصدر الضوء SMD LED. تعطي الوحدة ضوءاً بدرجة 3000 K. وهي مخصصة للاستخدام في الشرفات والفرندات والحدائق والتراسات والمداخل.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MO 223"
+  ]
+ },
+ "Güç 2 x 4 W, ışık akısı 420 lm, ışık kaynağı COB LED. Armatür balkon, veranda, bahçe, teras ve giriş kapıları için tasarlandı. Siyah gövde ve 3000 K ışık seçeneği vardır. Alüminyum gövde ve şeffaf cam detay ile üretilir.": {
+  "text": "القدرة 2 x 4 W، والتدفق الضوئي 420 lm، ومصدر الضوء COB LED. صُممت الوحدة للاستخدام في الشرفات والفرندات والحدائق والتراسات والمداخل. يتوفر الهيكل باللون الأسود وضوء 3000 K. يُصنع من هيكل من الألومنيوم مع تفصيل من الزجاج الشفاف.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MO 224"
+  ]
+ },
+ "SMD LED kaynak ile çalışan {code}, 12 W güçte 700 lm üretir. Koruma sınıfı IP54; alüminyum gövde ile tamamlanır. Armatür balkon, veranda, bahçe, teras ve giriş kapıları için tasarlandı. 3000 K ışık seçeneği vardır.": {
+  "text": "يعمل {code} بمصدر SMD LED وينتج 700 lm بقدرة 12 W. درجة الحماية IP54؛ يكتمل بـهيكل من الألومنيوم. صُممت الوحدة للاستخدام في الشرفات والفرندات والحدائق والتراسات والمداخل. ضوء 3000 K.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MO 225"
+  ]
+ },
+ "{code} · Dorika serisi dış mekân duvar apliği — 7.5 W": {
+  "text": "{code} · إضاءة جدارية خارجية من سلسلة Dorika — 7.5 W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MO 226"
+  ]
+ },
+ "Güç 7.5 W, ışık akısı 430 lm, ışık kaynağı SMD LED. Alüminyum gövde ile üretilir; koruma sınıfı IP54. Seçenekler: ışık 3000 K. Önerilen alanlar: balkon, veranda, bahçe, teras ve giriş kapıları.": {
+  "text": "القدرة 7.5 W، والتدفق الضوئي 430 lm، ومصدر الضوء SMD LED. يُصنع من هيكل من الألومنيوم، بدرجة حماية IP54. الخيارات: الضوء 3000 K. المجالات المقترحة: الشرفات والفرندات والحدائق والتراسات والمداخل.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MO 226"
+  ]
+ },
+ "Güç 7.5 W, ışık akısı 385 lm, ışık kaynağı SMD LED. IP54 koruma sınıfındaki armatürde alüminyum gövde kullanılır. Seçenekler: ışık 3000 K. Önerilen alanlar: balkon, veranda, bahçe, teras ve giriş kapıları.": {
+  "text": "القدرة 7.5 W، والتدفق الضوئي 385 lm، ومصدر الضوء SMD LED. تستخدم الوحدة ذات درجة الحماية IP54 هيكل من الألومنيوم. الخيارات: الضوء 3000 K. المجالات المقترحة: الشرفات والفرندات والحدائق والتراسات والمداخل.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MO 227"
+  ]
+ },
+ "Dış mekân lambaderi {code} (Dorika serisi)": {
+  "text": "عمود إنارة خارجي {code} (سلسلة Dorika)",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MO 246"
+  ]
+ },
+ "1200 lm ışık akısıyla {code}, 24 W olarak sunulur; COB LED kaynak kullanır. Bahçe ve peyzaj alanları, yürüyüş yolları, parklar, site ve bina girişleri, villa çevreleri, teraslar ve otel dış mekânları için uygundur. Gövde rengi siyah. Renk sıcaklığı 3000 K. Alüminyum gövde ile üretilir; koruma sınıfı IP54.": {
+  "text": "بتدفق 1200 lm يُقدَّم {code} بقدرة 24 W ويستخدم مصدر COB LED. مناسب للاستخدام في الحدائق ومناطق تنسيق المواقع وممرات المشاة والحدائق العامة ومداخل المجمعات والمباني ومحيط الفلل والتراسات والمساحات الخارجية للفنادق. لون الهيكل: الأسود. درجة حرارة اللون: 3000 K. يُصنع من هيكل من الألومنيوم، بدرجة حماية IP54.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MO 228"
+  ]
+ },
+ "Dorika serisinde {code}: dış mekân lambaderi · 5 W": {
+  "text": "{code} في سلسلة Dorika: عمود إنارة خارجي · 5 W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MO 229"
+  ]
+ },
+ "Güç 5 W, ışık akısı 300 lm, ışık kaynağı SMD LED. Alüminyum gövde ile üretilir; koruma sınıfı IP65. Bahçe ve peyzaj alanları, yürüyüş yolları, parklar, site ve bina girişleri, villa çevreleri, teraslar ve otel dış mekânları gibi alanlarda kullanılır; 3000 K renk sıcaklığında ışık verir.": {
+  "text": "القدرة 5 W، والتدفق الضوئي 300 lm، ومصدر الضوء SMD LED. يُصنع من هيكل من الألومنيوم، بدرجة حماية IP65. يُستخدم في مجالات مثل الحدائق ومناطق تنسيق المواقع وممرات المشاة والحدائق العامة ومداخل المجمعات والمباني ومحيط الفلل والتراسات والمساحات الخارجية للفنادق ويعطي ضوءاً بدرجة 3000 K.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MO 229"
+  ]
+ },
+ "Dorika serisi {code}: dış mekân lambaderi, 6 W": {
+  "text": "{code} من سلسلة Dorika: عمود إنارة خارجي بقدرة 6 W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MO 230"
+  ]
+ },
+ "SMD LED kaynak ile çalışan {code}, 6 W güçte 360 lm üretir. IP65 koruma sınıfındaki armatürde alüminyum gövde kullanılır. Işığını 3000 K tonunda veren armatür. Bahçe ve peyzaj alanları, yürüyüş yolları, parklar, site ve bina girişleri, villa çevreleri, teraslar ve otel dış mekânları için düşünülmüştür.": {
+  "text": "يعمل {code} بمصدر SMD LED وينتج 360 lm بقدرة 6 W. تستخدم الوحدة ذات درجة الحماية IP65 هيكل من الألومنيوم. تعطي الوحدة ضوءاً بدرجة 3000 K. وهي مخصصة للاستخدام في الحدائق ومناطق تنسيق المواقع وممرات المشاة والحدائق العامة ومداخل المجمعات والمباني ومحيط الفلل والتراسات والمساحات الخارجية للفنادق.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MO 230"
+  ]
+ },
+ "{code} — Dorika ailesinden dış mekân lambaderi": {
+  "text": "{code} — عمود إنارة خارجي من عائلة Dorika",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MO 231"
+  ]
+ },
+ "{code}, 6 W güçte 180 lm ışık verir; ışık kaynağı LED. Koruma sınıfı IP54; alüminyum gövde ile tamamlanır. Işığını 3000 K tonunda veren armatür. Bahçe ve peyzaj alanları, yürüyüş yolları, parklar, site ve bina girişleri, villa çevreleri, teraslar ve otel dış mekânları için düşünülmüştür.": {
+  "text": "يعمل {code} بقدرة 6 W ويعطي 180 lm؛ مصدر الضوء LED. درجة الحماية IP54؛ يكتمل بـهيكل من الألومنيوم. تعطي الوحدة ضوءاً بدرجة 3000 K. وهي مخصصة للاستخدام في الحدائق ومناطق تنسيق المواقع وممرات المشاة والحدائق العامة ومداخل المجمعات والمباني ومحيط الفلل والتراسات والمساحات الخارجية للفنادق.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MO 231"
+  ]
+ },
+ "680 lm ışık akısıyla {code}, 10 W olarak sunulur; SMD LED kaynak kullanır. Alüminyum gövde ile üretilir; koruma sınıfı IP65. Seçenekler: gövde siyah; ışık 3000 K. Önerilen alanlar: bahçe ve peyzaj alanları, yürüyüş yolları, parklar, site ve bina girişleri, villa çevreleri, teraslar ve otel dış mekânları.": {
+  "text": "بتدفق 680 lm يُقدَّم {code} بقدرة 10 W ويستخدم مصدر SMD LED. يُصنع من هيكل من الألومنيوم، بدرجة حماية IP65. الخيارات: الهيكل الأسود؛ الضوء 3000 K. المجالات المقترحة: الحدائق ومناطق تنسيق المواقع وممرات المشاة والحدائق العامة ومداخل المجمعات والمباني ومحيط الفلل والتراسات والمساحات الخارجية للفنادق.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MO 232"
+  ]
+ },
+ "Dorika serisinde {code}: dış mekân lambaderi · 10 W": {
+  "text": "{code} في سلسلة Dorika: عمود إنارة خارجي · 10 W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MO 233"
+  ]
+ },
+ "SMD LED kaynak ile çalışan {code}, 10 W güçte 680 lm üretir. Bahçe ve peyzaj alanları, yürüyüş yolları, parklar, site ve bina girişleri, villa çevreleri, teraslar ve otel dış mekânları için uygundur. Renk sıcaklığı 3000 K. Alüminyum gövde ile üretilir; koruma sınıfı IP65.": {
+  "text": "يعمل {code} بمصدر SMD LED وينتج 680 lm بقدرة 10 W. مناسب للاستخدام في الحدائق ومناطق تنسيق المواقع وممرات المشاة والحدائق العامة ومداخل المجمعات والمباني ومحيط الفلل والتراسات والمساحات الخارجية للفنادق. درجة حرارة اللون: 3000 K. يُصنع من هيكل من الألومنيوم، بدرجة حماية IP65.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MO 233"
+  ]
+ },
+ "Dorika {code} · dış mekân lambaderi (8 W)": {
+  "text": "Dorika {code} · عمود إنارة خارجي (8 W)",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MO 234"
+  ]
+ },
+ "Koruma sınıfı IP65; alüminyum gövde ile tamamlanır. 420 lm ışık akısıyla {code}, 8 W olarak sunulur; SMD LED kaynak kullanır. Armatür bahçe ve peyzaj alanları, yürüyüş yolları, parklar, site ve bina girişleri, villa çevreleri, teraslar ve otel dış mekânları için tasarlandı. Siyah gövde ve 3000 K ışık seçeneği vardır.": {
+  "text": "درجة الحماية IP65؛ يكتمل بـهيكل من الألومنيوم. بتدفق 420 lm يُقدَّم {code} بقدرة 8 W ويستخدم مصدر SMD LED. صُممت الوحدة للاستخدام في الحدائق ومناطق تنسيق المواقع وممرات المشاة والحدائق العامة ومداخل المجمعات والمباني ومحيط الفلل والتراسات والمساحات الخارجية للفنادق. يتوفر الهيكل باللون الأسود وضوء 3000 K.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MO 234"
+  ]
+ },
+ "Dorika serisinde {code}: dış mekân lambaderi · 8 W": {
+  "text": "{code} في سلسلة Dorika: عمود إنارة خارجي · 8 W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MO 235"
+  ]
+ },
+ "IP65 koruma sınıfındaki armatürde alüminyum gövde kullanılır. Güç 8 W, ışık akısı 420 lm, ışık kaynağı SMD LED. Işığını 3000 K tonunda veren armatür. Siyah gövde rengiyle sipariş edilebilir. Bahçe ve peyzaj alanları, yürüyüş yolları, parklar, site ve bina girişleri, villa çevreleri, teraslar ve otel dış mekânları için düşünülmüştür.": {
+  "text": "تستخدم الوحدة ذات درجة الحماية IP65 هيكل من الألومنيوم. القدرة 8 W، والتدفق الضوئي 420 lm، ومصدر الضوء SMD LED. تعطي الوحدة ضوءاً بدرجة 3000 K. يمكن طلبها بلون الهيكل الأسود. وهي مخصصة للاستخدام في الحدائق ومناطق تنسيق المواقع وممرات المشاة والحدائق العامة ومداخل المجمعات والمباني ومحيط الفلل والتراسات والمساحات الخارجية للفنادق.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MO 235"
+  ]
+ },
+ "Dorika serisinde {code}: dış mekân lambaderi · 6 W": {
+  "text": "{code} في سلسلة Dorika: عمود إنارة خارجي · 6 W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MO 236"
+  ]
+ },
+ "360 lm ışık akısıyla {code}, 6 W olarak sunulur; SMD LED kaynak kullanır. IP65 koruma sınıfındaki armatürde alüminyum gövde kullanılır. Bahçe ve peyzaj alanları, yürüyüş yolları, parklar, site ve bina girişleri, villa çevreleri, teraslar ve otel dış mekânları için uygundur. Renk sıcaklığı 3000 K.": {
+  "text": "بتدفق 360 lm يُقدَّم {code} بقدرة 6 W ويستخدم مصدر SMD LED. تستخدم الوحدة ذات درجة الحماية IP65 هيكل من الألومنيوم. مناسب للاستخدام في الحدائق ومناطق تنسيق المواقع وممرات المشاة والحدائق العامة ومداخل المجمعات والمباني ومحيط الفلل والتراسات والمساحات الخارجية للفنادق. درجة حرارة اللون: 3000 K.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MO 236"
+  ]
+ },
+ "{code}, Dorika tasarımlı dış mekân lambaderi": {
+  "text": "{code}، عمود إنارة خارجي بتصميم Dorika",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MO 244"
+  ]
+ },
+ "{code}, 6 W güçte 360 lm ışık verir; ışık kaynağı SMD LED. Bahçe ve peyzaj alanları, yürüyüş yolları, parklar, site ve bina girişleri, villa çevreleri, teraslar ve otel dış mekânları için uygundur. Renk sıcaklığı 3000 K. Koruma sınıfı IP65; alüminyum gövde ile tamamlanır.": {
+  "text": "يعمل {code} بقدرة 6 W ويعطي 360 lm؛ مصدر الضوء SMD LED. مناسب للاستخدام في الحدائق ومناطق تنسيق المواقع وممرات المشاة والحدائق العامة ومداخل المجمعات والمباني ومحيط الفلل والتراسات والمساحات الخارجية للفنادق. درجة حرارة اللون: 3000 K. درجة الحماية IP65؛ يكتمل بـهيكل من الألومنيوم.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MO 237"
+  ]
+ },
+ "Dorika serisi {code}: dış mekân lambaderi, 15 W": {
+  "text": "{code} من سلسلة Dorika: عمود إنارة خارجي بقدرة 15 W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MO 238"
+  ]
+ },
+ "Alüminyum gövde ile üretilir; koruma sınıfı IP65. {code}, 15 W güçte 900 lm ışık verir; ışık kaynağı COB LED. Seçenekler: ışık 3000 K. Önerilen alanlar: bahçe ve peyzaj alanları, yürüyüş yolları, parklar, site ve bina girişleri, villa çevreleri, teraslar ve otel dış mekânları.": {
+  "text": "يُصنع من هيكل من الألومنيوم، بدرجة حماية IP65. يعمل {code} بقدرة 15 W ويعطي 900 lm؛ مصدر الضوء COB LED. الخيارات: الضوء 3000 K. المجالات المقترحة: الحدائق ومناطق تنسيق المواقع وممرات المشاة والحدائق العامة ومداخل المجمعات والمباني ومحيط الفلل والتراسات والمساحات الخارجية للفنادق.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MO 238"
+  ]
+ },
+ "Dorika {code} · dış mekân lambaderi (5 W)": {
+  "text": "Dorika {code} · عمود إنارة خارجي (5 W)",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MO 239"
+  ]
+ },
+ "{code}, 5 W güçte 300 lm ışık verir; ışık kaynağı COB LED. Armatür bahçe ve peyzaj alanları, yürüyüş yolları, parklar, site ve bina girişleri, villa çevreleri, teraslar ve otel dış mekânları için tasarlandı. 3000 K ışık seçeneği vardır. Koruma sınıfı IP65; alüminyum gövde ile tamamlanır.": {
+  "text": "يعمل {code} بقدرة 5 W ويعطي 300 lm؛ مصدر الضوء COB LED. صُممت الوحدة للاستخدام في الحدائق ومناطق تنسيق المواقع وممرات المشاة والحدائق العامة ومداخل المجمعات والمباني ومحيط الفلل والتراسات والمساحات الخارجية للفنادق. ضوء 3000 K. درجة الحماية IP65؛ يكتمل بـهيكل من الألومنيوم.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MO 239"
+  ]
+ },
+ "Dorika {code} · dış mekân lambaderi (16 W)": {
+  "text": "Dorika {code} · عمود إنارة خارجي (16 W)",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MO 240"
+  ]
+ },
+ "{code}, 16 W güçte 1100 lm ışık verir; ışık kaynağı SMD LED. Seçenekler: gövde siyah; ışık 3000 K. Önerilen alanlar: bahçe ve peyzaj alanları, yürüyüş yolları, parklar, site ve bina girişleri, villa çevreleri, teraslar ve otel dış mekânları. IP65 koruma sınıfındaki armatürde alüminyum gövde kullanılır.": {
+  "text": "يعمل {code} بقدرة 16 W ويعطي 1100 lm؛ مصدر الضوء SMD LED. الخيارات: الهيكل الأسود؛ الضوء 3000 K. المجالات المقترحة: الحدائق ومناطق تنسيق المواقع وممرات المشاة والحدائق العامة ومداخل المجمعات والمباني ومحيط الفلل والتراسات والمساحات الخارجية للفنادق. تستخدم الوحدة ذات درجة الحماية IP65 هيكل من الألومنيوم.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MO 240"
+  ]
+ },
+ "Dorika serisinde {code}: dış mekân lambaderi · 16 W": {
+  "text": "{code} في سلسلة Dorika: عمود إنارة خارجي · 16 W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MO 241"
+  ]
+ },
+ "IP65 koruma sınıfındaki armatürde alüminyum gövde kullanılır. SMD LED kaynak ile çalışan {code}, 16 W güçte 1100 lm üretir. Armatür bahçe ve peyzaj alanları, yürüyüş yolları, parklar, site ve bina girişleri, villa çevreleri, teraslar ve otel dış mekânları için tasarlandı. Siyah gövde ve 3000 K ışık seçeneği vardır.": {
+  "text": "تستخدم الوحدة ذات درجة الحماية IP65 هيكل من الألومنيوم. يعمل {code} بمصدر SMD LED وينتج 1100 lm بقدرة 16 W. صُممت الوحدة للاستخدام في الحدائق ومناطق تنسيق المواقع وممرات المشاة والحدائق العامة ومداخل المجمعات والمباني ومحيط الفلل والتراسات والمساحات الخارجية للفنادق. يتوفر الهيكل باللون الأسود وضوء 3000 K.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MO 241"
+  ]
+ },
+ "Dorika {code} · dış mekân lambaderi (20 W)": {
+  "text": "Dorika {code} · عمود إنارة خارجي (20 W)",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MO 242"
+  ]
+ },
+ "SMD LED kaynak ile çalışan {code}, 20 W güçte 590 lm üretir. Koruma sınıfı IP65; alüminyum gövde, şeffaf cam detay ile tamamlanır. Seçenekler: gövde siyah; ışık 3000 K. Önerilen alanlar: bahçe ve peyzaj alanları, yürüyüş yolları, parklar, site ve bina girişleri, villa çevreleri, teraslar ve otel dış mekânları.": {
+  "text": "يعمل {code} بمصدر SMD LED وينتج 590 lm بقدرة 20 W. درجة الحماية IP65؛ يكتمل بـهيكل من الألومنيوم وتفصيل من الزجاج الشفاف. الخيارات: الهيكل الأسود؛ الضوء 3000 K. المجالات المقترحة: الحدائق ومناطق تنسيق المواقع وممرات المشاة والحدائق العامة ومداخل المجمعات والمباني ومحيط الفلل والتراسات والمساحات الخارجية للفنادق.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MO 242"
+  ]
+ },
+ "{code} · Dorika serisi dış mekân lambaderi — 12 W": {
+  "text": "{code} · عمود إنارة خارجي من سلسلة Dorika — 12 W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MO 243"
+  ]
+ },
+ "Koruma sınıfı IP65; alüminyum gövde, şeffaf cam detay ile tamamlanır. 460 lm ışık akısıyla {code}, 12 W olarak sunulur; SMD LED kaynak kullanır. Işığını 3000 K tonunda veren armatür. Siyah gövde rengiyle sipariş edilebilir. Bahçe ve peyzaj alanları, yürüyüş yolları, parklar, site ve bina girişleri, villa çevreleri, teraslar ve otel dış mekânları için düşünülmüştür.": {
+  "text": "درجة الحماية IP65؛ يكتمل بـهيكل من الألومنيوم وتفصيل من الزجاج الشفاف. بتدفق 460 lm يُقدَّم {code} بقدرة 12 W ويستخدم مصدر SMD LED. تعطي الوحدة ضوءاً بدرجة 3000 K. يمكن طلبها بلون الهيكل الأسود. وهي مخصصة للاستخدام في الحدائق ومناطق تنسيق المواقع وممرات المشاة والحدائق العامة ومداخل المجمعات والمباني ومحيط الفلل والتراسات والمساحات الخارجية للفنادق.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MO 243"
+  ]
+ },
+ "Güç 12 W, ışık akısı 720 lm, ışık kaynağı SMD LED. Armatür bahçe ve peyzaj alanları, yürüyüş yolları, parklar, site ve bina girişleri, villa çevreleri, teraslar ve otel dış mekânları için tasarlandı. Siyah gövde ve 3000 K ışık seçeneği vardır. Koruma sınıfı IP54; alüminyum gövde, şeffaf cam detay ile tamamlanır.": {
+  "text": "القدرة 12 W، والتدفق الضوئي 720 lm، ومصدر الضوء SMD LED. صُممت الوحدة للاستخدام في الحدائق ومناطق تنسيق المواقع وممرات المشاة والحدائق العامة ومداخل المجمعات والمباني ومحيط الفلل والتراسات والمساحات الخارجية للفنادق. يتوفر الهيكل باللون الأسود وضوء 3000 K. درجة الحماية IP54؛ يكتمل بـهيكل من الألومنيوم وتفصيل من الزجاج الشفاف.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MO 244"
+  ]
+ },
+ "Dorika çizgisinden {code}: dış mekân lambaderi": {
+  "text": "{code} من خط Dorika: عمود إنارة خارجي",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MO 247"
+  ]
+ },
+ "IP54 koruma sınıfındaki armatürde alüminyum gövde, şeffaf cam detay kullanılır. SMD LED kaynak ile çalışan {code}, 12 W güçte 720 lm üretir. Bahçe ve peyzaj alanları, yürüyüş yolları, parklar, site ve bina girişleri, villa çevreleri, teraslar ve otel dış mekânları gibi alanlarda kullanılır; 3000 K renk sıcaklığında ışık verir. Gövde rengi seçeneği: siyah.": {
+  "text": "تستخدم الوحدة ذات درجة الحماية IP54 هيكل من الألومنيوم وتفصيل من الزجاج الشفاف. يعمل {code} بمصدر SMD LED وينتج 720 lm بقدرة 12 W. يُستخدم في مجالات مثل الحدائق ومناطق تنسيق المواقع وممرات المشاة والحدائق العامة ومداخل المجمعات والمباني ومحيط الفلل والتراسات والمساحات الخارجية للفنادق ويعطي ضوءاً بدرجة 3000 K. خيارات الهيكل: الأسود.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MO 245"
+  ]
+ },
+ "SMD LED kaynak ile çalışan {code}, 8 W güçte 590 lm üretir. Bahçe ve peyzaj alanları, yürüyüş yolları, parklar, site ve bina girişleri, villa çevreleri, teraslar ve otel dış mekânları için uygundur. Gövde rengi siyah. Renk sıcaklığı 3000 K. IP65 koruma sınıfındaki armatürde alüminyum gövde kullanılır.": {
+  "text": "يعمل {code} بمصدر SMD LED وينتج 590 lm بقدرة 8 W. مناسب للاستخدام في الحدائق ومناطق تنسيق المواقع وممرات المشاة والحدائق العامة ومداخل المجمعات والمباني ومحيط الفلل والتراسات والمساحات الخارجية للفنادق. لون الهيكل: الأسود. درجة حرارة اللون: 3000 K. تستخدم الوحدة ذات درجة الحماية IP65 هيكل من الألومنيوم.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MO 246"
+  ]
+ },
+ "Güç 6 W, ışık akısı 250 lm, ışık kaynağı SMD LED. Koruma sınıfı IP65; alüminyum gövde ile tamamlanır. Seçenekler: ışık 3000 K. Önerilen alanlar: bahçe ve peyzaj alanları, yürüyüş yolları, parklar, site ve bina girişleri, villa çevreleri, teraslar ve otel dış mekânları.": {
+  "text": "القدرة 6 W، والتدفق الضوئي 250 lm، ومصدر الضوء SMD LED. درجة الحماية IP65؛ يكتمل بـهيكل من الألومنيوم. الخيارات: الضوء 3000 K. المجالات المقترحة: الحدائق ومناطق تنسيق المواقع وممرات المشاة والحدائق العامة ومداخل المجمعات والمباني ومحيط الفلل والتراسات والمساحات الخارجية للفنادق.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MO 247"
+  ]
+ },
+ "{code} · Dorika serisi dış mekân bahçe armatürü": {
+  "text": "{code} · وحدة إضاءة حدائق خارجية من سلسلة Dorika",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MO 248"
+  ]
+ },
+ "; koruma sınıfı IP65. Bahçe ve peyzaj alanları, yürüyüş yolları, parklar, site ve bina girişleri, villa çevreleri, teraslar ve otel dış mekânları için uygundur. Gövde rengi beyaz. Duy: E27.": {
+  "text": "، بدرجة حماية IP65. مناسب للاستخدام في الحدائق ومناطق تنسيق المواقع وممرات المشاة والحدائق العامة ومداخل المجمعات والمباني ومحيط الفلل والتراسات والمساحات الخارجية للفنادق. لون الهيكل: الأبيض. الحامل: E27.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MO 248"
+  ]
+ },
+ "Dorika çizgisinden {code}: dış mekân bahçe armatürü": {
+  "text": "{code} من خط Dorika: وحدة إضاءة حدائق خارجية",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MO 249-1"
+  ]
+ },
+ "Bahçe ve peyzaj alanları, yürüyüş yolları, parklar, site ve bina girişleri, villa çevreleri, teraslar ve otel dış mekânları gibi alanlarda kullanılır. Gövde rengi seçeneği: beyaz. E27 duy kullanır. Koruma sınıfı IP65.": {
+  "text": "يُستخدم في مجالات مثل الحدائق ومناطق تنسيق المواقع وممرات المشاة والحدائق العامة ومداخل المجمعات والمباني ومحيط الفلل والتراسات والمساحات الخارجية للفنادق. خيارات الهيكل: الأبيض. يستخدم مصباح E27. درجة الحماية IP65.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MO 248-2"
+  ]
+ },
+ "{code}, Dorika tasarımlı dış mekân bahçe armatürü": {
+  "text": "{code}، وحدة إضاءة حدائق خارجية بتصميم Dorika",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MO 248-3"
+  ]
+ },
+ "Armatür E27 ampulle çalışır. Beyaz gövde rengiyle sipariş edilebilir. Bahçe ve peyzaj alanları, yürüyüş yolları, parklar, site ve bina girişleri, villa çevreleri, teraslar ve otel dış mekânları için düşünülmüştür. ; koruma sınıfı IP65.": {
+  "text": "تعمل الوحدة وتعمل بمصباح E27. يمكن طلبها بلون الهيكل الأبيض. وهي مخصصة للاستخدام في الحدائق ومناطق تنسيق المواقع وممرات المشاة والحدائق العامة ومداخل المجمعات والمباني ومحيط الفلل والتراسات والمساحات الخارجية للفنادق. ، بدرجة حماية IP65.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MO 248-3"
+  ]
+ },
+ "Seçenekler: gövde beyaz. Önerilen alanlar: bahçe ve peyzaj alanları, yürüyüş yolları, parklar, site ve bina girişleri, villa çevreleri, teraslar ve otel dış mekânları. ; koruma sınıfı IP65.": {
+  "text": "الخيارات: الهيكل الأبيض. المجالات المقترحة: الحدائق ومناطق تنسيق المواقع وممرات المشاة والحدائق العامة ومداخل المجمعات والمباني ومحيط الفلل والتراسات والمساحات الخارجية للفنادق. ، بدرجة حماية IP65.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MO 249-1"
+  ]
+ },
+ "Dış mekân bahçe armatürü {code} (Dorika serisi)": {
+  "text": "وحدة إضاءة حدائق خارجية {code} (سلسلة Dorika)",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MO 249-3"
+  ]
+ },
+ "Armatür bahçe ve peyzaj alanları, yürüyüş yolları, parklar, site ve bina girişleri, villa çevreleri, teraslar ve otel dış mekânları için tasarlandı. Beyaz gövde seçeneği vardır. Koruma sınıfı IP65.": {
+  "text": "صُممت الوحدة للاستخدام في الحدائق ومناطق تنسيق المواقع وممرات المشاة والحدائق العامة ومداخل المجمعات والمباني ومحيط الفلل والتراسات والمساحات الخارجية للفنادق. يتوفر الهيكل باللون الأبيض. درجة الحماية IP65.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MO 249-2"
+  ]
+ },
+ "Koruma sınıfı IP65. Beyaz gövde rengiyle sipariş edilebilir. Bahçe ve peyzaj alanları, yürüyüş yolları, parklar, site ve bina girişleri, villa çevreleri, teraslar ve otel dış mekânları için düşünülmüştür.": {
+  "text": "درجة الحماية IP65. يمكن طلبها بلون الهيكل الأبيض. وهي مخصصة للاستخدام في الحدائق ومناطق تنسيق المواقع وممرات المشاة والحدائق العامة ومداخل المجمعات والمباني ومحيط الفلل والتراسات والمساحات الخارجية للفنادق.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MO 249-3"
+  ]
+ },
+ "Dorika serisinde {code}: dış mekân bahçe armatürü (Ø60)": {
+  "text": "{code} في سلسلة Dorika: وحدة إضاءة حدائق خارجية (Ø60)",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MO 250-1"
+  ]
+ },
+ "Bahçe ve peyzaj alanları, yürüyüş yolları, parklar, site ve bina girişleri, villa çevreleri, teraslar ve otel dış mekânları gibi alanlarda kullanılır. ; koruma sınıfı IP65.": {
+  "text": "يُستخدم في مجالات مثل الحدائق ومناطق تنسيق المواقع وممرات المشاة والحدائق العامة ومداخل المجمعات والمباني ومحيط الفلل والتراسات والمساحات الخارجية للفنادق. ، بدرجة حماية IP65.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MO 250-1"
+  ]
+ },
+ "Dorika serisi {code}: dış mekân bahçe armatürü (Ø50)": {
+  "text": "{code} من سلسلة Dorika: وحدة إضاءة حدائق خارجية (Ø50)",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MO 250-2"
+  ]
+ },
+ "Bahçe ve peyzaj alanları, yürüyüş yolları, parklar, site ve bina girişleri, villa çevreleri, teraslar ve otel dış mekânları için uygundur. Koruma sınıfı IP65.": {
+  "text": "مناسب للاستخدام في الحدائق ومناطق تنسيق المواقع وممرات المشاة والحدائق العامة ومداخل المجمعات والمباني ومحيط الفلل والتراسات والمساحات الخارجية للفنادق. درجة الحماية IP65.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MO 250-2"
+  ]
+ },
+ "{code} · Dorika serisi dış mekân bahçe armatürü (Ø30)": {
+  "text": "{code} · وحدة إضاءة حدائق خارجية (Ø30) من سلسلة Dorika",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MO 250-3"
+  ]
+ },
+ "Koruma sınıfı IP65. Önerilen alanlar: bahçe ve peyzaj alanları, yürüyüş yolları, parklar, site ve bina girişleri, villa çevreleri, teraslar ve otel dış mekânları.": {
+  "text": "درجة الحماية IP65. المجالات المقترحة: الحدائق ومناطق تنسيق المواقع وممرات المشاة والحدائق العامة ومداخل المجمعات والمباني ومحيط الفلل والتراسات والمساحات الخارجية للفنادق.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MO 250-3"
+  ]
+ },
+ "Jiwa serisi {code}: dış mekân çift yönlü duvar apliği": {
+  "text": "{code} من سلسلة Jiwa: إضاءة جدارية خارجية باتجاهين",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MO 130"
+  ]
+ },
+ "Dış mekânda kullanılır; 2700, 3000, 4000 ya da 6500 K renk sıcaklığında ışık verir. Gövde rengi seçeneği: siyah, beyaz ya da RAL. GU10 duy kullanır.": {
+  "text": "يُستخدم في الأماكن الخارجية ويعطي ضوءاً بدرجة 2700 أو 3000 أو 4000 أو 6500 K. خيارات الهيكل: الأسود أو الأبيض أو RAL. يستخدم مصباح GU10.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MO 130"
+  ]
+ },
+ "Jiwa çizgisinden {code}: dış mekân çift yönlü duvar apliği": {
+  "text": "{code} من خط Jiwa: إضاءة جدارية خارجية باتجاهين",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MO 131"
+  ]
+ },
+ "{code}, 2 W güçte 200 lm üretir. Gövde rengi siyah, beyaz ya da RAL. Renk sıcaklığı 2700, 3000, 4000 ya da 6500 K.": {
+  "text": "يعمل {code} وينتج 200 lm بقدرة 2 W. لون الهيكل: الأسود أو الأبيض أو RAL. درجة حرارة اللون: 2700 أو 3000 أو 4000 أو 6500 K.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MO 131"
+  ]
+ },
+ "Jiwa serisinde {code}: dış mekân çift yönlü duvar apliği · 2 W": {
+  "text": "{code} في سلسلة Jiwa: إضاءة جدارية خارجية باتجاهين · 2 W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MO 132"
+  ]
+ },
+ "Güç 2 W, ışık akısı 200 lm. Seçenekler: gövde siyah, beyaz ya da RAL; ışık 2700, 3000, 4000 ya da 6500 K.": {
+  "text": "القدرة 2 W، والتدفق الضوئي 200 lm. الخيارات: الهيكل الأسود أو الأبيض أو RAL؛ الضوء 2700 أو 3000 أو 4000 أو 6500 K.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MO 132"
+  ]
+ },
+ "{code}, Jiwa tasarımlı dış mekân çift yönlü duvar apliği": {
+  "text": "{code}، إضاءة جدارية خارجية باتجاهين بتصميم Jiwa",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MO 133"
+  ]
+ },
+ "Işığını 2700, 3000, 4000 ya da 6500 K tonunda veren armatür GU10 ampulle çalışır. Siyah, beyaz ya da RAL gövde rengiyle sipariş edilebilir.": {
+  "text": "تعطي الوحدة ضوءاً بدرجة 2700 أو 3000 أو 4000 أو 6500 K وتعمل بمصباح GU10. يمكن طلبها بلون الهيكل الأسود أو الأبيض أو RAL.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MO 133"
+  ]
+ },
+ "Jiwa serisinde {code}: dış mekân duvar apliği": {
+  "text": "{code} في سلسلة Jiwa: إضاءة جدارية خارجية",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MO 134"
+  ]
+ },
+ "GU10 duylu armatür dış mekân içindir. Siyah, beyaz ya da RAL gövde ve 2700, 3000, 4000 ya da 6500 K ışık seçeneği vardır.": {
+  "text": "صُممت الوحدة بحامل GU10 للاستخدام الخارجي. يتوفر الهيكل باللون الأسود أو الأبيض أو RAL وضوء 2700 أو 3000 أو 4000 أو 6500 K.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MO 111"
+  ]
+ },
+ "Dış mekân çift yönlü duvar apliği {code} (Jiwa serisi)": {
+  "text": "إضاءة جدارية خارجية باتجاهين {code} (سلسلة Jiwa)",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MO 135"
+  ]
+ },
+ "200 lm ışık akısıyla {code}, 2 W olarak sunulur. Seçenekler: gövde siyah, beyaz ya da RAL; ışık 2700, 3000, 4000 ya da 6500 K.": {
+  "text": "بتدفق 200 lm يُقدَّم {code} بقدرة 2 W. الخيارات: الهيكل الأسود أو الأبيض أو RAL؛ الضوء 2700 أو 3000 أو 4000 أو 6500 K.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MO 135"
+  ]
+ },
+ "{code} · Jiwa serisi dış mekân çift yönlü duvar apliği": {
+  "text": "{code} · إضاءة جدارية خارجية باتجاهين من سلسلة Jiwa",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MO 136"
+  ]
+ },
+ "Seçenekler: gövde siyah, beyaz ya da RAL; ışık 2700, 3000, 4000 ya da 6500 K.": {
+  "text": "الخيارات: الهيكل الأسود أو الأبيض أو RAL؛ الضوء 2700 أو 3000 أو 4000 أو 6500 K.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MO 136"
+  ]
+ },
+ "Moss çizgisinden {code}: dış mekân çift yönlü duvar apliği": {
+  "text": "{code} من خط Moss: إضاءة جدارية خارجية باتجاهين",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MO 110"
+  ]
+ },
+ "Gövde rengi siyah, beyaz ya da RAL. Renk sıcaklığı 2700, 3000, 4000 ya da 6500 K. Duy: E27.": {
+  "text": "لون الهيكل: الأسود أو الأبيض أو RAL. درجة حرارة اللون: 2700 أو 3000 أو 4000 أو 6500 K. الحامل: E27.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MO 110"
+  ]
+ },
+ "Dış mekân çift yönlü duvar apliği {code} (Moss serisi)": {
+  "text": "إضاءة جدارية خارجية باتجاهين {code} (سلسلة Moss)",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MO 111"
+  ]
+ },
+ "Moss serisinde {code}: dış mekân tek yönlü duvar apliği · 20 W": {
+  "text": "{code} في سلسلة Moss: إضاءة جدارية خارجية باتجاه واحد · 20 W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MO 112"
+  ]
+ },
+ "{code}, 20 W güçte 2110 lm ışık verir. Seçenekler: gövde siyah, beyaz ya da RAL; ışık 2700, 3000, 4000 ya da 6500 K; duy E27.": {
+  "text": "يعمل {code} بقدرة 20 W ويعطي 2110 lm. الخيارات: الهيكل الأسود أو الأبيض أو RAL؛ الضوء 2700 أو 3000 أو 4000 أو 6500 K؛ الحامل E27.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MO 112"
+  ]
+ },
+ "Dış mekân duvar apliği {code} (Moss serisi)": {
+  "text": "إضاءة جدارية خارجية {code} (سلسلة Moss)",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MO 114"
+  ]
+ },
+ "Seçenekler: gövde siyah, beyaz ya da RAL; ışık 2700, 3000, 4000 ya da 6500 K; duy GU10.": {
+  "text": "الخيارات: الهيكل الأسود أو الأبيض أو RAL؛ الضوء 2700 أو 3000 أو 4000 أو 6500 K؛ الحامل GU10.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MO 120"
+  ]
+ },
+ "Gövde rengi siyah, beyaz ya da RAL. Renk sıcaklığı 2700, 3000, 4000 ya da 6500 K. Duy: GU10.": {
+  "text": "لون الهيكل: الأسود أو الأبيض أو RAL. درجة حرارة اللون: 2700 أو 3000 أو 4000 أو 6500 K. الحامل: GU10.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MO 114"
+  ]
+ },
+ "Moss çizgisinden {code}: kazıklı çim armatürü": {
+  "text": "{code} من خط Moss: إضاءة حدائق بوتد أرضي",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MO 120"
+  ]
  }
 }
