@@ -33,9 +33,6 @@ export const productDetailTranslations: Record<
     "ray-spot/mr-1001": {
       name: "LUCA SERIES MR 1001 TRACK SPOT",
       category: "Track Spot",
-      subtitle: "Asialux Luca Series LED Track Spot MR 1001 | 20W – 27W",
-      description:
-        "Asialux LED Track Spot MR 1001 provides directional lighting for retail, office and residential projects. It features a die-cast aluminium body, high-purity aluminium reflector and electrostatic powder coating.",
       usageAreas: ["Decoration", "Supermarkets", "Stores", "Homes"],
       features: [
         { label: "Body", value: "Aluminium die-cast body and head" },
@@ -119,9 +116,6 @@ export const productDetailTranslations: Record<
     "ray-spot/mr-1001": {
       name: "سلسلة لوكا MR 1001 سبوت ريل",
       category: "سبوت ريل",
-      subtitle: "أسيا لوكس سلسلة لوكا LED سبوت ريل MR 1001 | 20 واط – 27 واط",
-      description:
-        "أسيا لوكس LED سبوت ريل MR 1001 يوفر إضاءة اتجاهية لمشاريع البيع بالتجزئة والمكاتب والسكن. يتميز بهيكل من الألومنيوم المصبوب وعاكس ألومنيوم عالي النقاء وطلاء إلكتروستاتيكي مسحوقي.",
       usageAreas: ["ديكور", "السوبرماركت", "المتاجر", "المنازل"],
       features: [
         { label: "الهيكل", value: "هيكل ورأس من الألومنيوم المصبوب" },

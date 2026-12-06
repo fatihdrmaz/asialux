@@ -4,6 +4,7 @@
  * Asialux'tan detay çekmek için: scripts/masialux-product-urls.txt'e linkleri yaz, node scripts/sync-masialux-details.mjs çalıştır.
  */
 import productDetailsScraped from "./productDetailsScraped.json";
+import productCopyTr from "./productCopy.tr.json";
 import { translateWithGlossary as glossary } from "./productDetailGlossary";
 import { fromMemory } from "./translations";
 import type { LocaleProduct } from "./productDetailGlossary";
@@ -1436,6 +1437,10 @@ export function getProductDetail(
     merged.name = (merged.name || "").replace(/\bMS\s*619\b/gi, modelFromSlug);
   }
   if (key === "magnet/mrm-300-60") merged.name = base?.name ?? "MAGNET SERİSİ MRM 300-60 MAGNET SARKIT";
+  // Özgün TR alt başlık / açıklama (docs/seo/rewrite-wave-1.md). EN / AR bu metinden çeviri belleğiyle üretilir.
+  const copy = (productCopyTr as Record<string, { subtitle?: string; description?: string }>)[key];
+  if (copy?.subtitle) merged.subtitle = copy.subtitle;
+  if (copy?.description) merged.description = copy.description;
   extractUsageAreasFromIndustrialDescription(merged);
   if (merged.categorySlug === "pendant") merged.bodyColorOptions = PENDANT_BODY_COLORS;
 
