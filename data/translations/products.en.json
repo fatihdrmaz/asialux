@@ -9021,5 +9021,14 @@
   "codes": [
    "MO 250-3"
   ]
+ },
+ "Uzunluk": {
+  "text": "Length",
+  "status": "machine",
+  "field": "spec",
+  "codes": [
+   "MS 620",
+   "MS 621"
+  ]
  }
 }
