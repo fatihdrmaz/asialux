@@ -267,10 +267,10 @@ export const magnetProducts: Product[] = [
   { id: "mrm-104", name: " MAGNET SERİSİ MRM 104 MAGNET RAY SPOT", category: "Magnet", categorySlug: "magnet", code: "MRM 104", listImagePath: "/images/products/magnet-ray-spot/MRM%20104/001-magnet-serisi-mrm-104-magnet-ray-spot.jpg" },
   { id: "mrm-105", name: " MAGNET SERİSİ MRM 105 MAGNET RAY SPOT", category: "Magnet", categorySlug: "magnet", code: "MRM 105", listImagePath: "/images/products/magnet-ray-spot/MRM%20105/001-magnet-serisi-mrm-105-magnet-ray-spot.jpg" },
   { id: "mrm-300-60", name: "MAGNET SERİSİ MRM 300-60 MAGNET SARKIT", category: "Magnet", categorySlug: "magnet", code: "MRM 300-60", listImagePath: "/images/products/magnet-ray-spot/MRM%20300-60/001-magnet-serisi-mrm-300-60-magnet-sarkit.jpg" },
-  { id: "mrm-102-5", name: "-MAGNET-SERISI-MRM-102-5-MAGNET-RAYSPOT", category: "Magnet", categorySlug: "magnet", code: "mrm 102-5", listImagePath: "/images/products/magnet-ray-spot/mrm%20102-5/001-magnet-serisi-mrm-102-5-magnet-rayspot.jpg" },
-  { id: "mrm-106", name: " MAGNET SERİSİ MRM 106 MAGNET RAY SPOT", category: "Magnet", categorySlug: "magnet", code: "mrm 106", listImagePath: "/images/products/magnet-ray-spot/mrm%20106/001-magnet-serisi-mrm-106-magnet-ray-spot.jpg" },
-  { id: "mrm-107", name: " MAGNET SERİSİ MRM 107 MAGNET RAY SPOT", category: "Magnet", categorySlug: "magnet", code: "mrm 107", listImagePath: "/images/products/magnet-ray-spot/mrm%20107/001-magnet-serisi-mrm-107-magnet-ray-spot.jpg" },
-  { id: "mrm-109", name: " MAGNET SERİSİ MRM 109 MAGNET", category: "Magnet", categorySlug: "magnet", code: "mrm 109", listImagePath: "/images/products/magnet-ray-spot/mrm%20109/001-magnet-serisi-mrm-109-magnet-sarkit.jpg" },
+  { id: "mrm-102-5", name: "-MAGNET-SERISI-MRM-102-5-MAGNET-RAYSPOT", category: "Magnet", categorySlug: "magnet", code: "MRM 102-5", listImagePath: "/images/products/magnet-ray-spot/mrm%20102-5/001-magnet-serisi-mrm-102-5-magnet-rayspot.jpg" },
+  { id: "mrm-106", name: " MAGNET SERİSİ MRM 106 MAGNET RAY SPOT", category: "Magnet", categorySlug: "magnet", code: "MRM 106", listImagePath: "/images/products/magnet-ray-spot/mrm%20106/001-magnet-serisi-mrm-106-magnet-ray-spot.jpg" },
+  { id: "mrm-107", name: " MAGNET SERİSİ MRM 107 MAGNET RAY SPOT", category: "Magnet", categorySlug: "magnet", code: "MRM 107", listImagePath: "/images/products/magnet-ray-spot/mrm%20107/001-magnet-serisi-mrm-107-magnet-ray-spot.jpg" },
+  { id: "mrm-109", name: " MAGNET SERİSİ MRM 109 MAGNET", category: "Magnet", categorySlug: "magnet", code: "MRM 109", listImagePath: "/images/products/magnet-ray-spot/mrm%20109/001-magnet-serisi-mrm-109-magnet-sarkit.jpg" },
 ];
 
 export const industrialLightingProducts: Product[] = [

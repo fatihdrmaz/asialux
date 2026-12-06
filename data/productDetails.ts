@@ -4,7 +4,8 @@
  * Asialux'tan detay çekmek için: scripts/masialux-product-urls.txt'e linkleri yaz, node scripts/sync-masialux-details.mjs çalıştır.
  */
 import productDetailsScraped from "./productDetailsScraped.json";
-import { translateWithGlossary } from "./productDetailGlossary";
+import { translateWithGlossary as glossary } from "./productDetailGlossary";
+import { fromMemory } from "./translations";
 import type { LocaleProduct } from "./productDetailGlossary";
 import { productDetailTranslations } from "./productDetailTranslations";
 import { getProductById, getProductsByCategory } from "@/data/products";
@@ -799,10 +800,10 @@ const detailMap: Record<string, ProductDetail> = {
   "magnet/mrm-104": { id: "mrm-104", name: " MAGNET SERİSİ MRM 104 MAGNET RAY SPOT", category: "Magnet", categorySlug: "magnet", code: "MRM 104", images: ["/images/products/magnet-ray-spot/MRM%20104/001-magnet-serisi-mrm-104-magnet-ray-spot.jpg", "/images/products/magnet-ray-spot/MRM%20104/002-magnet-serisi-mrm-104-magnet-ray-spot.jpg", "/images/products/magnet-ray-spot/MRM%20104/003-magnet-serisi-mrm-104-magnet-ray-spot.jpg", "/images/products/magnet-ray-spot/MRM%20104/004-magnet-serisi-mrm-104-magnet-ray-spot.jpg", "/images/products/magnet-ray-spot/MRM%20104/004-magnet-serisi-mrm-104-219-magnet-ray-spot-teknik.jpg", "/images/products/magnet-ray-spot/MRM%20104/004-magnet-serisi-mrm-104-219-magnet-ray-spot.jpg", "/images/products/magnet-ray-spot/MRM%20104/005-magnet-serisi-mrm-104-magnet-ray-spot.jpg", "/images/products/magnet-ray-spot/MRM%20104/005-magnet-serisi-mrm-104-219-magnet-ray-spot.jpg", "/images/products/magnet-ray-spot/MRM%20104/006-magnet-serisi-mrm-104-118-magnet-ray-spot.jpg", "/images/products/magnet-ray-spot/MRM%20104/007-magnet-serisi-mrm-104-219-magnet-ray-spot.jpg"], features: [], technicalSpecs: [], usageAreas: [], relatedIds: [] },
   "magnet/mrm-105": { id: "mrm-105", name: " MAGNET SERİSİ MRM 105 MAGNET RAY SPOT", category: "Magnet", categorySlug: "magnet", code: "MRM 105", images: ["/images/products/magnet-ray-spot/MRM%20105/001-magnet-serisi-mrm-105-magnet-ray-spot.jpg", "/images/products/magnet-ray-spot/MRM%20105/002-magnet-serisi-mrm-105-magnet-ray-spot.jpg", "/images/products/magnet-ray-spot/MRM%20105/003-magnet-serisi-mrm-105-magnet-ray-spot.jpg", "/images/products/magnet-ray-spot/MRM%20105/004-magnet-serisi-mrm-105-magnet-ray-spot.jpg", "/images/products/magnet-ray-spot/MRM%20105/004-magnet-serisi-mrm-105-118-magnet-ray-spot-teknik.jpg", "/images/products/magnet-ray-spot/MRM%20105/004-magnet-serisi-mrm-105-118-magnet-ray-spot.jpg", "/images/products/magnet-ray-spot/MRM%20105/004-magnet-serisi-mrm-105-219-magnet-ray-spot-teknik.jpg", "/images/products/magnet-ray-spot/MRM%20105/004-magnet-serisi-mrm-105-219-magnet-ray-spot.jpg", "/images/products/magnet-ray-spot/MRM%20105/004-magnet-serisi-mrm-105-328-magnet-ray-spot-teknik.jpg", "/images/products/magnet-ray-spot/MRM%20105/005-magnet-serisi-mrm-105-magnet-ray-spot.jpg", "/images/products/magnet-ray-spot/MRM%20105/006-magnet-serisi-mrm-102-328-magnet-ray-spot.jpg"], features: [], technicalSpecs: [], usageAreas: [], relatedIds: [] },
   "magnet/mrm-300-60": { id: "mrm-300-60", name: "MAGNET SERİSİ MRM 300-60 MAGNET SARKIT", category: "Magnet", categorySlug: "magnet", code: "MRM 300-60", images: ["/images/products/magnet-ray-spot/MRM%20300-60/001-magnet-serisi-mrm-300-60-magnet-sarkit.jpg", "/images/products/magnet-ray-spot/MRM%20300-60/002-magnet-serisi-mrm-300-60-magnet-sarkit.jpg", "/images/products/magnet-ray-spot/MRM%20300-60/003-magnet-serisi-mrm-300-60-magnet-sarkit.jpg"], features: [], technicalSpecs: [], usageAreas: [], relatedIds: [] },
-  "magnet/mrm-102-5": { id: "mrm-102-5", name: "-MAGNET-SERISI-MRM-102-5-MAGNET-RAYSPOT", category: "Magnet", categorySlug: "magnet", code: "mrm 102-5", images: ["/images/products/magnet-ray-spot/mrm%20102-5/001-magnet-serisi-mrm-102-5-magnet-rayspot.jpg", "/images/products/magnet-ray-spot/mrm%20102-5/002-magnet-serisi-mrm-102-5-magnet-rayspot.jpg", "/images/products/magnet-ray-spot/mrm%20102-5/003-magnet-serisi-mrm-102-5-magnet-rayspot.jpg"], features: [], technicalSpecs: [], usageAreas: [], relatedIds: [] },
-  "magnet/mrm-106": { id: "mrm-106", name: " MAGNET SERİSİ MRM 106 MAGNET RAY SPOT", category: "Magnet", categorySlug: "magnet", code: "mrm 106", images: ["/images/products/magnet-ray-spot/mrm%20106/001-magnet-serisi-mrm-106-magnet-ray-spot.jpg", "/images/products/magnet-ray-spot/mrm%20106/002-magnet-serisi-mrm-106-magnet-ray-spot.jpg", "/images/products/magnet-ray-spot/mrm%20106/003-magnet-serisi-mrm-106-magnet-ray-spot.jpg"], features: [], technicalSpecs: [], usageAreas: [], relatedIds: [] },
-  "magnet/mrm-107": { id: "mrm-107", name: " MAGNET SERİSİ MRM 107 MAGNET RAY SPOT", category: "Magnet", categorySlug: "magnet", code: "mrm 107", images: ["/images/products/magnet-ray-spot/mrm%20107/001-magnet-serisi-mrm-107-magnet-ray-spot.jpg"], features: [], technicalSpecs: [], usageAreas: [], relatedIds: [] },
-  "magnet/mrm-109": { id: "mrm-109", name: " MAGNET SERİSİ MRM 109 MAGNET", category: "Magnet", categorySlug: "magnet", code: "mrm 109", images: ["/images/products/magnet-ray-spot/mrm%20109/001-magnet-serisi-mrm-109-magnet-sarkit.jpg", "/images/products/magnet-ray-spot/mrm%20109/002-magnet-serisi-mrm-109-1-magnet.jpg"], features: [], technicalSpecs: [], usageAreas: [], relatedIds: [] },
+  "magnet/mrm-102-5": { id: "mrm-102-5", name: "-MAGNET-SERISI-MRM-102-5-MAGNET-RAYSPOT", category: "Magnet", categorySlug: "magnet", code: "MRM 102-5", images: ["/images/products/magnet-ray-spot/mrm%20102-5/001-magnet-serisi-mrm-102-5-magnet-rayspot.jpg", "/images/products/magnet-ray-spot/mrm%20102-5/002-magnet-serisi-mrm-102-5-magnet-rayspot.jpg", "/images/products/magnet-ray-spot/mrm%20102-5/003-magnet-serisi-mrm-102-5-magnet-rayspot.jpg"], features: [], technicalSpecs: [], usageAreas: [], relatedIds: [] },
+  "magnet/mrm-106": { id: "mrm-106", name: " MAGNET SERİSİ MRM 106 MAGNET RAY SPOT", category: "Magnet", categorySlug: "magnet", code: "MRM 106", images: ["/images/products/magnet-ray-spot/mrm%20106/001-magnet-serisi-mrm-106-magnet-ray-spot.jpg", "/images/products/magnet-ray-spot/mrm%20106/002-magnet-serisi-mrm-106-magnet-ray-spot.jpg", "/images/products/magnet-ray-spot/mrm%20106/003-magnet-serisi-mrm-106-magnet-ray-spot.jpg"], features: [], technicalSpecs: [], usageAreas: [], relatedIds: [] },
+  "magnet/mrm-107": { id: "mrm-107", name: " MAGNET SERİSİ MRM 107 MAGNET RAY SPOT", category: "Magnet", categorySlug: "magnet", code: "MRM 107", images: ["/images/products/magnet-ray-spot/mrm%20107/001-magnet-serisi-mrm-107-magnet-ray-spot.jpg"], features: [], technicalSpecs: [], usageAreas: [], relatedIds: [] },
+  "magnet/mrm-109": { id: "mrm-109", name: " MAGNET SERİSİ MRM 109 MAGNET", category: "Magnet", categorySlug: "magnet", code: "MRM 109", images: ["/images/products/magnet-ray-spot/mrm%20109/001-magnet-serisi-mrm-109-magnet-sarkit.jpg", "/images/products/magnet-ray-spot/mrm%20109/002-magnet-serisi-mrm-109-1-magnet.jpg"], features: [], technicalSpecs: [], usageAreas: [], relatedIds: [] },
   "industrial-lighting/mj-100": { id: "mj-100", name: "ETA SERİSİ | MJ 100 POLİKARBON ETANJ ARMATÜR", category: "Endüstriyel Aydınlatma", categorySlug: "industrial-lighting", code: "MJ 100", images: ["/images/products/endustriyel/MJ%20100/002-eta-serisi-mj100-600-endustriyel-aydinlatma.jpg", "/images/products/endustriyel/MJ%20100/007-eta-serisi-mj100-600-endustriyel-aydinlatma.jpg", "/images/products/endustriyel/MJ%20100/008-eta-serisi-mj100-1200-endustriyel-aydinlatma.jpg", "/images/products/endustriyel/MJ%20100/009-eta-serisi-mj100-600-endustriyel-aydinlatma.jpg", "/images/products/endustriyel/MJ%20100/010-eta-serisi-mj100-1500-endustriyel-aydinlatma.jpg", "/images/products/endustriyel/MJ%20100/011-eta-serisi-mj100-endustriyel-aydinlatma.jpg", "/images/products/endustriyel/MJ%20100/012-eta-serisi-mj100-endustriyel-aydinlatma.jpg", "/images/products/endustriyel/MJ%20100/013-eta-serisi-mj100-120-endustriyel-aydinlatma.jpg", "/images/products/endustriyel/MJ%20100/013-eta-serisi-mj100-150-endustriyel-aydinlatma.jpg", "/images/products/endustriyel/MJ%20100/013-eta-serisi-mj100-60-endustriyel-aydinlatma.jpg", "/images/products/endustriyel/MJ%20100/014-eta-serisi-mj100-endustriyel-aydinlatma.jpg", "/images/products/endustriyel/MJ%20100/015-eta-serisi-mj100-endustriyel-aydinlatma.jpg"], features: [], technicalSpecs: [], usageAreas: [], relatedIds: [] },
   "industrial-lighting/mj-101": { id: "mj-101", name: "ETA SERİSİ | MJ 101 ALÜMİNYUM ETANJ ARMATÜR", category: "Endüstriyel Aydınlatma", categorySlug: "industrial-lighting", code: "MJ 101", images: ["/images/products/endustriyel/MJ%20101/001-eta-serisi-mj101-endustriyel-aydinlatma.jpg", "/images/products/endustriyel/MJ%20101/002-eta-serisi-mj101-600-endustriyel-aydinlatma.jpg"], features: [], technicalSpecs: [], usageAreas: [], relatedIds: [] },
   "industrial-lighting/mj-102": { id: "mj-102", name: "ETA SERİSİ | MJ 102 POLİKARBON ETANJ ARMATÜR", category: "Endüstriyel Aydınlatma", categorySlug: "industrial-lighting", code: "MJ 102", images: ["/images/products/endustriyel/MJ%20102/001-eta-serisi-mj102-endustriyel-aydinlatma.jpg", "/images/products/endustriyel/MJ%20102/002-eta-serisi-mj102-600-endustriyel-aydinlatma.jpg"], features: [], technicalSpecs: [], usageAreas: [], relatedIds: [] },
@@ -1085,14 +1086,12 @@ function extractUsageAreasFromIndustrialDescription(merged: ProductDetail): void
   }
 }
 
-/** Tüm metin alanlarına glossary çevirisini uygular (locale en veya ar ise). */
 /**
- * Sözlükle kelime kelime çeviri bazen yarı Türkçe metin bırakır ("Aydınlatma Çift Yönlü Duvar الخارجي").
- * EN/AR sayfada Türkçe kalmış ya da (Arapçada) kod / birim dışı Latin kelime içeren alanlar gösterilmez;
- * ad bu durumda "SERİ KOD" biçiminde kurulur.
+ * Kalite ölçüsü (gizleme için kullanılmaz): metin Türkçe kalmış ya da (Arapçada) kod / birim dışı
+ * küçük harfli Latin kelime içeriyorsa true. scripts/translations.mjs check bununla eksik çeviri sayar.
  */
 const TR_CHARS = /[çğışöüÇĞİŞÖÜ]/;
-const TR_WORDS = /(^|[^\p{L}])(ve|ile|için|serisi|aydınlatma|aydinlatma|duvar|çift|yönlü|dış|mekan|mekân|ürün|gövde|tavan|armatür|yüksek|ışık|sıva|üstü|altı|sarkıt|aplik|abajur|lambader|koleksiyon|özel|enjeksiyon|boya|kullanım|şekli|montaj|uyarı)(?=$|[^\p{L}])/iu;
+const TR_WORDS = /(^|[^\p{L}])(ve|ile|için|serisi|aydınlatma|aydinlatma|duvar|çift|yönlü|dış|mekan|mekân|ürün|gövde|tavan|armatür|yüksek|ışık|sıva|üstü|altı|sarkıt|aplik|abajur|lambader|koleksiyon|özel|enjeksiyon|boya|kullanım|şekli|montaj|uyarı|siva|alti|ustu|sarkit|lineer|etanj|armatur|armatürü|projektör|projektor|kazikli|çim|acil|yönlendirme|yonlendirme|yarı|yari|ray spot|seri̇si|lambası|lambasi)(?=$|[^\p{L}])/iu;
 const LATIN_ALLOW = new Set(["asialux", "led", "cob", "smd", "mid", "power", "high", "driver", "dali", "ral", "lm", "mm", "cm", "hz", "ma", "cri", "ugr", "ip", "pc", "pmma", "abs", "dc", "ac", "datasheet"]);
 
 export function looksMixed(text: string | undefined, locale: LocaleProduct): boolean {
@@ -1100,39 +1099,17 @@ export function looksMixed(text: string | undefined, locale: LocaleProduct): boo
   if (TR_CHARS.test(text) || TR_WORDS.test(text)) return true;
   if (locale === "ar") {
     const words = text.match(/[A-Za-z][A-Za-z-]{2,}/g) ?? [];
-    // Büyük harfle başlayan özel adlar (seri, marka) serbest; küçük harfli Latin kelime çevrilmemiş metindir.
     return words.some((w) => /^[a-z]/.test(w) && !LATIN_ALLOW.has(w.toLowerCase()));
   }
   return false;
 }
 
-function sanitizeMixed(detail: ProductDetail, locale: LocaleProduct, original: { name: string; code?: string }): void {
-  if (looksMixed(detail.name, locale)) {
-    const series = original.name.match(/^(.+?)\s+SER(?:\u0130|I\u0307|I)S(?:\u0130|I\u0307|I)\b/i)?.[1]?.replace(/\|/g, "").trim();
-    const upperSeries = series && !/[a-zçğıöşü]/.test(series) ? series.replace(/İ/g, "I").replace(/I\u0307/g, "I") : "";
-    detail.name = [upperSeries, original.code ?? detail.code].filter(Boolean).join(" ") || detail.name;
-  }
-  if (looksMixed(detail.subtitle, locale)) detail.subtitle = undefined;
-  if (looksMixed(detail.description, locale)) detail.description = undefined;
-  if (detail.usageAreas?.length) detail.usageAreas = detail.usageAreas.filter((a) => !looksMixed(a, locale));
-  if (detail.features?.length) detail.features = detail.features.filter((f) => !looksMixed(f.label, locale) && !looksMixed(f.value, locale));
-  if (detail.technicalSpecs?.length) detail.technicalSpecs = detail.technicalSpecs.filter((f) => !looksMixed(f.label, locale));
-  if (detail.mountingSafetyWarnings?.length) {
-    const ok = detail.mountingSafetyWarnings.filter((w) => !looksMixed(w, locale));
-    detail.mountingSafetyWarnings = ok.length > 1 ? ok : undefined;
-  }
-  if (detail.importantWarnings?.length) {
-    const ok = detail.importantWarnings.filter((w) => !looksMixed(w, locale));
-    detail.importantWarnings = ok.length ? ok : undefined;
-  }
-  if (detail.warrantyTerms?.items?.length) {
-    const ok = detail.warrantyTerms.items.filter((w) => !looksMixed(w, locale));
-    detail.warrantyTerms = ok.length ? { title: looksMixed(detail.warrantyTerms.title, locale) ? undefined : detail.warrantyTerms.title, items: ok } : undefined;
-  }
-}
-
+/**
+ * EN / AR: önce çeviri belleği (data/translations, ürün koduna göre şablonlu), yoksa sözlük.
+ */
 function applyGlossaryToDetail(detail: ProductDetail, locale: LocaleProduct): void {
-  const original = { name: detail.name, code: detail.code };
+  const code = detail.code ?? getProductById(detail.categorySlug, detail.id)?.code;
+  const translateWithGlossary = (text: string, loc: LocaleProduct) => fromMemory(text, loc, code) ?? glossary(text, loc);
   if (detail.name) detail.name = translateWithGlossary(detail.name, locale);
   if (detail.category) detail.category = translateWithGlossary(detail.category, locale);
   if (detail.subtitle) detail.subtitle = translateWithGlossary(detail.subtitle, locale);
@@ -1159,13 +1136,14 @@ function applyGlossaryToDetail(detail: ProductDetail, locale: LocaleProduct): vo
     detail.importantWarnings = detail.importantWarnings.map((w) =>
       translateWithGlossary(w, locale)
     );
+  // Yeni nesne: warrantyTerms şablon / kazınmış kayıtla paylaşılıyor; yerinde değiştirmek
+  // aynı süreçte sonra üretilen TR sayfaya EN / AR metin sızdırıyordu.
   if (detail.warrantyTerms) {
-    if (detail.warrantyTerms.title)
-      detail.warrantyTerms.title = translateWithGlossary(detail.warrantyTerms.title, locale);
-    if (detail.warrantyTerms.items?.length)
-      detail.warrantyTerms.items = detail.warrantyTerms.items.map((i) =>
-        translateWithGlossary(i, locale)
-      );
+    const w = detail.warrantyTerms;
+    detail.warrantyTerms = {
+      title: w.title ? translateWithGlossary(w.title, locale) : w.title,
+      items: (w.items ?? []).map((i) => translateWithGlossary(i, locale)),
+    };
   }
   if (detail.downloads?.length)
     detail.downloads = detail.downloads.map((d) => ({
@@ -1182,7 +1160,6 @@ function applyGlossaryToDetail(detail: ProductDetail, locale: LocaleProduct): vo
       ...o,
       label: translateWithGlossary(o.label, locale),
     }));
-  sanitizeMixed(detail, locale, original);
 }
 
 export function getProductDetail(
