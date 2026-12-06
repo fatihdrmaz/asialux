@@ -10,6 +10,9 @@
  * Yeni bir iddia eklenirse `verified: false` + `fallback` ile başlar; onaylanınca `verified: true` yapılır
  * ve metin bütün dillerde bu dosyadan değişir. Metinler messages/*.json › production / reasons altında.
  */
+/** Ürün sayısı her yerde bu ifadeyle yazılır (sahip kararı 2026-12-06). Kategori başına gerçek sayılar kalır. */
+export const PRODUCT_TOTAL = { value: 500, suffix: "+", label: "500+" } as const;
+
 export type Claim = {
   /** messages: <ns>.<key> (doğrulanmış metin) / <ns>.<fallback> (genel metin) */
   key: string;

@@ -33,7 +33,7 @@ Sahip, bu fotoğraflardaki ürün kodlarını (özellikle cephe apliği ve gömm
 
 ## Bento karolarındaki uygulama fotoğrafları
 
-`?groups=1`'de karo hover'da grubun uygulama fotoğrafına geçer. Fotoğraf yalnız o ürün tipi gerçekten görünüyorsa eklendi (`data/categories.ts › APPLICATION_PHOTOS`).
+Ürün grupları (Bento) karosu hover'da grubun uygulama fotoğrafına geçer. Fotoğraf yalnız o ürün tipi gerçekten görünüyorsa eklendi (`data/categories.ts › APPLICATION_PHOTOS`).
 
 | Grup | Fotoğraf | Görünen |
 |---|---|---|

@@ -5,13 +5,13 @@
  */
 import { CATEGORIES } from "@/data/categories";
 import { PROJECTS } from "@/data/home";
-import { allProducts } from "@/data/products";
+import { PRODUCT_TOTAL } from "@/data/claims";
 
 export type MenuItem = {
   href: string;
   /** messages anahtarı: "<namespace>.<key>" */
   label: { ns: "products" | "applications" | "nav" | "menu"; key: string };
-  count?: number;
+  count?: number | string;
   /** önizleme görseli ve biçimi: kesit (açık zemin) ya da fotoğraf */
   img: string;
   imgKind: "cutout" | "photo";
@@ -32,7 +32,7 @@ export const MENU: MenuGroup[] = [
     label: "products",
     match: ["/products"],
     items: [
-      { href: "/products", label: { ns: "menu", key: "allProducts" }, count: allProducts.length, img: "/images/categories/web/ray-spot-640.webp", imgKind: "cutout" },
+      { href: "/products", label: { ns: "menu", key: "allProducts" }, count: PRODUCT_TOTAL.label, img: "/images/categories/web/ray-spot-640.webp", imgKind: "cutout" },
       ...CATEGORIES.map((c) => ({
         href: `/products/${c.id}`,
         label: { ns: "products" as const, key: c.key },

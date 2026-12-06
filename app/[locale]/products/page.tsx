@@ -3,7 +3,8 @@ import { getTranslations, setRequestLocale } from "next-intl/server";
 import PageHeader from "@/components/site/PageHeader";
 import ProductGroups from "@/components/home/ProductGroups";
 import ProductCodeSearch from "@/components/ProductCodeSearch";
-import { PRODUCT_CATEGORY_IDS, allProducts } from "@/data/products";
+import { PRODUCT_CATEGORY_IDS } from "@/data/products";
+import { PRODUCT_TOTAL } from "@/data/claims";
 import { getAlternates } from "@/lib/seo";
 
 type Props = { params: { locale: string } };
@@ -12,7 +13,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { locale } = params;
   const t = await getTranslations({ locale, namespace: "catalog" });
   const title = t("productsTitle");
-  const description = t("productsLead", { count: allProducts.length, groups: PRODUCT_CATEGORY_IDS.length });
+  const description = t("productsLead", { count: PRODUCT_TOTAL.label, groups: PRODUCT_CATEGORY_IDS.length });
   return {
     title,
     description,
@@ -31,7 +32,7 @@ export default async function ProductsPage({ params }: Props) {
     <>
       <PageHeader
         title={t("productsTitle")}
-        lead={t("productsLead", { count: allProducts.length, groups: PRODUCT_CATEGORY_IDS.length })}
+        lead={t("productsLead", { count: PRODUCT_TOTAL.label, groups: PRODUCT_CATEGORY_IDS.length })}
       >
         <div className="mt-8 max-w-xl">
           <ProductCodeSearch />

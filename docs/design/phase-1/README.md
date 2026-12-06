@@ -13,7 +13,7 @@
 | Konu | Karar | Kodda |
 |---|---|---|
 | Rakam bandı | **Band 2 "Işık altında"**. Band 1 kodu silindi. | `components/home/StatsBand.tsx` |
-| Ürün grupları | İki varyant, sahip seçecek: `?groups=1` Bento (varsayılan), `?groups=2` Liste + sahne. | `components/home/ProductGroups.tsx` |
+| Ürün grupları | **Karar (2026-12-06): Bento.** Liste + sahne varyantı ve `?groups` anahtarı kaldırıldı; aşağıdaki karşılaştırma kayıt için duruyor. | `components/home/ProductGroups.tsx` |
 | Masialux | Sitede görünmez. Sertifikalar kardeş firma unvanıyla kalabilir: Hakkımızda'daki sertifika bölümü yeniden açık (tasarımı 3. aşamada). | `app/[locale]/about/page.tsx` |
 | Armatür noktaları | Katalogla karşılaştırıldı: 1 doğrudan ürün, 6 kategori. | `docs/design/hotspot-map.md` |
 

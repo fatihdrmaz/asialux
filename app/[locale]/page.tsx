@@ -12,7 +12,7 @@ import Reasons from "@/components/home/Reasons";
 import HomeBlogSection from "@/components/HomeBlogSection";
 import { getAlternates, getBaseUrl } from "@/lib/seo";
 import JsonLd from "@/components/JsonLd";
-import { allProducts } from "@/data/products";
+import { PRODUCT_TOTAL } from "@/data/claims";
 
 type Props = { params: { locale: string } };
 
@@ -22,7 +22,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const t = await getTranslations({ locale, namespace: "hero" });
   const th = await getTranslations({ locale, namespace: "home" });
   const title = t("title");
-  const description = th("heroLead", { count: allProducts.length });
+  const description = th("heroLead", { count: PRODUCT_TOTAL.label });
   return {
     title,
     description,

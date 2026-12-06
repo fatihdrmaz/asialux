@@ -19,10 +19,10 @@ import LoopVideo from "@/components/motion/LoopVideo";
 import { useReducedMotionSafe } from "@/components/motion/hooks";
 import { LightRig, LightSwitch, useLight } from "@/components/light/LightRig";
 import { FEATURED_PRODUCT } from "@/data/home";
-import { PRODUCT_CATEGORY_IDS, allProducts } from "@/data/products";
+import { PRODUCT_CATEGORY_IDS } from "@/data/products";
+import { PRODUCT_TOTAL } from "@/data/claims";
 import { localePath } from "@/lib/paths";
 
-const TOTAL_PRODUCTS = allProducts.length;
 const TOTAL_GROUPS = PRODUCT_CATEGORY_IDS.length;
 
 function FeaturedCard() {
@@ -70,7 +70,7 @@ export default function Hero() {
 
   const lines = t.raw("heroLines") as string[];
   const facts: [number, string, string][] = [
-    [TOTAL_PRODUCTS, "", t("factProducts")],
+    [PRODUCT_TOTAL.value, PRODUCT_TOTAL.suffix, t("factProducts")],
     [TOTAL_GROUPS, "", t("factGroups")],
     [50, "+", t("factCountries")],
   ];
@@ -120,7 +120,7 @@ export default function Hero() {
               })}
             </h1>
             <p className="fade-up mt-7 max-w-prose text-pretty text-body text-ink-600" style={{ animationDelay: "0.45s" }}>
-              {t("heroLead", { count: TOTAL_PRODUCTS })}
+              {t("heroLead", { count: PRODUCT_TOTAL.label })}
             </p>
             <div className="fade-up mt-9 flex flex-wrap items-center gap-x-5 gap-y-4" style={{ animationDelay: "0.55s" }}>
               <ButtonPrimary href={localePath(locale, "/products")}>{t("heroPrimary")}</ButtonPrimary>
