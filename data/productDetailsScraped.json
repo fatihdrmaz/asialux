@@ -9036,7 +9036,7 @@
       },
       {
         "label": "Aktif Güç",
-        "value": "27 W – 30 W"
+        "value": "27 W – 38 W"
       },
       {
         "label": "Lümen",
@@ -54523,7 +54523,7 @@
   "recessed/md-165-55": {
     "id": "md-165-55",
     "categorySlug": "recessed",
-    "name": "QUTA SERİSİ MD 165-55 SIVA ALTI SPOT",
+    "name": "LUNA SERİSİ MD 165-55 SIVA ALTI SPOT",
     "subtitle": "Asialux Luna Serisi Sıva Altı Armatür MD 165-55 | 10W",
     "description": "",
     "features": [

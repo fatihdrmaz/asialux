@@ -13836,7 +13836,7 @@
   "status": "machine",
   "field": "description",
   "codes": [
-   "MO 111"
+   "MO 134"
   ]
  },
  "Dış mekân çift yönlü duvar apliği {code} (Jiwa serisi)": {
@@ -15901,6 +15901,62 @@
   "field": "description",
   "codes": [
    "ME 301"
+  ]
+ },
+ "{code} — Bruna ailesinden LED sıva altı spot, 5 W": {
+  "text": "{code} — LED recessed spot from the Bruna family, 5 W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MD 621-4"
+  ]
+ },
+ "{code}, 5 W güçte 515 lm ışık verir. Alüminyum gövde ve parlak bitişli reflektör kullanılarak üretilir; yüzeyi elektrostatik toz boyalıdır. Dekorasyon, mağaza, süpermarket ve konut alanlarında kullanılan armatür elektronik balastla, soketli ya da rozanslı bağlanır.": {
+  "text": "{code} delivers 515 lm at 5 W. It is made with an aluminium body and a gloss-finish reflector; the surface is electrostatically powder coated. Used in decorative, retail, supermarket and residential settings, the luminaire is connected with an electronic ballast, on a socket or canopy.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MD 621-4"
+  ]
+ },
+ "Bruna çizgisinden {code}: LED sıva altı spot, 8 W": {
+  "text": "{code} from the Bruna line: LED recessed spot, 8 W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MD 621-7"
+  ]
+ },
+ "8 W güçte çalışan {code}, 811 lm ışık üretir. Mid Power LED kaynak, alüminyum gövde, parlak bitişli reflektör bir arada çalışır. 2700, 3000, 4000 ve 6500 K renk sıcaklıklarından biri seçilebilir. Bağlantı elektronik balastla, soketli ya da rozanslı.": {
+  "text": "Running at 8 W, {code} produces 811 lm. A Mid Power LED source works together with an aluminium body and a gloss-finish reflector. One of 2700, 3000, 4000 and 6500 K colour temperatures can be chosen. It is connected with an electronic ballast, on a socket or canopy.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MD 621-7"
+  ]
+ },
+ "{code}, 27 ya da 38 W güç seçeneğinde 3150 ve 4150 lm ışık akısı sunar. Dekorasyon, mağaza, süpermarket ve konut alanlarında kullanılan armatür elektronik balastla, soketli ya da rozanslı bağlanır. Mid Power LED kaynak, alüminyum enjeksiyon gövde ve kafa, yüksek saflıkta alüminyum reflektör bir arada çalışır.": {
+  "text": "{code} is offered at 27 or 38 W, delivering 3150 and 4150 lm. Used in decorative, retail, supermarket and residential settings, the luminaire is connected with an electronic ballast, on a socket or canopy. A Mid Power LED source works together with a die-cast aluminium body and head and a high-purity aluminium reflector.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MS 1000-150"
+  ]
+ },
+ "Luna serisi {code}: 10 W sıva altı armatür": {
+  "text": "Luna series {code}: recessed luminaire at 10 W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MD 165-55"
+  ]
+ },
+ "Jiwa serisinde {code}: dış mekân çift yönlü duvar apliği": {
+  "text": "Jiwa series {code}: outdoor up-and-down wall light",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MO 134"
   ]
  }
 }
