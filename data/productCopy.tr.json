@@ -368,12 +368,12 @@
     "description": "10 W güçte çalışan MBF100, 1165 lm ışık üretir. Gövde rengi siyah, beyaz ya da RAL; ışık 2700, 3000, 4000 ve 6500 K seçenekleriyle sunulur. Montaj elektronik balastla, soketli ya da rozanslı yapılır."
   },
   "recessed/md-621-4": {
-    "subtitle": "MD 621-4 — Bruna ailesinden LED sıva altı spot, 5.93 W",
-    "description": "Alüminyum gövde ve parlak bitişli reflektör kullanılarak üretilir; yüzeyi elektrostatik toz boyalıdır. Dekorasyon, mağaza, süpermarket ve konut alanlarında kullanılan armatür elektronik balastla, soketli ya da rozanslı bağlanır."
+    "subtitle": "MD 621-4 — Bruna ailesinden LED sıva altı spot, 5 W",
+    "description": "MD 621-4, 5 W güçte 515 lm ışık verir. Alüminyum gövde ve parlak bitişli reflektör kullanılarak üretilir; yüzeyi elektrostatik toz boyalıdır. Dekorasyon, mağaza, süpermarket ve konut alanlarında kullanılan armatür elektronik balastla, soketli ya da rozanslı bağlanır."
   },
   "recessed/md-621-7": {
-    "subtitle": "Bruna çizgisinden MD 621-7: LED sıva altı spot, 11.2 W",
-    "description": "Mid Power LED kaynak, alüminyum gövde, parlak bitişli reflektör bir arada çalışır. 2700, 3000, 4000 ve 6500 K renk sıcaklıklarından biri seçilebilir. Bağlantı elektronik balastla, soketli ya da rozanslı."
+    "subtitle": "Bruna çizgisinden MD 621-7: LED sıva altı spot, 8 W",
+    "description": "8 W güçte çalışan MD 621-7, 811 lm ışık üretir. Mid Power LED kaynak, alüminyum gövde, parlak bitişli reflektör bir arada çalışır. 2700, 3000, 4000 ve 6500 K renk sıcaklıklarından biri seçilebilir. Bağlantı elektronik balastla, soketli ya da rozanslı."
   },
   "recessed/md-622-1": {
     "subtitle": "LED sıva altı spot MD 622-1 (Bruna serisi), 4 W",
@@ -672,7 +672,7 @@
     "description": "MD 200-2-60, 2330 lm ışığını 20 W güçte üretir. Alüminyum enjeksiyon gövde ve kafa ile yüksek saflıkta alüminyum reflektör kullanılarak üretilir; yüzeyi elektrostatik toz boyalıdır."
   },
   "recessed/md-165-55": {
-    "subtitle": "Quta serisi MD 165-55: 10 W sıva altı armatür",
+    "subtitle": "Luna serisi MD 165-55: 10 W sıva altı armatür",
     "description": "Armatürde alüminyum gövde, yüksek saflıkta alüminyum reflektör ve tamperli cam ve elektrostatik toz boya kullanılır. MD 165-55, 998 lm ışığını 10 W güçte üretir. Teknik değerler: kesim ölçüsü 75 mm; koruma sınıfı IP20; ışık açısı 30° – 45°."
   },
   "recessed/md-170": {
@@ -961,7 +961,7 @@
   },
   "surface-mounted/ms-1000-150": {
     "subtitle": "Shana MS 1000-150 · 27 ya da 38 W LED sıva üstü spot",
-    "description": "Dekorasyon, mağaza, süpermarket ve konut alanlarında kullanılan armatür elektronik balastla, soketli ya da rozanslı bağlanır. Mid Power LED kaynak, alüminyum enjeksiyon gövde ve kafa, yüksek saflıkta alüminyum reflektör bir arada çalışır."
+    "description": "MS 1000-150, 27 ya da 38 W güç seçeneğinde 3150 ve 4150 lm ışık akısı sunar. Dekorasyon, mağaza, süpermarket ve konut alanlarında kullanılan armatür elektronik balastla, soketli ya da rozanslı bağlanır. Mid Power LED kaynak, alüminyum enjeksiyon gövde ve kafa, yüksek saflıkta alüminyum reflektör bir arada çalışır."
   },
   "surface-mounted/ms-1000-85": {
     "subtitle": "Shana çizgisinden MS 1000-85: LED sıva üstü spot, 10 W",
@@ -1256,7 +1256,7 @@
     "description": "Işığını 2700, 3000, 4000 ya da 6500 K tonunda veren armatür GU10 ampulle çalışır. Siyah, beyaz ya da RAL gövde rengiyle sipariş edilebilir."
   },
   "outdoor/mo-134": {
-    "subtitle": "Jiwa serisinde MO 134: dış mekân duvar apliği",
+    "subtitle": "Jiwa serisinde MO 134: dış mekân çift yönlü duvar apliği",
     "description": "GU10 duylu armatür dış mekân içindir. Siyah, beyaz ya da RAL gövde ve 2700, 3000, 4000 ya da 6500 K ışık seçeneği vardır."
   },
   "outdoor/mo-135": {

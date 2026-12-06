@@ -778,3 +778,23 @@ Kısaltma: "—" boş. İndirmelerde `/downloads/` öneki atıldı.
 | MS 702 | Özellikler | Gövde: Alüminyum enjeksiyon gövde ve enjeksiyon kafa; Reflektör Tipi: Yüksek saflıkta alüminyum reflektör; Uygulama Şekli: Elektronik balast ile soket veya rozanslı; Boyama Tipi: Elektrostatik toz boya; Kullanım Şekli: Sıva Üstü Spot | Gövde: Alüminyum gövde; Optik: Optik lens | kaynak kayıt #267, kaynak kayıt #268, kaynak kayıt #269, kaynak kayıt #270 |
 | MS 702 | Gövde rengi | Siyah, Beyaz, RAL | Siyah, Beyaz | kaynak kayıt #267, kaynak kayıt #268, kaynak kayıt #269, kaynak kayıt #270 |
 | MS 702 | İndirmeler | MS70070/Datasheet-MS70070.pdf; MS70070/2D-MS70070.zip; MS70070/3D-MS70070.zip | — | kaynak kayıt #267, kaynak kayıt #268, kaynak kayıt #269, kaynak kayıt #270 |
+
+## Çelişkili veriler — kaynakla çözüm (2026-12-06, ikinci tur)
+
+Kaynak: kardeş firmanın aynı kodlu ürün kaydı (`https://masialux.com/api/products/<id>`) ve ürünün kendi datasheet'i
+(`/downloads/<kod>/Datasheet-<kod>.pdf`). İkisi birbirini doğruluyorsa uygulandı; kaynakta da çelişki / eksik varsa
+değiştirilmedi.
+
+| Ürün | Konu | Sitede (önce) | Kaynakta | Karar | Kaynak |
+| --- | --- | --- | --- | --- | --- |
+| MD 621-4 | Güç | Alt başlık 5,93 W, teknik tablo 5 W | 5 W, 515 lm | **Alt başlık 5 W** (açıklamaya güç ve ışık akısı eklendi) | kaynak kayıt #202; Datasheet-MD6214.pdf |
+| MD 621-7 | Güç | Alt başlık 11,2 W, teknik tablo 8 W | 8 W, 811 lm | **Alt başlık 8 W** | kaynak kayıt #203; Datasheet-MD6217.pdf |
+| MS 1000-150 | Güç | Alt başlık 27 / 38 W, teknik tablo 27 / 30 W | 27 / 38 W | **Teknik tablo 27 W – 38 W** | kaynak kayıt #282; Datasheet-MS1000150.pdf |
+| MS 1000-150 | Işık akısı | 3150 / 4150 lm | Datasheet 3150 / 4150 lm; kaynak kayıt 2780 / 3765 lm | Değiştirilmedi (iki kaynak çelişiyor; site datasheet ile aynı) | aynı |
+| MD 165-55 | Seri | Katalog adı Quta, kaynak alt başlık Luna | Luna | **Luna**: katalog adı "LUNA SERİSİ MD 165-55 SIVA ALTI SPOT", metin Luna | kaynak kayıt #146 (datasheet yok) |
+| MO 134 | Yön | Alt başlık tek, açıklama çift yönlü | Datasheet: "ÇİFT YÖNLÜ DUVAR APLİK" | **Çift yönlü** | Datasheet-MO134.pdf |
+| MJ 102 | Malzeme | Alt başlık alüminyum, ad / açıklama polikarbon | Datasheet: "Polikarbon ekstrüzyon gövde", opal polikarbon difüzör | **Polikarbon** (metinde zaten polikarbon; eski alt başlık metin katmanında değişmişti) | Datasheet-MJ102.pdf |
+| MO 113, MO 114 | Yön | Alt başlık tek, açıklama çift yönlü | Kaynak kayıt: "Dış Mekan Armatür"; datasheet: aplik, duvar montaj — yön yok | Değiştirilmedi, metinde yön yazılmıyor | kaynak kayıt #297, #298; Datasheet-MO113/114.pdf |
+| MO 200 | Tip | Katalog adı aplik, eski metin LED projektör | Kaynak kayıt: "Dış Mekan Armatür", SMD LED, 6 W, IP54; datasheet yok | Değiştirilmedi (aplik / projektör kaynakta belirtilmiyor) | kaynak kayıt #308 |
+| MO 131 | Gerilim | 22 V | Kaynak kayıt da 22; datasheet gerilim yazmıyor | Değiştirilmedi | kaynak kayıt #302; Datasheet-MO131.pdf |
+| Bronz Koleksiyon (10 ürün) | Teknik tablo ortak şablon | Her üründe 10 W, 1165 lm | Kaynakta MB kodlu kayıt ve datasheet yok | Değiştirilmedi | — |

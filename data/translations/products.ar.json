@@ -11906,7 +11906,7 @@
   ]
  },
  "Armatürde alüminyum gövde, yüksek saflıkta alüminyum reflektör ve tamperli cam ve elektrostatik toz boya kullanılır. {code}, 998 lm ışığını 10 W güçte üretir. Teknik değerler: kesim ölçüsü 75 mm; koruma sınıfı IP20; ışık açısı 30° – 45°.": {
-  "text": "تستخدم الوحدة هيكل من الألومنيوم وعاكس من الألومنيوم عالي النقاء وزجاج مقسّى وطلاء بودرة كهروستاتيكياً. ينتج {code} 998 lm بقدرة 10 W. القيم الفنية: مقاس فتحة التركيب 75 mm؛ درجة الحماية IP20؛ زاوية الإضاءة 30° – 45°.",
+  "text": "تستخدم الوحدة هيكلاً من الألومنيوم وعاكساً من الألومنيوم عالي النقاء وزجاجاً مقسّى وطلاء بودرة كهروستاتيكياً. ينتج {code} ‏998 lm بقدرة 10 W. القيم الفنية: مقاس فتحة التركيب 75 mm؛ درجة الحماية IP20؛ زاوية الإضاءة 30° – 45°.",
   "status": "machine",
   "field": "description",
   "codes": [
@@ -14022,7 +14022,7 @@
   "status": "machine",
   "field": "description",
   "codes": [
-   "MO 111"
+   "MO 134"
   ]
  },
  "Dış mekân çift yönlü duvar apliği {code} (Jiwa serisi)": {
@@ -16087,6 +16087,62 @@
   "field": "description",
   "codes": [
    "ME 301"
+  ]
+ },
+ "{code} — Bruna ailesinden LED sıva altı spot, 5 W": {
+  "text": "{code} — سبوت مدمج LED من عائلة Bruna، 5 W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MD 621-4"
+  ]
+ },
+ "{code}, 5 W güçte 515 lm ışık verir. Alüminyum gövde ve parlak bitişli reflektör kullanılarak üretilir; yüzeyi elektrostatik toz boyalıdır. Dekorasyon, mağaza, süpermarket ve konut alanlarında kullanılan armatür elektronik balastla, soketli ya da rozanslı bağlanır.": {
+  "text": "يعطي {code} ‏515 lm بقدرة 5 W. يُصنع من هيكل من الألومنيوم مع عاكس بتشطيب لامع، وسطحه مطلي بالبودرة الكهروستاتيكية. تُستخدم الوحدة في مجالات الديكور والمتاجر والسوبرماركت والمنازل وتُوصل مع كابح إلكتروني بمقبس أو بقاعدة سقفية.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MD 621-4"
+  ]
+ },
+ "Bruna çizgisinden {code}: LED sıva altı spot, 8 W": {
+  "text": "{code} من خط Bruna: سبوت مدمج LED، 8 W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MD 621-7"
+  ]
+ },
+ "8 W güçte çalışan {code}, 811 lm ışık üretir. Mid Power LED kaynak, alüminyum gövde, parlak bitişli reflektör bir arada çalışır. 2700, 3000, 4000 ve 6500 K renk sıcaklıklarından biri seçilebilir. Bağlantı elektronik balastla, soketli ya da rozanslı.": {
+  "text": "يعمل {code} بقدرة 8 W وينتج 811 lm. يعمل مصدر Mid Power LED مع هيكل من الألومنيوم وعاكس بتشطيب لامع. يمكن اختيار إحدى درجات حرارة اللون 2700 و3000 و4000 و6500 K. ويُوصل مع كابح إلكتروني بمقبس أو بقاعدة سقفية.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MD 621-7"
+  ]
+ },
+ "{code}, 27 ya da 38 W güç seçeneğinde 3150 ve 4150 lm ışık akısı sunar. Dekorasyon, mağaza, süpermarket ve konut alanlarında kullanılan armatür elektronik balastla, soketli ya da rozanslı bağlanır. Mid Power LED kaynak, alüminyum enjeksiyon gövde ve kafa, yüksek saflıkta alüminyum reflektör bir arada çalışır.": {
+  "text": "يأتي {code} بقدرة 27 أو 38 W ويعطي 3150 و4150 lm. تُستخدم الوحدة في مجالات الديكور والمتاجر والسوبرماركت والمنازل وتُوصل مع كابح إلكتروني بمقبس أو بقاعدة سقفية. يعمل مصدر Mid Power LED مع هيكل ورأس من الألومنيوم المصبوب وعاكس من الألومنيوم عالي النقاء.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MS 1000-150"
+  ]
+ },
+ "Luna serisi {code}: 10 W sıva altı armatür": {
+  "text": "{code} من سلسلة Luna: وحدة إضاءة مدمجة بقدرة 10 W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MD 165-55"
+  ]
+ },
+ "Jiwa serisinde {code}: dış mekân çift yönlü duvar apliği": {
+  "text": "{code} في سلسلة Jiwa: إضاءة جدارية خارجية باتجاهين",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MO 134"
   ]
  }
 }
