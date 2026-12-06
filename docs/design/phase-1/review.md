@@ -1,255 +1,113 @@
-# 1. aşama — tüm sayfalar gözden geçirme
+# Yeni tasarım: tüm site — sayfa sayfa gözden geçirme
 
-**Nasıl test edilir:** Aşağıdaki her satırda önizleme bağlantısı ve iki ekran görüntüsü var (1440 masaüstü, 390 mobil). Görsel galeri: [review.html](review.html) (dosyayı tarayıcıda açın).
+**Galeri:** [review.html](review.html) — dosyayı tarayıcıda açın; her sayfa için bağlantı, masaüstü + mobil görüntü, durum, skor ve LCP.
 
-**Önizleme:** https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app (Vercel girişi ister; giriş istemeyen paylaşılabilir bağlantı PR açıklamasında).
-
-**Otomatik kontroller (Playwright, production build):** HTTP durumu, konsol hatası, kırık görsel ve başarısız görsel isteği, yatay taşma; her sayfa sonuna kadar kaydırıldı. Vercel Analytics'in yerelde 404 dönen betikleri sayılmadı.
+**Önizleme:** https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app (Vercel girişi ister; giriş istemeyen paylaşılabilir bağlantı raporda).
 
 ## Özet
 
-| | Sayfa (rota) | Dil × rota |
-|---|---|---|
-| Yeni tasarım | 1 | 3 |
-| Kısmi (Header/Footer + renk/font) | 23 | 69 |
-| Eski | 0 | 0 |
+- **Kapsam:** 24 rota × 3 dil = 72 sayfa. Hepsi **yeni tasarım**.
+- **Otomatik bulgu:** 0. Kontroller: HTTP, konsol hatası, kırık görsel, yatay taşma, LCP > 2.5 sn, CLS > 0.1, kaynakta "Masialux", `impeccable detect`.
+- **`impeccable detect`:** 72 sayfa × 1440 + 390, toplam 0 bulgu.
+- **LCP medyan / en kötü** (CPU 4×, 10 Mbps / 40 ms): masaüstü 288 / 1232 ms, mobil 368 / 728 ms.
+- **CLS en kötü:** 0.0001.
+- **Yavaş ağ** (Fast 3G + CPU 4×, mobil, tr): LCP medyan 2848 ms, en kötü 4516 ms.
+- **Gözle bulunan açık madde:** 14 (sahip kararları dahil, rota tipine göre).
 
-- **Otomatik bulgu:** 0
-- **Gözle bulunan sorun:** 8 (rota başına, dilden bağımsız)
+**Skorlar:**
+- **Critique:** Nielsen heuristikleri. Persuade / Read sayfalarında H7 ve H10 n/a (/32); Operate (kategori) sayfalarında yalnız H10 n/a (/36).
+- **Audit:** /20.
+- **Yöntem:** ⚠️ DEGRADED: single-context (orkestrasyon kuralı: alt-ajan yok). Skor sayfa tipine göredir; aynı tipteki her dil ve her rota aynı şablonu kullanır. Dile özgü sorunlar otomatik bulgularda.
 
-**Durum etiketleri:**
-- **Yeni tasarım:** A2 ile baştan tasarlandı.
-- **Kısmi:** Yeni Header/Footer, A2 renkleri ve Onest var; sayfa düzeni eski (2. ve 3. aşamada yenilenecek).
-- **Eski:** Yeni tokenlar uygulanmamış.
+## Sayfa tipine göre skor
+
+| Tip | Mod | Critique | Audit | Açık maddeler |
+|---|---|---|---|---|
+| 404 | Persuade | 31/32 | 20/20 | — |
+| Ana sayfa | Persuade | 28/32 | 18/20 | Sahip kararı: "603 armatür" (veri) ve "500+ ürün çeşidi" (sahibin rakamı) ikisi de duruyor.<br>Sahip kararı: ürün grupları ?groups=1 Bento (varsayılan) / ?groups=2 Liste + sahne.<br>Karşılaştırmadaki "ışık kapalı" görsel görüntü işlemeyle üretildi (temsili; zemin yer yer lekeli). Gerçek ışıksız çekim gelirse değiştirilmeli.<br>Sayfa uzunluğu: 9 bölüm; mobilde ~12 ekran. |
+| Ürünler | Persuade | 29/32 | 19/20 | — |
+| Kategori | Operate | 32/36 | 18/20 | IP filtresi yok: veride IP değeri yalnız birkaç üründe var (bir grupta iki farklı değer oluşmuyor).<br>Filtre durumu adrese yazılmıyor (filtreli liste bağlantı olarak paylaşılamıyor).<br>Katalog fotoğraflarının bir kısmında seri adı filigranı var (örn. "LUCA"), görseller optimize edilmemiş JPG (next/image unoptimized). |
+| Ürün | Persuade | 28/32 | 17/20 | EN/AR: sözlükle yarı çevrilmiş metinler gösterilmiyor; 603 ürünün 344'ünde alt başlık, 413'ünde açıklama ve 1571 özellik satırının 273 (EN) / 343 (AR) kadarı bu yüzden eksik. Çeviri içeriği gerekiyor.<br>Katalog fotoğrafları optimize edilmemiş JPG; bazılarında seri adı filigranı var. |
+| Ürün arama | Operate | 29/32 | 19/20 | — |
+| Uygulamalarımız | Persuade | 28/32 | 18/20 | Masaüstünde armatür noktası etiketleri yalnız hover / odakta görünüyor (dokunmatikte daima açık). |
+| Hakkımızda | Read | 28/32 | 19/20 | Sertifika görsellerinde kardeş firma unvanı (Masialux) görünür: sahip onaylı istisna. |
+| Blog | Read | 28/32 | 19/20 | Blog görselleri Unsplash'ten (dış alan adı); kendi görselleriyle değiştirilebilir. |
+| Blog yazısı | Read | 29/32 | 19/20 | — |
+| İletişim | Operate | 29/32 | 18/20 | Harita Google Maps gömmesi (üçüncü taraf, tembel yüklenir).<br>Form hataları yalnız gönderimden sonra; alan içi doğrulama mesajı yok (tarayıcının required uyarısı var). |
 
 ## Sayfalar
 
-### Ana sayfa — Yeni tasarım
-
-- Aynı sayfada "603 armatür" (veri) ve "500+ ürün çeşidi" (sahibin rakamı) var; hangisi kalacak, sahip karar verecek.
-
-| Dil | Önizleme | Masaüstü | Mobil | Otomatik bulgular |
-|---|---|---|---|---|
-| tr | [/](https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/) | [görüntü](pages/home-tr-desktop.webp) | [görüntü](pages/home-tr-mobile.webp) | — |
-| en | [/en](https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/en) | [görüntü](pages/home-en-desktop.webp) | [görüntü](pages/home-en-mobile.webp) | — |
-| ar | [/ar](https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/ar) | [görüntü](pages/home-ar-desktop.webp) | [görüntü](pages/home-ar-mobile.webp) | — |
-
-### Ürünler — Kısmi (Header/Footer + renk/font)
-
-- Kategori kartları eski PNG kesitleri kullanıyor: altta gri degrade var, Dış Mekan kartı hâlâ fotoğraf. Ana sayfadaki temiz kesitlere geçilmeli (2. aşama).
-- Alt başlıkta "mekan" yazılmış; ana sayfada "mekân".
-
-| Dil | Önizleme | Masaüstü | Mobil | Otomatik bulgular |
-|---|---|---|---|---|
-| tr | [/products](https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/products) | [görüntü](pages/products-tr-desktop.webp) | [görüntü](pages/products-tr-mobile.webp) | — |
-| en | [/en/products](https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/en/products) | [görüntü](pages/products-en-desktop.webp) | [görüntü](pages/products-en-mobile.webp) | — |
-| ar | [/ar/products](https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/ar/products) | [görüntü](pages/products-ar-desktop.webp) | [görüntü](pages/products-ar-mobile.webp) | — |
-
-### Kategori: Ray Spot — Kısmi (Header/Footer + renk/font)
-
-- Kart alt metni her üründe aynı ("Premium LED aydınlatma çözümü"); bilgi taşımıyor. Kart düzeni 2. aşamada A2'ye taşınacak.
-
-| Dil | Önizleme | Masaüstü | Mobil | Otomatik bulgular |
-|---|---|---|---|---|
-| tr | [/products/ray-spot](https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/products/ray-spot) | [görüntü](pages/cat-ray-spot-tr-desktop.webp) | [görüntü](pages/cat-ray-spot-tr-mobile.webp) | — |
-| en | [/en/products/ray-spot](https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/en/products/ray-spot) | [görüntü](pages/cat-ray-spot-en-desktop.webp) | [görüntü](pages/cat-ray-spot-en-mobile.webp) | — |
-| ar | [/ar/products/ray-spot](https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/ar/products/ray-spot) | [görüntü](pages/cat-ray-spot-ar-desktop.webp) | [görüntü](pages/cat-ray-spot-ar-mobile.webp) | — |
-
-### Kategori: Sıva Üstü — Kısmi (Header/Footer + renk/font)
-
-- Kart alt metni her üründe aynı ("Premium LED aydınlatma çözümü"); bilgi taşımıyor. Kart düzeni 2. aşamada A2'ye taşınacak.
-
-| Dil | Önizleme | Masaüstü | Mobil | Otomatik bulgular |
-|---|---|---|---|---|
-| tr | [/products/surface-mounted](https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/products/surface-mounted) | [görüntü](pages/cat-surface-mounted-tr-desktop.webp) | [görüntü](pages/cat-surface-mounted-tr-mobile.webp) | — |
-| en | [/en/products/surface-mounted](https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/en/products/surface-mounted) | [görüntü](pages/cat-surface-mounted-en-desktop.webp) | [görüntü](pages/cat-surface-mounted-en-mobile.webp) | — |
-| ar | [/ar/products/surface-mounted](https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/ar/products/surface-mounted) | [görüntü](pages/cat-surface-mounted-ar-desktop.webp) | [görüntü](pages/cat-surface-mounted-ar-mobile.webp) | — |
-
-### Kategori: Sıva Altı — Kısmi (Header/Footer + renk/font)
-
-- Kart alt metni her üründe aynı ("Premium LED aydınlatma çözümü"); bilgi taşımıyor. Kart düzeni 2. aşamada A2'ye taşınacak.
-
-| Dil | Önizleme | Masaüstü | Mobil | Otomatik bulgular |
-|---|---|---|---|---|
-| tr | [/products/recessed](https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/products/recessed) | [görüntü](pages/cat-recessed-tr-desktop.webp) | [görüntü](pages/cat-recessed-tr-mobile.webp) | — |
-| en | [/en/products/recessed](https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/en/products/recessed) | [görüntü](pages/cat-recessed-en-desktop.webp) | [görüntü](pages/cat-recessed-en-mobile.webp) | — |
-| ar | [/ar/products/recessed](https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/ar/products/recessed) | [görüntü](pages/cat-recessed-ar-desktop.webp) | [görüntü](pages/cat-recessed-ar-mobile.webp) | — |
-
-### Kategori: Aplik — Kısmi (Header/Footer + renk/font)
-
-- Kart alt metni her üründe aynı ("Premium LED aydınlatma çözümü"); bilgi taşımıyor. Kart düzeni 2. aşamada A2'ye taşınacak.
-
-| Dil | Önizleme | Masaüstü | Mobil | Otomatik bulgular |
-|---|---|---|---|---|
-| tr | [/products/wall-light](https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/products/wall-light) | [görüntü](pages/cat-wall-light-tr-desktop.webp) | [görüntü](pages/cat-wall-light-tr-mobile.webp) | — |
-| en | [/en/products/wall-light](https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/en/products/wall-light) | [görüntü](pages/cat-wall-light-en-desktop.webp) | [görüntü](pages/cat-wall-light-en-mobile.webp) | — |
-| ar | [/ar/products/wall-light](https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/ar/products/wall-light) | [görüntü](pages/cat-wall-light-ar-desktop.webp) | [görüntü](pages/cat-wall-light-ar-mobile.webp) | — |
-
-### Kategori: Sarkıt — Kısmi (Header/Footer + renk/font)
-
-- Kart alt metni her üründe aynı ("Premium LED aydınlatma çözümü"); bilgi taşımıyor. Kart düzeni 2. aşamada A2'ye taşınacak.
-
-| Dil | Önizleme | Masaüstü | Mobil | Otomatik bulgular |
-|---|---|---|---|---|
-| tr | [/products/pendant](https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/products/pendant) | [görüntü](pages/cat-pendant-tr-desktop.webp) | [görüntü](pages/cat-pendant-tr-mobile.webp) | — |
-| en | [/en/products/pendant](https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/en/products/pendant) | [görüntü](pages/cat-pendant-en-desktop.webp) | [görüntü](pages/cat-pendant-en-mobile.webp) | — |
-| ar | [/ar/products/pendant](https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/ar/products/pendant) | [görüntü](pages/cat-pendant-ar-desktop.webp) | [görüntü](pages/cat-pendant-ar-mobile.webp) | — |
-
-### Kategori: Dış Mekan — Kısmi (Header/Footer + renk/font)
-
-- Kart alt metni her üründe aynı ("Premium LED aydınlatma çözümü"); bilgi taşımıyor. Kart düzeni 2. aşamada A2'ye taşınacak.
-
-| Dil | Önizleme | Masaüstü | Mobil | Otomatik bulgular |
-|---|---|---|---|---|
-| tr | [/products/outdoor](https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/products/outdoor) | [görüntü](pages/cat-outdoor-tr-desktop.webp) | [görüntü](pages/cat-outdoor-tr-mobile.webp) | — |
-| en | [/en/products/outdoor](https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/en/products/outdoor) | [görüntü](pages/cat-outdoor-en-desktop.webp) | [görüntü](pages/cat-outdoor-en-mobile.webp) | — |
-| ar | [/ar/products/outdoor](https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/ar/products/outdoor) | [görüntü](pages/cat-outdoor-ar-desktop.webp) | [görüntü](pages/cat-outdoor-ar-mobile.webp) | — |
-
-### Kategori: Lineer — Kısmi (Header/Footer + renk/font)
-
-- Kart alt metni her üründe aynı ("Premium LED aydınlatma çözümü"); bilgi taşımıyor. Kart düzeni 2. aşamada A2'ye taşınacak.
-
-| Dil | Önizleme | Masaüstü | Mobil | Otomatik bulgular |
-|---|---|---|---|---|
-| tr | [/products/linear](https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/products/linear) | [görüntü](pages/cat-linear-tr-desktop.webp) | [görüntü](pages/cat-linear-tr-mobile.webp) | — |
-| en | [/en/products/linear](https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/en/products/linear) | [görüntü](pages/cat-linear-en-desktop.webp) | [görüntü](pages/cat-linear-en-mobile.webp) | — |
-| ar | [/ar/products/linear](https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/ar/products/linear) | [görüntü](pages/cat-linear-ar-desktop.webp) | [görüntü](pages/cat-linear-ar-mobile.webp) | — |
-
-### Kategori: Magnet — Kısmi (Header/Footer + renk/font)
-
-- Kart alt metni her üründe aynı ("Premium LED aydınlatma çözümü"); bilgi taşımıyor. Kart düzeni 2. aşamada A2'ye taşınacak.
-
-| Dil | Önizleme | Masaüstü | Mobil | Otomatik bulgular |
-|---|---|---|---|---|
-| tr | [/products/magnet](https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/products/magnet) | [görüntü](pages/cat-magnet-tr-desktop.webp) | [görüntü](pages/cat-magnet-tr-mobile.webp) | — |
-| en | [/en/products/magnet](https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/en/products/magnet) | [görüntü](pages/cat-magnet-en-desktop.webp) | [görüntü](pages/cat-magnet-en-mobile.webp) | — |
-| ar | [/ar/products/magnet](https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/ar/products/magnet) | [görüntü](pages/cat-magnet-ar-desktop.webp) | [görüntü](pages/cat-magnet-ar-mobile.webp) | — |
-
-### Kategori: Abajur ve Lambader — Kısmi (Header/Footer + renk/font)
-
-- Kart alt metni her üründe aynı ("Premium LED aydınlatma çözümü"); bilgi taşımıyor. Kart düzeni 2. aşamada A2'ye taşınacak.
-
-| Dil | Önizleme | Masaüstü | Mobil | Otomatik bulgular |
-|---|---|---|---|---|
-| tr | [/products/lamp-shade](https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/products/lamp-shade) | [görüntü](pages/cat-lamp-shade-tr-desktop.webp) | [görüntü](pages/cat-lamp-shade-tr-mobile.webp) | — |
-| en | [/en/products/lamp-shade](https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/en/products/lamp-shade) | [görüntü](pages/cat-lamp-shade-en-desktop.webp) | [görüntü](pages/cat-lamp-shade-en-mobile.webp) | — |
-| ar | [/ar/products/lamp-shade](https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/ar/products/lamp-shade) | [görüntü](pages/cat-lamp-shade-ar-desktop.webp) | [görüntü](pages/cat-lamp-shade-ar-mobile.webp) | — |
-
-### Kategori: Bronz Koleksiyon — Kısmi (Header/Footer + renk/font)
-
-- Kart alt metni her üründe aynı ("Premium LED aydınlatma çözümü"); bilgi taşımıyor. Kart düzeni 2. aşamada A2'ye taşınacak.
-
-| Dil | Önizleme | Masaüstü | Mobil | Otomatik bulgular |
-|---|---|---|---|---|
-| tr | [/products/bronze-collection](https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/products/bronze-collection) | [görüntü](pages/cat-bronze-collection-tr-desktop.webp) | [görüntü](pages/cat-bronze-collection-tr-mobile.webp) | — |
-| en | [/en/products/bronze-collection](https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/en/products/bronze-collection) | [görüntü](pages/cat-bronze-collection-en-desktop.webp) | [görüntü](pages/cat-bronze-collection-en-mobile.webp) | — |
-| ar | [/ar/products/bronze-collection](https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/ar/products/bronze-collection) | [görüntü](pages/cat-bronze-collection-ar-desktop.webp) | [görüntü](pages/cat-bronze-collection-ar-mobile.webp) | — |
-
-### Kategori: Endüstriyel Aydınlatma — Kısmi (Header/Footer + renk/font)
-
-- Kart alt metni her üründe aynı ("Premium LED aydınlatma çözümü"); bilgi taşımıyor. Kart düzeni 2. aşamada A2'ye taşınacak.
-
-| Dil | Önizleme | Masaüstü | Mobil | Otomatik bulgular |
-|---|---|---|---|---|
-| tr | [/products/industrial-lighting](https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/products/industrial-lighting) | [görüntü](pages/cat-industrial-lighting-tr-desktop.webp) | [görüntü](pages/cat-industrial-lighting-tr-mobile.webp) | — |
-| en | [/en/products/industrial-lighting](https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/en/products/industrial-lighting) | [görüntü](pages/cat-industrial-lighting-en-desktop.webp) | [görüntü](pages/cat-industrial-lighting-en-mobile.webp) | — |
-| ar | [/ar/products/industrial-lighting](https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/ar/products/industrial-lighting) | [görüntü](pages/cat-industrial-lighting-ar-desktop.webp) | [görüntü](pages/cat-industrial-lighting-ar-mobile.webp) | — |
-
-### Kategori: Acil Aydınlatma — Kısmi (Header/Footer + renk/font)
-
-- Kart alt metni her üründe aynı ("Premium LED aydınlatma çözümü"); bilgi taşımıyor. Kart düzeni 2. aşamada A2'ye taşınacak.
-
-| Dil | Önizleme | Masaüstü | Mobil | Otomatik bulgular |
-|---|---|---|---|---|
-| tr | [/products/emergency-lighting](https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/products/emergency-lighting) | [görüntü](pages/cat-emergency-lighting-tr-desktop.webp) | [görüntü](pages/cat-emergency-lighting-tr-mobile.webp) | — |
-| en | [/en/products/emergency-lighting](https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/en/products/emergency-lighting) | [görüntü](pages/cat-emergency-lighting-en-desktop.webp) | [görüntü](pages/cat-emergency-lighting-en-mobile.webp) | — |
-| ar | [/ar/products/emergency-lighting](https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/ar/products/emergency-lighting) | [görüntü](pages/cat-emergency-lighting-ar-desktop.webp) | [görüntü](pages/cat-emergency-lighting-ar-mobile.webp) | — |
-
-### Ürün: LUCA MR 1001 — Kısmi (Header/Footer + renk/font)
-
-| Dil | Önizleme | Masaüstü | Mobil | Otomatik bulgular |
-|---|---|---|---|---|
-| tr | [/products/ray-spot/mr-1001](https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/products/ray-spot/mr-1001) | [görüntü](pages/product-mr-1001-tr-desktop.webp) | [görüntü](pages/product-mr-1001-tr-mobile.webp) | — |
-| en | [/en/products/ray-spot/mr-1001](https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/en/products/ray-spot/mr-1001) | [görüntü](pages/product-mr-1001-en-desktop.webp) | [görüntü](pages/product-mr-1001-en-mobile.webp) | — |
-| ar | [/ar/products/ray-spot/mr-1001](https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/ar/products/ray-spot/mr-1001) | [görüntü](pages/product-mr-1001-ar-desktop.webp) | [görüntü](pages/product-mr-1001-ar-mobile.webp) | — |
-
-### Ürün: MS 181 — Kısmi (Header/Footer + renk/font)
-
-| Dil | Önizleme | Masaüstü | Mobil | Otomatik bulgular |
-|---|---|---|---|---|
-| tr | [/products/pendant/ms-181](https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/products/pendant/ms-181) | [görüntü](pages/product-ms-181-tr-desktop.webp) | [görüntü](pages/product-ms-181-tr-mobile.webp) | — |
-| en | [/en/products/pendant/ms-181](https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/en/products/pendant/ms-181) | [görüntü](pages/product-ms-181-en-desktop.webp) | [görüntü](pages/product-ms-181-en-mobile.webp) | — |
-| ar | [/ar/products/pendant/ms-181](https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/ar/products/pendant/ms-181) | [görüntü](pages/product-ms-181-ar-desktop.webp) | [görüntü](pages/product-ms-181-ar-mobile.webp) | — |
-
-### Ürün: JIWA MO 132 — Kısmi (Header/Footer + renk/font)
-
-- AR'de ürün açıklaması Türkçe ve Arapça karışık, ayrıca "MO 110" geçiyor (ürün verisi hatası, tasarımdan bağımsız).
-
-| Dil | Önizleme | Masaüstü | Mobil | Otomatik bulgular |
-|---|---|---|---|---|
-| tr | [/products/outdoor/mo-132](https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/products/outdoor/mo-132) | [görüntü](pages/product-mo-132-tr-desktop.webp) | [görüntü](pages/product-mo-132-tr-mobile.webp) | — |
-| en | [/en/products/outdoor/mo-132](https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/en/products/outdoor/mo-132) | [görüntü](pages/product-mo-132-en-desktop.webp) | [görüntü](pages/product-mo-132-en-mobile.webp) | — |
-| ar | [/ar/products/outdoor/mo-132](https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/ar/products/outdoor/mo-132) | [görüntü](pages/product-mo-132-ar-desktop.webp) | [görüntü](pages/product-mo-132-ar-mobile.webp) | — |
-
-### Ürün arama — Kısmi (Header/Footer + renk/font)
-
-| Dil | Önizleme | Masaüstü | Mobil | Otomatik bulgular |
-|---|---|---|---|---|
-| tr | [/products/search?q=MR%2010](https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/products/search?q=MR%2010) | [görüntü](pages/search-tr-desktop.webp) | [görüntü](pages/search-tr-mobile.webp) | — |
-| en | [/en/products/search?q=MR%2010](https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/en/products/search?q=MR%2010) | [görüntü](pages/search-en-desktop.webp) | [görüntü](pages/search-en-mobile.webp) | — |
-| ar | [/ar/products/search?q=MR%2010](https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/ar/products/search?q=MR%2010) | [görüntü](pages/search-ar-desktop.webp) | [görüntü](pages/search-ar-mobile.webp) | — |
-
-### Uygulamalarımız — Kısmi (Header/Footer + renk/font)
-
-| Dil | Önizleme | Masaüstü | Mobil | Otomatik bulgular |
-|---|---|---|---|---|
-| tr | [/applications](https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/applications) | [görüntü](pages/applications-tr-desktop.webp) | [görüntü](pages/applications-tr-mobile.webp) | — |
-| en | [/en/applications](https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/en/applications) | [görüntü](pages/applications-en-desktop.webp) | [görüntü](pages/applications-en-mobile.webp) | — |
-| ar | [/ar/applications](https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/ar/applications) | [görüntü](pages/applications-ar-desktop.webp) | [görüntü](pages/applications-ar-mobile.webp) | — |
-
-### Hakkımızda — Kısmi (Header/Footer + renk/font)
-
-- Sertifikalar bölümü yeniden açık; görünümü 3. aşamada A2'ye taşınacak.
-
-| Dil | Önizleme | Masaüstü | Mobil | Otomatik bulgular |
-|---|---|---|---|---|
-| tr | [/about](https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/about) | [görüntü](pages/about-tr-desktop.webp) | [görüntü](pages/about-tr-mobile.webp) | — |
-| en | [/en/about](https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/en/about) | [görüntü](pages/about-en-desktop.webp) | [görüntü](pages/about-en-mobile.webp) | — |
-| ar | [/ar/about](https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/ar/about) | [görüntü](pages/about-ar-desktop.webp) | [görüntü](pages/about-ar-mobile.webp) | — |
-
-### Blog — Kısmi (Header/Footer + renk/font)
-
-| Dil | Önizleme | Masaüstü | Mobil | Otomatik bulgular |
-|---|---|---|---|---|
-| tr | [/blog](https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/blog) | [görüntü](pages/blog-tr-desktop.webp) | [görüntü](pages/blog-tr-mobile.webp) | — |
-| en | [/en/blog](https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/en/blog) | [görüntü](pages/blog-en-desktop.webp) | [görüntü](pages/blog-en-mobile.webp) | — |
-| ar | [/ar/blog](https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/ar/blog) | [görüntü](pages/blog-ar-desktop.webp) | [görüntü](pages/blog-ar-mobile.webp) | — |
-
-### Blog yazısı — Kısmi (Header/Footer + renk/font)
-
-- Tarih biçimi (01.02.2025) ana sayfadaki yazı kartlarından (1 Şubat 2025) farklı.
-
-| Dil | Önizleme | Masaüstü | Mobil | Otomatik bulgular |
-|---|---|---|---|---|
-| tr | [/blog/led-aydinlatma-trendleri-2025](https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/blog/led-aydinlatma-trendleri-2025) | [görüntü](pages/blog-post-tr-desktop.webp) | [görüntü](pages/blog-post-tr-mobile.webp) | — |
-| en | [/en/blog/led-aydinlatma-trendleri-2025](https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/en/blog/led-aydinlatma-trendleri-2025) | [görüntü](pages/blog-post-en-desktop.webp) | [görüntü](pages/blog-post-en-mobile.webp) | — |
-| ar | [/ar/blog/led-aydinlatma-trendleri-2025](https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/ar/blog/led-aydinlatma-trendleri-2025) | [görüntü](pages/blog-post-ar-desktop.webp) | [görüntü](pages/blog-post-ar-mobile.webp) | — |
-
-### İletişim — Kısmi (Header/Footer + renk/font)
-
-| Dil | Önizleme | Masaüstü | Mobil | Otomatik bulgular |
-|---|---|---|---|---|
-| tr | [/contact](https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/contact) | [görüntü](pages/contact-tr-desktop.webp) | [görüntü](pages/contact-tr-mobile.webp) | — |
-| en | [/en/contact](https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/en/contact) | [görüntü](pages/contact-en-desktop.webp) | [görüntü](pages/contact-en-mobile.webp) | — |
-| ar | [/ar/contact](https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/ar/contact) | [görüntü](pages/contact-ar-desktop.webp) | [görüntü](pages/contact-ar-mobile.webp) | — |
-
-### 404 — Kısmi (Header/Footer + renk/font)
-
-- EN ve AR adreslerde de Türkçe metin: kök 404 dil bilgisini almıyor. (Yazı tipi, logo ve düğmeler bu turda düzeltildi; önce tarayıcının varsayılan serif yazısıyla çıkıyordu.)
-
-| Dil | Önizleme | Masaüstü | Mobil | Otomatik bulgular |
-|---|---|---|---|---|
-| tr | [/bu-sayfa-yok](https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/bu-sayfa-yok) | [görüntü](pages/404-tr-desktop.webp) | [görüntü](pages/404-tr-mobile.webp) | — |
-| en | [/en/bu-sayfa-yok](https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/en/bu-sayfa-yok) | [görüntü](pages/404-en-desktop.webp) | [görüntü](pages/404-en-mobile.webp) | — |
-| ar | [/ar/bu-sayfa-yok](https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/ar/bu-sayfa-yok) | [görüntü](pages/404-ar-desktop.webp) | [görüntü](pages/404-ar-mobile.webp) | — |
-
+| Sayfa | Dil | Önizleme | Critique | Audit | LCP 1440 / 390 | Yavaş ağ LCP | CLS | Görüntü | Otomatik bulgu |
+|---|---|---|---|---|---|---|---|---|---|
+| Ana sayfa | tr | [/](https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/) | 28/32 | 18/20 | 544 / 260 ms | 1572 ms | 0.0001 | [1440](pages/home-tr-desktop.webp) · [390](pages/home-tr-mobile.webp) | — |
+| Ana sayfa | en | [/en](https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/en) | 28/32 | 18/20 | 452 / 256 ms | — | 0.0001 | [1440](pages/home-en-desktop.webp) · [390](pages/home-en-mobile.webp) | — |
+| Ana sayfa | ar | [/ar](https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/ar) | 28/32 | 18/20 | 560 / 344 ms | — | 0.0001 | [1440](pages/home-ar-desktop.webp) · [390](pages/home-ar-mobile.webp) | — |
+| Ürünler | tr | [/products](https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/products) | 29/32 | 19/20 | 376 / 368 ms | 2848 ms | 0 | [1440](pages/products-tr-desktop.webp) · [390](pages/products-tr-mobile.webp) | — |
+| Ürünler | en | [/en/products](https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/en/products) | 29/32 | 19/20 | 364 / 372 ms | — | 0 | [1440](pages/products-en-desktop.webp) · [390](pages/products-en-mobile.webp) | — |
+| Ürünler | ar | [/ar/products](https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/ar/products) | 29/32 | 19/20 | 464 / 440 ms | — | 0 | [1440](pages/products-ar-desktop.webp) · [390](pages/products-ar-mobile.webp) | — |
+| Kategori: Ray Spot | tr | [/products/ray-spot](https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/products/ray-spot) | 32/36 | 18/20 | 248 / 480 ms | 3412 ms | 0 | [1440](pages/cat-ray-spot-tr-desktop.webp) · [390](pages/cat-ray-spot-tr-mobile.webp) | — |
+| Kategori: Ray Spot | en | [/en/products/ray-spot](https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/en/products/ray-spot) | 32/36 | 18/20 | 224 / 460 ms | — | 0 | [1440](pages/cat-ray-spot-en-desktop.webp) · [390](pages/cat-ray-spot-en-mobile.webp) | — |
+| Kategori: Ray Spot | ar | [/ar/products/ray-spot](https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/ar/products/ray-spot) | 32/36 | 18/20 | 284 / 476 ms | — | 0 | [1440](pages/cat-ray-spot-ar-desktop.webp) · [390](pages/cat-ray-spot-ar-mobile.webp) | — |
+| Kategori: Sıva Üstü | tr | [/products/surface-mounted](https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/products/surface-mounted) | 32/36 | 18/20 | 232 / 308 ms | 2652 ms | 0 | [1440](pages/cat-surface-mounted-tr-desktop.webp) · [390](pages/cat-surface-mounted-tr-mobile.webp) | — |
+| Kategori: Sıva Üstü | en | [/en/products/surface-mounted](https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/en/products/surface-mounted) | 32/36 | 18/20 | 224 / 308 ms | — | 0 | [1440](pages/cat-surface-mounted-en-desktop.webp) · [390](pages/cat-surface-mounted-en-mobile.webp) | — |
+| Kategori: Sıva Üstü | ar | [/ar/products/surface-mounted](https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/ar/products/surface-mounted) | 32/36 | 18/20 | 276 / 344 ms | — | 0 | [1440](pages/cat-surface-mounted-ar-desktop.webp) · [390](pages/cat-surface-mounted-ar-mobile.webp) | — |
+| Kategori: Sıva Altı | tr | [/products/recessed](https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/products/recessed) | 32/36 | 18/20 | 260 / 352 ms | 2916 ms | 0 | [1440](pages/cat-recessed-tr-desktop.webp) · [390](pages/cat-recessed-tr-mobile.webp) | — |
+| Kategori: Sıva Altı | en | [/en/products/recessed](https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/en/products/recessed) | 32/36 | 18/20 | 256 / 336 ms | — | 0 | [1440](pages/cat-recessed-en-desktop.webp) · [390](pages/cat-recessed-en-mobile.webp) | — |
+| Kategori: Sıva Altı | ar | [/ar/products/recessed](https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/ar/products/recessed) | 32/36 | 18/20 | 288 / 396 ms | — | 0 | [1440](pages/cat-recessed-ar-desktop.webp) · [390](pages/cat-recessed-ar-mobile.webp) | — |
+| Kategori: Aplik | tr | [/products/wall-light](https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/products/wall-light) | 32/36 | 18/20 | 236 / 568 ms | 4232 ms | 0 | [1440](pages/cat-wall-light-tr-desktop.webp) · [390](pages/cat-wall-light-tr-mobile.webp) | — |
+| Kategori: Aplik | en | [/en/products/wall-light](https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/en/products/wall-light) | 32/36 | 18/20 | 236 / 564 ms | — | 0 | [1440](pages/cat-wall-light-en-desktop.webp) · [390](pages/cat-wall-light-en-mobile.webp) | — |
+| Kategori: Aplik | ar | [/ar/products/wall-light](https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/ar/products/wall-light) | 32/36 | 18/20 | 272 / 592 ms | — | 0 | [1440](pages/cat-wall-light-ar-desktop.webp) · [390](pages/cat-wall-light-ar-mobile.webp) | — |
+| Kategori: Sarkıt | tr | [/products/pendant](https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/products/pendant) | 32/36 | 18/20 | 256 / 320 ms | 2772 ms | 0 | [1440](pages/cat-pendant-tr-desktop.webp) · [390](pages/cat-pendant-tr-mobile.webp) | — |
+| Kategori: Sarkıt | en | [/en/products/pendant](https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/en/products/pendant) | 32/36 | 18/20 | 272 / 336 ms | — | 0 | [1440](pages/cat-pendant-en-desktop.webp) · [390](pages/cat-pendant-en-mobile.webp) | — |
+| Kategori: Sarkıt | ar | [/ar/products/pendant](https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/ar/products/pendant) | 32/36 | 18/20 | 308 / 356 ms | — | 0 | [1440](pages/cat-pendant-ar-desktop.webp) · [390](pages/cat-pendant-ar-mobile.webp) | — |
+| Kategori: Dış Mekân | tr | [/products/outdoor](https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/products/outdoor) | 32/36 | 18/20 | 240 / 332 ms | 2764 ms | 0 | [1440](pages/cat-outdoor-tr-desktop.webp) · [390](pages/cat-outdoor-tr-mobile.webp) | — |
+| Kategori: Dış Mekân | en | [/en/products/outdoor](https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/en/products/outdoor) | 32/36 | 18/20 | 236 / 328 ms | — | 0 | [1440](pages/cat-outdoor-en-desktop.webp) · [390](pages/cat-outdoor-en-mobile.webp) | — |
+| Kategori: Dış Mekân | ar | [/ar/products/outdoor](https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/ar/products/outdoor) | 32/36 | 18/20 | 272 / 364 ms | — | 0 | [1440](pages/cat-outdoor-ar-desktop.webp) · [390](pages/cat-outdoor-ar-mobile.webp) | — |
+| Kategori: Lineer | tr | [/products/linear](https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/products/linear) | 32/36 | 18/20 | 220 / 340 ms | 2632 ms | 0 | [1440](pages/cat-linear-tr-desktop.webp) · [390](pages/cat-linear-tr-mobile.webp) | — |
+| Kategori: Lineer | en | [/en/products/linear](https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/en/products/linear) | 32/36 | 18/20 | 240 / 304 ms | — | 0 | [1440](pages/cat-linear-en-desktop.webp) · [390](pages/cat-linear-en-mobile.webp) | — |
+| Kategori: Lineer | ar | [/ar/products/linear](https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/ar/products/linear) | 32/36 | 18/20 | 272 / 360 ms | — | 0 | [1440](pages/cat-linear-ar-desktop.webp) · [390](pages/cat-linear-ar-mobile.webp) | — |
+| Kategori: Magnet | tr | [/products/magnet](https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/products/magnet) | 32/36 | 18/20 | 224 / 432 ms | 3244 ms | 0 | [1440](pages/cat-magnet-tr-desktop.webp) · [390](pages/cat-magnet-tr-mobile.webp) | — |
+| Kategori: Magnet | en | [/en/products/magnet](https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/en/products/magnet) | 32/36 | 18/20 | 228 / 412 ms | — | 0 | [1440](pages/cat-magnet-en-desktop.webp) · [390](pages/cat-magnet-en-mobile.webp) | — |
+| Kategori: Magnet | ar | [/ar/products/magnet](https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/ar/products/magnet) | 32/36 | 18/20 | 272 / 452 ms | — | 0 | [1440](pages/cat-magnet-ar-desktop.webp) · [390](pages/cat-magnet-ar-mobile.webp) | — |
+| Kategori: Abajur ve Lambader | tr | [/products/lamp-shade](https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/products/lamp-shade) | 32/36 | 18/20 | 228 / 312 ms | 2580 ms | 0 | [1440](pages/cat-lamp-shade-tr-desktop.webp) · [390](pages/cat-lamp-shade-tr-mobile.webp) | — |
+| Kategori: Abajur ve Lambader | en | [/en/products/lamp-shade](https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/en/products/lamp-shade) | 32/36 | 18/20 | 228 / 300 ms | — | 0 | [1440](pages/cat-lamp-shade-en-desktop.webp) · [390](pages/cat-lamp-shade-en-mobile.webp) | — |
+| Kategori: Abajur ve Lambader | ar | [/ar/products/lamp-shade](https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/ar/products/lamp-shade) | 32/36 | 18/20 | 276 / 340 ms | — | 0 | [1440](pages/cat-lamp-shade-ar-desktop.webp) · [390](pages/cat-lamp-shade-ar-mobile.webp) | — |
+| Kategori: Bronz Koleksiyon | tr | [/products/bronze-collection](https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/products/bronze-collection) | 32/36 | 18/20 | 232 / 644 ms | 4516 ms | 0 | [1440](pages/cat-bronze-collection-tr-desktop.webp) · [390](pages/cat-bronze-collection-tr-mobile.webp) | — |
+| Kategori: Bronz Koleksiyon | en | [/en/products/bronze-collection](https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/en/products/bronze-collection) | 32/36 | 18/20 | 224 / 644 ms | — | 0 | [1440](pages/cat-bronze-collection-en-desktop.webp) · [390](pages/cat-bronze-collection-en-mobile.webp) | — |
+| Kategori: Bronz Koleksiyon | ar | [/ar/products/bronze-collection](https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/ar/products/bronze-collection) | 32/36 | 18/20 | 280 / 728 ms | — | 0 | [1440](pages/cat-bronze-collection-ar-desktop.webp) · [390](pages/cat-bronze-collection-ar-mobile.webp) | — |
+| Kategori: Endüstriyel Aydınlatma | tr | [/products/industrial-lighting](https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/products/industrial-lighting) | 32/36 | 18/20 | 232 / 392 ms | 2968 ms | 0 | [1440](pages/cat-industrial-lighting-tr-desktop.webp) · [390](pages/cat-industrial-lighting-tr-mobile.webp) | — |
+| Kategori: Endüstriyel Aydınlatma | en | [/en/products/industrial-lighting](https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/en/products/industrial-lighting) | 32/36 | 18/20 | 248 / 364 ms | — | 0 | [1440](pages/cat-industrial-lighting-en-desktop.webp) · [390](pages/cat-industrial-lighting-en-mobile.webp) | — |
+| Kategori: Endüstriyel Aydınlatma | ar | [/ar/products/industrial-lighting](https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/ar/products/industrial-lighting) | 32/36 | 18/20 | 288 / 400 ms | — | 0 | [1440](pages/cat-industrial-lighting-ar-desktop.webp) · [390](pages/cat-industrial-lighting-ar-mobile.webp) | — |
+| Kategori: Acil Aydınlatma | tr | [/products/emergency-lighting](https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/products/emergency-lighting) | 32/36 | 18/20 | 244 / 224 ms | 1512 ms | 0 | [1440](pages/cat-emergency-lighting-tr-desktop.webp) · [390](pages/cat-emergency-lighting-tr-mobile.webp) | — |
+| Kategori: Acil Aydınlatma | en | [/en/products/emergency-lighting](https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/en/products/emergency-lighting) | 32/36 | 18/20 | 232 / 452 ms | — | 0 | [1440](pages/cat-emergency-lighting-en-desktop.webp) · [390](pages/cat-emergency-lighting-en-mobile.webp) | — |
+| Kategori: Acil Aydınlatma | ar | [/ar/products/emergency-lighting](https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/ar/products/emergency-lighting) | 32/36 | 18/20 | 280 / 444 ms | — | 0 | [1440](pages/cat-emergency-lighting-ar-desktop.webp) · [390](pages/cat-emergency-lighting-ar-mobile.webp) | — |
+| Ürün: MR 1001 | tr | [/products/ray-spot/mr-1001](https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/products/ray-spot/mr-1001) | 28/32 | 17/20 | 496 / 472 ms | 3428 ms | 0 | [1440](pages/product-mr-1001-tr-desktop.webp) · [390](pages/product-mr-1001-tr-mobile.webp) | — |
+| Ürün: MR 1001 | en | [/en/products/ray-spot/mr-1001](https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/en/products/ray-spot/mr-1001) | 28/32 | 17/20 | 460 / 460 ms | — | 0 | [1440](pages/product-mr-1001-en-desktop.webp) · [390](pages/product-mr-1001-en-mobile.webp) | — |
+| Ürün: MR 1001 | ar | [/ar/products/ray-spot/mr-1001](https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/ar/products/ray-spot/mr-1001) | 28/32 | 17/20 | 528 / 524 ms | — | 0 | [1440](pages/product-mr-1001-ar-desktop.webp) · [390](pages/product-mr-1001-ar-mobile.webp) | — |
+| Ürün: MS 181 | tr | [/products/pendant/ms-181](https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/products/pendant/ms-181) | 28/32 | 17/20 | 540 / 536 ms | 3536 ms | 0 | [1440](pages/product-ms-181-tr-desktop.webp) · [390](pages/product-ms-181-tr-mobile.webp) | — |
+| Ürün: MS 181 | en | [/en/products/pendant/ms-181](https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/en/products/pendant/ms-181) | 28/32 | 17/20 | 536 / 536 ms | — | 0 | [1440](pages/product-ms-181-en-desktop.webp) · [390](pages/product-ms-181-en-mobile.webp) | — |
+| Ürün: MS 181 | ar | [/ar/products/pendant/ms-181](https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/ar/products/pendant/ms-181) | 28/32 | 17/20 | 624 / 600 ms | — | 0 | [1440](pages/product-ms-181-ar-desktop.webp) · [390](pages/product-ms-181-ar-mobile.webp) | — |
+| Ürün: MO 132 | tr | [/products/outdoor/mo-132](https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/products/outdoor/mo-132) | 28/32 | 17/20 | 344 / 348 ms | 2368 ms | 0 | [1440](pages/product-mo-132-tr-desktop.webp) · [390](pages/product-mo-132-tr-mobile.webp) | — |
+| Ürün: MO 132 | en | [/en/products/outdoor/mo-132](https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/en/products/outdoor/mo-132) | 28/32 | 17/20 | 352 / 352 ms | — | 0 | [1440](pages/product-mo-132-en-desktop.webp) · [390](pages/product-mo-132-en-mobile.webp) | — |
+| Ürün: MO 132 | ar | [/ar/products/outdoor/mo-132](https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/ar/products/outdoor/mo-132) | 28/32 | 17/20 | 348 / 360 ms | — | 0 | [1440](pages/product-mo-132-ar-desktop.webp) · [390](pages/product-mo-132-ar-mobile.webp) | — |
+| Ürün arama | tr | [/products/search?q=MR%2010](https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/products/search?q=MR%2010) | 29/32 | 19/20 | 588 / 556 ms | 3660 ms | 0 | [1440](pages/search-tr-desktop.webp) · [390](pages/search-tr-mobile.webp) | — |
+| Ürün arama | en | [/en/products/search?q=MR%2010](https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/en/products/search?q=MR%2010) | 29/32 | 19/20 | 560 / 560 ms | — | 0 | [1440](pages/search-en-desktop.webp) · [390](pages/search-en-mobile.webp) | — |
+| Ürün arama | ar | [/ar/products/search?q=MR%2010](https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/ar/products/search?q=MR%2010) | 29/32 | 19/20 | 620 / 628 ms | — | 0 | [1440](pages/search-ar-desktop.webp) · [390](pages/search-ar-mobile.webp) | — |
+| Uygulamalarımız | tr | [/applications](https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/applications) | 28/32 | 18/20 | 1168 / 552 ms | 3496 ms | 0 | [1440](pages/applications-tr-desktop.webp) · [390](pages/applications-tr-mobile.webp) | — |
+| Uygulamalarımız | en | [/en/applications](https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/en/applications) | 28/32 | 18/20 | 1128 / 512 ms | — | 0 | [1440](pages/applications-en-desktop.webp) · [390](pages/applications-en-mobile.webp) | — |
+| Uygulamalarımız | ar | [/ar/applications](https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/ar/applications) | 28/32 | 18/20 | 1232 / 592 ms | — | 0 | [1440](pages/applications-ar-desktop.webp) · [390](pages/applications-ar-mobile.webp) | — |
+| Hakkımızda | tr | [/about](https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/about) | 28/32 | 19/20 | 472 / 268 ms | 1988 ms | 0 | [1440](pages/about-tr-desktop.webp) · [390](pages/about-tr-mobile.webp) | — |
+| Hakkımızda | en | [/en/about](https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/en/about) | 28/32 | 19/20 | 476 / 240 ms | — | 0 | [1440](pages/about-en-desktop.webp) · [390](pages/about-en-mobile.webp) | — |
+| Hakkımızda | ar | [/ar/about](https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/ar/about) | 28/32 | 19/20 | 476 / 308 ms | — | 0 | [1440](pages/about-ar-desktop.webp) · [390](pages/about-ar-mobile.webp) | — |
+| Blog | tr | [/blog](https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/blog) | 28/32 | 19/20 | 368 / 352 ms | 1524 ms | 0 | [1440](pages/blog-tr-desktop.webp) · [390](pages/blog-tr-mobile.webp) | — |
+| Blog | en | [/en/blog](https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/en/blog) | 28/32 | 19/20 | 412 / 336 ms | — | 0 | [1440](pages/blog-en-desktop.webp) · [390](pages/blog-en-mobile.webp) | — |
+| Blog | ar | [/ar/blog](https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/ar/blog) | 28/32 | 19/20 | 436 / 352 ms | — | 0 | [1440](pages/blog-ar-desktop.webp) · [390](pages/blog-ar-mobile.webp) | — |
+| Blog yazısı | tr | [/blog/led-aydinlatma-trendleri-2025](https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/blog/led-aydinlatma-trendleri-2025) | 29/32 | 19/20 | 480 / 296 ms | 1524 ms | 0 | [1440](pages/blog-post-tr-desktop.webp) · [390](pages/blog-post-tr-mobile.webp) | — |
+| Blog yazısı | en | [/en/blog/led-aydinlatma-trendleri-2025](https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/en/blog/led-aydinlatma-trendleri-2025) | 29/32 | 19/20 | 432 / 384 ms | — | 0 | [1440](pages/blog-post-en-desktop.webp) · [390](pages/blog-post-en-mobile.webp) | — |
+| Blog yazısı | ar | [/ar/blog/led-aydinlatma-trendleri-2025](https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/ar/blog/led-aydinlatma-trendleri-2025) | 29/32 | 19/20 | 520 / 324 ms | — | 0 | [1440](pages/blog-post-ar-desktop.webp) · [390](pages/blog-post-ar-mobile.webp) | — |
+| İletişim | tr | [/contact](https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/contact) | 29/32 | 18/20 | 228 / 224 ms | 1732 ms | 0 | [1440](pages/contact-tr-desktop.webp) · [390](pages/contact-tr-mobile.webp) | — |
+| İletişim | en | [/en/contact](https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/en/contact) | 29/32 | 18/20 | 220 / 228 ms | — | 0 | [1440](pages/contact-en-desktop.webp) · [390](pages/contact-en-mobile.webp) | — |
+| İletişim | ar | [/ar/contact](https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/ar/contact) | 29/32 | 18/20 | 304 / 280 ms | — | 0 | [1440](pages/contact-ar-desktop.webp) · [390](pages/contact-ar-mobile.webp) | — |
+| 404 | tr | [/bu-sayfa-yok](https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/bu-sayfa-yok) | 31/32 | 20/20 | 568 / 576 ms | 4236 ms | 0 | [1440](pages/404-tr-desktop.webp) · [390](pages/404-tr-mobile.webp) | — |
+| 404 | en | [/en/bu-sayfa-yok](https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/en/bu-sayfa-yok) | 31/32 | 20/20 | 584 / 576 ms | — | 0 | [1440](pages/404-en-desktop.webp) · [390](pages/404-en-mobile.webp) | — |
+| 404 | ar | [/ar/bu-sayfa-yok](https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/ar/bu-sayfa-yok) | 31/32 | 20/20 | 596 / 608 ms | — | 0 | [1440](pages/404-ar-desktop.webp) · [390](pages/404-ar-mobile.webp) | — |

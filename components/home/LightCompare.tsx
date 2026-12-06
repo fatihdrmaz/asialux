@@ -124,7 +124,7 @@ export default function LightCompare() {
           <ChevronRight className="-ms-1 h-4 w-4" aria-hidden />
         </div>
       </div>
-      <p className="mt-3 text-label text-ink-600">{t("note")}</p>
+      <p className="mt-3 text-pretty text-label text-ink-600">{t("note")}</p>
     </section>
   );
 }

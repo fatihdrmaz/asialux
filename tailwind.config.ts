@@ -68,6 +68,7 @@ const config: Config = {
         fact: ["1.75rem", { lineHeight: "1.2", letterSpacing: "-0.02em" }],
         title: ["1.0625rem", { lineHeight: "1.3", letterSpacing: "-0.01em" }],
         body: ["1.0625rem", { lineHeight: "1.65" }],
+        article: ["1.125rem", { lineHeight: "1.75" }],
         ui: ["0.9375rem", { lineHeight: "1.45" }],
         "ui-sm": ["0.875rem", { lineHeight: "1.45" }],
         label: ["0.8125rem", { lineHeight: "1.4" }],

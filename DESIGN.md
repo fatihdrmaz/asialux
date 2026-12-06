@@ -74,6 +74,11 @@ typography:
     fontFamily: "Onest, system-ui, sans-serif"
     fontSize: "0.8125rem"
     fontWeight: 400
+  article:
+    fontFamily: "Onest, system-ui, sans-serif"
+    fontSize: "1.125rem"
+    fontWeight: 400
+    lineHeight: 1.75
   arabic:
     fontFamily: "Plex Arabic, Onest, system-ui, sans-serif"
     fontSize: "inherit"

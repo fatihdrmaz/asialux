@@ -1,465 +1,538 @@
 <!doctype html>
 <html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Sayfa galerisi — 1. aşama</title>
+<title>Sayfa galerisi — yeni tasarım</title>
 <style>
 :root{--ink:#0f1115;--muted:#5b616e;--line:#e6e8ec;--surface:#f4f5f7;--accent:#019ee2}
 *{box-sizing:border-box}body{margin:0;background:#fff;color:var(--ink);font:15px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
 main{max-width:1440px;margin:0 auto;padding:32px 16px}h1{font-size:32px;letter-spacing:-.02em;margin:0 0 8px}
-.summary{color:var(--muted);margin:0 0 24px}.filters{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 24px}
+.summary{color:var(--muted);margin:0 0 24px;max-width:90ch}.filters{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 24px}
 .filters button{border:1px solid var(--line);background:#fff;border-radius:999px;padding:8px 14px;font:inherit;cursor:pointer;min-height:40px}
 .filters button[aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(340px,1fr));gap:16px}
 .card{border:1px solid var(--line);border-radius:16px;padding:16px;background:#fff}
 .card header{display:flex;justify-content:space-between;gap:8px;align-items:baseline}.card h2{font-size:16px;margin:0}
 .loc{color:var(--muted);font-weight:400;text-transform:uppercase;font-size:12px}
-.tag{font-size:12px;border-radius:999px;padding:2px 10px;white-space:nowrap}.t-new{background:#e3f4fc;color:#00709f}.t-partial{background:#fff1dc;color:#8a5a00}.t-old{background:#fde7e7;color:#a12020}
+.tag{font-size:12px;border-radius:999px;padding:2px 10px;white-space:nowrap;background:#e3f4fc;color:#00709f}
 .url{display:block;color:var(--muted);font-size:13px;margin:4px 0 10px;word-break:break-all}
 .shots{display:grid;grid-template-columns:2.2fr 1fr;gap:8px;align-items:start}.shots img{width:100%;height:auto;border-radius:8px;border:1px solid var(--line);display:block;background:var(--surface)}
-.issues{margin:10px 0 0;padding-left:18px;color:#a12020;font-size:13px}.ok{margin:10px 0 0;color:var(--muted);font-size:13px}
+.metrics{display:flex;flex-wrap:wrap;gap:6px 16px;margin:12px 0 0;font-size:13px}.metrics div{display:flex;gap:6px}.metrics dt{color:var(--muted)}.metrics dd{margin:0;font-weight:600;font-variant-numeric:tabular-nums}
+.issues{margin:10px 0 0;padding-left:18px;color:#8a5a00;font-size:13px}.ok{margin:10px 0 0;color:var(--muted);font-size:13px}
 a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 </style></head><body><main>
-<h1>Sayfa galerisi — 1. aşama</h1>
-<p class="summary">24 rota × 3 dil = 72 sayfa · Yeni: 1 rota · Kısmi: 23 rota · Eski: 0 rota · Otomatik bulgu: 0 · Gözle bulunan sorun: 8. Önizleme bağlantıları Vercel girişi ister.</p>
+<h1>Sayfa galerisi — yeni tasarım</h1>
+<p class="summary">24 rota × 3 dil = 72 sayfa, hepsi yeni tasarım · otomatik bulgu: 0 · detect: 0 · LCP medyan 288 ms (1440) / 368 ms (390) · yavaş ağ medyan 2848 ms · CLS en kötü 0.0001. Önizleme bağlantıları Vercel girişi ister. Turuncu maddeler sahip kararı ya da bilinen içerik eksiği.</p>
 <div class="filters" role="group" aria-label="Filtre">
-<button type="button" data-f="all" aria-pressed="true">Tümü</button><button type="button" data-f="new" aria-pressed="false">Yeni</button><button type="button" data-f="partial" aria-pressed="false">Kısmi</button><button type="button" data-f="tr" aria-pressed="false">TR</button><button type="button" data-f="en" aria-pressed="false">EN</button><button type="button" data-f="ar" aria-pressed="false">AR</button>
+<button type="button" data-f="all" aria-pressed="true">Tümü</button><button type="button" data-f="home" aria-pressed="false">Ana sayfa</button><button type="button" data-f="products" aria-pressed="false">Ürünler</button><button type="button" data-f="cat" aria-pressed="false">Kategori</button><button type="button" data-f="product" aria-pressed="false">Ürün</button><button type="button" data-f="search" aria-pressed="false">Ürün arama</button><button type="button" data-f="applications" aria-pressed="false">Uygulamalarımız</button><button type="button" data-f="about" aria-pressed="false">Hakkımızda</button><button type="button" data-f="blog" aria-pressed="false">Blog</button><button type="button" data-f="blog-post" aria-pressed="false">Blog yazısı</button><button type="button" data-f="contact" aria-pressed="false">İletişim</button><button type="button" data-f="404" aria-pressed="false">404</button><button type="button" data-f="tr" aria-pressed="false">TR</button><button type="button" data-f="en" aria-pressed="false">EN</button><button type="button" data-f="ar" aria-pressed="false">AR</button>
 </div>
 <div class="grid">
-<article class="card" data-status="new" data-loc="tr">
-  <header><h2>Ana sayfa <span class="loc">tr</span></h2><span class="tag t-new">Yeni tasarım</span></header>
+<article class="card" data-type="home" data-loc="tr">
+  <header><h2>Ana sayfa <span class="loc">tr</span></h2><span class="tag">Yeni tasarım</span></header>
   <a class="url" href="https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/" target="_blank" rel="noopener">/</a>
-  <div class="shots"><a href="pages/home-tr-desktop.webp"><img loading="lazy" src="pages/home-tr-desktop.webp" alt="Ana sayfa tr masaüstü 1440"></a><a href="pages/home-tr-mobile.webp"><img loading="lazy" class="m" src="pages/home-tr-mobile.webp" alt="Ana sayfa tr mobil 390"></a></div>
-  <ul class="issues"><li>Aynı sayfada &quot;603 armatür&quot; (veri) ve &quot;500+ ürün çeşidi&quot; (sahibin rakamı) var; hangisi kalacak, sahip karar verecek.</li></ul>
+  <div class="shots"><a href="pages/home-tr-desktop.webp"><img loading="lazy" src="pages/home-tr-desktop.webp" alt="Ana sayfa tr masaüstü"></a><a href="pages/home-tr-mobile.webp"><img loading="lazy" src="pages/home-tr-mobile.webp" alt="Ana sayfa tr mobil"></a></div>
+  <dl class="metrics"><div><dt>Critique</dt><dd>28/32</dd></div><div><dt>Audit</dt><dd>18/20</dd></div><div><dt>LCP 1440 / 390</dt><dd>544 / 260 ms</dd></div><div><dt>Yavaş ağ</dt><dd>1572 ms</dd></div></dl>
+  <ul class="issues"><li>Sahip kararı: &quot;603 armatür&quot; (veri) ve &quot;500+ ürün çeşidi&quot; (sahibin rakamı) ikisi de duruyor.</li><li>Sahip kararı: ürün grupları ?groups=1 Bento (varsayılan) / ?groups=2 Liste + sahne.</li><li>Karşılaştırmadaki &quot;ışık kapalı&quot; görsel görüntü işlemeyle üretildi (temsili; zemin yer yer lekeli). Gerçek ışıksız çekim gelirse değiştirilmeli.</li><li>Sayfa uzunluğu: 9 bölüm; mobilde ~12 ekran.</li></ul>
 </article>
-<article class="card" data-status="new" data-loc="en">
-  <header><h2>Ana sayfa <span class="loc">en</span></h2><span class="tag t-new">Yeni tasarım</span></header>
+<article class="card" data-type="home" data-loc="en">
+  <header><h2>Ana sayfa <span class="loc">en</span></h2><span class="tag">Yeni tasarım</span></header>
   <a class="url" href="https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/en" target="_blank" rel="noopener">/en</a>
-  <div class="shots"><a href="pages/home-en-desktop.webp"><img loading="lazy" src="pages/home-en-desktop.webp" alt="Ana sayfa en masaüstü 1440"></a><a href="pages/home-en-mobile.webp"><img loading="lazy" class="m" src="pages/home-en-mobile.webp" alt="Ana sayfa en mobil 390"></a></div>
-  <ul class="issues"><li>Aynı sayfada &quot;603 armatür&quot; (veri) ve &quot;500+ ürün çeşidi&quot; (sahibin rakamı) var; hangisi kalacak, sahip karar verecek.</li></ul>
+  <div class="shots"><a href="pages/home-en-desktop.webp"><img loading="lazy" src="pages/home-en-desktop.webp" alt="Ana sayfa en masaüstü"></a><a href="pages/home-en-mobile.webp"><img loading="lazy" src="pages/home-en-mobile.webp" alt="Ana sayfa en mobil"></a></div>
+  <dl class="metrics"><div><dt>Critique</dt><dd>28/32</dd></div><div><dt>Audit</dt><dd>18/20</dd></div><div><dt>LCP 1440 / 390</dt><dd>452 / 256 ms</dd></div></dl>
+  <ul class="issues"><li>Sahip kararı: &quot;603 armatür&quot; (veri) ve &quot;500+ ürün çeşidi&quot; (sahibin rakamı) ikisi de duruyor.</li><li>Sahip kararı: ürün grupları ?groups=1 Bento (varsayılan) / ?groups=2 Liste + sahne.</li><li>Karşılaştırmadaki &quot;ışık kapalı&quot; görsel görüntü işlemeyle üretildi (temsili; zemin yer yer lekeli). Gerçek ışıksız çekim gelirse değiştirilmeli.</li><li>Sayfa uzunluğu: 9 bölüm; mobilde ~12 ekran.</li></ul>
 </article>
-<article class="card" data-status="new" data-loc="ar">
-  <header><h2>Ana sayfa <span class="loc">ar</span></h2><span class="tag t-new">Yeni tasarım</span></header>
+<article class="card" data-type="home" data-loc="ar">
+  <header><h2>Ana sayfa <span class="loc">ar</span></h2><span class="tag">Yeni tasarım</span></header>
   <a class="url" href="https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/ar" target="_blank" rel="noopener">/ar</a>
-  <div class="shots"><a href="pages/home-ar-desktop.webp"><img loading="lazy" src="pages/home-ar-desktop.webp" alt="Ana sayfa ar masaüstü 1440"></a><a href="pages/home-ar-mobile.webp"><img loading="lazy" class="m" src="pages/home-ar-mobile.webp" alt="Ana sayfa ar mobil 390"></a></div>
-  <ul class="issues"><li>Aynı sayfada &quot;603 armatür&quot; (veri) ve &quot;500+ ürün çeşidi&quot; (sahibin rakamı) var; hangisi kalacak, sahip karar verecek.</li></ul>
+  <div class="shots"><a href="pages/home-ar-desktop.webp"><img loading="lazy" src="pages/home-ar-desktop.webp" alt="Ana sayfa ar masaüstü"></a><a href="pages/home-ar-mobile.webp"><img loading="lazy" src="pages/home-ar-mobile.webp" alt="Ana sayfa ar mobil"></a></div>
+  <dl class="metrics"><div><dt>Critique</dt><dd>28/32</dd></div><div><dt>Audit</dt><dd>18/20</dd></div><div><dt>LCP 1440 / 390</dt><dd>560 / 344 ms</dd></div></dl>
+  <ul class="issues"><li>Sahip kararı: &quot;603 armatür&quot; (veri) ve &quot;500+ ürün çeşidi&quot; (sahibin rakamı) ikisi de duruyor.</li><li>Sahip kararı: ürün grupları ?groups=1 Bento (varsayılan) / ?groups=2 Liste + sahne.</li><li>Karşılaştırmadaki &quot;ışık kapalı&quot; görsel görüntü işlemeyle üretildi (temsili; zemin yer yer lekeli). Gerçek ışıksız çekim gelirse değiştirilmeli.</li><li>Sayfa uzunluğu: 9 bölüm; mobilde ~12 ekran.</li></ul>
 </article>
-<article class="card" data-status="partial" data-loc="tr">
-  <header><h2>Ürünler <span class="loc">tr</span></h2><span class="tag t-partial">Kısmi (Header/Footer + renk/font)</span></header>
+<article class="card" data-type="products" data-loc="tr">
+  <header><h2>Ürünler <span class="loc">tr</span></h2><span class="tag">Yeni tasarım</span></header>
   <a class="url" href="https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/products" target="_blank" rel="noopener">/products</a>
-  <div class="shots"><a href="pages/products-tr-desktop.webp"><img loading="lazy" src="pages/products-tr-desktop.webp" alt="Ürünler tr masaüstü 1440"></a><a href="pages/products-tr-mobile.webp"><img loading="lazy" class="m" src="pages/products-tr-mobile.webp" alt="Ürünler tr mobil 390"></a></div>
-  <ul class="issues"><li>Kategori kartları eski PNG kesitleri kullanıyor: altta gri degrade var, Dış Mekan kartı hâlâ fotoğraf. Ana sayfadaki temiz kesitlere geçilmeli (2. aşama).</li><li>Alt başlıkta &quot;mekan&quot; yazılmış; ana sayfada &quot;mekân&quot;.</li></ul>
+  <div class="shots"><a href="pages/products-tr-desktop.webp"><img loading="lazy" src="pages/products-tr-desktop.webp" alt="Ürünler tr masaüstü"></a><a href="pages/products-tr-mobile.webp"><img loading="lazy" src="pages/products-tr-mobile.webp" alt="Ürünler tr mobil"></a></div>
+  <dl class="metrics"><div><dt>Critique</dt><dd>29/32</dd></div><div><dt>Audit</dt><dd>19/20</dd></div><div><dt>LCP 1440 / 390</dt><dd>376 / 368 ms</dd></div><div><dt>Yavaş ağ</dt><dd>2848 ms</dd></div></dl>
+  <p class="ok">Otomatik kontroller temiz</p>
 </article>
-<article class="card" data-status="partial" data-loc="en">
-  <header><h2>Ürünler <span class="loc">en</span></h2><span class="tag t-partial">Kısmi (Header/Footer + renk/font)</span></header>
+<article class="card" data-type="products" data-loc="en">
+  <header><h2>Ürünler <span class="loc">en</span></h2><span class="tag">Yeni tasarım</span></header>
   <a class="url" href="https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/en/products" target="_blank" rel="noopener">/en/products</a>
-  <div class="shots"><a href="pages/products-en-desktop.webp"><img loading="lazy" src="pages/products-en-desktop.webp" alt="Ürünler en masaüstü 1440"></a><a href="pages/products-en-mobile.webp"><img loading="lazy" class="m" src="pages/products-en-mobile.webp" alt="Ürünler en mobil 390"></a></div>
-  <ul class="issues"><li>Kategori kartları eski PNG kesitleri kullanıyor: altta gri degrade var, Dış Mekan kartı hâlâ fotoğraf. Ana sayfadaki temiz kesitlere geçilmeli (2. aşama).</li><li>Alt başlıkta &quot;mekan&quot; yazılmış; ana sayfada &quot;mekân&quot;.</li></ul>
+  <div class="shots"><a href="pages/products-en-desktop.webp"><img loading="lazy" src="pages/products-en-desktop.webp" alt="Ürünler en masaüstü"></a><a href="pages/products-en-mobile.webp"><img loading="lazy" src="pages/products-en-mobile.webp" alt="Ürünler en mobil"></a></div>
+  <dl class="metrics"><div><dt>Critique</dt><dd>29/32</dd></div><div><dt>Audit</dt><dd>19/20</dd></div><div><dt>LCP 1440 / 390</dt><dd>364 / 372 ms</dd></div></dl>
+  <p class="ok">Otomatik kontroller temiz</p>
 </article>
-<article class="card" data-status="partial" data-loc="ar">
-  <header><h2>Ürünler <span class="loc">ar</span></h2><span class="tag t-partial">Kısmi (Header/Footer + renk/font)</span></header>
+<article class="card" data-type="products" data-loc="ar">
+  <header><h2>Ürünler <span class="loc">ar</span></h2><span class="tag">Yeni tasarım</span></header>
   <a class="url" href="https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/ar/products" target="_blank" rel="noopener">/ar/products</a>
-  <div class="shots"><a href="pages/products-ar-desktop.webp"><img loading="lazy" src="pages/products-ar-desktop.webp" alt="Ürünler ar masaüstü 1440"></a><a href="pages/products-ar-mobile.webp"><img loading="lazy" class="m" src="pages/products-ar-mobile.webp" alt="Ürünler ar mobil 390"></a></div>
-  <ul class="issues"><li>Kategori kartları eski PNG kesitleri kullanıyor: altta gri degrade var, Dış Mekan kartı hâlâ fotoğraf. Ana sayfadaki temiz kesitlere geçilmeli (2. aşama).</li><li>Alt başlıkta &quot;mekan&quot; yazılmış; ana sayfada &quot;mekân&quot;.</li></ul>
+  <div class="shots"><a href="pages/products-ar-desktop.webp"><img loading="lazy" src="pages/products-ar-desktop.webp" alt="Ürünler ar masaüstü"></a><a href="pages/products-ar-mobile.webp"><img loading="lazy" src="pages/products-ar-mobile.webp" alt="Ürünler ar mobil"></a></div>
+  <dl class="metrics"><div><dt>Critique</dt><dd>29/32</dd></div><div><dt>Audit</dt><dd>19/20</dd></div><div><dt>LCP 1440 / 390</dt><dd>464 / 440 ms</dd></div></dl>
+  <p class="ok">Otomatik kontroller temiz</p>
 </article>
-<article class="card" data-status="partial" data-loc="tr">
-  <header><h2>Kategori: Ray Spot <span class="loc">tr</span></h2><span class="tag t-partial">Kısmi (Header/Footer + renk/font)</span></header>
+<article class="card" data-type="cat" data-loc="tr">
+  <header><h2>Kategori: Ray Spot <span class="loc">tr</span></h2><span class="tag">Yeni tasarım</span></header>
   <a class="url" href="https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/products/ray-spot" target="_blank" rel="noopener">/products/ray-spot</a>
-  <div class="shots"><a href="pages/cat-ray-spot-tr-desktop.webp"><img loading="lazy" src="pages/cat-ray-spot-tr-desktop.webp" alt="Kategori: Ray Spot tr masaüstü 1440"></a><a href="pages/cat-ray-spot-tr-mobile.webp"><img loading="lazy" class="m" src="pages/cat-ray-spot-tr-mobile.webp" alt="Kategori: Ray Spot tr mobil 390"></a></div>
-  <ul class="issues"><li>Kart alt metni her üründe aynı (&quot;Premium LED aydınlatma çözümü&quot;); bilgi taşımıyor. Kart düzeni 2. aşamada A2'ye taşınacak.</li></ul>
+  <div class="shots"><a href="pages/cat-ray-spot-tr-desktop.webp"><img loading="lazy" src="pages/cat-ray-spot-tr-desktop.webp" alt="Kategori: Ray Spot tr masaüstü"></a><a href="pages/cat-ray-spot-tr-mobile.webp"><img loading="lazy" src="pages/cat-ray-spot-tr-mobile.webp" alt="Kategori: Ray Spot tr mobil"></a></div>
+  <dl class="metrics"><div><dt>Critique</dt><dd>32/36</dd></div><div><dt>Audit</dt><dd>18/20</dd></div><div><dt>LCP 1440 / 390</dt><dd>248 / 480 ms</dd></div><div><dt>Yavaş ağ</dt><dd>3412 ms</dd></div></dl>
+  <ul class="issues"><li>IP filtresi yok: veride IP değeri yalnız birkaç üründe var (bir grupta iki farklı değer oluşmuyor).</li><li>Filtre durumu adrese yazılmıyor (filtreli liste bağlantı olarak paylaşılamıyor).</li><li>Katalog fotoğraflarının bir kısmında seri adı filigranı var (örn. &quot;LUCA&quot;), görseller optimize edilmemiş JPG (next/image unoptimized).</li></ul>
 </article>
-<article class="card" data-status="partial" data-loc="en">
-  <header><h2>Kategori: Ray Spot <span class="loc">en</span></h2><span class="tag t-partial">Kısmi (Header/Footer + renk/font)</span></header>
+<article class="card" data-type="cat" data-loc="en">
+  <header><h2>Kategori: Ray Spot <span class="loc">en</span></h2><span class="tag">Yeni tasarım</span></header>
   <a class="url" href="https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/en/products/ray-spot" target="_blank" rel="noopener">/en/products/ray-spot</a>
-  <div class="shots"><a href="pages/cat-ray-spot-en-desktop.webp"><img loading="lazy" src="pages/cat-ray-spot-en-desktop.webp" alt="Kategori: Ray Spot en masaüstü 1440"></a><a href="pages/cat-ray-spot-en-mobile.webp"><img loading="lazy" class="m" src="pages/cat-ray-spot-en-mobile.webp" alt="Kategori: Ray Spot en mobil 390"></a></div>
-  <ul class="issues"><li>Kart alt metni her üründe aynı (&quot;Premium LED aydınlatma çözümü&quot;); bilgi taşımıyor. Kart düzeni 2. aşamada A2'ye taşınacak.</li></ul>
+  <div class="shots"><a href="pages/cat-ray-spot-en-desktop.webp"><img loading="lazy" src="pages/cat-ray-spot-en-desktop.webp" alt="Kategori: Ray Spot en masaüstü"></a><a href="pages/cat-ray-spot-en-mobile.webp"><img loading="lazy" src="pages/cat-ray-spot-en-mobile.webp" alt="Kategori: Ray Spot en mobil"></a></div>
+  <dl class="metrics"><div><dt>Critique</dt><dd>32/36</dd></div><div><dt>Audit</dt><dd>18/20</dd></div><div><dt>LCP 1440 / 390</dt><dd>224 / 460 ms</dd></div></dl>
+  <ul class="issues"><li>IP filtresi yok: veride IP değeri yalnız birkaç üründe var (bir grupta iki farklı değer oluşmuyor).</li><li>Filtre durumu adrese yazılmıyor (filtreli liste bağlantı olarak paylaşılamıyor).</li><li>Katalog fotoğraflarının bir kısmında seri adı filigranı var (örn. &quot;LUCA&quot;), görseller optimize edilmemiş JPG (next/image unoptimized).</li></ul>
 </article>
-<article class="card" data-status="partial" data-loc="ar">
-  <header><h2>Kategori: Ray Spot <span class="loc">ar</span></h2><span class="tag t-partial">Kısmi (Header/Footer + renk/font)</span></header>
+<article class="card" data-type="cat" data-loc="ar">
+  <header><h2>Kategori: Ray Spot <span class="loc">ar</span></h2><span class="tag">Yeni tasarım</span></header>
   <a class="url" href="https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/ar/products/ray-spot" target="_blank" rel="noopener">/ar/products/ray-spot</a>
-  <div class="shots"><a href="pages/cat-ray-spot-ar-desktop.webp"><img loading="lazy" src="pages/cat-ray-spot-ar-desktop.webp" alt="Kategori: Ray Spot ar masaüstü 1440"></a><a href="pages/cat-ray-spot-ar-mobile.webp"><img loading="lazy" class="m" src="pages/cat-ray-spot-ar-mobile.webp" alt="Kategori: Ray Spot ar mobil 390"></a></div>
-  <ul class="issues"><li>Kart alt metni her üründe aynı (&quot;Premium LED aydınlatma çözümü&quot;); bilgi taşımıyor. Kart düzeni 2. aşamada A2'ye taşınacak.</li></ul>
+  <div class="shots"><a href="pages/cat-ray-spot-ar-desktop.webp"><img loading="lazy" src="pages/cat-ray-spot-ar-desktop.webp" alt="Kategori: Ray Spot ar masaüstü"></a><a href="pages/cat-ray-spot-ar-mobile.webp"><img loading="lazy" src="pages/cat-ray-spot-ar-mobile.webp" alt="Kategori: Ray Spot ar mobil"></a></div>
+  <dl class="metrics"><div><dt>Critique</dt><dd>32/36</dd></div><div><dt>Audit</dt><dd>18/20</dd></div><div><dt>LCP 1440 / 390</dt><dd>284 / 476 ms</dd></div></dl>
+  <ul class="issues"><li>IP filtresi yok: veride IP değeri yalnız birkaç üründe var (bir grupta iki farklı değer oluşmuyor).</li><li>Filtre durumu adrese yazılmıyor (filtreli liste bağlantı olarak paylaşılamıyor).</li><li>Katalog fotoğraflarının bir kısmında seri adı filigranı var (örn. &quot;LUCA&quot;), görseller optimize edilmemiş JPG (next/image unoptimized).</li></ul>
 </article>
-<article class="card" data-status="partial" data-loc="tr">
-  <header><h2>Kategori: Sıva Üstü <span class="loc">tr</span></h2><span class="tag t-partial">Kısmi (Header/Footer + renk/font)</span></header>
+<article class="card" data-type="cat" data-loc="tr">
+  <header><h2>Kategori: Sıva Üstü <span class="loc">tr</span></h2><span class="tag">Yeni tasarım</span></header>
   <a class="url" href="https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/products/surface-mounted" target="_blank" rel="noopener">/products/surface-mounted</a>
-  <div class="shots"><a href="pages/cat-surface-mounted-tr-desktop.webp"><img loading="lazy" src="pages/cat-surface-mounted-tr-desktop.webp" alt="Kategori: Sıva Üstü tr masaüstü 1440"></a><a href="pages/cat-surface-mounted-tr-mobile.webp"><img loading="lazy" class="m" src="pages/cat-surface-mounted-tr-mobile.webp" alt="Kategori: Sıva Üstü tr mobil 390"></a></div>
-  <ul class="issues"><li>Kart alt metni her üründe aynı (&quot;Premium LED aydınlatma çözümü&quot;); bilgi taşımıyor. Kart düzeni 2. aşamada A2'ye taşınacak.</li></ul>
+  <div class="shots"><a href="pages/cat-surface-mounted-tr-desktop.webp"><img loading="lazy" src="pages/cat-surface-mounted-tr-desktop.webp" alt="Kategori: Sıva Üstü tr masaüstü"></a><a href="pages/cat-surface-mounted-tr-mobile.webp"><img loading="lazy" src="pages/cat-surface-mounted-tr-mobile.webp" alt="Kategori: Sıva Üstü tr mobil"></a></div>
+  <dl class="metrics"><div><dt>Critique</dt><dd>32/36</dd></div><div><dt>Audit</dt><dd>18/20</dd></div><div><dt>LCP 1440 / 390</dt><dd>232 / 308 ms</dd></div><div><dt>Yavaş ağ</dt><dd>2652 ms</dd></div></dl>
+  <ul class="issues"><li>IP filtresi yok: veride IP değeri yalnız birkaç üründe var (bir grupta iki farklı değer oluşmuyor).</li><li>Filtre durumu adrese yazılmıyor (filtreli liste bağlantı olarak paylaşılamıyor).</li><li>Katalog fotoğraflarının bir kısmında seri adı filigranı var (örn. &quot;LUCA&quot;), görseller optimize edilmemiş JPG (next/image unoptimized).</li></ul>
 </article>
-<article class="card" data-status="partial" data-loc="en">
-  <header><h2>Kategori: Sıva Üstü <span class="loc">en</span></h2><span class="tag t-partial">Kısmi (Header/Footer + renk/font)</span></header>
+<article class="card" data-type="cat" data-loc="en">
+  <header><h2>Kategori: Sıva Üstü <span class="loc">en</span></h2><span class="tag">Yeni tasarım</span></header>
   <a class="url" href="https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/en/products/surface-mounted" target="_blank" rel="noopener">/en/products/surface-mounted</a>
-  <div class="shots"><a href="pages/cat-surface-mounted-en-desktop.webp"><img loading="lazy" src="pages/cat-surface-mounted-en-desktop.webp" alt="Kategori: Sıva Üstü en masaüstü 1440"></a><a href="pages/cat-surface-mounted-en-mobile.webp"><img loading="lazy" class="m" src="pages/cat-surface-mounted-en-mobile.webp" alt="Kategori: Sıva Üstü en mobil 390"></a></div>
-  <ul class="issues"><li>Kart alt metni her üründe aynı (&quot;Premium LED aydınlatma çözümü&quot;); bilgi taşımıyor. Kart düzeni 2. aşamada A2'ye taşınacak.</li></ul>
+  <div class="shots"><a href="pages/cat-surface-mounted-en-desktop.webp"><img loading="lazy" src="pages/cat-surface-mounted-en-desktop.webp" alt="Kategori: Sıva Üstü en masaüstü"></a><a href="pages/cat-surface-mounted-en-mobile.webp"><img loading="lazy" src="pages/cat-surface-mounted-en-mobile.webp" alt="Kategori: Sıva Üstü en mobil"></a></div>
+  <dl class="metrics"><div><dt>Critique</dt><dd>32/36</dd></div><div><dt>Audit</dt><dd>18/20</dd></div><div><dt>LCP 1440 / 390</dt><dd>224 / 308 ms</dd></div></dl>
+  <ul class="issues"><li>IP filtresi yok: veride IP değeri yalnız birkaç üründe var (bir grupta iki farklı değer oluşmuyor).</li><li>Filtre durumu adrese yazılmıyor (filtreli liste bağlantı olarak paylaşılamıyor).</li><li>Katalog fotoğraflarının bir kısmında seri adı filigranı var (örn. &quot;LUCA&quot;), görseller optimize edilmemiş JPG (next/image unoptimized).</li></ul>
 </article>
-<article class="card" data-status="partial" data-loc="ar">
-  <header><h2>Kategori: Sıva Üstü <span class="loc">ar</span></h2><span class="tag t-partial">Kısmi (Header/Footer + renk/font)</span></header>
+<article class="card" data-type="cat" data-loc="ar">
+  <header><h2>Kategori: Sıva Üstü <span class="loc">ar</span></h2><span class="tag">Yeni tasarım</span></header>
   <a class="url" href="https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/ar/products/surface-mounted" target="_blank" rel="noopener">/ar/products/surface-mounted</a>
-  <div class="shots"><a href="pages/cat-surface-mounted-ar-desktop.webp"><img loading="lazy" src="pages/cat-surface-mounted-ar-desktop.webp" alt="Kategori: Sıva Üstü ar masaüstü 1440"></a><a href="pages/cat-surface-mounted-ar-mobile.webp"><img loading="lazy" class="m" src="pages/cat-surface-mounted-ar-mobile.webp" alt="Kategori: Sıva Üstü ar mobil 390"></a></div>
-  <ul class="issues"><li>Kart alt metni her üründe aynı (&quot;Premium LED aydınlatma çözümü&quot;); bilgi taşımıyor. Kart düzeni 2. aşamada A2'ye taşınacak.</li></ul>
+  <div class="shots"><a href="pages/cat-surface-mounted-ar-desktop.webp"><img loading="lazy" src="pages/cat-surface-mounted-ar-desktop.webp" alt="Kategori: Sıva Üstü ar masaüstü"></a><a href="pages/cat-surface-mounted-ar-mobile.webp"><img loading="lazy" src="pages/cat-surface-mounted-ar-mobile.webp" alt="Kategori: Sıva Üstü ar mobil"></a></div>
+  <dl class="metrics"><div><dt>Critique</dt><dd>32/36</dd></div><div><dt>Audit</dt><dd>18/20</dd></div><div><dt>LCP 1440 / 390</dt><dd>276 / 344 ms</dd></div></dl>
+  <ul class="issues"><li>IP filtresi yok: veride IP değeri yalnız birkaç üründe var (bir grupta iki farklı değer oluşmuyor).</li><li>Filtre durumu adrese yazılmıyor (filtreli liste bağlantı olarak paylaşılamıyor).</li><li>Katalog fotoğraflarının bir kısmında seri adı filigranı var (örn. &quot;LUCA&quot;), görseller optimize edilmemiş JPG (next/image unoptimized).</li></ul>
 </article>
-<article class="card" data-status="partial" data-loc="tr">
-  <header><h2>Kategori: Sıva Altı <span class="loc">tr</span></h2><span class="tag t-partial">Kısmi (Header/Footer + renk/font)</span></header>
+<article class="card" data-type="cat" data-loc="tr">
+  <header><h2>Kategori: Sıva Altı <span class="loc">tr</span></h2><span class="tag">Yeni tasarım</span></header>
   <a class="url" href="https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/products/recessed" target="_blank" rel="noopener">/products/recessed</a>
-  <div class="shots"><a href="pages/cat-recessed-tr-desktop.webp"><img loading="lazy" src="pages/cat-recessed-tr-desktop.webp" alt="Kategori: Sıva Altı tr masaüstü 1440"></a><a href="pages/cat-recessed-tr-mobile.webp"><img loading="lazy" class="m" src="pages/cat-recessed-tr-mobile.webp" alt="Kategori: Sıva Altı tr mobil 390"></a></div>
-  <ul class="issues"><li>Kart alt metni her üründe aynı (&quot;Premium LED aydınlatma çözümü&quot;); bilgi taşımıyor. Kart düzeni 2. aşamada A2'ye taşınacak.</li></ul>
+  <div class="shots"><a href="pages/cat-recessed-tr-desktop.webp"><img loading="lazy" src="pages/cat-recessed-tr-desktop.webp" alt="Kategori: Sıva Altı tr masaüstü"></a><a href="pages/cat-recessed-tr-mobile.webp"><img loading="lazy" src="pages/cat-recessed-tr-mobile.webp" alt="Kategori: Sıva Altı tr mobil"></a></div>
+  <dl class="metrics"><div><dt>Critique</dt><dd>32/36</dd></div><div><dt>Audit</dt><dd>18/20</dd></div><div><dt>LCP 1440 / 390</dt><dd>260 / 352 ms</dd></div><div><dt>Yavaş ağ</dt><dd>2916 ms</dd></div></dl>
+  <ul class="issues"><li>IP filtresi yok: veride IP değeri yalnız birkaç üründe var (bir grupta iki farklı değer oluşmuyor).</li><li>Filtre durumu adrese yazılmıyor (filtreli liste bağlantı olarak paylaşılamıyor).</li><li>Katalog fotoğraflarının bir kısmında seri adı filigranı var (örn. &quot;LUCA&quot;), görseller optimize edilmemiş JPG (next/image unoptimized).</li></ul>
 </article>
-<article class="card" data-status="partial" data-loc="en">
-  <header><h2>Kategori: Sıva Altı <span class="loc">en</span></h2><span class="tag t-partial">Kısmi (Header/Footer + renk/font)</span></header>
+<article class="card" data-type="cat" data-loc="en">
+  <header><h2>Kategori: Sıva Altı <span class="loc">en</span></h2><span class="tag">Yeni tasarım</span></header>
   <a class="url" href="https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/en/products/recessed" target="_blank" rel="noopener">/en/products/recessed</a>
-  <div class="shots"><a href="pages/cat-recessed-en-desktop.webp"><img loading="lazy" src="pages/cat-recessed-en-desktop.webp" alt="Kategori: Sıva Altı en masaüstü 1440"></a><a href="pages/cat-recessed-en-mobile.webp"><img loading="lazy" class="m" src="pages/cat-recessed-en-mobile.webp" alt="Kategori: Sıva Altı en mobil 390"></a></div>
-  <ul class="issues"><li>Kart alt metni her üründe aynı (&quot;Premium LED aydınlatma çözümü&quot;); bilgi taşımıyor. Kart düzeni 2. aşamada A2'ye taşınacak.</li></ul>
+  <div class="shots"><a href="pages/cat-recessed-en-desktop.webp"><img loading="lazy" src="pages/cat-recessed-en-desktop.webp" alt="Kategori: Sıva Altı en masaüstü"></a><a href="pages/cat-recessed-en-mobile.webp"><img loading="lazy" src="pages/cat-recessed-en-mobile.webp" alt="Kategori: Sıva Altı en mobil"></a></div>
+  <dl class="metrics"><div><dt>Critique</dt><dd>32/36</dd></div><div><dt>Audit</dt><dd>18/20</dd></div><div><dt>LCP 1440 / 390</dt><dd>256 / 336 ms</dd></div></dl>
+  <ul class="issues"><li>IP filtresi yok: veride IP değeri yalnız birkaç üründe var (bir grupta iki farklı değer oluşmuyor).</li><li>Filtre durumu adrese yazılmıyor (filtreli liste bağlantı olarak paylaşılamıyor).</li><li>Katalog fotoğraflarının bir kısmında seri adı filigranı var (örn. &quot;LUCA&quot;), görseller optimize edilmemiş JPG (next/image unoptimized).</li></ul>
 </article>
-<article class="card" data-status="partial" data-loc="ar">
-  <header><h2>Kategori: Sıva Altı <span class="loc">ar</span></h2><span class="tag t-partial">Kısmi (Header/Footer + renk/font)</span></header>
+<article class="card" data-type="cat" data-loc="ar">
+  <header><h2>Kategori: Sıva Altı <span class="loc">ar</span></h2><span class="tag">Yeni tasarım</span></header>
   <a class="url" href="https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/ar/products/recessed" target="_blank" rel="noopener">/ar/products/recessed</a>
-  <div class="shots"><a href="pages/cat-recessed-ar-desktop.webp"><img loading="lazy" src="pages/cat-recessed-ar-desktop.webp" alt="Kategori: Sıva Altı ar masaüstü 1440"></a><a href="pages/cat-recessed-ar-mobile.webp"><img loading="lazy" class="m" src="pages/cat-recessed-ar-mobile.webp" alt="Kategori: Sıva Altı ar mobil 390"></a></div>
-  <ul class="issues"><li>Kart alt metni her üründe aynı (&quot;Premium LED aydınlatma çözümü&quot;); bilgi taşımıyor. Kart düzeni 2. aşamada A2'ye taşınacak.</li></ul>
+  <div class="shots"><a href="pages/cat-recessed-ar-desktop.webp"><img loading="lazy" src="pages/cat-recessed-ar-desktop.webp" alt="Kategori: Sıva Altı ar masaüstü"></a><a href="pages/cat-recessed-ar-mobile.webp"><img loading="lazy" src="pages/cat-recessed-ar-mobile.webp" alt="Kategori: Sıva Altı ar mobil"></a></div>
+  <dl class="metrics"><div><dt>Critique</dt><dd>32/36</dd></div><div><dt>Audit</dt><dd>18/20</dd></div><div><dt>LCP 1440 / 390</dt><dd>288 / 396 ms</dd></div></dl>
+  <ul class="issues"><li>IP filtresi yok: veride IP değeri yalnız birkaç üründe var (bir grupta iki farklı değer oluşmuyor).</li><li>Filtre durumu adrese yazılmıyor (filtreli liste bağlantı olarak paylaşılamıyor).</li><li>Katalog fotoğraflarının bir kısmında seri adı filigranı var (örn. &quot;LUCA&quot;), görseller optimize edilmemiş JPG (next/image unoptimized).</li></ul>
 </article>
-<article class="card" data-status="partial" data-loc="tr">
-  <header><h2>Kategori: Aplik <span class="loc">tr</span></h2><span class="tag t-partial">Kısmi (Header/Footer + renk/font)</span></header>
+<article class="card" data-type="cat" data-loc="tr">
+  <header><h2>Kategori: Aplik <span class="loc">tr</span></h2><span class="tag">Yeni tasarım</span></header>
   <a class="url" href="https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/products/wall-light" target="_blank" rel="noopener">/products/wall-light</a>
-  <div class="shots"><a href="pages/cat-wall-light-tr-desktop.webp"><img loading="lazy" src="pages/cat-wall-light-tr-desktop.webp" alt="Kategori: Aplik tr masaüstü 1440"></a><a href="pages/cat-wall-light-tr-mobile.webp"><img loading="lazy" class="m" src="pages/cat-wall-light-tr-mobile.webp" alt="Kategori: Aplik tr mobil 390"></a></div>
-  <ul class="issues"><li>Kart alt metni her üründe aynı (&quot;Premium LED aydınlatma çözümü&quot;); bilgi taşımıyor. Kart düzeni 2. aşamada A2'ye taşınacak.</li></ul>
+  <div class="shots"><a href="pages/cat-wall-light-tr-desktop.webp"><img loading="lazy" src="pages/cat-wall-light-tr-desktop.webp" alt="Kategori: Aplik tr masaüstü"></a><a href="pages/cat-wall-light-tr-mobile.webp"><img loading="lazy" src="pages/cat-wall-light-tr-mobile.webp" alt="Kategori: Aplik tr mobil"></a></div>
+  <dl class="metrics"><div><dt>Critique</dt><dd>32/36</dd></div><div><dt>Audit</dt><dd>18/20</dd></div><div><dt>LCP 1440 / 390</dt><dd>236 / 568 ms</dd></div><div><dt>Yavaş ağ</dt><dd>4232 ms</dd></div></dl>
+  <ul class="issues"><li>IP filtresi yok: veride IP değeri yalnız birkaç üründe var (bir grupta iki farklı değer oluşmuyor).</li><li>Filtre durumu adrese yazılmıyor (filtreli liste bağlantı olarak paylaşılamıyor).</li><li>Katalog fotoğraflarının bir kısmında seri adı filigranı var (örn. &quot;LUCA&quot;), görseller optimize edilmemiş JPG (next/image unoptimized).</li></ul>
 </article>
-<article class="card" data-status="partial" data-loc="en">
-  <header><h2>Kategori: Aplik <span class="loc">en</span></h2><span class="tag t-partial">Kısmi (Header/Footer + renk/font)</span></header>
+<article class="card" data-type="cat" data-loc="en">
+  <header><h2>Kategori: Aplik <span class="loc">en</span></h2><span class="tag">Yeni tasarım</span></header>
   <a class="url" href="https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/en/products/wall-light" target="_blank" rel="noopener">/en/products/wall-light</a>
-  <div class="shots"><a href="pages/cat-wall-light-en-desktop.webp"><img loading="lazy" src="pages/cat-wall-light-en-desktop.webp" alt="Kategori: Aplik en masaüstü 1440"></a><a href="pages/cat-wall-light-en-mobile.webp"><img loading="lazy" class="m" src="pages/cat-wall-light-en-mobile.webp" alt="Kategori: Aplik en mobil 390"></a></div>
-  <ul class="issues"><li>Kart alt metni her üründe aynı (&quot;Premium LED aydınlatma çözümü&quot;); bilgi taşımıyor. Kart düzeni 2. aşamada A2'ye taşınacak.</li></ul>
+  <div class="shots"><a href="pages/cat-wall-light-en-desktop.webp"><img loading="lazy" src="pages/cat-wall-light-en-desktop.webp" alt="Kategori: Aplik en masaüstü"></a><a href="pages/cat-wall-light-en-mobile.webp"><img loading="lazy" src="pages/cat-wall-light-en-mobile.webp" alt="Kategori: Aplik en mobil"></a></div>
+  <dl class="metrics"><div><dt>Critique</dt><dd>32/36</dd></div><div><dt>Audit</dt><dd>18/20</dd></div><div><dt>LCP 1440 / 390</dt><dd>236 / 564 ms</dd></div></dl>
+  <ul class="issues"><li>IP filtresi yok: veride IP değeri yalnız birkaç üründe var (bir grupta iki farklı değer oluşmuyor).</li><li>Filtre durumu adrese yazılmıyor (filtreli liste bağlantı olarak paylaşılamıyor).</li><li>Katalog fotoğraflarının bir kısmında seri adı filigranı var (örn. &quot;LUCA&quot;), görseller optimize edilmemiş JPG (next/image unoptimized).</li></ul>
 </article>
-<article class="card" data-status="partial" data-loc="ar">
-  <header><h2>Kategori: Aplik <span class="loc">ar</span></h2><span class="tag t-partial">Kısmi (Header/Footer + renk/font)</span></header>
+<article class="card" data-type="cat" data-loc="ar">
+  <header><h2>Kategori: Aplik <span class="loc">ar</span></h2><span class="tag">Yeni tasarım</span></header>
   <a class="url" href="https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/ar/products/wall-light" target="_blank" rel="noopener">/ar/products/wall-light</a>
-  <div class="shots"><a href="pages/cat-wall-light-ar-desktop.webp"><img loading="lazy" src="pages/cat-wall-light-ar-desktop.webp" alt="Kategori: Aplik ar masaüstü 1440"></a><a href="pages/cat-wall-light-ar-mobile.webp"><img loading="lazy" class="m" src="pages/cat-wall-light-ar-mobile.webp" alt="Kategori: Aplik ar mobil 390"></a></div>
-  <ul class="issues"><li>Kart alt metni her üründe aynı (&quot;Premium LED aydınlatma çözümü&quot;); bilgi taşımıyor. Kart düzeni 2. aşamada A2'ye taşınacak.</li></ul>
+  <div class="shots"><a href="pages/cat-wall-light-ar-desktop.webp"><img loading="lazy" src="pages/cat-wall-light-ar-desktop.webp" alt="Kategori: Aplik ar masaüstü"></a><a href="pages/cat-wall-light-ar-mobile.webp"><img loading="lazy" src="pages/cat-wall-light-ar-mobile.webp" alt="Kategori: Aplik ar mobil"></a></div>
+  <dl class="metrics"><div><dt>Critique</dt><dd>32/36</dd></div><div><dt>Audit</dt><dd>18/20</dd></div><div><dt>LCP 1440 / 390</dt><dd>272 / 592 ms</dd></div></dl>
+  <ul class="issues"><li>IP filtresi yok: veride IP değeri yalnız birkaç üründe var (bir grupta iki farklı değer oluşmuyor).</li><li>Filtre durumu adrese yazılmıyor (filtreli liste bağlantı olarak paylaşılamıyor).</li><li>Katalog fotoğraflarının bir kısmında seri adı filigranı var (örn. &quot;LUCA&quot;), görseller optimize edilmemiş JPG (next/image unoptimized).</li></ul>
 </article>
-<article class="card" data-status="partial" data-loc="tr">
-  <header><h2>Kategori: Sarkıt <span class="loc">tr</span></h2><span class="tag t-partial">Kısmi (Header/Footer + renk/font)</span></header>
+<article class="card" data-type="cat" data-loc="tr">
+  <header><h2>Kategori: Sarkıt <span class="loc">tr</span></h2><span class="tag">Yeni tasarım</span></header>
   <a class="url" href="https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/products/pendant" target="_blank" rel="noopener">/products/pendant</a>
-  <div class="shots"><a href="pages/cat-pendant-tr-desktop.webp"><img loading="lazy" src="pages/cat-pendant-tr-desktop.webp" alt="Kategori: Sarkıt tr masaüstü 1440"></a><a href="pages/cat-pendant-tr-mobile.webp"><img loading="lazy" class="m" src="pages/cat-pendant-tr-mobile.webp" alt="Kategori: Sarkıt tr mobil 390"></a></div>
-  <ul class="issues"><li>Kart alt metni her üründe aynı (&quot;Premium LED aydınlatma çözümü&quot;); bilgi taşımıyor. Kart düzeni 2. aşamada A2'ye taşınacak.</li></ul>
+  <div class="shots"><a href="pages/cat-pendant-tr-desktop.webp"><img loading="lazy" src="pages/cat-pendant-tr-desktop.webp" alt="Kategori: Sarkıt tr masaüstü"></a><a href="pages/cat-pendant-tr-mobile.webp"><img loading="lazy" src="pages/cat-pendant-tr-mobile.webp" alt="Kategori: Sarkıt tr mobil"></a></div>
+  <dl class="metrics"><div><dt>Critique</dt><dd>32/36</dd></div><div><dt>Audit</dt><dd>18/20</dd></div><div><dt>LCP 1440 / 390</dt><dd>256 / 320 ms</dd></div><div><dt>Yavaş ağ</dt><dd>2772 ms</dd></div></dl>
+  <ul class="issues"><li>IP filtresi yok: veride IP değeri yalnız birkaç üründe var (bir grupta iki farklı değer oluşmuyor).</li><li>Filtre durumu adrese yazılmıyor (filtreli liste bağlantı olarak paylaşılamıyor).</li><li>Katalog fotoğraflarının bir kısmında seri adı filigranı var (örn. &quot;LUCA&quot;), görseller optimize edilmemiş JPG (next/image unoptimized).</li></ul>
 </article>
-<article class="card" data-status="partial" data-loc="en">
-  <header><h2>Kategori: Sarkıt <span class="loc">en</span></h2><span class="tag t-partial">Kısmi (Header/Footer + renk/font)</span></header>
+<article class="card" data-type="cat" data-loc="en">
+  <header><h2>Kategori: Sarkıt <span class="loc">en</span></h2><span class="tag">Yeni tasarım</span></header>
   <a class="url" href="https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/en/products/pendant" target="_blank" rel="noopener">/en/products/pendant</a>
-  <div class="shots"><a href="pages/cat-pendant-en-desktop.webp"><img loading="lazy" src="pages/cat-pendant-en-desktop.webp" alt="Kategori: Sarkıt en masaüstü 1440"></a><a href="pages/cat-pendant-en-mobile.webp"><img loading="lazy" class="m" src="pages/cat-pendant-en-mobile.webp" alt="Kategori: Sarkıt en mobil 390"></a></div>
-  <ul class="issues"><li>Kart alt metni her üründe aynı (&quot;Premium LED aydınlatma çözümü&quot;); bilgi taşımıyor. Kart düzeni 2. aşamada A2'ye taşınacak.</li></ul>
+  <div class="shots"><a href="pages/cat-pendant-en-desktop.webp"><img loading="lazy" src="pages/cat-pendant-en-desktop.webp" alt="Kategori: Sarkıt en masaüstü"></a><a href="pages/cat-pendant-en-mobile.webp"><img loading="lazy" src="pages/cat-pendant-en-mobile.webp" alt="Kategori: Sarkıt en mobil"></a></div>
+  <dl class="metrics"><div><dt>Critique</dt><dd>32/36</dd></div><div><dt>Audit</dt><dd>18/20</dd></div><div><dt>LCP 1440 / 390</dt><dd>272 / 336 ms</dd></div></dl>
+  <ul class="issues"><li>IP filtresi yok: veride IP değeri yalnız birkaç üründe var (bir grupta iki farklı değer oluşmuyor).</li><li>Filtre durumu adrese yazılmıyor (filtreli liste bağlantı olarak paylaşılamıyor).</li><li>Katalog fotoğraflarının bir kısmında seri adı filigranı var (örn. &quot;LUCA&quot;), görseller optimize edilmemiş JPG (next/image unoptimized).</li></ul>
 </article>
-<article class="card" data-status="partial" data-loc="ar">
-  <header><h2>Kategori: Sarkıt <span class="loc">ar</span></h2><span class="tag t-partial">Kısmi (Header/Footer + renk/font)</span></header>
+<article class="card" data-type="cat" data-loc="ar">
+  <header><h2>Kategori: Sarkıt <span class="loc">ar</span></h2><span class="tag">Yeni tasarım</span></header>
   <a class="url" href="https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/ar/products/pendant" target="_blank" rel="noopener">/ar/products/pendant</a>
-  <div class="shots"><a href="pages/cat-pendant-ar-desktop.webp"><img loading="lazy" src="pages/cat-pendant-ar-desktop.webp" alt="Kategori: Sarkıt ar masaüstü 1440"></a><a href="pages/cat-pendant-ar-mobile.webp"><img loading="lazy" class="m" src="pages/cat-pendant-ar-mobile.webp" alt="Kategori: Sarkıt ar mobil 390"></a></div>
-  <ul class="issues"><li>Kart alt metni her üründe aynı (&quot;Premium LED aydınlatma çözümü&quot;); bilgi taşımıyor. Kart düzeni 2. aşamada A2'ye taşınacak.</li></ul>
+  <div class="shots"><a href="pages/cat-pendant-ar-desktop.webp"><img loading="lazy" src="pages/cat-pendant-ar-desktop.webp" alt="Kategori: Sarkıt ar masaüstü"></a><a href="pages/cat-pendant-ar-mobile.webp"><img loading="lazy" src="pages/cat-pendant-ar-mobile.webp" alt="Kategori: Sarkıt ar mobil"></a></div>
+  <dl class="metrics"><div><dt>Critique</dt><dd>32/36</dd></div><div><dt>Audit</dt><dd>18/20</dd></div><div><dt>LCP 1440 / 390</dt><dd>308 / 356 ms</dd></div></dl>
+  <ul class="issues"><li>IP filtresi yok: veride IP değeri yalnız birkaç üründe var (bir grupta iki farklı değer oluşmuyor).</li><li>Filtre durumu adrese yazılmıyor (filtreli liste bağlantı olarak paylaşılamıyor).</li><li>Katalog fotoğraflarının bir kısmında seri adı filigranı var (örn. &quot;LUCA&quot;), görseller optimize edilmemiş JPG (next/image unoptimized).</li></ul>
 </article>
-<article class="card" data-status="partial" data-loc="tr">
-  <header><h2>Kategori: Dış Mekan <span class="loc">tr</span></h2><span class="tag t-partial">Kısmi (Header/Footer + renk/font)</span></header>
+<article class="card" data-type="cat" data-loc="tr">
+  <header><h2>Kategori: Dış Mekân <span class="loc">tr</span></h2><span class="tag">Yeni tasarım</span></header>
   <a class="url" href="https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/products/outdoor" target="_blank" rel="noopener">/products/outdoor</a>
-  <div class="shots"><a href="pages/cat-outdoor-tr-desktop.webp"><img loading="lazy" src="pages/cat-outdoor-tr-desktop.webp" alt="Kategori: Dış Mekan tr masaüstü 1440"></a><a href="pages/cat-outdoor-tr-mobile.webp"><img loading="lazy" class="m" src="pages/cat-outdoor-tr-mobile.webp" alt="Kategori: Dış Mekan tr mobil 390"></a></div>
-  <ul class="issues"><li>Kart alt metni her üründe aynı (&quot;Premium LED aydınlatma çözümü&quot;); bilgi taşımıyor. Kart düzeni 2. aşamada A2'ye taşınacak.</li></ul>
+  <div class="shots"><a href="pages/cat-outdoor-tr-desktop.webp"><img loading="lazy" src="pages/cat-outdoor-tr-desktop.webp" alt="Kategori: Dış Mekân tr masaüstü"></a><a href="pages/cat-outdoor-tr-mobile.webp"><img loading="lazy" src="pages/cat-outdoor-tr-mobile.webp" alt="Kategori: Dış Mekân tr mobil"></a></div>
+  <dl class="metrics"><div><dt>Critique</dt><dd>32/36</dd></div><div><dt>Audit</dt><dd>18/20</dd></div><div><dt>LCP 1440 / 390</dt><dd>240 / 332 ms</dd></div><div><dt>Yavaş ağ</dt><dd>2764 ms</dd></div></dl>
+  <ul class="issues"><li>IP filtresi yok: veride IP değeri yalnız birkaç üründe var (bir grupta iki farklı değer oluşmuyor).</li><li>Filtre durumu adrese yazılmıyor (filtreli liste bağlantı olarak paylaşılamıyor).</li><li>Katalog fotoğraflarının bir kısmında seri adı filigranı var (örn. &quot;LUCA&quot;), görseller optimize edilmemiş JPG (next/image unoptimized).</li></ul>
 </article>
-<article class="card" data-status="partial" data-loc="en">
-  <header><h2>Kategori: Dış Mekan <span class="loc">en</span></h2><span class="tag t-partial">Kısmi (Header/Footer + renk/font)</span></header>
+<article class="card" data-type="cat" data-loc="en">
+  <header><h2>Kategori: Dış Mekân <span class="loc">en</span></h2><span class="tag">Yeni tasarım</span></header>
   <a class="url" href="https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/en/products/outdoor" target="_blank" rel="noopener">/en/products/outdoor</a>
-  <div class="shots"><a href="pages/cat-outdoor-en-desktop.webp"><img loading="lazy" src="pages/cat-outdoor-en-desktop.webp" alt="Kategori: Dış Mekan en masaüstü 1440"></a><a href="pages/cat-outdoor-en-mobile.webp"><img loading="lazy" class="m" src="pages/cat-outdoor-en-mobile.webp" alt="Kategori: Dış Mekan en mobil 390"></a></div>
-  <ul class="issues"><li>Kart alt metni her üründe aynı (&quot;Premium LED aydınlatma çözümü&quot;); bilgi taşımıyor. Kart düzeni 2. aşamada A2'ye taşınacak.</li></ul>
+  <div class="shots"><a href="pages/cat-outdoor-en-desktop.webp"><img loading="lazy" src="pages/cat-outdoor-en-desktop.webp" alt="Kategori: Dış Mekân en masaüstü"></a><a href="pages/cat-outdoor-en-mobile.webp"><img loading="lazy" src="pages/cat-outdoor-en-mobile.webp" alt="Kategori: Dış Mekân en mobil"></a></div>
+  <dl class="metrics"><div><dt>Critique</dt><dd>32/36</dd></div><div><dt>Audit</dt><dd>18/20</dd></div><div><dt>LCP 1440 / 390</dt><dd>236 / 328 ms</dd></div></dl>
+  <ul class="issues"><li>IP filtresi yok: veride IP değeri yalnız birkaç üründe var (bir grupta iki farklı değer oluşmuyor).</li><li>Filtre durumu adrese yazılmıyor (filtreli liste bağlantı olarak paylaşılamıyor).</li><li>Katalog fotoğraflarının bir kısmında seri adı filigranı var (örn. &quot;LUCA&quot;), görseller optimize edilmemiş JPG (next/image unoptimized).</li></ul>
 </article>
-<article class="card" data-status="partial" data-loc="ar">
-  <header><h2>Kategori: Dış Mekan <span class="loc">ar</span></h2><span class="tag t-partial">Kısmi (Header/Footer + renk/font)</span></header>
+<article class="card" data-type="cat" data-loc="ar">
+  <header><h2>Kategori: Dış Mekân <span class="loc">ar</span></h2><span class="tag">Yeni tasarım</span></header>
   <a class="url" href="https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/ar/products/outdoor" target="_blank" rel="noopener">/ar/products/outdoor</a>
-  <div class="shots"><a href="pages/cat-outdoor-ar-desktop.webp"><img loading="lazy" src="pages/cat-outdoor-ar-desktop.webp" alt="Kategori: Dış Mekan ar masaüstü 1440"></a><a href="pages/cat-outdoor-ar-mobile.webp"><img loading="lazy" class="m" src="pages/cat-outdoor-ar-mobile.webp" alt="Kategori: Dış Mekan ar mobil 390"></a></div>
-  <ul class="issues"><li>Kart alt metni her üründe aynı (&quot;Premium LED aydınlatma çözümü&quot;); bilgi taşımıyor. Kart düzeni 2. aşamada A2'ye taşınacak.</li></ul>
+  <div class="shots"><a href="pages/cat-outdoor-ar-desktop.webp"><img loading="lazy" src="pages/cat-outdoor-ar-desktop.webp" alt="Kategori: Dış Mekân ar masaüstü"></a><a href="pages/cat-outdoor-ar-mobile.webp"><img loading="lazy" src="pages/cat-outdoor-ar-mobile.webp" alt="Kategori: Dış Mekân ar mobil"></a></div>
+  <dl class="metrics"><div><dt>Critique</dt><dd>32/36</dd></div><div><dt>Audit</dt><dd>18/20</dd></div><div><dt>LCP 1440 / 390</dt><dd>272 / 364 ms</dd></div></dl>
+  <ul class="issues"><li>IP filtresi yok: veride IP değeri yalnız birkaç üründe var (bir grupta iki farklı değer oluşmuyor).</li><li>Filtre durumu adrese yazılmıyor (filtreli liste bağlantı olarak paylaşılamıyor).</li><li>Katalog fotoğraflarının bir kısmında seri adı filigranı var (örn. &quot;LUCA&quot;), görseller optimize edilmemiş JPG (next/image unoptimized).</li></ul>
 </article>
-<article class="card" data-status="partial" data-loc="tr">
-  <header><h2>Kategori: Lineer <span class="loc">tr</span></h2><span class="tag t-partial">Kısmi (Header/Footer + renk/font)</span></header>
+<article class="card" data-type="cat" data-loc="tr">
+  <header><h2>Kategori: Lineer <span class="loc">tr</span></h2><span class="tag">Yeni tasarım</span></header>
   <a class="url" href="https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/products/linear" target="_blank" rel="noopener">/products/linear</a>
-  <div class="shots"><a href="pages/cat-linear-tr-desktop.webp"><img loading="lazy" src="pages/cat-linear-tr-desktop.webp" alt="Kategori: Lineer tr masaüstü 1440"></a><a href="pages/cat-linear-tr-mobile.webp"><img loading="lazy" class="m" src="pages/cat-linear-tr-mobile.webp" alt="Kategori: Lineer tr mobil 390"></a></div>
-  <ul class="issues"><li>Kart alt metni her üründe aynı (&quot;Premium LED aydınlatma çözümü&quot;); bilgi taşımıyor. Kart düzeni 2. aşamada A2'ye taşınacak.</li></ul>
+  <div class="shots"><a href="pages/cat-linear-tr-desktop.webp"><img loading="lazy" src="pages/cat-linear-tr-desktop.webp" alt="Kategori: Lineer tr masaüstü"></a><a href="pages/cat-linear-tr-mobile.webp"><img loading="lazy" src="pages/cat-linear-tr-mobile.webp" alt="Kategori: Lineer tr mobil"></a></div>
+  <dl class="metrics"><div><dt>Critique</dt><dd>32/36</dd></div><div><dt>Audit</dt><dd>18/20</dd></div><div><dt>LCP 1440 / 390</dt><dd>220 / 340 ms</dd></div><div><dt>Yavaş ağ</dt><dd>2632 ms</dd></div></dl>
+  <ul class="issues"><li>IP filtresi yok: veride IP değeri yalnız birkaç üründe var (bir grupta iki farklı değer oluşmuyor).</li><li>Filtre durumu adrese yazılmıyor (filtreli liste bağlantı olarak paylaşılamıyor).</li><li>Katalog fotoğraflarının bir kısmında seri adı filigranı var (örn. &quot;LUCA&quot;), görseller optimize edilmemiş JPG (next/image unoptimized).</li></ul>
 </article>
-<article class="card" data-status="partial" data-loc="en">
-  <header><h2>Kategori: Lineer <span class="loc">en</span></h2><span class="tag t-partial">Kısmi (Header/Footer + renk/font)</span></header>
+<article class="card" data-type="cat" data-loc="en">
+  <header><h2>Kategori: Lineer <span class="loc">en</span></h2><span class="tag">Yeni tasarım</span></header>
   <a class="url" href="https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/en/products/linear" target="_blank" rel="noopener">/en/products/linear</a>
-  <div class="shots"><a href="pages/cat-linear-en-desktop.webp"><img loading="lazy" src="pages/cat-linear-en-desktop.webp" alt="Kategori: Lineer en masaüstü 1440"></a><a href="pages/cat-linear-en-mobile.webp"><img loading="lazy" class="m" src="pages/cat-linear-en-mobile.webp" alt="Kategori: Lineer en mobil 390"></a></div>
-  <ul class="issues"><li>Kart alt metni her üründe aynı (&quot;Premium LED aydınlatma çözümü&quot;); bilgi taşımıyor. Kart düzeni 2. aşamada A2'ye taşınacak.</li></ul>
+  <div class="shots"><a href="pages/cat-linear-en-desktop.webp"><img loading="lazy" src="pages/cat-linear-en-desktop.webp" alt="Kategori: Lineer en masaüstü"></a><a href="pages/cat-linear-en-mobile.webp"><img loading="lazy" src="pages/cat-linear-en-mobile.webp" alt="Kategori: Lineer en mobil"></a></div>
+  <dl class="metrics"><div><dt>Critique</dt><dd>32/36</dd></div><div><dt>Audit</dt><dd>18/20</dd></div><div><dt>LCP 1440 / 390</dt><dd>240 / 304 ms</dd></div></dl>
+  <ul class="issues"><li>IP filtresi yok: veride IP değeri yalnız birkaç üründe var (bir grupta iki farklı değer oluşmuyor).</li><li>Filtre durumu adrese yazılmıyor (filtreli liste bağlantı olarak paylaşılamıyor).</li><li>Katalog fotoğraflarının bir kısmında seri adı filigranı var (örn. &quot;LUCA&quot;), görseller optimize edilmemiş JPG (next/image unoptimized).</li></ul>
 </article>
-<article class="card" data-status="partial" data-loc="ar">
-  <header><h2>Kategori: Lineer <span class="loc">ar</span></h2><span class="tag t-partial">Kısmi (Header/Footer + renk/font)</span></header>
+<article class="card" data-type="cat" data-loc="ar">
+  <header><h2>Kategori: Lineer <span class="loc">ar</span></h2><span class="tag">Yeni tasarım</span></header>
   <a class="url" href="https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/ar/products/linear" target="_blank" rel="noopener">/ar/products/linear</a>
-  <div class="shots"><a href="pages/cat-linear-ar-desktop.webp"><img loading="lazy" src="pages/cat-linear-ar-desktop.webp" alt="Kategori: Lineer ar masaüstü 1440"></a><a href="pages/cat-linear-ar-mobile.webp"><img loading="lazy" class="m" src="pages/cat-linear-ar-mobile.webp" alt="Kategori: Lineer ar mobil 390"></a></div>
-  <ul class="issues"><li>Kart alt metni her üründe aynı (&quot;Premium LED aydınlatma çözümü&quot;); bilgi taşımıyor. Kart düzeni 2. aşamada A2'ye taşınacak.</li></ul>
+  <div class="shots"><a href="pages/cat-linear-ar-desktop.webp"><img loading="lazy" src="pages/cat-linear-ar-desktop.webp" alt="Kategori: Lineer ar masaüstü"></a><a href="pages/cat-linear-ar-mobile.webp"><img loading="lazy" src="pages/cat-linear-ar-mobile.webp" alt="Kategori: Lineer ar mobil"></a></div>
+  <dl class="metrics"><div><dt>Critique</dt><dd>32/36</dd></div><div><dt>Audit</dt><dd>18/20</dd></div><div><dt>LCP 1440 / 390</dt><dd>272 / 360 ms</dd></div></dl>
+  <ul class="issues"><li>IP filtresi yok: veride IP değeri yalnız birkaç üründe var (bir grupta iki farklı değer oluşmuyor).</li><li>Filtre durumu adrese yazılmıyor (filtreli liste bağlantı olarak paylaşılamıyor).</li><li>Katalog fotoğraflarının bir kısmında seri adı filigranı var (örn. &quot;LUCA&quot;), görseller optimize edilmemiş JPG (next/image unoptimized).</li></ul>
 </article>
-<article class="card" data-status="partial" data-loc="tr">
-  <header><h2>Kategori: Magnet <span class="loc">tr</span></h2><span class="tag t-partial">Kısmi (Header/Footer + renk/font)</span></header>
+<article class="card" data-type="cat" data-loc="tr">
+  <header><h2>Kategori: Magnet <span class="loc">tr</span></h2><span class="tag">Yeni tasarım</span></header>
   <a class="url" href="https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/products/magnet" target="_blank" rel="noopener">/products/magnet</a>
-  <div class="shots"><a href="pages/cat-magnet-tr-desktop.webp"><img loading="lazy" src="pages/cat-magnet-tr-desktop.webp" alt="Kategori: Magnet tr masaüstü 1440"></a><a href="pages/cat-magnet-tr-mobile.webp"><img loading="lazy" class="m" src="pages/cat-magnet-tr-mobile.webp" alt="Kategori: Magnet tr mobil 390"></a></div>
-  <ul class="issues"><li>Kart alt metni her üründe aynı (&quot;Premium LED aydınlatma çözümü&quot;); bilgi taşımıyor. Kart düzeni 2. aşamada A2'ye taşınacak.</li></ul>
+  <div class="shots"><a href="pages/cat-magnet-tr-desktop.webp"><img loading="lazy" src="pages/cat-magnet-tr-desktop.webp" alt="Kategori: Magnet tr masaüstü"></a><a href="pages/cat-magnet-tr-mobile.webp"><img loading="lazy" src="pages/cat-magnet-tr-mobile.webp" alt="Kategori: Magnet tr mobil"></a></div>
+  <dl class="metrics"><div><dt>Critique</dt><dd>32/36</dd></div><div><dt>Audit</dt><dd>18/20</dd></div><div><dt>LCP 1440 / 390</dt><dd>224 / 432 ms</dd></div><div><dt>Yavaş ağ</dt><dd>3244 ms</dd></div></dl>
+  <ul class="issues"><li>IP filtresi yok: veride IP değeri yalnız birkaç üründe var (bir grupta iki farklı değer oluşmuyor).</li><li>Filtre durumu adrese yazılmıyor (filtreli liste bağlantı olarak paylaşılamıyor).</li><li>Katalog fotoğraflarının bir kısmında seri adı filigranı var (örn. &quot;LUCA&quot;), görseller optimize edilmemiş JPG (next/image unoptimized).</li></ul>
 </article>
-<article class="card" data-status="partial" data-loc="en">
-  <header><h2>Kategori: Magnet <span class="loc">en</span></h2><span class="tag t-partial">Kısmi (Header/Footer + renk/font)</span></header>
+<article class="card" data-type="cat" data-loc="en">
+  <header><h2>Kategori: Magnet <span class="loc">en</span></h2><span class="tag">Yeni tasarım</span></header>
   <a class="url" href="https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/en/products/magnet" target="_blank" rel="noopener">/en/products/magnet</a>
-  <div class="shots"><a href="pages/cat-magnet-en-desktop.webp"><img loading="lazy" src="pages/cat-magnet-en-desktop.webp" alt="Kategori: Magnet en masaüstü 1440"></a><a href="pages/cat-magnet-en-mobile.webp"><img loading="lazy" class="m" src="pages/cat-magnet-en-mobile.webp" alt="Kategori: Magnet en mobil 390"></a></div>
-  <ul class="issues"><li>Kart alt metni her üründe aynı (&quot;Premium LED aydınlatma çözümü&quot;); bilgi taşımıyor. Kart düzeni 2. aşamada A2'ye taşınacak.</li></ul>
+  <div class="shots"><a href="pages/cat-magnet-en-desktop.webp"><img loading="lazy" src="pages/cat-magnet-en-desktop.webp" alt="Kategori: Magnet en masaüstü"></a><a href="pages/cat-magnet-en-mobile.webp"><img loading="lazy" src="pages/cat-magnet-en-mobile.webp" alt="Kategori: Magnet en mobil"></a></div>
+  <dl class="metrics"><div><dt>Critique</dt><dd>32/36</dd></div><div><dt>Audit</dt><dd>18/20</dd></div><div><dt>LCP 1440 / 390</dt><dd>228 / 412 ms</dd></div></dl>
+  <ul class="issues"><li>IP filtresi yok: veride IP değeri yalnız birkaç üründe var (bir grupta iki farklı değer oluşmuyor).</li><li>Filtre durumu adrese yazılmıyor (filtreli liste bağlantı olarak paylaşılamıyor).</li><li>Katalog fotoğraflarının bir kısmında seri adı filigranı var (örn. &quot;LUCA&quot;), görseller optimize edilmemiş JPG (next/image unoptimized).</li></ul>
 </article>
-<article class="card" data-status="partial" data-loc="ar">
-  <header><h2>Kategori: Magnet <span class="loc">ar</span></h2><span class="tag t-partial">Kısmi (Header/Footer + renk/font)</span></header>
+<article class="card" data-type="cat" data-loc="ar">
+  <header><h2>Kategori: Magnet <span class="loc">ar</span></h2><span class="tag">Yeni tasarım</span></header>
   <a class="url" href="https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/ar/products/magnet" target="_blank" rel="noopener">/ar/products/magnet</a>
-  <div class="shots"><a href="pages/cat-magnet-ar-desktop.webp"><img loading="lazy" src="pages/cat-magnet-ar-desktop.webp" alt="Kategori: Magnet ar masaüstü 1440"></a><a href="pages/cat-magnet-ar-mobile.webp"><img loading="lazy" class="m" src="pages/cat-magnet-ar-mobile.webp" alt="Kategori: Magnet ar mobil 390"></a></div>
-  <ul class="issues"><li>Kart alt metni her üründe aynı (&quot;Premium LED aydınlatma çözümü&quot;); bilgi taşımıyor. Kart düzeni 2. aşamada A2'ye taşınacak.</li></ul>
+  <div class="shots"><a href="pages/cat-magnet-ar-desktop.webp"><img loading="lazy" src="pages/cat-magnet-ar-desktop.webp" alt="Kategori: Magnet ar masaüstü"></a><a href="pages/cat-magnet-ar-mobile.webp"><img loading="lazy" src="pages/cat-magnet-ar-mobile.webp" alt="Kategori: Magnet ar mobil"></a></div>
+  <dl class="metrics"><div><dt>Critique</dt><dd>32/36</dd></div><div><dt>Audit</dt><dd>18/20</dd></div><div><dt>LCP 1440 / 390</dt><dd>272 / 452 ms</dd></div></dl>
+  <ul class="issues"><li>IP filtresi yok: veride IP değeri yalnız birkaç üründe var (bir grupta iki farklı değer oluşmuyor).</li><li>Filtre durumu adrese yazılmıyor (filtreli liste bağlantı olarak paylaşılamıyor).</li><li>Katalog fotoğraflarının bir kısmında seri adı filigranı var (örn. &quot;LUCA&quot;), görseller optimize edilmemiş JPG (next/image unoptimized).</li></ul>
 </article>
-<article class="card" data-status="partial" data-loc="tr">
-  <header><h2>Kategori: Abajur ve Lambader <span class="loc">tr</span></h2><span class="tag t-partial">Kısmi (Header/Footer + renk/font)</span></header>
+<article class="card" data-type="cat" data-loc="tr">
+  <header><h2>Kategori: Abajur ve Lambader <span class="loc">tr</span></h2><span class="tag">Yeni tasarım</span></header>
   <a class="url" href="https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/products/lamp-shade" target="_blank" rel="noopener">/products/lamp-shade</a>
-  <div class="shots"><a href="pages/cat-lamp-shade-tr-desktop.webp"><img loading="lazy" src="pages/cat-lamp-shade-tr-desktop.webp" alt="Kategori: Abajur ve Lambader tr masaüstü 1440"></a><a href="pages/cat-lamp-shade-tr-mobile.webp"><img loading="lazy" class="m" src="pages/cat-lamp-shade-tr-mobile.webp" alt="Kategori: Abajur ve Lambader tr mobil 390"></a></div>
-  <ul class="issues"><li>Kart alt metni her üründe aynı (&quot;Premium LED aydınlatma çözümü&quot;); bilgi taşımıyor. Kart düzeni 2. aşamada A2'ye taşınacak.</li></ul>
+  <div class="shots"><a href="pages/cat-lamp-shade-tr-desktop.webp"><img loading="lazy" src="pages/cat-lamp-shade-tr-desktop.webp" alt="Kategori: Abajur ve Lambader tr masaüstü"></a><a href="pages/cat-lamp-shade-tr-mobile.webp"><img loading="lazy" src="pages/cat-lamp-shade-tr-mobile.webp" alt="Kategori: Abajur ve Lambader tr mobil"></a></div>
+  <dl class="metrics"><div><dt>Critique</dt><dd>32/36</dd></div><div><dt>Audit</dt><dd>18/20</dd></div><div><dt>LCP 1440 / 390</dt><dd>228 / 312 ms</dd></div><div><dt>Yavaş ağ</dt><dd>2580 ms</dd></div></dl>
+  <ul class="issues"><li>IP filtresi yok: veride IP değeri yalnız birkaç üründe var (bir grupta iki farklı değer oluşmuyor).</li><li>Filtre durumu adrese yazılmıyor (filtreli liste bağlantı olarak paylaşılamıyor).</li><li>Katalog fotoğraflarının bir kısmında seri adı filigranı var (örn. &quot;LUCA&quot;), görseller optimize edilmemiş JPG (next/image unoptimized).</li></ul>
 </article>
-<article class="card" data-status="partial" data-loc="en">
-  <header><h2>Kategori: Abajur ve Lambader <span class="loc">en</span></h2><span class="tag t-partial">Kısmi (Header/Footer + renk/font)</span></header>
+<article class="card" data-type="cat" data-loc="en">
+  <header><h2>Kategori: Abajur ve Lambader <span class="loc">en</span></h2><span class="tag">Yeni tasarım</span></header>
   <a class="url" href="https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/en/products/lamp-shade" target="_blank" rel="noopener">/en/products/lamp-shade</a>
-  <div class="shots"><a href="pages/cat-lamp-shade-en-desktop.webp"><img loading="lazy" src="pages/cat-lamp-shade-en-desktop.webp" alt="Kategori: Abajur ve Lambader en masaüstü 1440"></a><a href="pages/cat-lamp-shade-en-mobile.webp"><img loading="lazy" class="m" src="pages/cat-lamp-shade-en-mobile.webp" alt="Kategori: Abajur ve Lambader en mobil 390"></a></div>
-  <ul class="issues"><li>Kart alt metni her üründe aynı (&quot;Premium LED aydınlatma çözümü&quot;); bilgi taşımıyor. Kart düzeni 2. aşamada A2'ye taşınacak.</li></ul>
+  <div class="shots"><a href="pages/cat-lamp-shade-en-desktop.webp"><img loading="lazy" src="pages/cat-lamp-shade-en-desktop.webp" alt="Kategori: Abajur ve Lambader en masaüstü"></a><a href="pages/cat-lamp-shade-en-mobile.webp"><img loading="lazy" src="pages/cat-lamp-shade-en-mobile.webp" alt="Kategori: Abajur ve Lambader en mobil"></a></div>
+  <dl class="metrics"><div><dt>Critique</dt><dd>32/36</dd></div><div><dt>Audit</dt><dd>18/20</dd></div><div><dt>LCP 1440 / 390</dt><dd>228 / 300 ms</dd></div></dl>
+  <ul class="issues"><li>IP filtresi yok: veride IP değeri yalnız birkaç üründe var (bir grupta iki farklı değer oluşmuyor).</li><li>Filtre durumu adrese yazılmıyor (filtreli liste bağlantı olarak paylaşılamıyor).</li><li>Katalog fotoğraflarının bir kısmında seri adı filigranı var (örn. &quot;LUCA&quot;), görseller optimize edilmemiş JPG (next/image unoptimized).</li></ul>
 </article>
-<article class="card" data-status="partial" data-loc="ar">
-  <header><h2>Kategori: Abajur ve Lambader <span class="loc">ar</span></h2><span class="tag t-partial">Kısmi (Header/Footer + renk/font)</span></header>
+<article class="card" data-type="cat" data-loc="ar">
+  <header><h2>Kategori: Abajur ve Lambader <span class="loc">ar</span></h2><span class="tag">Yeni tasarım</span></header>
   <a class="url" href="https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/ar/products/lamp-shade" target="_blank" rel="noopener">/ar/products/lamp-shade</a>
-  <div class="shots"><a href="pages/cat-lamp-shade-ar-desktop.webp"><img loading="lazy" src="pages/cat-lamp-shade-ar-desktop.webp" alt="Kategori: Abajur ve Lambader ar masaüstü 1440"></a><a href="pages/cat-lamp-shade-ar-mobile.webp"><img loading="lazy" class="m" src="pages/cat-lamp-shade-ar-mobile.webp" alt="Kategori: Abajur ve Lambader ar mobil 390"></a></div>
-  <ul class="issues"><li>Kart alt metni her üründe aynı (&quot;Premium LED aydınlatma çözümü&quot;); bilgi taşımıyor. Kart düzeni 2. aşamada A2'ye taşınacak.</li></ul>
+  <div class="shots"><a href="pages/cat-lamp-shade-ar-desktop.webp"><img loading="lazy" src="pages/cat-lamp-shade-ar-desktop.webp" alt="Kategori: Abajur ve Lambader ar masaüstü"></a><a href="pages/cat-lamp-shade-ar-mobile.webp"><img loading="lazy" src="pages/cat-lamp-shade-ar-mobile.webp" alt="Kategori: Abajur ve Lambader ar mobil"></a></div>
+  <dl class="metrics"><div><dt>Critique</dt><dd>32/36</dd></div><div><dt>Audit</dt><dd>18/20</dd></div><div><dt>LCP 1440 / 390</dt><dd>276 / 340 ms</dd></div></dl>
+  <ul class="issues"><li>IP filtresi yok: veride IP değeri yalnız birkaç üründe var (bir grupta iki farklı değer oluşmuyor).</li><li>Filtre durumu adrese yazılmıyor (filtreli liste bağlantı olarak paylaşılamıyor).</li><li>Katalog fotoğraflarının bir kısmında seri adı filigranı var (örn. &quot;LUCA&quot;), görseller optimize edilmemiş JPG (next/image unoptimized).</li></ul>
 </article>
-<article class="card" data-status="partial" data-loc="tr">
-  <header><h2>Kategori: Bronz Koleksiyon <span class="loc">tr</span></h2><span class="tag t-partial">Kısmi (Header/Footer + renk/font)</span></header>
+<article class="card" data-type="cat" data-loc="tr">
+  <header><h2>Kategori: Bronz Koleksiyon <span class="loc">tr</span></h2><span class="tag">Yeni tasarım</span></header>
   <a class="url" href="https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/products/bronze-collection" target="_blank" rel="noopener">/products/bronze-collection</a>
-  <div class="shots"><a href="pages/cat-bronze-collection-tr-desktop.webp"><img loading="lazy" src="pages/cat-bronze-collection-tr-desktop.webp" alt="Kategori: Bronz Koleksiyon tr masaüstü 1440"></a><a href="pages/cat-bronze-collection-tr-mobile.webp"><img loading="lazy" class="m" src="pages/cat-bronze-collection-tr-mobile.webp" alt="Kategori: Bronz Koleksiyon tr mobil 390"></a></div>
-  <ul class="issues"><li>Kart alt metni her üründe aynı (&quot;Premium LED aydınlatma çözümü&quot;); bilgi taşımıyor. Kart düzeni 2. aşamada A2'ye taşınacak.</li></ul>
+  <div class="shots"><a href="pages/cat-bronze-collection-tr-desktop.webp"><img loading="lazy" src="pages/cat-bronze-collection-tr-desktop.webp" alt="Kategori: Bronz Koleksiyon tr masaüstü"></a><a href="pages/cat-bronze-collection-tr-mobile.webp"><img loading="lazy" src="pages/cat-bronze-collection-tr-mobile.webp" alt="Kategori: Bronz Koleksiyon tr mobil"></a></div>
+  <dl class="metrics"><div><dt>Critique</dt><dd>32/36</dd></div><div><dt>Audit</dt><dd>18/20</dd></div><div><dt>LCP 1440 / 390</dt><dd>232 / 644 ms</dd></div><div><dt>Yavaş ağ</dt><dd>4516 ms</dd></div></dl>
+  <ul class="issues"><li>IP filtresi yok: veride IP değeri yalnız birkaç üründe var (bir grupta iki farklı değer oluşmuyor).</li><li>Filtre durumu adrese yazılmıyor (filtreli liste bağlantı olarak paylaşılamıyor).</li><li>Katalog fotoğraflarının bir kısmında seri adı filigranı var (örn. &quot;LUCA&quot;), görseller optimize edilmemiş JPG (next/image unoptimized).</li></ul>
 </article>
-<article class="card" data-status="partial" data-loc="en">
-  <header><h2>Kategori: Bronz Koleksiyon <span class="loc">en</span></h2><span class="tag t-partial">Kısmi (Header/Footer + renk/font)</span></header>
+<article class="card" data-type="cat" data-loc="en">
+  <header><h2>Kategori: Bronz Koleksiyon <span class="loc">en</span></h2><span class="tag">Yeni tasarım</span></header>
   <a class="url" href="https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/en/products/bronze-collection" target="_blank" rel="noopener">/en/products/bronze-collection</a>
-  <div class="shots"><a href="pages/cat-bronze-collection-en-desktop.webp"><img loading="lazy" src="pages/cat-bronze-collection-en-desktop.webp" alt="Kategori: Bronz Koleksiyon en masaüstü 1440"></a><a href="pages/cat-bronze-collection-en-mobile.webp"><img loading="lazy" class="m" src="pages/cat-bronze-collection-en-mobile.webp" alt="Kategori: Bronz Koleksiyon en mobil 390"></a></div>
-  <ul class="issues"><li>Kart alt metni her üründe aynı (&quot;Premium LED aydınlatma çözümü&quot;); bilgi taşımıyor. Kart düzeni 2. aşamada A2'ye taşınacak.</li></ul>
+  <div class="shots"><a href="pages/cat-bronze-collection-en-desktop.webp"><img loading="lazy" src="pages/cat-bronze-collection-en-desktop.webp" alt="Kategori: Bronz Koleksiyon en masaüstü"></a><a href="pages/cat-bronze-collection-en-mobile.webp"><img loading="lazy" src="pages/cat-bronze-collection-en-mobile.webp" alt="Kategori: Bronz Koleksiyon en mobil"></a></div>
+  <dl class="metrics"><div><dt>Critique</dt><dd>32/36</dd></div><div><dt>Audit</dt><dd>18/20</dd></div><div><dt>LCP 1440 / 390</dt><dd>224 / 644 ms</dd></div></dl>
+  <ul class="issues"><li>IP filtresi yok: veride IP değeri yalnız birkaç üründe var (bir grupta iki farklı değer oluşmuyor).</li><li>Filtre durumu adrese yazılmıyor (filtreli liste bağlantı olarak paylaşılamıyor).</li><li>Katalog fotoğraflarının bir kısmında seri adı filigranı var (örn. &quot;LUCA&quot;), görseller optimize edilmemiş JPG (next/image unoptimized).</li></ul>
 </article>
-<article class="card" data-status="partial" data-loc="ar">
-  <header><h2>Kategori: Bronz Koleksiyon <span class="loc">ar</span></h2><span class="tag t-partial">Kısmi (Header/Footer + renk/font)</span></header>
+<article class="card" data-type="cat" data-loc="ar">
+  <header><h2>Kategori: Bronz Koleksiyon <span class="loc">ar</span></h2><span class="tag">Yeni tasarım</span></header>
   <a class="url" href="https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/ar/products/bronze-collection" target="_blank" rel="noopener">/ar/products/bronze-collection</a>
-  <div class="shots"><a href="pages/cat-bronze-collection-ar-desktop.webp"><img loading="lazy" src="pages/cat-bronze-collection-ar-desktop.webp" alt="Kategori: Bronz Koleksiyon ar masaüstü 1440"></a><a href="pages/cat-bronze-collection-ar-mobile.webp"><img loading="lazy" class="m" src="pages/cat-bronze-collection-ar-mobile.webp" alt="Kategori: Bronz Koleksiyon ar mobil 390"></a></div>
-  <ul class="issues"><li>Kart alt metni her üründe aynı (&quot;Premium LED aydınlatma çözümü&quot;); bilgi taşımıyor. Kart düzeni 2. aşamada A2'ye taşınacak.</li></ul>
+  <div class="shots"><a href="pages/cat-bronze-collection-ar-desktop.webp"><img loading="lazy" src="pages/cat-bronze-collection-ar-desktop.webp" alt="Kategori: Bronz Koleksiyon ar masaüstü"></a><a href="pages/cat-bronze-collection-ar-mobile.webp"><img loading="lazy" src="pages/cat-bronze-collection-ar-mobile.webp" alt="Kategori: Bronz Koleksiyon ar mobil"></a></div>
+  <dl class="metrics"><div><dt>Critique</dt><dd>32/36</dd></div><div><dt>Audit</dt><dd>18/20</dd></div><div><dt>LCP 1440 / 390</dt><dd>280 / 728 ms</dd></div></dl>
+  <ul class="issues"><li>IP filtresi yok: veride IP değeri yalnız birkaç üründe var (bir grupta iki farklı değer oluşmuyor).</li><li>Filtre durumu adrese yazılmıyor (filtreli liste bağlantı olarak paylaşılamıyor).</li><li>Katalog fotoğraflarının bir kısmında seri adı filigranı var (örn. &quot;LUCA&quot;), görseller optimize edilmemiş JPG (next/image unoptimized).</li></ul>
 </article>
-<article class="card" data-status="partial" data-loc="tr">
-  <header><h2>Kategori: Endüstriyel Aydınlatma <span class="loc">tr</span></h2><span class="tag t-partial">Kısmi (Header/Footer + renk/font)</span></header>
+<article class="card" data-type="cat" data-loc="tr">
+  <header><h2>Kategori: Endüstriyel Aydınlatma <span class="loc">tr</span></h2><span class="tag">Yeni tasarım</span></header>
   <a class="url" href="https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/products/industrial-lighting" target="_blank" rel="noopener">/products/industrial-lighting</a>
-  <div class="shots"><a href="pages/cat-industrial-lighting-tr-desktop.webp"><img loading="lazy" src="pages/cat-industrial-lighting-tr-desktop.webp" alt="Kategori: Endüstriyel Aydınlatma tr masaüstü 1440"></a><a href="pages/cat-industrial-lighting-tr-mobile.webp"><img loading="lazy" class="m" src="pages/cat-industrial-lighting-tr-mobile.webp" alt="Kategori: Endüstriyel Aydınlatma tr mobil 390"></a></div>
-  <ul class="issues"><li>Kart alt metni her üründe aynı (&quot;Premium LED aydınlatma çözümü&quot;); bilgi taşımıyor. Kart düzeni 2. aşamada A2'ye taşınacak.</li></ul>
+  <div class="shots"><a href="pages/cat-industrial-lighting-tr-desktop.webp"><img loading="lazy" src="pages/cat-industrial-lighting-tr-desktop.webp" alt="Kategori: Endüstriyel Aydınlatma tr masaüstü"></a><a href="pages/cat-industrial-lighting-tr-mobile.webp"><img loading="lazy" src="pages/cat-industrial-lighting-tr-mobile.webp" alt="Kategori: Endüstriyel Aydınlatma tr mobil"></a></div>
+  <dl class="metrics"><div><dt>Critique</dt><dd>32/36</dd></div><div><dt>Audit</dt><dd>18/20</dd></div><div><dt>LCP 1440 / 390</dt><dd>232 / 392 ms</dd></div><div><dt>Yavaş ağ</dt><dd>2968 ms</dd></div></dl>
+  <ul class="issues"><li>IP filtresi yok: veride IP değeri yalnız birkaç üründe var (bir grupta iki farklı değer oluşmuyor).</li><li>Filtre durumu adrese yazılmıyor (filtreli liste bağlantı olarak paylaşılamıyor).</li><li>Katalog fotoğraflarının bir kısmında seri adı filigranı var (örn. &quot;LUCA&quot;), görseller optimize edilmemiş JPG (next/image unoptimized).</li></ul>
 </article>
-<article class="card" data-status="partial" data-loc="en">
-  <header><h2>Kategori: Endüstriyel Aydınlatma <span class="loc">en</span></h2><span class="tag t-partial">Kısmi (Header/Footer + renk/font)</span></header>
+<article class="card" data-type="cat" data-loc="en">
+  <header><h2>Kategori: Endüstriyel Aydınlatma <span class="loc">en</span></h2><span class="tag">Yeni tasarım</span></header>
   <a class="url" href="https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/en/products/industrial-lighting" target="_blank" rel="noopener">/en/products/industrial-lighting</a>
-  <div class="shots"><a href="pages/cat-industrial-lighting-en-desktop.webp"><img loading="lazy" src="pages/cat-industrial-lighting-en-desktop.webp" alt="Kategori: Endüstriyel Aydınlatma en masaüstü 1440"></a><a href="pages/cat-industrial-lighting-en-mobile.webp"><img loading="lazy" class="m" src="pages/cat-industrial-lighting-en-mobile.webp" alt="Kategori: Endüstriyel Aydınlatma en mobil 390"></a></div>
-  <ul class="issues"><li>Kart alt metni her üründe aynı (&quot;Premium LED aydınlatma çözümü&quot;); bilgi taşımıyor. Kart düzeni 2. aşamada A2'ye taşınacak.</li></ul>
+  <div class="shots"><a href="pages/cat-industrial-lighting-en-desktop.webp"><img loading="lazy" src="pages/cat-industrial-lighting-en-desktop.webp" alt="Kategori: Endüstriyel Aydınlatma en masaüstü"></a><a href="pages/cat-industrial-lighting-en-mobile.webp"><img loading="lazy" src="pages/cat-industrial-lighting-en-mobile.webp" alt="Kategori: Endüstriyel Aydınlatma en mobil"></a></div>
+  <dl class="metrics"><div><dt>Critique</dt><dd>32/36</dd></div><div><dt>Audit</dt><dd>18/20</dd></div><div><dt>LCP 1440 / 390</dt><dd>248 / 364 ms</dd></div></dl>
+  <ul class="issues"><li>IP filtresi yok: veride IP değeri yalnız birkaç üründe var (bir grupta iki farklı değer oluşmuyor).</li><li>Filtre durumu adrese yazılmıyor (filtreli liste bağlantı olarak paylaşılamıyor).</li><li>Katalog fotoğraflarının bir kısmında seri adı filigranı var (örn. &quot;LUCA&quot;), görseller optimize edilmemiş JPG (next/image unoptimized).</li></ul>
 </article>
-<article class="card" data-status="partial" data-loc="ar">
-  <header><h2>Kategori: Endüstriyel Aydınlatma <span class="loc">ar</span></h2><span class="tag t-partial">Kısmi (Header/Footer + renk/font)</span></header>
+<article class="card" data-type="cat" data-loc="ar">
+  <header><h2>Kategori: Endüstriyel Aydınlatma <span class="loc">ar</span></h2><span class="tag">Yeni tasarım</span></header>
   <a class="url" href="https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/ar/products/industrial-lighting" target="_blank" rel="noopener">/ar/products/industrial-lighting</a>
-  <div class="shots"><a href="pages/cat-industrial-lighting-ar-desktop.webp"><img loading="lazy" src="pages/cat-industrial-lighting-ar-desktop.webp" alt="Kategori: Endüstriyel Aydınlatma ar masaüstü 1440"></a><a href="pages/cat-industrial-lighting-ar-mobile.webp"><img loading="lazy" class="m" src="pages/cat-industrial-lighting-ar-mobile.webp" alt="Kategori: Endüstriyel Aydınlatma ar mobil 390"></a></div>
-  <ul class="issues"><li>Kart alt metni her üründe aynı (&quot;Premium LED aydınlatma çözümü&quot;); bilgi taşımıyor. Kart düzeni 2. aşamada A2'ye taşınacak.</li></ul>
+  <div class="shots"><a href="pages/cat-industrial-lighting-ar-desktop.webp"><img loading="lazy" src="pages/cat-industrial-lighting-ar-desktop.webp" alt="Kategori: Endüstriyel Aydınlatma ar masaüstü"></a><a href="pages/cat-industrial-lighting-ar-mobile.webp"><img loading="lazy" src="pages/cat-industrial-lighting-ar-mobile.webp" alt="Kategori: Endüstriyel Aydınlatma ar mobil"></a></div>
+  <dl class="metrics"><div><dt>Critique</dt><dd>32/36</dd></div><div><dt>Audit</dt><dd>18/20</dd></div><div><dt>LCP 1440 / 390</dt><dd>288 / 400 ms</dd></div></dl>
+  <ul class="issues"><li>IP filtresi yok: veride IP değeri yalnız birkaç üründe var (bir grupta iki farklı değer oluşmuyor).</li><li>Filtre durumu adrese yazılmıyor (filtreli liste bağlantı olarak paylaşılamıyor).</li><li>Katalog fotoğraflarının bir kısmında seri adı filigranı var (örn. &quot;LUCA&quot;), görseller optimize edilmemiş JPG (next/image unoptimized).</li></ul>
 </article>
-<article class="card" data-status="partial" data-loc="tr">
-  <header><h2>Kategori: Acil Aydınlatma <span class="loc">tr</span></h2><span class="tag t-partial">Kısmi (Header/Footer + renk/font)</span></header>
+<article class="card" data-type="cat" data-loc="tr">
+  <header><h2>Kategori: Acil Aydınlatma <span class="loc">tr</span></h2><span class="tag">Yeni tasarım</span></header>
   <a class="url" href="https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/products/emergency-lighting" target="_blank" rel="noopener">/products/emergency-lighting</a>
-  <div class="shots"><a href="pages/cat-emergency-lighting-tr-desktop.webp"><img loading="lazy" src="pages/cat-emergency-lighting-tr-desktop.webp" alt="Kategori: Acil Aydınlatma tr masaüstü 1440"></a><a href="pages/cat-emergency-lighting-tr-mobile.webp"><img loading="lazy" class="m" src="pages/cat-emergency-lighting-tr-mobile.webp" alt="Kategori: Acil Aydınlatma tr mobil 390"></a></div>
-  <ul class="issues"><li>Kart alt metni her üründe aynı (&quot;Premium LED aydınlatma çözümü&quot;); bilgi taşımıyor. Kart düzeni 2. aşamada A2'ye taşınacak.</li></ul>
+  <div class="shots"><a href="pages/cat-emergency-lighting-tr-desktop.webp"><img loading="lazy" src="pages/cat-emergency-lighting-tr-desktop.webp" alt="Kategori: Acil Aydınlatma tr masaüstü"></a><a href="pages/cat-emergency-lighting-tr-mobile.webp"><img loading="lazy" src="pages/cat-emergency-lighting-tr-mobile.webp" alt="Kategori: Acil Aydınlatma tr mobil"></a></div>
+  <dl class="metrics"><div><dt>Critique</dt><dd>32/36</dd></div><div><dt>Audit</dt><dd>18/20</dd></div><div><dt>LCP 1440 / 390</dt><dd>244 / 224 ms</dd></div><div><dt>Yavaş ağ</dt><dd>1512 ms</dd></div></dl>
+  <ul class="issues"><li>IP filtresi yok: veride IP değeri yalnız birkaç üründe var (bir grupta iki farklı değer oluşmuyor).</li><li>Filtre durumu adrese yazılmıyor (filtreli liste bağlantı olarak paylaşılamıyor).</li><li>Katalog fotoğraflarının bir kısmında seri adı filigranı var (örn. &quot;LUCA&quot;), görseller optimize edilmemiş JPG (next/image unoptimized).</li></ul>
 </article>
-<article class="card" data-status="partial" data-loc="en">
-  <header><h2>Kategori: Acil Aydınlatma <span class="loc">en</span></h2><span class="tag t-partial">Kısmi (Header/Footer + renk/font)</span></header>
+<article class="card" data-type="cat" data-loc="en">
+  <header><h2>Kategori: Acil Aydınlatma <span class="loc">en</span></h2><span class="tag">Yeni tasarım</span></header>
   <a class="url" href="https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/en/products/emergency-lighting" target="_blank" rel="noopener">/en/products/emergency-lighting</a>
-  <div class="shots"><a href="pages/cat-emergency-lighting-en-desktop.webp"><img loading="lazy" src="pages/cat-emergency-lighting-en-desktop.webp" alt="Kategori: Acil Aydınlatma en masaüstü 1440"></a><a href="pages/cat-emergency-lighting-en-mobile.webp"><img loading="lazy" class="m" src="pages/cat-emergency-lighting-en-mobile.webp" alt="Kategori: Acil Aydınlatma en mobil 390"></a></div>
-  <ul class="issues"><li>Kart alt metni her üründe aynı (&quot;Premium LED aydınlatma çözümü&quot;); bilgi taşımıyor. Kart düzeni 2. aşamada A2'ye taşınacak.</li></ul>
+  <div class="shots"><a href="pages/cat-emergency-lighting-en-desktop.webp"><img loading="lazy" src="pages/cat-emergency-lighting-en-desktop.webp" alt="Kategori: Acil Aydınlatma en masaüstü"></a><a href="pages/cat-emergency-lighting-en-mobile.webp"><img loading="lazy" src="pages/cat-emergency-lighting-en-mobile.webp" alt="Kategori: Acil Aydınlatma en mobil"></a></div>
+  <dl class="metrics"><div><dt>Critique</dt><dd>32/36</dd></div><div><dt>Audit</dt><dd>18/20</dd></div><div><dt>LCP 1440 / 390</dt><dd>232 / 452 ms</dd></div></dl>
+  <ul class="issues"><li>IP filtresi yok: veride IP değeri yalnız birkaç üründe var (bir grupta iki farklı değer oluşmuyor).</li><li>Filtre durumu adrese yazılmıyor (filtreli liste bağlantı olarak paylaşılamıyor).</li><li>Katalog fotoğraflarının bir kısmında seri adı filigranı var (örn. &quot;LUCA&quot;), görseller optimize edilmemiş JPG (next/image unoptimized).</li></ul>
 </article>
-<article class="card" data-status="partial" data-loc="ar">
-  <header><h2>Kategori: Acil Aydınlatma <span class="loc">ar</span></h2><span class="tag t-partial">Kısmi (Header/Footer + renk/font)</span></header>
+<article class="card" data-type="cat" data-loc="ar">
+  <header><h2>Kategori: Acil Aydınlatma <span class="loc">ar</span></h2><span class="tag">Yeni tasarım</span></header>
   <a class="url" href="https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/ar/products/emergency-lighting" target="_blank" rel="noopener">/ar/products/emergency-lighting</a>
-  <div class="shots"><a href="pages/cat-emergency-lighting-ar-desktop.webp"><img loading="lazy" src="pages/cat-emergency-lighting-ar-desktop.webp" alt="Kategori: Acil Aydınlatma ar masaüstü 1440"></a><a href="pages/cat-emergency-lighting-ar-mobile.webp"><img loading="lazy" class="m" src="pages/cat-emergency-lighting-ar-mobile.webp" alt="Kategori: Acil Aydınlatma ar mobil 390"></a></div>
-  <ul class="issues"><li>Kart alt metni her üründe aynı (&quot;Premium LED aydınlatma çözümü&quot;); bilgi taşımıyor. Kart düzeni 2. aşamada A2'ye taşınacak.</li></ul>
+  <div class="shots"><a href="pages/cat-emergency-lighting-ar-desktop.webp"><img loading="lazy" src="pages/cat-emergency-lighting-ar-desktop.webp" alt="Kategori: Acil Aydınlatma ar masaüstü"></a><a href="pages/cat-emergency-lighting-ar-mobile.webp"><img loading="lazy" src="pages/cat-emergency-lighting-ar-mobile.webp" alt="Kategori: Acil Aydınlatma ar mobil"></a></div>
+  <dl class="metrics"><div><dt>Critique</dt><dd>32/36</dd></div><div><dt>Audit</dt><dd>18/20</dd></div><div><dt>LCP 1440 / 390</dt><dd>280 / 444 ms</dd></div></dl>
+  <ul class="issues"><li>IP filtresi yok: veride IP değeri yalnız birkaç üründe var (bir grupta iki farklı değer oluşmuyor).</li><li>Filtre durumu adrese yazılmıyor (filtreli liste bağlantı olarak paylaşılamıyor).</li><li>Katalog fotoğraflarının bir kısmında seri adı filigranı var (örn. &quot;LUCA&quot;), görseller optimize edilmemiş JPG (next/image unoptimized).</li></ul>
 </article>
-<article class="card" data-status="partial" data-loc="tr">
-  <header><h2>Ürün: LUCA MR 1001 <span class="loc">tr</span></h2><span class="tag t-partial">Kısmi (Header/Footer + renk/font)</span></header>
+<article class="card" data-type="product" data-loc="tr">
+  <header><h2>Ürün: MR 1001 <span class="loc">tr</span></h2><span class="tag">Yeni tasarım</span></header>
   <a class="url" href="https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/products/ray-spot/mr-1001" target="_blank" rel="noopener">/products/ray-spot/mr-1001</a>
-  <div class="shots"><a href="pages/product-mr-1001-tr-desktop.webp"><img loading="lazy" src="pages/product-mr-1001-tr-desktop.webp" alt="Ürün: LUCA MR 1001 tr masaüstü 1440"></a><a href="pages/product-mr-1001-tr-mobile.webp"><img loading="lazy" class="m" src="pages/product-mr-1001-tr-mobile.webp" alt="Ürün: LUCA MR 1001 tr mobil 390"></a></div>
-  <p class="ok">Otomatik kontroller temiz</p>
+  <div class="shots"><a href="pages/product-mr-1001-tr-desktop.webp"><img loading="lazy" src="pages/product-mr-1001-tr-desktop.webp" alt="Ürün: MR 1001 tr masaüstü"></a><a href="pages/product-mr-1001-tr-mobile.webp"><img loading="lazy" src="pages/product-mr-1001-tr-mobile.webp" alt="Ürün: MR 1001 tr mobil"></a></div>
+  <dl class="metrics"><div><dt>Critique</dt><dd>28/32</dd></div><div><dt>Audit</dt><dd>17/20</dd></div><div><dt>LCP 1440 / 390</dt><dd>496 / 472 ms</dd></div><div><dt>Yavaş ağ</dt><dd>3428 ms</dd></div></dl>
+  <ul class="issues"><li>EN/AR: sözlükle yarı çevrilmiş metinler gösterilmiyor; 603 ürünün 344'ünde alt başlık, 413'ünde açıklama ve 1571 özellik satırının 273 (EN) / 343 (AR) kadarı bu yüzden eksik. Çeviri içeriği gerekiyor.</li><li>Katalog fotoğrafları optimize edilmemiş JPG; bazılarında seri adı filigranı var.</li></ul>
 </article>
-<article class="card" data-status="partial" data-loc="en">
-  <header><h2>Ürün: LUCA MR 1001 <span class="loc">en</span></h2><span class="tag t-partial">Kısmi (Header/Footer + renk/font)</span></header>
+<article class="card" data-type="product" data-loc="en">
+  <header><h2>Ürün: MR 1001 <span class="loc">en</span></h2><span class="tag">Yeni tasarım</span></header>
   <a class="url" href="https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/en/products/ray-spot/mr-1001" target="_blank" rel="noopener">/en/products/ray-spot/mr-1001</a>
-  <div class="shots"><a href="pages/product-mr-1001-en-desktop.webp"><img loading="lazy" src="pages/product-mr-1001-en-desktop.webp" alt="Ürün: LUCA MR 1001 en masaüstü 1440"></a><a href="pages/product-mr-1001-en-mobile.webp"><img loading="lazy" class="m" src="pages/product-mr-1001-en-mobile.webp" alt="Ürün: LUCA MR 1001 en mobil 390"></a></div>
-  <p class="ok">Otomatik kontroller temiz</p>
+  <div class="shots"><a href="pages/product-mr-1001-en-desktop.webp"><img loading="lazy" src="pages/product-mr-1001-en-desktop.webp" alt="Ürün: MR 1001 en masaüstü"></a><a href="pages/product-mr-1001-en-mobile.webp"><img loading="lazy" src="pages/product-mr-1001-en-mobile.webp" alt="Ürün: MR 1001 en mobil"></a></div>
+  <dl class="metrics"><div><dt>Critique</dt><dd>28/32</dd></div><div><dt>Audit</dt><dd>17/20</dd></div><div><dt>LCP 1440 / 390</dt><dd>460 / 460 ms</dd></div></dl>
+  <ul class="issues"><li>EN/AR: sözlükle yarı çevrilmiş metinler gösterilmiyor; 603 ürünün 344'ünde alt başlık, 413'ünde açıklama ve 1571 özellik satırının 273 (EN) / 343 (AR) kadarı bu yüzden eksik. Çeviri içeriği gerekiyor.</li><li>Katalog fotoğrafları optimize edilmemiş JPG; bazılarında seri adı filigranı var.</li></ul>
 </article>
-<article class="card" data-status="partial" data-loc="ar">
-  <header><h2>Ürün: LUCA MR 1001 <span class="loc">ar</span></h2><span class="tag t-partial">Kısmi (Header/Footer + renk/font)</span></header>
+<article class="card" data-type="product" data-loc="ar">
+  <header><h2>Ürün: MR 1001 <span class="loc">ar</span></h2><span class="tag">Yeni tasarım</span></header>
   <a class="url" href="https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/ar/products/ray-spot/mr-1001" target="_blank" rel="noopener">/ar/products/ray-spot/mr-1001</a>
-  <div class="shots"><a href="pages/product-mr-1001-ar-desktop.webp"><img loading="lazy" src="pages/product-mr-1001-ar-desktop.webp" alt="Ürün: LUCA MR 1001 ar masaüstü 1440"></a><a href="pages/product-mr-1001-ar-mobile.webp"><img loading="lazy" class="m" src="pages/product-mr-1001-ar-mobile.webp" alt="Ürün: LUCA MR 1001 ar mobil 390"></a></div>
-  <p class="ok">Otomatik kontroller temiz</p>
+  <div class="shots"><a href="pages/product-mr-1001-ar-desktop.webp"><img loading="lazy" src="pages/product-mr-1001-ar-desktop.webp" alt="Ürün: MR 1001 ar masaüstü"></a><a href="pages/product-mr-1001-ar-mobile.webp"><img loading="lazy" src="pages/product-mr-1001-ar-mobile.webp" alt="Ürün: MR 1001 ar mobil"></a></div>
+  <dl class="metrics"><div><dt>Critique</dt><dd>28/32</dd></div><div><dt>Audit</dt><dd>17/20</dd></div><div><dt>LCP 1440 / 390</dt><dd>528 / 524 ms</dd></div></dl>
+  <ul class="issues"><li>EN/AR: sözlükle yarı çevrilmiş metinler gösterilmiyor; 603 ürünün 344'ünde alt başlık, 413'ünde açıklama ve 1571 özellik satırının 273 (EN) / 343 (AR) kadarı bu yüzden eksik. Çeviri içeriği gerekiyor.</li><li>Katalog fotoğrafları optimize edilmemiş JPG; bazılarında seri adı filigranı var.</li></ul>
 </article>
-<article class="card" data-status="partial" data-loc="tr">
-  <header><h2>Ürün: MS 181 <span class="loc">tr</span></h2><span class="tag t-partial">Kısmi (Header/Footer + renk/font)</span></header>
+<article class="card" data-type="product" data-loc="tr">
+  <header><h2>Ürün: MS 181 <span class="loc">tr</span></h2><span class="tag">Yeni tasarım</span></header>
   <a class="url" href="https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/products/pendant/ms-181" target="_blank" rel="noopener">/products/pendant/ms-181</a>
-  <div class="shots"><a href="pages/product-ms-181-tr-desktop.webp"><img loading="lazy" src="pages/product-ms-181-tr-desktop.webp" alt="Ürün: MS 181 tr masaüstü 1440"></a><a href="pages/product-ms-181-tr-mobile.webp"><img loading="lazy" class="m" src="pages/product-ms-181-tr-mobile.webp" alt="Ürün: MS 181 tr mobil 390"></a></div>
-  <p class="ok">Otomatik kontroller temiz</p>
+  <div class="shots"><a href="pages/product-ms-181-tr-desktop.webp"><img loading="lazy" src="pages/product-ms-181-tr-desktop.webp" alt="Ürün: MS 181 tr masaüstü"></a><a href="pages/product-ms-181-tr-mobile.webp"><img loading="lazy" src="pages/product-ms-181-tr-mobile.webp" alt="Ürün: MS 181 tr mobil"></a></div>
+  <dl class="metrics"><div><dt>Critique</dt><dd>28/32</dd></div><div><dt>Audit</dt><dd>17/20</dd></div><div><dt>LCP 1440 / 390</dt><dd>540 / 536 ms</dd></div><div><dt>Yavaş ağ</dt><dd>3536 ms</dd></div></dl>
+  <ul class="issues"><li>EN/AR: sözlükle yarı çevrilmiş metinler gösterilmiyor; 603 ürünün 344'ünde alt başlık, 413'ünde açıklama ve 1571 özellik satırının 273 (EN) / 343 (AR) kadarı bu yüzden eksik. Çeviri içeriği gerekiyor.</li><li>Katalog fotoğrafları optimize edilmemiş JPG; bazılarında seri adı filigranı var.</li></ul>
 </article>
-<article class="card" data-status="partial" data-loc="en">
-  <header><h2>Ürün: MS 181 <span class="loc">en</span></h2><span class="tag t-partial">Kısmi (Header/Footer + renk/font)</span></header>
+<article class="card" data-type="product" data-loc="en">
+  <header><h2>Ürün: MS 181 <span class="loc">en</span></h2><span class="tag">Yeni tasarım</span></header>
   <a class="url" href="https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/en/products/pendant/ms-181" target="_blank" rel="noopener">/en/products/pendant/ms-181</a>
-  <div class="shots"><a href="pages/product-ms-181-en-desktop.webp"><img loading="lazy" src="pages/product-ms-181-en-desktop.webp" alt="Ürün: MS 181 en masaüstü 1440"></a><a href="pages/product-ms-181-en-mobile.webp"><img loading="lazy" class="m" src="pages/product-ms-181-en-mobile.webp" alt="Ürün: MS 181 en mobil 390"></a></div>
-  <p class="ok">Otomatik kontroller temiz</p>
+  <div class="shots"><a href="pages/product-ms-181-en-desktop.webp"><img loading="lazy" src="pages/product-ms-181-en-desktop.webp" alt="Ürün: MS 181 en masaüstü"></a><a href="pages/product-ms-181-en-mobile.webp"><img loading="lazy" src="pages/product-ms-181-en-mobile.webp" alt="Ürün: MS 181 en mobil"></a></div>
+  <dl class="metrics"><div><dt>Critique</dt><dd>28/32</dd></div><div><dt>Audit</dt><dd>17/20</dd></div><div><dt>LCP 1440 / 390</dt><dd>536 / 536 ms</dd></div></dl>
+  <ul class="issues"><li>EN/AR: sözlükle yarı çevrilmiş metinler gösterilmiyor; 603 ürünün 344'ünde alt başlık, 413'ünde açıklama ve 1571 özellik satırının 273 (EN) / 343 (AR) kadarı bu yüzden eksik. Çeviri içeriği gerekiyor.</li><li>Katalog fotoğrafları optimize edilmemiş JPG; bazılarında seri adı filigranı var.</li></ul>
 </article>
-<article class="card" data-status="partial" data-loc="ar">
-  <header><h2>Ürün: MS 181 <span class="loc">ar</span></h2><span class="tag t-partial">Kısmi (Header/Footer + renk/font)</span></header>
+<article class="card" data-type="product" data-loc="ar">
+  <header><h2>Ürün: MS 181 <span class="loc">ar</span></h2><span class="tag">Yeni tasarım</span></header>
   <a class="url" href="https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/ar/products/pendant/ms-181" target="_blank" rel="noopener">/ar/products/pendant/ms-181</a>
-  <div class="shots"><a href="pages/product-ms-181-ar-desktop.webp"><img loading="lazy" src="pages/product-ms-181-ar-desktop.webp" alt="Ürün: MS 181 ar masaüstü 1440"></a><a href="pages/product-ms-181-ar-mobile.webp"><img loading="lazy" class="m" src="pages/product-ms-181-ar-mobile.webp" alt="Ürün: MS 181 ar mobil 390"></a></div>
-  <p class="ok">Otomatik kontroller temiz</p>
+  <div class="shots"><a href="pages/product-ms-181-ar-desktop.webp"><img loading="lazy" src="pages/product-ms-181-ar-desktop.webp" alt="Ürün: MS 181 ar masaüstü"></a><a href="pages/product-ms-181-ar-mobile.webp"><img loading="lazy" src="pages/product-ms-181-ar-mobile.webp" alt="Ürün: MS 181 ar mobil"></a></div>
+  <dl class="metrics"><div><dt>Critique</dt><dd>28/32</dd></div><div><dt>Audit</dt><dd>17/20</dd></div><div><dt>LCP 1440 / 390</dt><dd>624 / 600 ms</dd></div></dl>
+  <ul class="issues"><li>EN/AR: sözlükle yarı çevrilmiş metinler gösterilmiyor; 603 ürünün 344'ünde alt başlık, 413'ünde açıklama ve 1571 özellik satırının 273 (EN) / 343 (AR) kadarı bu yüzden eksik. Çeviri içeriği gerekiyor.</li><li>Katalog fotoğrafları optimize edilmemiş JPG; bazılarında seri adı filigranı var.</li></ul>
 </article>
-<article class="card" data-status="partial" data-loc="tr">
-  <header><h2>Ürün: JIWA MO 132 <span class="loc">tr</span></h2><span class="tag t-partial">Kısmi (Header/Footer + renk/font)</span></header>
+<article class="card" data-type="product" data-loc="tr">
+  <header><h2>Ürün: MO 132 <span class="loc">tr</span></h2><span class="tag">Yeni tasarım</span></header>
   <a class="url" href="https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/products/outdoor/mo-132" target="_blank" rel="noopener">/products/outdoor/mo-132</a>
-  <div class="shots"><a href="pages/product-mo-132-tr-desktop.webp"><img loading="lazy" src="pages/product-mo-132-tr-desktop.webp" alt="Ürün: JIWA MO 132 tr masaüstü 1440"></a><a href="pages/product-mo-132-tr-mobile.webp"><img loading="lazy" class="m" src="pages/product-mo-132-tr-mobile.webp" alt="Ürün: JIWA MO 132 tr mobil 390"></a></div>
-  <ul class="issues"><li>AR'de ürün açıklaması Türkçe ve Arapça karışık, ayrıca &quot;MO 110&quot; geçiyor (ürün verisi hatası, tasarımdan bağımsız).</li></ul>
+  <div class="shots"><a href="pages/product-mo-132-tr-desktop.webp"><img loading="lazy" src="pages/product-mo-132-tr-desktop.webp" alt="Ürün: MO 132 tr masaüstü"></a><a href="pages/product-mo-132-tr-mobile.webp"><img loading="lazy" src="pages/product-mo-132-tr-mobile.webp" alt="Ürün: MO 132 tr mobil"></a></div>
+  <dl class="metrics"><div><dt>Critique</dt><dd>28/32</dd></div><div><dt>Audit</dt><dd>17/20</dd></div><div><dt>LCP 1440 / 390</dt><dd>344 / 348 ms</dd></div><div><dt>Yavaş ağ</dt><dd>2368 ms</dd></div></dl>
+  <ul class="issues"><li>EN/AR: sözlükle yarı çevrilmiş metinler gösterilmiyor; 603 ürünün 344'ünde alt başlık, 413'ünde açıklama ve 1571 özellik satırının 273 (EN) / 343 (AR) kadarı bu yüzden eksik. Çeviri içeriği gerekiyor.</li><li>Katalog fotoğrafları optimize edilmemiş JPG; bazılarında seri adı filigranı var.</li></ul>
 </article>
-<article class="card" data-status="partial" data-loc="en">
-  <header><h2>Ürün: JIWA MO 132 <span class="loc">en</span></h2><span class="tag t-partial">Kısmi (Header/Footer + renk/font)</span></header>
+<article class="card" data-type="product" data-loc="en">
+  <header><h2>Ürün: MO 132 <span class="loc">en</span></h2><span class="tag">Yeni tasarım</span></header>
   <a class="url" href="https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/en/products/outdoor/mo-132" target="_blank" rel="noopener">/en/products/outdoor/mo-132</a>
-  <div class="shots"><a href="pages/product-mo-132-en-desktop.webp"><img loading="lazy" src="pages/product-mo-132-en-desktop.webp" alt="Ürün: JIWA MO 132 en masaüstü 1440"></a><a href="pages/product-mo-132-en-mobile.webp"><img loading="lazy" class="m" src="pages/product-mo-132-en-mobile.webp" alt="Ürün: JIWA MO 132 en mobil 390"></a></div>
-  <ul class="issues"><li>AR'de ürün açıklaması Türkçe ve Arapça karışık, ayrıca &quot;MO 110&quot; geçiyor (ürün verisi hatası, tasarımdan bağımsız).</li></ul>
+  <div class="shots"><a href="pages/product-mo-132-en-desktop.webp"><img loading="lazy" src="pages/product-mo-132-en-desktop.webp" alt="Ürün: MO 132 en masaüstü"></a><a href="pages/product-mo-132-en-mobile.webp"><img loading="lazy" src="pages/product-mo-132-en-mobile.webp" alt="Ürün: MO 132 en mobil"></a></div>
+  <dl class="metrics"><div><dt>Critique</dt><dd>28/32</dd></div><div><dt>Audit</dt><dd>17/20</dd></div><div><dt>LCP 1440 / 390</dt><dd>352 / 352 ms</dd></div></dl>
+  <ul class="issues"><li>EN/AR: sözlükle yarı çevrilmiş metinler gösterilmiyor; 603 ürünün 344'ünde alt başlık, 413'ünde açıklama ve 1571 özellik satırının 273 (EN) / 343 (AR) kadarı bu yüzden eksik. Çeviri içeriği gerekiyor.</li><li>Katalog fotoğrafları optimize edilmemiş JPG; bazılarında seri adı filigranı var.</li></ul>
 </article>
-<article class="card" data-status="partial" data-loc="ar">
-  <header><h2>Ürün: JIWA MO 132 <span class="loc">ar</span></h2><span class="tag t-partial">Kısmi (Header/Footer + renk/font)</span></header>
+<article class="card" data-type="product" data-loc="ar">
+  <header><h2>Ürün: MO 132 <span class="loc">ar</span></h2><span class="tag">Yeni tasarım</span></header>
   <a class="url" href="https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/ar/products/outdoor/mo-132" target="_blank" rel="noopener">/ar/products/outdoor/mo-132</a>
-  <div class="shots"><a href="pages/product-mo-132-ar-desktop.webp"><img loading="lazy" src="pages/product-mo-132-ar-desktop.webp" alt="Ürün: JIWA MO 132 ar masaüstü 1440"></a><a href="pages/product-mo-132-ar-mobile.webp"><img loading="lazy" class="m" src="pages/product-mo-132-ar-mobile.webp" alt="Ürün: JIWA MO 132 ar mobil 390"></a></div>
-  <ul class="issues"><li>AR'de ürün açıklaması Türkçe ve Arapça karışık, ayrıca &quot;MO 110&quot; geçiyor (ürün verisi hatası, tasarımdan bağımsız).</li></ul>
+  <div class="shots"><a href="pages/product-mo-132-ar-desktop.webp"><img loading="lazy" src="pages/product-mo-132-ar-desktop.webp" alt="Ürün: MO 132 ar masaüstü"></a><a href="pages/product-mo-132-ar-mobile.webp"><img loading="lazy" src="pages/product-mo-132-ar-mobile.webp" alt="Ürün: MO 132 ar mobil"></a></div>
+  <dl class="metrics"><div><dt>Critique</dt><dd>28/32</dd></div><div><dt>Audit</dt><dd>17/20</dd></div><div><dt>LCP 1440 / 390</dt><dd>348 / 360 ms</dd></div></dl>
+  <ul class="issues"><li>EN/AR: sözlükle yarı çevrilmiş metinler gösterilmiyor; 603 ürünün 344'ünde alt başlık, 413'ünde açıklama ve 1571 özellik satırının 273 (EN) / 343 (AR) kadarı bu yüzden eksik. Çeviri içeriği gerekiyor.</li><li>Katalog fotoğrafları optimize edilmemiş JPG; bazılarında seri adı filigranı var.</li></ul>
 </article>
-<article class="card" data-status="partial" data-loc="tr">
-  <header><h2>Ürün arama <span class="loc">tr</span></h2><span class="tag t-partial">Kısmi (Header/Footer + renk/font)</span></header>
+<article class="card" data-type="search" data-loc="tr">
+  <header><h2>Ürün arama <span class="loc">tr</span></h2><span class="tag">Yeni tasarım</span></header>
   <a class="url" href="https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/products/search?q=MR%2010" target="_blank" rel="noopener">/products/search?q=MR%2010</a>
-  <div class="shots"><a href="pages/search-tr-desktop.webp"><img loading="lazy" src="pages/search-tr-desktop.webp" alt="Ürün arama tr masaüstü 1440"></a><a href="pages/search-tr-mobile.webp"><img loading="lazy" class="m" src="pages/search-tr-mobile.webp" alt="Ürün arama tr mobil 390"></a></div>
+  <div class="shots"><a href="pages/search-tr-desktop.webp"><img loading="lazy" src="pages/search-tr-desktop.webp" alt="Ürün arama tr masaüstü"></a><a href="pages/search-tr-mobile.webp"><img loading="lazy" src="pages/search-tr-mobile.webp" alt="Ürün arama tr mobil"></a></div>
+  <dl class="metrics"><div><dt>Critique</dt><dd>29/32</dd></div><div><dt>Audit</dt><dd>19/20</dd></div><div><dt>LCP 1440 / 390</dt><dd>588 / 556 ms</dd></div><div><dt>Yavaş ağ</dt><dd>3660 ms</dd></div></dl>
   <p class="ok">Otomatik kontroller temiz</p>
 </article>
-<article class="card" data-status="partial" data-loc="en">
-  <header><h2>Ürün arama <span class="loc">en</span></h2><span class="tag t-partial">Kısmi (Header/Footer + renk/font)</span></header>
+<article class="card" data-type="search" data-loc="en">
+  <header><h2>Ürün arama <span class="loc">en</span></h2><span class="tag">Yeni tasarım</span></header>
   <a class="url" href="https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/en/products/search?q=MR%2010" target="_blank" rel="noopener">/en/products/search?q=MR%2010</a>
-  <div class="shots"><a href="pages/search-en-desktop.webp"><img loading="lazy" src="pages/search-en-desktop.webp" alt="Ürün arama en masaüstü 1440"></a><a href="pages/search-en-mobile.webp"><img loading="lazy" class="m" src="pages/search-en-mobile.webp" alt="Ürün arama en mobil 390"></a></div>
+  <div class="shots"><a href="pages/search-en-desktop.webp"><img loading="lazy" src="pages/search-en-desktop.webp" alt="Ürün arama en masaüstü"></a><a href="pages/search-en-mobile.webp"><img loading="lazy" src="pages/search-en-mobile.webp" alt="Ürün arama en mobil"></a></div>
+  <dl class="metrics"><div><dt>Critique</dt><dd>29/32</dd></div><div><dt>Audit</dt><dd>19/20</dd></div><div><dt>LCP 1440 / 390</dt><dd>560 / 560 ms</dd></div></dl>
   <p class="ok">Otomatik kontroller temiz</p>
 </article>
-<article class="card" data-status="partial" data-loc="ar">
-  <header><h2>Ürün arama <span class="loc">ar</span></h2><span class="tag t-partial">Kısmi (Header/Footer + renk/font)</span></header>
+<article class="card" data-type="search" data-loc="ar">
+  <header><h2>Ürün arama <span class="loc">ar</span></h2><span class="tag">Yeni tasarım</span></header>
   <a class="url" href="https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/ar/products/search?q=MR%2010" target="_blank" rel="noopener">/ar/products/search?q=MR%2010</a>
-  <div class="shots"><a href="pages/search-ar-desktop.webp"><img loading="lazy" src="pages/search-ar-desktop.webp" alt="Ürün arama ar masaüstü 1440"></a><a href="pages/search-ar-mobile.webp"><img loading="lazy" class="m" src="pages/search-ar-mobile.webp" alt="Ürün arama ar mobil 390"></a></div>
+  <div class="shots"><a href="pages/search-ar-desktop.webp"><img loading="lazy" src="pages/search-ar-desktop.webp" alt="Ürün arama ar masaüstü"></a><a href="pages/search-ar-mobile.webp"><img loading="lazy" src="pages/search-ar-mobile.webp" alt="Ürün arama ar mobil"></a></div>
+  <dl class="metrics"><div><dt>Critique</dt><dd>29/32</dd></div><div><dt>Audit</dt><dd>19/20</dd></div><div><dt>LCP 1440 / 390</dt><dd>620 / 628 ms</dd></div></dl>
   <p class="ok">Otomatik kontroller temiz</p>
 </article>
-<article class="card" data-status="partial" data-loc="tr">
-  <header><h2>Uygulamalarımız <span class="loc">tr</span></h2><span class="tag t-partial">Kısmi (Header/Footer + renk/font)</span></header>
+<article class="card" data-type="applications" data-loc="tr">
+  <header><h2>Uygulamalarımız <span class="loc">tr</span></h2><span class="tag">Yeni tasarım</span></header>
   <a class="url" href="https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/applications" target="_blank" rel="noopener">/applications</a>
-  <div class="shots"><a href="pages/applications-tr-desktop.webp"><img loading="lazy" src="pages/applications-tr-desktop.webp" alt="Uygulamalarımız tr masaüstü 1440"></a><a href="pages/applications-tr-mobile.webp"><img loading="lazy" class="m" src="pages/applications-tr-mobile.webp" alt="Uygulamalarımız tr mobil 390"></a></div>
-  <p class="ok">Otomatik kontroller temiz</p>
+  <div class="shots"><a href="pages/applications-tr-desktop.webp"><img loading="lazy" src="pages/applications-tr-desktop.webp" alt="Uygulamalarımız tr masaüstü"></a><a href="pages/applications-tr-mobile.webp"><img loading="lazy" src="pages/applications-tr-mobile.webp" alt="Uygulamalarımız tr mobil"></a></div>
+  <dl class="metrics"><div><dt>Critique</dt><dd>28/32</dd></div><div><dt>Audit</dt><dd>18/20</dd></div><div><dt>LCP 1440 / 390</dt><dd>1168 / 552 ms</dd></div><div><dt>Yavaş ağ</dt><dd>3496 ms</dd></div></dl>
+  <ul class="issues"><li>Masaüstünde armatür noktası etiketleri yalnız hover / odakta görünüyor (dokunmatikte daima açık).</li></ul>
 </article>
-<article class="card" data-status="partial" data-loc="en">
-  <header><h2>Uygulamalarımız <span class="loc">en</span></h2><span class="tag t-partial">Kısmi (Header/Footer + renk/font)</span></header>
+<article class="card" data-type="applications" data-loc="en">
+  <header><h2>Uygulamalarımız <span class="loc">en</span></h2><span class="tag">Yeni tasarım</span></header>
   <a class="url" href="https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/en/applications" target="_blank" rel="noopener">/en/applications</a>
-  <div class="shots"><a href="pages/applications-en-desktop.webp"><img loading="lazy" src="pages/applications-en-desktop.webp" alt="Uygulamalarımız en masaüstü 1440"></a><a href="pages/applications-en-mobile.webp"><img loading="lazy" class="m" src="pages/applications-en-mobile.webp" alt="Uygulamalarımız en mobil 390"></a></div>
-  <p class="ok">Otomatik kontroller temiz</p>
+  <div class="shots"><a href="pages/applications-en-desktop.webp"><img loading="lazy" src="pages/applications-en-desktop.webp" alt="Uygulamalarımız en masaüstü"></a><a href="pages/applications-en-mobile.webp"><img loading="lazy" src="pages/applications-en-mobile.webp" alt="Uygulamalarımız en mobil"></a></div>
+  <dl class="metrics"><div><dt>Critique</dt><dd>28/32</dd></div><div><dt>Audit</dt><dd>18/20</dd></div><div><dt>LCP 1440 / 390</dt><dd>1128 / 512 ms</dd></div></dl>
+  <ul class="issues"><li>Masaüstünde armatür noktası etiketleri yalnız hover / odakta görünüyor (dokunmatikte daima açık).</li></ul>
 </article>
-<article class="card" data-status="partial" data-loc="ar">
-  <header><h2>Uygulamalarımız <span class="loc">ar</span></h2><span class="tag t-partial">Kısmi (Header/Footer + renk/font)</span></header>
+<article class="card" data-type="applications" data-loc="ar">
+  <header><h2>Uygulamalarımız <span class="loc">ar</span></h2><span class="tag">Yeni tasarım</span></header>
   <a class="url" href="https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/ar/applications" target="_blank" rel="noopener">/ar/applications</a>
-  <div class="shots"><a href="pages/applications-ar-desktop.webp"><img loading="lazy" src="pages/applications-ar-desktop.webp" alt="Uygulamalarımız ar masaüstü 1440"></a><a href="pages/applications-ar-mobile.webp"><img loading="lazy" class="m" src="pages/applications-ar-mobile.webp" alt="Uygulamalarımız ar mobil 390"></a></div>
-  <p class="ok">Otomatik kontroller temiz</p>
+  <div class="shots"><a href="pages/applications-ar-desktop.webp"><img loading="lazy" src="pages/applications-ar-desktop.webp" alt="Uygulamalarımız ar masaüstü"></a><a href="pages/applications-ar-mobile.webp"><img loading="lazy" src="pages/applications-ar-mobile.webp" alt="Uygulamalarımız ar mobil"></a></div>
+  <dl class="metrics"><div><dt>Critique</dt><dd>28/32</dd></div><div><dt>Audit</dt><dd>18/20</dd></div><div><dt>LCP 1440 / 390</dt><dd>1232 / 592 ms</dd></div></dl>
+  <ul class="issues"><li>Masaüstünde armatür noktası etiketleri yalnız hover / odakta görünüyor (dokunmatikte daima açık).</li></ul>
 </article>
-<article class="card" data-status="partial" data-loc="tr">
-  <header><h2>Hakkımızda <span class="loc">tr</span></h2><span class="tag t-partial">Kısmi (Header/Footer + renk/font)</span></header>
+<article class="card" data-type="about" data-loc="tr">
+  <header><h2>Hakkımızda <span class="loc">tr</span></h2><span class="tag">Yeni tasarım</span></header>
   <a class="url" href="https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/about" target="_blank" rel="noopener">/about</a>
-  <div class="shots"><a href="pages/about-tr-desktop.webp"><img loading="lazy" src="pages/about-tr-desktop.webp" alt="Hakkımızda tr masaüstü 1440"></a><a href="pages/about-tr-mobile.webp"><img loading="lazy" class="m" src="pages/about-tr-mobile.webp" alt="Hakkımızda tr mobil 390"></a></div>
-  <ul class="issues"><li>Sertifikalar bölümü yeniden açık; görünümü 3. aşamada A2'ye taşınacak.</li></ul>
+  <div class="shots"><a href="pages/about-tr-desktop.webp"><img loading="lazy" src="pages/about-tr-desktop.webp" alt="Hakkımızda tr masaüstü"></a><a href="pages/about-tr-mobile.webp"><img loading="lazy" src="pages/about-tr-mobile.webp" alt="Hakkımızda tr mobil"></a></div>
+  <dl class="metrics"><div><dt>Critique</dt><dd>28/32</dd></div><div><dt>Audit</dt><dd>19/20</dd></div><div><dt>LCP 1440 / 390</dt><dd>472 / 268 ms</dd></div><div><dt>Yavaş ağ</dt><dd>1988 ms</dd></div></dl>
+  <ul class="issues"><li>Sertifika görsellerinde kardeş firma unvanı (Masialux) görünür: sahip onaylı istisna.</li></ul>
 </article>
-<article class="card" data-status="partial" data-loc="en">
-  <header><h2>Hakkımızda <span class="loc">en</span></h2><span class="tag t-partial">Kısmi (Header/Footer + renk/font)</span></header>
+<article class="card" data-type="about" data-loc="en">
+  <header><h2>Hakkımızda <span class="loc">en</span></h2><span class="tag">Yeni tasarım</span></header>
   <a class="url" href="https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/en/about" target="_blank" rel="noopener">/en/about</a>
-  <div class="shots"><a href="pages/about-en-desktop.webp"><img loading="lazy" src="pages/about-en-desktop.webp" alt="Hakkımızda en masaüstü 1440"></a><a href="pages/about-en-mobile.webp"><img loading="lazy" class="m" src="pages/about-en-mobile.webp" alt="Hakkımızda en mobil 390"></a></div>
-  <ul class="issues"><li>Sertifikalar bölümü yeniden açık; görünümü 3. aşamada A2'ye taşınacak.</li></ul>
+  <div class="shots"><a href="pages/about-en-desktop.webp"><img loading="lazy" src="pages/about-en-desktop.webp" alt="Hakkımızda en masaüstü"></a><a href="pages/about-en-mobile.webp"><img loading="lazy" src="pages/about-en-mobile.webp" alt="Hakkımızda en mobil"></a></div>
+  <dl class="metrics"><div><dt>Critique</dt><dd>28/32</dd></div><div><dt>Audit</dt><dd>19/20</dd></div><div><dt>LCP 1440 / 390</dt><dd>476 / 240 ms</dd></div></dl>
+  <ul class="issues"><li>Sertifika görsellerinde kardeş firma unvanı (Masialux) görünür: sahip onaylı istisna.</li></ul>
 </article>
-<article class="card" data-status="partial" data-loc="ar">
-  <header><h2>Hakkımızda <span class="loc">ar</span></h2><span class="tag t-partial">Kısmi (Header/Footer + renk/font)</span></header>
+<article class="card" data-type="about" data-loc="ar">
+  <header><h2>Hakkımızda <span class="loc">ar</span></h2><span class="tag">Yeni tasarım</span></header>
   <a class="url" href="https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/ar/about" target="_blank" rel="noopener">/ar/about</a>
-  <div class="shots"><a href="pages/about-ar-desktop.webp"><img loading="lazy" src="pages/about-ar-desktop.webp" alt="Hakkımızda ar masaüstü 1440"></a><a href="pages/about-ar-mobile.webp"><img loading="lazy" class="m" src="pages/about-ar-mobile.webp" alt="Hakkımızda ar mobil 390"></a></div>
-  <ul class="issues"><li>Sertifikalar bölümü yeniden açık; görünümü 3. aşamada A2'ye taşınacak.</li></ul>
+  <div class="shots"><a href="pages/about-ar-desktop.webp"><img loading="lazy" src="pages/about-ar-desktop.webp" alt="Hakkımızda ar masaüstü"></a><a href="pages/about-ar-mobile.webp"><img loading="lazy" src="pages/about-ar-mobile.webp" alt="Hakkımızda ar mobil"></a></div>
+  <dl class="metrics"><div><dt>Critique</dt><dd>28/32</dd></div><div><dt>Audit</dt><dd>19/20</dd></div><div><dt>LCP 1440 / 390</dt><dd>476 / 308 ms</dd></div></dl>
+  <ul class="issues"><li>Sertifika görsellerinde kardeş firma unvanı (Masialux) görünür: sahip onaylı istisna.</li></ul>
 </article>
-<article class="card" data-status="partial" data-loc="tr">
-  <header><h2>Blog <span class="loc">tr</span></h2><span class="tag t-partial">Kısmi (Header/Footer + renk/font)</span></header>
+<article class="card" data-type="blog" data-loc="tr">
+  <header><h2>Blog <span class="loc">tr</span></h2><span class="tag">Yeni tasarım</span></header>
   <a class="url" href="https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/blog" target="_blank" rel="noopener">/blog</a>
-  <div class="shots"><a href="pages/blog-tr-desktop.webp"><img loading="lazy" src="pages/blog-tr-desktop.webp" alt="Blog tr masaüstü 1440"></a><a href="pages/blog-tr-mobile.webp"><img loading="lazy" class="m" src="pages/blog-tr-mobile.webp" alt="Blog tr mobil 390"></a></div>
-  <p class="ok">Otomatik kontroller temiz</p>
+  <div class="shots"><a href="pages/blog-tr-desktop.webp"><img loading="lazy" src="pages/blog-tr-desktop.webp" alt="Blog tr masaüstü"></a><a href="pages/blog-tr-mobile.webp"><img loading="lazy" src="pages/blog-tr-mobile.webp" alt="Blog tr mobil"></a></div>
+  <dl class="metrics"><div><dt>Critique</dt><dd>28/32</dd></div><div><dt>Audit</dt><dd>19/20</dd></div><div><dt>LCP 1440 / 390</dt><dd>368 / 352 ms</dd></div><div><dt>Yavaş ağ</dt><dd>1524 ms</dd></div></dl>
+  <ul class="issues"><li>Blog görselleri Unsplash'ten (dış alan adı); kendi görselleriyle değiştirilebilir.</li></ul>
 </article>
-<article class="card" data-status="partial" data-loc="en">
-  <header><h2>Blog <span class="loc">en</span></h2><span class="tag t-partial">Kısmi (Header/Footer + renk/font)</span></header>
+<article class="card" data-type="blog" data-loc="en">
+  <header><h2>Blog <span class="loc">en</span></h2><span class="tag">Yeni tasarım</span></header>
   <a class="url" href="https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/en/blog" target="_blank" rel="noopener">/en/blog</a>
-  <div class="shots"><a href="pages/blog-en-desktop.webp"><img loading="lazy" src="pages/blog-en-desktop.webp" alt="Blog en masaüstü 1440"></a><a href="pages/blog-en-mobile.webp"><img loading="lazy" class="m" src="pages/blog-en-mobile.webp" alt="Blog en mobil 390"></a></div>
-  <p class="ok">Otomatik kontroller temiz</p>
+  <div class="shots"><a href="pages/blog-en-desktop.webp"><img loading="lazy" src="pages/blog-en-desktop.webp" alt="Blog en masaüstü"></a><a href="pages/blog-en-mobile.webp"><img loading="lazy" src="pages/blog-en-mobile.webp" alt="Blog en mobil"></a></div>
+  <dl class="metrics"><div><dt>Critique</dt><dd>28/32</dd></div><div><dt>Audit</dt><dd>19/20</dd></div><div><dt>LCP 1440 / 390</dt><dd>412 / 336 ms</dd></div></dl>
+  <ul class="issues"><li>Blog görselleri Unsplash'ten (dış alan adı); kendi görselleriyle değiştirilebilir.</li></ul>
 </article>
-<article class="card" data-status="partial" data-loc="ar">
-  <header><h2>Blog <span class="loc">ar</span></h2><span class="tag t-partial">Kısmi (Header/Footer + renk/font)</span></header>
+<article class="card" data-type="blog" data-loc="ar">
+  <header><h2>Blog <span class="loc">ar</span></h2><span class="tag">Yeni tasarım</span></header>
   <a class="url" href="https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/ar/blog" target="_blank" rel="noopener">/ar/blog</a>
-  <div class="shots"><a href="pages/blog-ar-desktop.webp"><img loading="lazy" src="pages/blog-ar-desktop.webp" alt="Blog ar masaüstü 1440"></a><a href="pages/blog-ar-mobile.webp"><img loading="lazy" class="m" src="pages/blog-ar-mobile.webp" alt="Blog ar mobil 390"></a></div>
-  <p class="ok">Otomatik kontroller temiz</p>
+  <div class="shots"><a href="pages/blog-ar-desktop.webp"><img loading="lazy" src="pages/blog-ar-desktop.webp" alt="Blog ar masaüstü"></a><a href="pages/blog-ar-mobile.webp"><img loading="lazy" src="pages/blog-ar-mobile.webp" alt="Blog ar mobil"></a></div>
+  <dl class="metrics"><div><dt>Critique</dt><dd>28/32</dd></div><div><dt>Audit</dt><dd>19/20</dd></div><div><dt>LCP 1440 / 390</dt><dd>436 / 352 ms</dd></div></dl>
+  <ul class="issues"><li>Blog görselleri Unsplash'ten (dış alan adı); kendi görselleriyle değiştirilebilir.</li></ul>
 </article>
-<article class="card" data-status="partial" data-loc="tr">
-  <header><h2>Blog yazısı <span class="loc">tr</span></h2><span class="tag t-partial">Kısmi (Header/Footer + renk/font)</span></header>
+<article class="card" data-type="blog-post" data-loc="tr">
+  <header><h2>Blog yazısı <span class="loc">tr</span></h2><span class="tag">Yeni tasarım</span></header>
   <a class="url" href="https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/blog/led-aydinlatma-trendleri-2025" target="_blank" rel="noopener">/blog/led-aydinlatma-trendleri-2025</a>
-  <div class="shots"><a href="pages/blog-post-tr-desktop.webp"><img loading="lazy" src="pages/blog-post-tr-desktop.webp" alt="Blog yazısı tr masaüstü 1440"></a><a href="pages/blog-post-tr-mobile.webp"><img loading="lazy" class="m" src="pages/blog-post-tr-mobile.webp" alt="Blog yazısı tr mobil 390"></a></div>
-  <ul class="issues"><li>Tarih biçimi (01.02.2025) ana sayfadaki yazı kartlarından (1 Şubat 2025) farklı.</li></ul>
+  <div class="shots"><a href="pages/blog-post-tr-desktop.webp"><img loading="lazy" src="pages/blog-post-tr-desktop.webp" alt="Blog yazısı tr masaüstü"></a><a href="pages/blog-post-tr-mobile.webp"><img loading="lazy" src="pages/blog-post-tr-mobile.webp" alt="Blog yazısı tr mobil"></a></div>
+  <dl class="metrics"><div><dt>Critique</dt><dd>29/32</dd></div><div><dt>Audit</dt><dd>19/20</dd></div><div><dt>LCP 1440 / 390</dt><dd>480 / 296 ms</dd></div><div><dt>Yavaş ağ</dt><dd>1524 ms</dd></div></dl>
+  <p class="ok">Otomatik kontroller temiz</p>
 </article>
-<article class="card" data-status="partial" data-loc="en">
-  <header><h2>Blog yazısı <span class="loc">en</span></h2><span class="tag t-partial">Kısmi (Header/Footer + renk/font)</span></header>
+<article class="card" data-type="blog-post" data-loc="en">
+  <header><h2>Blog yazısı <span class="loc">en</span></h2><span class="tag">Yeni tasarım</span></header>
   <a class="url" href="https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/en/blog/led-aydinlatma-trendleri-2025" target="_blank" rel="noopener">/en/blog/led-aydinlatma-trendleri-2025</a>
-  <div class="shots"><a href="pages/blog-post-en-desktop.webp"><img loading="lazy" src="pages/blog-post-en-desktop.webp" alt="Blog yazısı en masaüstü 1440"></a><a href="pages/blog-post-en-mobile.webp"><img loading="lazy" class="m" src="pages/blog-post-en-mobile.webp" alt="Blog yazısı en mobil 390"></a></div>
-  <ul class="issues"><li>Tarih biçimi (01.02.2025) ana sayfadaki yazı kartlarından (1 Şubat 2025) farklı.</li></ul>
+  <div class="shots"><a href="pages/blog-post-en-desktop.webp"><img loading="lazy" src="pages/blog-post-en-desktop.webp" alt="Blog yazısı en masaüstü"></a><a href="pages/blog-post-en-mobile.webp"><img loading="lazy" src="pages/blog-post-en-mobile.webp" alt="Blog yazısı en mobil"></a></div>
+  <dl class="metrics"><div><dt>Critique</dt><dd>29/32</dd></div><div><dt>Audit</dt><dd>19/20</dd></div><div><dt>LCP 1440 / 390</dt><dd>432 / 384 ms</dd></div></dl>
+  <p class="ok">Otomatik kontroller temiz</p>
 </article>
-<article class="card" data-status="partial" data-loc="ar">
-  <header><h2>Blog yazısı <span class="loc">ar</span></h2><span class="tag t-partial">Kısmi (Header/Footer + renk/font)</span></header>
+<article class="card" data-type="blog-post" data-loc="ar">
+  <header><h2>Blog yazısı <span class="loc">ar</span></h2><span class="tag">Yeni tasarım</span></header>
   <a class="url" href="https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/ar/blog/led-aydinlatma-trendleri-2025" target="_blank" rel="noopener">/ar/blog/led-aydinlatma-trendleri-2025</a>
-  <div class="shots"><a href="pages/blog-post-ar-desktop.webp"><img loading="lazy" src="pages/blog-post-ar-desktop.webp" alt="Blog yazısı ar masaüstü 1440"></a><a href="pages/blog-post-ar-mobile.webp"><img loading="lazy" class="m" src="pages/blog-post-ar-mobile.webp" alt="Blog yazısı ar mobil 390"></a></div>
-  <ul class="issues"><li>Tarih biçimi (01.02.2025) ana sayfadaki yazı kartlarından (1 Şubat 2025) farklı.</li></ul>
+  <div class="shots"><a href="pages/blog-post-ar-desktop.webp"><img loading="lazy" src="pages/blog-post-ar-desktop.webp" alt="Blog yazısı ar masaüstü"></a><a href="pages/blog-post-ar-mobile.webp"><img loading="lazy" src="pages/blog-post-ar-mobile.webp" alt="Blog yazısı ar mobil"></a></div>
+  <dl class="metrics"><div><dt>Critique</dt><dd>29/32</dd></div><div><dt>Audit</dt><dd>19/20</dd></div><div><dt>LCP 1440 / 390</dt><dd>520 / 324 ms</dd></div></dl>
+  <p class="ok">Otomatik kontroller temiz</p>
 </article>
-<article class="card" data-status="partial" data-loc="tr">
-  <header><h2>İletişim <span class="loc">tr</span></h2><span class="tag t-partial">Kısmi (Header/Footer + renk/font)</span></header>
+<article class="card" data-type="contact" data-loc="tr">
+  <header><h2>İletişim <span class="loc">tr</span></h2><span class="tag">Yeni tasarım</span></header>
   <a class="url" href="https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/contact" target="_blank" rel="noopener">/contact</a>
-  <div class="shots"><a href="pages/contact-tr-desktop.webp"><img loading="lazy" src="pages/contact-tr-desktop.webp" alt="İletişim tr masaüstü 1440"></a><a href="pages/contact-tr-mobile.webp"><img loading="lazy" class="m" src="pages/contact-tr-mobile.webp" alt="İletişim tr mobil 390"></a></div>
-  <p class="ok">Otomatik kontroller temiz</p>
+  <div class="shots"><a href="pages/contact-tr-desktop.webp"><img loading="lazy" src="pages/contact-tr-desktop.webp" alt="İletişim tr masaüstü"></a><a href="pages/contact-tr-mobile.webp"><img loading="lazy" src="pages/contact-tr-mobile.webp" alt="İletişim tr mobil"></a></div>
+  <dl class="metrics"><div><dt>Critique</dt><dd>29/32</dd></div><div><dt>Audit</dt><dd>18/20</dd></div><div><dt>LCP 1440 / 390</dt><dd>228 / 224 ms</dd></div><div><dt>Yavaş ağ</dt><dd>1732 ms</dd></div></dl>
+  <ul class="issues"><li>Harita Google Maps gömmesi (üçüncü taraf, tembel yüklenir).</li><li>Form hataları yalnız gönderimden sonra; alan içi doğrulama mesajı yok (tarayıcının required uyarısı var).</li></ul>
 </article>
-<article class="card" data-status="partial" data-loc="en">
-  <header><h2>İletişim <span class="loc">en</span></h2><span class="tag t-partial">Kısmi (Header/Footer + renk/font)</span></header>
+<article class="card" data-type="contact" data-loc="en">
+  <header><h2>İletişim <span class="loc">en</span></h2><span class="tag">Yeni tasarım</span></header>
   <a class="url" href="https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/en/contact" target="_blank" rel="noopener">/en/contact</a>
-  <div class="shots"><a href="pages/contact-en-desktop.webp"><img loading="lazy" src="pages/contact-en-desktop.webp" alt="İletişim en masaüstü 1440"></a><a href="pages/contact-en-mobile.webp"><img loading="lazy" class="m" src="pages/contact-en-mobile.webp" alt="İletişim en mobil 390"></a></div>
-  <p class="ok">Otomatik kontroller temiz</p>
+  <div class="shots"><a href="pages/contact-en-desktop.webp"><img loading="lazy" src="pages/contact-en-desktop.webp" alt="İletişim en masaüstü"></a><a href="pages/contact-en-mobile.webp"><img loading="lazy" src="pages/contact-en-mobile.webp" alt="İletişim en mobil"></a></div>
+  <dl class="metrics"><div><dt>Critique</dt><dd>29/32</dd></div><div><dt>Audit</dt><dd>18/20</dd></div><div><dt>LCP 1440 / 390</dt><dd>220 / 228 ms</dd></div></dl>
+  <ul class="issues"><li>Harita Google Maps gömmesi (üçüncü taraf, tembel yüklenir).</li><li>Form hataları yalnız gönderimden sonra; alan içi doğrulama mesajı yok (tarayıcının required uyarısı var).</li></ul>
 </article>
-<article class="card" data-status="partial" data-loc="ar">
-  <header><h2>İletişim <span class="loc">ar</span></h2><span class="tag t-partial">Kısmi (Header/Footer + renk/font)</span></header>
+<article class="card" data-type="contact" data-loc="ar">
+  <header><h2>İletişim <span class="loc">ar</span></h2><span class="tag">Yeni tasarım</span></header>
   <a class="url" href="https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/ar/contact" target="_blank" rel="noopener">/ar/contact</a>
-  <div class="shots"><a href="pages/contact-ar-desktop.webp"><img loading="lazy" src="pages/contact-ar-desktop.webp" alt="İletişim ar masaüstü 1440"></a><a href="pages/contact-ar-mobile.webp"><img loading="lazy" class="m" src="pages/contact-ar-mobile.webp" alt="İletişim ar mobil 390"></a></div>
+  <div class="shots"><a href="pages/contact-ar-desktop.webp"><img loading="lazy" src="pages/contact-ar-desktop.webp" alt="İletişim ar masaüstü"></a><a href="pages/contact-ar-mobile.webp"><img loading="lazy" src="pages/contact-ar-mobile.webp" alt="İletişim ar mobil"></a></div>
+  <dl class="metrics"><div><dt>Critique</dt><dd>29/32</dd></div><div><dt>Audit</dt><dd>18/20</dd></div><div><dt>LCP 1440 / 390</dt><dd>304 / 280 ms</dd></div></dl>
+  <ul class="issues"><li>Harita Google Maps gömmesi (üçüncü taraf, tembel yüklenir).</li><li>Form hataları yalnız gönderimden sonra; alan içi doğrulama mesajı yok (tarayıcının required uyarısı var).</li></ul>
+</article>
+<article class="card" data-type="404" data-loc="tr">
+  <header><h2>404 <span class="loc">tr</span></h2><span class="tag">Yeni tasarım</span></header>
+  <a class="url" href="https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/bu-sayfa-yok" target="_blank" rel="noopener">/bu-sayfa-yok</a>
+  <div class="shots"><a href="pages/404-tr-desktop.webp"><img loading="lazy" src="pages/404-tr-desktop.webp" alt="404 tr masaüstü"></a><a href="pages/404-tr-mobile.webp"><img loading="lazy" src="pages/404-tr-mobile.webp" alt="404 tr mobil"></a></div>
+  <dl class="metrics"><div><dt>Critique</dt><dd>31/32</dd></div><div><dt>Audit</dt><dd>20/20</dd></div><div><dt>LCP 1440 / 390</dt><dd>568 / 576 ms</dd></div><div><dt>Yavaş ağ</dt><dd>4236 ms</dd></div></dl>
   <p class="ok">Otomatik kontroller temiz</p>
 </article>
-<article class="card" data-status="partial" data-loc="tr">
-  <header><h2>404 <span class="loc">tr</span></h2><span class="tag t-partial">Kısmi (Header/Footer + renk/font)</span></header>
-  <a class="url" href="https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/bu-sayfa-yok" target="_blank" rel="noopener">/bu-sayfa-yok</a>
-  <div class="shots"><a href="pages/404-tr-desktop.webp"><img loading="lazy" src="pages/404-tr-desktop.webp" alt="404 tr masaüstü 1440"></a><a href="pages/404-tr-mobile.webp"><img loading="lazy" class="m" src="pages/404-tr-mobile.webp" alt="404 tr mobil 390"></a></div>
-  <ul class="issues"><li>EN ve AR adreslerde de Türkçe metin: kök 404 dil bilgisini almıyor. (Yazı tipi, logo ve düğmeler bu turda düzeltildi; önce tarayıcının varsayılan serif yazısıyla çıkıyordu.)</li></ul>
-</article>
-<article class="card" data-status="partial" data-loc="en">
-  <header><h2>404 <span class="loc">en</span></h2><span class="tag t-partial">Kısmi (Header/Footer + renk/font)</span></header>
+<article class="card" data-type="404" data-loc="en">
+  <header><h2>404 <span class="loc">en</span></h2><span class="tag">Yeni tasarım</span></header>
   <a class="url" href="https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/en/bu-sayfa-yok" target="_blank" rel="noopener">/en/bu-sayfa-yok</a>
-  <div class="shots"><a href="pages/404-en-desktop.webp"><img loading="lazy" src="pages/404-en-desktop.webp" alt="404 en masaüstü 1440"></a><a href="pages/404-en-mobile.webp"><img loading="lazy" class="m" src="pages/404-en-mobile.webp" alt="404 en mobil 390"></a></div>
-  <ul class="issues"><li>EN ve AR adreslerde de Türkçe metin: kök 404 dil bilgisini almıyor. (Yazı tipi, logo ve düğmeler bu turda düzeltildi; önce tarayıcının varsayılan serif yazısıyla çıkıyordu.)</li></ul>
+  <div class="shots"><a href="pages/404-en-desktop.webp"><img loading="lazy" src="pages/404-en-desktop.webp" alt="404 en masaüstü"></a><a href="pages/404-en-mobile.webp"><img loading="lazy" src="pages/404-en-mobile.webp" alt="404 en mobil"></a></div>
+  <dl class="metrics"><div><dt>Critique</dt><dd>31/32</dd></div><div><dt>Audit</dt><dd>20/20</dd></div><div><dt>LCP 1440 / 390</dt><dd>584 / 576 ms</dd></div></dl>
+  <p class="ok">Otomatik kontroller temiz</p>
 </article>
-<article class="card" data-status="partial" data-loc="ar">
-  <header><h2>404 <span class="loc">ar</span></h2><span class="tag t-partial">Kısmi (Header/Footer + renk/font)</span></header>
+<article class="card" data-type="404" data-loc="ar">
+  <header><h2>404 <span class="loc">ar</span></h2><span class="tag">Yeni tasarım</span></header>
   <a class="url" href="https://asialux-git-feat-redesign-foundation-fatih-durmazs-projects.vercel.app/ar/bu-sayfa-yok" target="_blank" rel="noopener">/ar/bu-sayfa-yok</a>
-  <div class="shots"><a href="pages/404-ar-desktop.webp"><img loading="lazy" src="pages/404-ar-desktop.webp" alt="404 ar masaüstü 1440"></a><a href="pages/404-ar-mobile.webp"><img loading="lazy" class="m" src="pages/404-ar-mobile.webp" alt="404 ar mobil 390"></a></div>
-  <ul class="issues"><li>EN ve AR adreslerde de Türkçe metin: kök 404 dil bilgisini almıyor. (Yazı tipi, logo ve düğmeler bu turda düzeltildi; önce tarayıcının varsayılan serif yazısıyla çıkıyordu.)</li></ul>
+  <div class="shots"><a href="pages/404-ar-desktop.webp"><img loading="lazy" src="pages/404-ar-desktop.webp" alt="404 ar masaüstü"></a><a href="pages/404-ar-mobile.webp"><img loading="lazy" src="pages/404-ar-mobile.webp" alt="404 ar mobil"></a></div>
+  <dl class="metrics"><div><dt>Critique</dt><dd>31/32</dd></div><div><dt>Audit</dt><dd>20/20</dd></div><div><dt>LCP 1440 / 390</dt><dd>596 / 608 ms</dd></div></dl>
+  <p class="ok">Otomatik kontroller temiz</p>
 </article>
 </div></main>
 <script>
 document.querySelectorAll('.filters button').forEach(function(b){b.addEventListener('click',function(){
  document.querySelectorAll('.filters button').forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false')});
- var f=b.dataset.f;document.querySelectorAll('.card').forEach(function(c){c.hidden=!(f==='all'||c.dataset.status===f||c.dataset.loc===f)});
+ var f=b.dataset.f;document.querySelectorAll('.card').forEach(function(c){c.hidden=!(f==='all'||c.dataset.type===f||c.dataset.loc===f)});
 })});
 </script></body></html>

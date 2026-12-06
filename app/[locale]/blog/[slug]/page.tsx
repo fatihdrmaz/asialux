@@ -93,7 +93,7 @@ export default async function BlogPostPage({ params }: Props) {
       <article className="container-page py-section md:py-24">
         <div className="mx-auto max-w-[62ch] rtl:max-w-[52ch]">
           <p className="text-pretty text-title-lg font-semibold leading-snug">{content.excerpt}</p>
-          <div className="mt-8 space-y-6 text-pretty text-[1.125rem] leading-[1.75] text-ink-800">
+          <div className="mt-8 space-y-6 text-pretty text-article text-ink-800">
             {content.body.map((p, i) => (
               <p key={i}>{p}</p>
             ))}

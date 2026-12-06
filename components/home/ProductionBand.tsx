@@ -49,7 +49,7 @@ export default function ProductionBand() {
               return (
                 <div key={c.key} className="flex flex-col border-t border-paper/20 pt-4">
                   <dt className="text-title font-semibold">{t(`${k}.title` as never, { value: c.value ?? "" })}</dt>
-                  <dd className="mt-2 text-ui-sm leading-relaxed text-paper/70">{t(`${k}.text` as never, { value: c.value ?? "" })}</dd>
+                  <dd className="mt-2 text-pretty text-ui-sm leading-relaxed text-paper/70">{t(`${k}.text` as never, { value: c.value ?? "" })}</dd>
                 </div>
               );
             })}
