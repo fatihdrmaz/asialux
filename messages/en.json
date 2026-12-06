@@ -397,27 +397,13 @@
       "title": "One light colour",
       "text": "2700, 3000, 4000 and 6500 K options; every luminaire in a project is specified in the same tone."
     },
-    "productionPlace": {
-      "title": "Local production",
-      "text": "Made at our facility in {value}, with one quality approach from production to sale."
-    },
-    "productionGeneric": {
-      "title": "Integrated production",
+    "ownProduction": {
+      "title": "Our own production",
       "text": "One quality approach from production to sale, backed by product warranty."
     }
   },
   "reasons": {
     "title": "From production to project, one partner.",
-    "productionPlace": {
-      "title": "Made in our own facility",
-      "text": "Made at our facility in {value}, with experience built up since 2005.",
-      "link": "Our story"
-    },
-    "productionGeneric": {
-      "title": "One quality, production to sale",
-      "text": "Integrated production, strong technical infrastructure and product warranty, backed by experience built up since 2005.",
-      "link": "Our story"
-    },
     "export": {
       "title": "Exports to {value} countries",
       "text": "Delivered to your project's country, with support on payment and logistics.",
@@ -428,15 +414,15 @@
       "text": "Chandeliers and pendants made to the size and form of the space, together with architects and project teams.",
       "link": "Custom design projects"
     },
-    "designTool": {
-      "title": "3D design and documentation",
-      "text": "Our 3D design tool and per-product technical documents get your project ready fast.",
-      "link": "Browse products"
-    },
     "drawings": {
       "title": "Documentation ready",
       "text": "Datasheet, installation guide and 2D / 3D drawing files to download for every product.",
       "link": "Browse products"
+    },
+    "ownProduction": {
+      "title": "Our own production",
+      "text": "Integrated production, strong technical infrastructure and product warranty, backed by experience built up since 2005.",
+      "link": "Our story"
     }
   },
   "menu": {

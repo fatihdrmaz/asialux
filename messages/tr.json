@@ -397,27 +397,13 @@
       "title": "Tek ışık rengi",
       "text": "2700, 3000, 4000 ve 6500 K seçenekleri; projedeki tüm armatürler aynı tonda seçilir."
     },
-    "productionPlace": {
-      "title": "Yerli üretim",
-      "text": "{value}'deki tesisimizde, üretimden satışa aynı kalite anlayışıyla."
-    },
-    "productionGeneric": {
-      "title": "Entegre üretim",
+    "ownProduction": {
+      "title": "Kendi üretimimiz",
       "text": "Üretimden satışa aynı kalite anlayışı ve ürün garantisi."
     }
   },
   "reasons": {
     "title": "Üretimden projeye, tek muhatap.",
-    "productionPlace": {
-      "title": "Kendi tesisimizde üretim",
-      "text": "{value}'deki tesisimizde, 2005'ten bu yana biriken deneyimle.",
-      "link": "Hikâyemiz"
-    },
-    "productionGeneric": {
-      "title": "Üretimden satışa tek kalite",
-      "text": "Entegre üretim anlayışı, güçlü teknik altyapı ve ürün garantisi; arkasında 2005'ten bu yana biriken deneyim.",
-      "link": "Hikâyemiz"
-    },
     "export": {
       "title": "{value} ülkeye ihracat",
       "text": "Ödeme ve lojistik konularında destekle, projenizin bulunduğu ülkeye teslim.",
@@ -428,15 +414,15 @@
       "text": "Mekâna özel ölçü ve formda avize ve sarkıtlar; mimar ve proje ekipleriyle birlikte.",
       "link": "Özel tasarım projeleri"
     },
-    "designTool": {
-      "title": "3D tasarım ve teknik doküman",
-      "text": "3D tasarım aracımız ve ürün başına teknik dokümanlarla projeniz hızla hazır.",
-      "link": "Ürünlere göz atın"
-    },
     "drawings": {
       "title": "Teknik doküman hazır",
       "text": "Her ürün için datasheet, montaj kılavuzu ve 2D / 3D çizim dosyaları indirilebilir.",
       "link": "Ürünlere göz atın"
+    },
+    "ownProduction": {
+      "title": "Kendi üretimimiz",
+      "text": "Entegre üretim, güçlü teknik altyapı ve ürün garantisi; arkasında 2005'ten bu yana biriken deneyim.",
+      "link": "Hikâyemiz"
     }
   },
   "menu": {

@@ -33,7 +33,7 @@ export default function ProductionBand() {
   const t = useTranslations("production");
   const tp = useTranslations("products");
   const locale = useLocale();
-  const points: Claim[] = [CLAIMS.cri, CLAIMS.aluminium, CLAIMS.macadam, CLAIMS.productionPlace];
+  const points: Claim[] = [CLAIMS.cri, CLAIMS.aluminium, CLAIMS.macadam, CLAIMS.ownProduction];
 
   return (
     <section className="bg-ink text-paper" aria-labelledby="production-title">

@@ -11,10 +11,10 @@ import { localePath } from "@/lib/paths";
 export default async function Reasons({ locale }: { locale: string }) {
   const t = await getTranslations({ locale, namespace: "reasons" });
   const items = [
-    { k: claimKey(CLAIMS.productionPlace), value: CLAIMS.productionPlace.value, href: "/about" },
+    { k: claimKey(CLAIMS.ownProduction), value: "", href: "/about" },
     { k: claimKey(CLAIMS.exportCountries), value: CLAIMS.exportCountries.value, href: "/contact" },
     { k: "project", value: "", href: "/applications?space=custom" },
-    { k: claimKey(CLAIMS.designTool), value: "", href: "/products" },
+    { k: claimKey(CLAIMS.documents), value: "", href: "/products" },
   ];
   return (
     <section className="container-page py-section md:py-28" aria-labelledby="reasons-title">
