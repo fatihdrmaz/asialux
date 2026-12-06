@@ -8,7 +8,7 @@ import JsonLd from "@/components/JsonLd";
 import { PRODUCT_CATEGORY_IDS, getProductsByCategory } from "@/data/products";
 import { CATEGORY_IMAGES, categoryMessageKey } from "@/data/categories";
 import { buildCards } from "@/lib/catalog";
-import { getAlternates, getBaseUrl } from "@/lib/seo";
+import { getAlternates, getBaseUrl, social } from "@/lib/seo";
 import { localePath } from "@/lib/paths";
 
 type Props = { params: { locale: string; categorySlug: string } };
@@ -24,11 +24,11 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     title,
     description,
     alternates: getAlternates(`products/${categorySlug}`, locale),
-    openGraph: {
+    ...social(locale, `products/${categorySlug}`, {
       title,
       description,
       images: [{ url: `/images/categories/web/${CATEGORY_IMAGES[categorySlug]}-1200.webp`, width: 1200, height: 800, alt: title }],
-    },
+    }),
   };
 }
 

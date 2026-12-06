@@ -12,7 +12,7 @@ Sahip kararı (2026-12-06): EN / AR sayfalarda eksik ürün metinleri **yapay ze
 | `scripts/translations-check.ts` | EN / AR çıktıda Türkçe kalan alan sayısı (şu an 0) |
 
 Kapsam: 344 alt başlık, 413 açıklama, ad / özellik / teknik değer / uyarı / garanti satırları. Ürün koduna göre
-şablonlandığı için ~3.000 ürün-alan 396 (EN) / 400 (AR) benzersiz satıra indi. Tüm satırlar `durum = machine`.
+şablonlandığı için ~3.000 ürün-alan 440 (EN) / 444 (AR) benzersiz satıra indi. Tüm satırlar `durum = machine`.
 
 ## Düzeltme akışı
 

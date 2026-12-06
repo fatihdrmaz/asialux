@@ -4,7 +4,7 @@ import PageHeader from "@/components/site/PageHeader";
 import StatsBand from "@/components/home/StatsBand";
 import Certificates from "@/components/Certificates";
 import ContactCard from "@/components/home/ContactCard";
-import { getAlternates } from "@/lib/seo";
+import { getAlternates, social } from "@/lib/seo";
 
 type Props = { params: { locale: string } };
 
@@ -17,7 +17,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     title,
     description,
     alternates: getAlternates("about", locale),
-    openGraph: { title, description, images: [{ url: "/images/aboutus/about-hero-1600.webp", width: 1300, height: 652 }] },
+    ...social(locale, "about", { title, description, images: [{ url: "/images/aboutus/about-hero-1600.webp", width: 1300, height: 652 }] }),
   };
 }
 

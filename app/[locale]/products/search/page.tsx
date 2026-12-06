@@ -6,7 +6,7 @@ import ProductCard from "@/components/products/ProductCard";
 import { searchProducts } from "@/data/products";
 import { categoryMessageKey } from "@/data/categories";
 import { buildCards } from "@/lib/catalog";
-import { getAlternates } from "@/lib/seo";
+import { getAlternates, social } from "@/lib/seo";
 import { localePath } from "@/lib/paths";
 
 type Props = {
@@ -22,7 +22,7 @@ export async function generateMetadata({ params, searchParams }: Props): Promise
   return {
     title,
     alternates: getAlternates("products/search", locale),
-    openGraph: { title },
+    ...social(locale, "products/search", { title }),
   };
 }
 

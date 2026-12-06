@@ -129,7 +129,19 @@
     "phoneValue1": "+90 212 244 06 05",
     "phoneValue2": "+90 533 781 65 05",
     "emailValue": "bilgi@asialux.com.tr",
-    "pageLead": "Ürün, adet ve mekân bilgisini paylaşın; teknik ekibimiz size dönüş yapsın. Acil sorular için WhatsApp ve telefon."
+    "pageLead": "Ürün, adet ve mekân bilgisini paylaşın; teknik ekibimiz size dönüş yapsın. Acil sorular için WhatsApp ve telefon.",
+    "errors": {
+      "nameRequired": "Adınızı yazın.",
+      "emailRequired": "E-posta adresinizi yazın.",
+      "emailInvalid": "Geçerli bir e-posta adresi yazın (ör. ad@firma.com).",
+      "phoneInvalid": "Telefon numarası yalnız rakam, boşluk, +, ( ) ve - içerebilir.",
+      "messageRequired": "Mesajınızı yazın.",
+      "messageShort": "Mesajınız en az 10 karakter olmalı.",
+      "tooLong": "Bu alan çok uzun; lütfen kısaltın.",
+      "summary": "Gönderilmedi: işaretli alanları düzeltin.",
+      "security": "Güvenlik doğrulaması tamamlanamadı. Sayfayı yenileyip tekrar deneyin."
+    },
+    "optional": "isteğe bağlı"
   },
   "footer": {
     "about": "Hakkımızda",

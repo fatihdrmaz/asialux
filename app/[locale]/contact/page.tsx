@@ -7,7 +7,7 @@ import ContactMap from "@/components/ContactMap";
 import Faq from "@/components/Faq";
 import { ButtonPrimary } from "@/components/ui/Button";
 import { CONTACT, whatsappUrl } from "@/data/site";
-import { getAlternates } from "@/lib/seo";
+import { getAlternates, social } from "@/lib/seo";
 
 type Props = { params: { locale: string } };
 
@@ -20,7 +20,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     title,
     description,
     alternates: getAlternates("contact", locale),
-    openGraph: { title, description },
+    ...social(locale, "contact", { title, description }),
   };
 }
 

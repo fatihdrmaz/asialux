@@ -7,7 +7,6 @@ import { notFound } from "next/navigation";
 import { locales } from "@/i18n";
 import { WhatsAppMessageProvider } from "@/contexts/WhatsAppMessageContext";
 import GoogleAnalytics from "@/components/GoogleAnalytics";
-import ReCaptchaProvider from "@/components/ReCaptchaProvider";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import WhatsAppButton from "@/components/WhatsAppButton";
@@ -61,22 +60,20 @@ export default async function LocaleLayout({
         </head>
       )}
       <body className="min-h-screen bg-paper font-sans text-ink antialiased">
-        <ReCaptchaProvider>
-          <GoogleAnalytics />
-          <NextIntlClientProvider key={locale} locale={locale} messages={messages}>
-            <WhatsAppMessageProvider>
-              <MotionRoot />
-              <Header />
-              <main id="main" className="min-h-screen overflow-x-clip">
-                {children}
-              </main>
-              <Footer />
-              <WhatsAppButton />
-            </WhatsAppMessageProvider>
-          </NextIntlClientProvider>
-          <Analytics />
-          <SpeedInsights />
-        </ReCaptchaProvider>
+        <GoogleAnalytics />
+        <NextIntlClientProvider key={locale} locale={locale} messages={messages}>
+          <WhatsAppMessageProvider>
+            <MotionRoot />
+            <Header />
+            <main id="main" className="min-h-screen overflow-x-clip">
+              {children}
+            </main>
+            <Footer />
+            <WhatsAppButton />
+          </WhatsAppMessageProvider>
+        </NextIntlClientProvider>
+        <Analytics />
+        <SpeedInsights />
       </body>
     </html>
   );

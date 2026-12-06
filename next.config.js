@@ -9,12 +9,46 @@ const withNextIntl = createNextIntlPlugin('./i18n.ts');
  */
 const DOCUMENT_ORIGIN = process.env.DOCUMENT_ORIGIN || 'https://masialux.com';
 
+/**
+ * Eski WordPress sitesinin (2026 başına kadar) sayfa adresleri -> yeni karşılıkları (301).
+ * /urun/... ve /urun-kategori/... ürün eşlemesi middleware.ts içinde (ürün verisine bakar).
+ * Ayrıntı: docs/launch/url-map.md
+ */
+const LEGACY_PAGES = [
+  ['/hakkimizda', '/about'],
+  ['/kurumsal', '/about'],
+  ['/kurumsal/:path*', '/about'],
+  ['/sertifikalar', '/about#certificates'],
+  ['/kalite-belgelerimiz', '/about#certificates'],
+  ['/iletisim', '/contact'],
+  ['/bize-ulasin', '/contact'],
+  ['/magaza', '/products'],
+  ['/shop', '/products'],
+  ['/urunler', '/products'],
+  ['/urunlerimiz', '/products'],
+  ['/katalog', '/products'],
+  ['/referanslar', '/applications'],
+  ['/projeler', '/applications'],
+  ['/projelerimiz', '/applications'],
+  ['/uygulamalar', '/applications'],
+  ['/haberler', '/blog'],
+  ['/home', '/'],
+  ['/anasayfa', '/'],
+  ['/index.php', '/'],
+  ['/feed', '/blog'],
+  ['/en/about-us', '/en/about'],
+  ['/en/contact-us', '/en/contact'],
+];
+
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   images: {
     unoptimized: true,
     domains: ['asialux.com.tr', 'images.unsplash.com'],
     remotePatterns: [{ protocol: 'https', hostname: 'images.unsplash.com' }],
+  },
+  async redirects() {
+    return LEGACY_PAGES.map(([source, destination]) => ({ source, destination, statusCode: 301 }));
   },
   async rewrites() {
     return [

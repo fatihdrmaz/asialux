@@ -129,7 +129,19 @@
     "phoneValue1": "+90 212 244 06 05",
     "phoneValue2": "+90 533 781 65 05",
     "emailValue": "bilgi@asialux.com.tr",
-    "pageLead": "Share the product, quantity and space; our technical team will get back to you. WhatsApp and phone for urgent questions."
+    "pageLead": "Share the product, quantity and space; our technical team will get back to you. WhatsApp and phone for urgent questions.",
+    "errors": {
+      "nameRequired": "Enter your name.",
+      "emailRequired": "Enter your email address.",
+      "emailInvalid": "Enter a valid email address (e.g. name@company.com).",
+      "phoneInvalid": "The phone number can only contain digits, spaces, +, ( ) and -.",
+      "messageRequired": "Enter your message.",
+      "messageShort": "Your message must be at least 10 characters.",
+      "tooLong": "This field is too long; please shorten it.",
+      "summary": "Not sent: please correct the marked fields.",
+      "security": "Security check could not be completed. Refresh the page and try again."
+    },
+    "optional": "optional"
   },
   "footer": {
     "about": "About",

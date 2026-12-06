@@ -17,7 +17,7 @@ import ProductColorOptions from "@/components/ProductColorOptions";
 import ProductWarningsAccordion from "@/components/ProductWarningsAccordion";
 import SetWhatsAppProductMessage from "@/components/SetWhatsAppProductMessage";
 import JsonLd from "@/components/JsonLd";
-import { getAlternates, getBaseUrl } from "@/lib/seo";
+import { getAlternates, getBaseUrl, social } from "@/lib/seo";
 
 const FALLBACK_IMAGE = "/images/categories/web/ray-spot-640.webp";
 
@@ -53,12 +53,12 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     title: name,
     description: description || name,
     alternates: getAlternates(path, locale),
-    openGraph: {
+    ...social(locale, path, {
       title: name,
       description: description || undefined,
       images: ogImages.length ? ogImages : undefined,
       type: "website",
-    },
+    }),
   };
 }
 

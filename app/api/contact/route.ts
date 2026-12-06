@@ -1,6 +1,7 @@
 import { NextRequest, NextResponse } from "next/server";
 import nodemailer from "nodemailer";
 import { getBaseUrl } from "@/lib/seo";
+import { validateContact } from "@/lib/contactValidation";
 
 const SMTP_HOST = process.env.SMTP_HOST;
 const SMTP_PORT = Number(process.env.SMTP_PORT) || 587;
@@ -44,6 +45,15 @@ const AUTO_REPLY: Record<string, { subject: string; greeting: string; body: stri
   },
 };
 
+/**
+ * Yanıtlar `code` taşır; form bunu kendi dilindeki mesaja çevirir (message yalnız kayıt / eski istemci için).
+ * Sıra: yapılandırma -> gövde -> alan doğrulaması (lib/contactValidation, istemciyle aynı) -> reCAPTCHA -> SMTP.
+ */
+function fail(code: string, message: string, status: number, extra?: Record<string, unknown>) {
+  return NextResponse.json({ success: false, code, message, ...extra }, { status });
+}
+
+/** reCAPTCHA v3: başarılı, skor >= 0.5 ve eylem formun eylemi ("contact_form") olmalı. */
 async function verifyRecaptcha(token: string): Promise<boolean> {
   if (!RECAPTCHA_SECRET_KEY) return false;
   try {
@@ -56,7 +66,7 @@ async function verifyRecaptcha(token: string): Promise<boolean> {
       }),
     });
     const data = await res.json();
-    return data.success === true && (data.score ?? 0) >= 0.5;
+    return data.success === true && (data.score ?? 0) >= 0.5 && (!data.action || data.action === "contact_form");
   } catch {
     return false;
   }
@@ -64,43 +74,30 @@ async function verifyRecaptcha(token: string): Promise<boolean> {
 
 export async function POST(request: NextRequest) {
   if (!SMTP_HOST || !SMTP_USER || !SMTP_PASS) {
-    return NextResponse.json(
-      { success: false, message: "SMTP ayarları eksik." },
-      { status: 500 }
-    );
+    console.error("Contact form: SMTP_HOST / SMTP_USER / SMTP_PASS missing");
+    return fail("config", "SMTP ayarları eksik.", 500);
   }
 
   let body: { name?: string; email?: string; phone?: string; message?: string; locale?: string; recaptchaToken?: string };
   try {
     body = await request.json();
   } catch {
-    return NextResponse.json(
-      { success: false, message: "Geçersiz istek." },
-      { status: 400 }
-    );
+    return fail("bad_request", "Geçersiz istek.", 400);
   }
 
   const { name, email, phone, message, locale = "tr", recaptchaToken } = body;
-  if (!name?.trim() || !email?.trim() || !message?.trim()) {
-    return NextResponse.json(
-      { success: false, message: "Ad, e-posta ve mesaj zorunludur." },
-      { status: 400 }
-    );
+  const fields = validateContact({ name, email, phone, message });
+  if (Object.keys(fields).length || !name || !email || !message) {
+    return fail("invalid_fields", "Ad, e-posta ve mesaj zorunludur; e-posta geçerli olmalıdır.", 400, { fields });
   }
 
   if (RECAPTCHA_SECRET_KEY) {
     if (!recaptchaToken?.trim()) {
-      return NextResponse.json(
-        { success: false, message: "Güvenlik doğrulaması eksik. Lütfen sayfayı yenileyip tekrar deneyin." },
-        { status: 400 }
-      );
+      return fail("recaptcha_missing", "Güvenlik doğrulaması eksik. Lütfen sayfayı yenileyip tekrar deneyin.", 400);
     }
     const verified = await verifyRecaptcha(recaptchaToken);
     if (!verified) {
-      return NextResponse.json(
-        { success: false, message: "Güvenlik doğrulaması başarısız. Lütfen tekrar deneyin." },
-        { status: 400 }
-      );
+      return fail("recaptcha_failed", "Güvenlik doğrulaması başarısız. Lütfen tekrar deneyin.", 400);
     }
   }
 
@@ -167,11 +164,17 @@ export async function POST(request: NextRequest) {
       from: `"Asialux İletişim" <${SMTP_USER}>`,
       to,
       replyTo: email.trim(),
-      subject: `İletişim formu: ${name.trim()}`,
+      subject: `İletişim formu: ${name.trim().replace(/[\r\n]+/g, " ")}`,
       text,
       html,
     });
+  } catch (err) {
+    console.error("Contact form SMTP error:", err);
+    return fail("send_failed", "E-posta gönderilemedi. Lütfen daha sonra tekrar deneyin.", 500);
+  }
 
+  // Otomatik yanıt: asıl mesaj ulaştıysa bunun hatası kullanıcıya hata olarak dönmez (yalnız kayda düşer).
+  try {
     await transporter.sendMail({
       from: `"Asialux" <${SMTP_USER}>`,
       to: email.trim(),
@@ -179,15 +182,11 @@ export async function POST(request: NextRequest) {
       text: autoReplyText,
       html: autoReplyHtml,
     });
-
-    return NextResponse.json({ success: true });
   } catch (err) {
-    console.error("Contact form SMTP error:", err);
-    return NextResponse.json(
-      { success: false, message: "E-posta gönderilemedi. Lütfen daha sonra tekrar deneyin." },
-      { status: 500 }
-    );
+    console.error("Contact form auto-reply error:", err);
   }
+
+  return NextResponse.json({ success: true });
 }
 
 function escapeHtml(s: string): string {

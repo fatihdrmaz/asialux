@@ -5,7 +5,7 @@ import ProductGroups from "@/components/home/ProductGroups";
 import ProductCodeSearch from "@/components/ProductCodeSearch";
 import { PRODUCT_CATEGORY_IDS } from "@/data/products";
 import { PRODUCT_TOTAL } from "@/data/claims";
-import { getAlternates } from "@/lib/seo";
+import { getAlternates, social } from "@/lib/seo";
 
 type Props = { params: { locale: string } };
 
@@ -18,7 +18,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     title,
     description,
     alternates: getAlternates("products", locale),
-    openGraph: { title, description, images: [{ url: "/images/categories/web/ray-spot-1200.webp", width: 1200, height: 800 }] },
+    ...social(locale, "products", { title, description, images: [{ url: "/images/categories/web/ray-spot-1200.webp", width: 1200, height: 800 }] }),
   };
 }
 

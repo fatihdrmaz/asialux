@@ -7,7 +7,7 @@ import ContactCard from "@/components/home/ContactCard";
 import JsonLd from "@/components/JsonLd";
 import { blogPosts, getPost, getPostContent } from "@/data/blog";
 import { formatDate, sized, srcSetFor } from "@/lib/images";
-import { getAlternates, getBaseUrl } from "@/lib/seo";
+import { getAlternates, getBaseUrl, social } from "@/lib/seo";
 import { localePath } from "@/lib/paths";
 
 type Props = { params: { locale: string; slug: string } };
@@ -22,13 +22,13 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     title: content.title,
     description: content.excerpt,
     alternates: getAlternates(`blog/${slug}`, locale),
-    openGraph: {
+    ...social(locale, `blog/${slug}`, {
       title: content.title,
       description: content.excerpt,
       images: [{ url: sized(post.image, 1200), width: 1200, height: 630, alt: content.title }],
       type: "article",
       publishedTime: post.date,
-    },
+    }),
   };
 }
 

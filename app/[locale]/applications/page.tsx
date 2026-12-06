@@ -4,7 +4,7 @@ import PageHeader from "@/components/site/PageHeader";
 import SpacesExplorer from "@/components/applications/SpacesExplorer";
 import ProjectGallery from "@/components/applications/ProjectGallery";
 import ContactCard from "@/components/home/ContactCard";
-import { getAlternates } from "@/lib/seo";
+import { getAlternates, social } from "@/lib/seo";
 
 type Props = { params: { locale: string } };
 
@@ -17,7 +17,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     title,
     description,
     alternates: getAlternates("applications", locale),
-    openGraph: { title, description, images: [{ url: "/images/spaces/cafe-1400.webp", width: 1400, height: 934 }] },
+    ...social(locale, "applications", { title, description, images: [{ url: "/images/spaces/cafe-1400.webp", width: 1400, height: 934 }] }),
   };
 }
 

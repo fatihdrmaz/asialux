@@ -10,7 +10,7 @@ import LightCompare from "@/components/home/LightCompare";
 import ProductionBand from "@/components/home/ProductionBand";
 import Reasons from "@/components/home/Reasons";
 import HomeBlogSection from "@/components/HomeBlogSection";
-import { getAlternates, getBaseUrl } from "@/lib/seo";
+import { getAlternates, getBaseUrl, social } from "@/lib/seo";
 import JsonLd from "@/components/JsonLd";
 import { PRODUCT_TOTAL } from "@/data/claims";
 
@@ -27,7 +27,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     title,
     description,
     alternates: getAlternates("", locale),
-    openGraph: { title, description },
+    ...social(locale, "", { title, description }),
   };
 }
 
