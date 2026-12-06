@@ -9216,5 +9216,1013 @@
    "MS 620",
    "MS 621"
   ]
+ },
+ "Luca serisinden {code}: 20 W veya 27 W güç seçenekli LED ray spot": {
+  "text": "{code} من سلسلة Luca: سبوت ريل LED بقدرة 20 W أو 27 W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MR 1001"
+  ]
+ },
+ "{code}, enjeksiyon kafalı alüminyum gövdesi ve yüksek saflıkta alüminyum reflektörüyle dekorasyon, mağaza, süpermarket ve konut uygulamalarında ışığı istenen noktaya yönlendirir. Elektronik balastlı yapısı soketli ya da rozanslı uygulanır; yüzeyi elektrostatik toz boyayla bitirilir.": {
+  "text": "بفضل هيكله من الألومنيوم المصبوب مع الرأس وعاكسه من الألومنيوم عالي النقاء، يوجّه {code} الضوء إلى النقطة المطلوبة في تطبيقات الديكور والمتاجر والسوبرماركت والمنازل. يُركّب مع كابح إلكتروني بمقبس أو بقاعدة سقفية، ويُشطَّب سطحه بطلاء بودرة كهروستاتيكي.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MR 1001"
+  ]
+ },
+ "Luca ailesinin ikinci modeli {code} — 20 W ve 27 W, LED": {
+  "text": "{code}، الطراز الثاني من عائلة Luca — بقدرة 20 W و27 W، LED",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MR 1002"
+  ]
+ },
+ "Raya takılan {code}, 2380 ile 3150 lümen arasında ışık veren Mid Power LED kaynağıyla dekoratif ve ticari aydınlatmada kullanılır. Siyah, beyaz ya da RAL renginde sipariş edilebilen gövde alüminyum enjeksiyondan üretilir.": {
+  "text": "يُثبَّت {code} على الريل ويعمل بمصدر Mid Power LED يعطي بين 2380 و3150 لومن للإضاءة الزخرفية والتجارية. يُصنع الهيكل من الألومنيوم المصبوب ويمكن طلبه بالأسود أو الأبيض أو بلون RAL.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MR 1002"
+  ]
+ },
+ "Lima {code} ray spot: LED, 20 W / 27 W": {
+  "text": "سبوت ريل Lima {code}: LED بقدرة 20 W / 27 W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MR 1010-100"
+  ]
+ },
+ "Lima serisinin 100'lük gövdesi, 20 W ve 27 W seçenekleriyle mağaza ve süpermarketlerde vurgu ışığı sağlar. Alüminyum reflektör ışığı toplar; armatür soket ya da rozans ile, elektronik balastla monte edilir.": {
+  "text": "يوفّر هيكل 100 من سلسلة Lima إضاءة إبراز في المتاجر والسوبرماركت بخياري 20 W و27 W. يركّز العاكس الألومنيومي الضوء، وتُركّب الوحدة بمقبس أو قاعدة سقفية مع كابح إلكتروني.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MR 1010-100"
+  ]
+ },
+ "Daha kompakt Lima: {code}, 15 W ya da 20 W LED": {
+  "text": "Lima الأصغر حجماً: {code} بقدرة 15 W أو 20 W LED",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MR 1010-85"
+  ]
+ },
+ "{code}, 1615–2380 lm aralığında çalışan Lima modelidir; mağaza, süpermarket ve konut aydınlatmasında kullanılır. 2700 K'den 6500 K'e dört renk sıcaklığı ve toz boyalı alüminyum gövdesiyle mekâna uyum sağlar.": {
+  "text": "{code} هو طراز Lima الذي يعمل بين 1615 و2380 lm، ويُستخدم في إضاءة المتاجر والسوبرماركت والمنازل. أربع درجات حرارة لون من 2700 K إلى 6500 K وهيكل ألومنيوم مطلي بالبودرة تجعله منسجماً مع المكان.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MR 1010-85"
+  ]
+ },
+ "{code} · Lanzo serisi LED ray spot, 20–27 W": {
+  "text": "{code} · سبوت ريل LED من سلسلة Lanzo بقدرة 20–27 W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MR 1020-100"
+  ]
+ },
+ "Lanzo'nun 100'lük modeli, 500 ile 925 mA arasındaki sürücü akımı seçenekleriyle 20 W ya da 27 W olarak hazırlanır. Yüksek saflıkta alüminyum reflektörü ışığı yönlendirir; gövde elektrostatik toz boyalıdır.": {
+  "text": "يُجهَّز طراز Lanzo مقاس 100 بقدرة 20 W أو 27 W مع خيارات لتيار المشغّل بين 500 و925 mA. يوجّه عاكسه من الألومنيوم عالي النقاء الضوء، والهيكل مطلي بالبودرة الكهروستاتيكية.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MR 1020-100"
+  ]
+ },
+ "Lanzo serisi {code}: 20, 27 ya da 38 W LED ray spot": {
+  "text": "{code} من سلسلة Lanzo: سبوت ريل LED بقدرة 20 أو 27 أو 38 W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MR 1020-118"
+  ]
+ },
+ "{code}, 38 W seçeneğinde 4150 lümene kadar ışık verir; mağaza ve süpermarket aydınlatması için üç güç kademesi sunar. Mid Power LED kaynak, alüminyum enjeksiyon gövde ve kafa birlikte çalışır; montaj soketli ya da rozanslı yapılır.": {
+  "text": "يعطي {code} حتى 4150 لومن في خيار 38 W، ويوفّر ثلاث مستويات قدرة لإضاءة المتاجر والسوبرماركت. يعمل مصدر Mid Power LED مع هيكل ورأس من الألومنيوم المصبوب، ويكون التركيب بمقبس أو قاعدة سقفية.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MR 1020-118"
+  ]
+ },
+ "Lanzo'nun küçük ölçüsü {code} — 8 W veya 10 W LED ray spot": {
+  "text": "{code}، المقاس الصغير من Lanzo — سبوت ريل LED بقدرة 8 W أو 10 W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MR 1020-60"
+  ]
+ },
+ "Konut ve dekoratif uygulamalarda {code}, 587–654 lm ışık akısıyla çalışır. Alüminyum enjeksiyon gövdesi ve reflektörüyle ışığı kontrollü verir; siyah, beyaz ya da RAL renk seçenekleri vardır.": {
+  "text": "في التطبيقات السكنية والزخرفية يعمل {code} بتدفق ضوئي 587–654 lm. يمنح هيكله وعاكسه من الألومنيوم المصبوب ضوءاً مضبوطاً، ويتوفر بالأسود أو الأبيض أو بلون RAL.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MR 1020-60"
+  ]
+ },
+ "Orta boy Lanzo: {code}, 15 W / 20 W LED ray spot": {
+  "text": "Lanzo متوسط الحجم: {code}، سبوت ريل LED بقدرة 15 W / 20 W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MR 1020-85"
+  ]
+ },
+ "{code}, 500 mA sürücü akımıyla 1615 ya da 2380 lümen üretir; mağaza ve süpermarketten konuta kadar kullanılır. Elektronik balastla soket veya rozans üzerine kurulur, gövdesi elektrostatik toz boyayla kaplanır.": {
+  "text": "بتيار مشغّل 500 mA ينتج {code} ‏1615 أو 2380 لومن، ويُستخدم من المتاجر والسوبرماركت حتى المنازل. يُركّب على مقبس أو قاعدة سقفية مع كابح إلكتروني، ويُطلى هيكله بالبودرة الكهروستاتيكية.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MR 1020-85"
+  ]
+ },
+ "Zena serisi {code} ray spot armatür; 20 W ya da 27 W": {
+  "text": "سبوت ريل من سلسلة Zena طراز {code}؛ 20 W أو 27 W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MR 1021-100"
+  ]
+ },
+ "Zena {code}, 15°, 30°, 45° ve 60° ışık açısı seçenekleriyle dar vurgudan geniş dağılıma kadar seçilebilen bir ray spottur. Alüminyum gövde, yüksek saflıkta reflektör ve tamperli cam ile IP20 sınıfında, 2107–2780 lm aralığında çalışır.": {
+  "text": "Zena {code} سبوت ريل بزوايا إضاءة 15° و30° و45° و60°، من الإبراز الضيق إلى التوزيع الواسع. بهيكل ألومنيوم وعاكس عالي النقاء وزجاج مقسّى، يعمل بدرجة حماية IP20 وبين 2107 و2780 lm.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MR 1021-100"
+  ]
+ },
+ "Senita {code}: LED ray spot, iki güç seçeneği (20 W, 27 W)": {
+  "text": "Senita {code}: سبوت ريل LED بخياري قدرة (20 W و27 W)",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MR 1030-100"
+  ]
+ },
+ "Senita serisinin büyük gövdesi, 3150 lümene ulaşan ışığıyla mağaza ve süpermarket aydınlatmasında kullanılır. Enjeksiyon kafalı alüminyum gövde, toz boya yüzey ve dört renk sıcaklığı seçeneği sunar.": {
+  "text": "يُستخدم الهيكل الأكبر من سلسلة Senita في إضاءة المتاجر والسوبرماركت بضوء يصل إلى 3150 لومن. يأتي بهيكل ورأس من الألومنيوم المصبوب وسطح مطلي بالبودرة وأربعة خيارات لدرجة حرارة اللون.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MR 1030-100"
+  ]
+ },
+ "Senita ailesinden {code} — 15 W ve 20 W LED": {
+  "text": "{code} من عائلة Senita — LED بقدرة 15 W و20 W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MR 1030-85"
+  ]
+ },
+ "Senita'nın çizgisini 15 W ve 20 W güçte sunan {code}, 1615 ile 2380 lm arasında ışık verir. Reflektörü yüksek saflıkta alüminyumdur; armatür elektronik balastla soketli ya da rozanslı bağlanır.": {
+  "text": "يقدّم {code} تصميم Senita بقدرة 15 W و20 W ويعطي بين 1615 و2380 lm. العاكس من الألومنيوم عالي النقاء، وتُوصل الوحدة بمقبس أو قاعدة سقفية مع كابح إلكتروني.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MR 1030-85"
+  ]
+ },
+ "Bera serisi {code} LED ray spot · 27 W / 38 W": {
+  "text": "سبوت ريل LED من سلسلة Bera طراز {code} · ‏27 W / 38 W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MR 1040"
+  ]
+ },
+ "{code}, 3150–4150 lm ışık akısıyla dekorasyon, mağaza ve süpermarket aydınlatmasında kullanılır. Mid Power LED kaynağı alüminyum enjeksiyon gövdede çalışır; gövde rengi siyah, beyaz ya da RAL olarak seçilir.": {
+  "text": "بتدفق ضوئي 3150–4150 lm يُستخدم {code} في إضاءة الديكور والمتاجر والسوبرماركت. يعمل مصدر Mid Power LED داخل هيكل من الألومنيوم المصبوب، ويُختار لون الهيكل بالأسود أو الأبيض أو RAL.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MR 1040"
+  ]
+ },
+ "Lairo {code} — 10 W'lık kompakt LED ray spot": {
+  "text": "Lairo {code} — سبوت ريل LED مدمج بقدرة 10 W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MR 1050-60"
+  ]
+ },
+ "{code}, 1165 lümenlik ışığıyla dekoratif vurgu ve konut aydınlatmasında kullanılır. 500 mA sürücü akımı, alüminyum reflektör ve elektrostatik toz boya ile üretilir.": {
+  "text": "بضوء 1165 لومن يُستخدم {code} لإبراز العناصر الزخرفية وللإضاءة السكنية. يُصنع بتيار مشغّل 500 mA وعاكس ألومنيوم وطلاء بودرة كهروستاتيكي.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MR 1050-60"
+  ]
+ },
+ "Bruna serisi {code}: 20 W LED ray spot": {
+  "text": "{code} من سلسلة Bruna: سبوت ريل LED بقدرة 20 W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MR 1060"
+  ]
+ },
+ "{code}, alüminyum enjeksiyon gövdesi ve yüksek saflıkta reflektörüyle 1380 lm ışık verir; mağaza ve konut raylarında kullanılır. Soket ya da rozans ile, elektronik balastla monte edilir.": {
+  "text": "بهيكل من الألومنيوم المصبوب وعاكس عالي النقاء يعطي {code} ‏1380 lm ويُستخدم على مسارات المتاجر والمنازل. يُركّب بمقبس أو قاعدة سقفية مع كابح إلكتروني.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MR 1060"
+  ]
+ },
+ "Grado {code} ray spot — 10 W'tan 40 W'a altı güç seçeneği": {
+  "text": "سبوت ريل Grado {code} — ستة خيارات قدرة من 10 W إلى 40 W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MR 1070"
+  ]
+ },
+ "Grado serisi 10, 12, 15, 20, 33 ve 40 W güç seçenekleriyle aynı tasarımı farklı ışık ihtiyaçlarına uyarlar. Ayarlanabilir optik lensi, alüminyum gövdesi ve IP20 koruma sınıfıyla 1008–3980 lm aralığında çalışır; gövde rengi siyahtır.": {
+  "text": "تكيّف سلسلة Grado تصميماً واحداً مع احتياجات إضاءة مختلفة بخيارات 10 و12 و15 و20 و33 و40 W. بعدسة بصرية قابلة للضبط وهيكل ألومنيوم ودرجة حماية IP20 يعمل بين 1008 و3980 lm؛ لون الهيكل أسود.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MR 1070"
+  ]
+ },
+ "Golobo {code} LED ray spot, 20 W ya da 27 W": {
+  "text": "Golobo {code} سبوت ريل LED بقدرة 20 W أو 27 W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MR 301"
+  ]
+ },
+ "Golobo serisinin LED modeli {code}, 500–925 mA sürücü akımıyla 2380 veya 3150 lümen üretir. Alüminyum enjeksiyon kafası ve reflektörü, toz boyalı yüzeyi ile mağaza ve konut raylarında kullanılır.": {
+  "text": "ينتج {code}، طراز LED من سلسلة Golobo، ‏2380 أو 3150 لومن بتيار مشغّل 500–925 mA. يُستخدم على مسارات المتاجر والمنازل برأس وعاكس من الألومنيوم المصبوب وسطح مطلي بالبودرة.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MR 301"
+  ]
+ },
+ "GU10 ampullü Golobo: {code} LED ray spot, 5–8 W": {
+  "text": "Golobo بمصباح GU10: سبوت ريل LED طراز {code} بقدرة 5–8 W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MR 307"
+  ]
+ },
+ "{code}, GU10 ampulle 460 ile 670 lm arasında ışık veren bir ray spottur. Gövde ve kafa alüminyum enjeksiyondan, reflektör yüksek saflıkta alüminyumdan üretilir.": {
+  "text": "{code} سبوت ريل يعطي بين 460 و670 lm بمصباح GU10. يُصنع الهيكل والرأس من الألومنيوم المصبوب والعاكس من الألومنيوم عالي النقاء.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MR 307"
+  ]
+ },
+ "Nora serisi {code} — GU10 ampullü LED ray spot, 5 W / 8 W": {
+  "text": "{code} من سلسلة Nora — سبوت ريل LED بمصباح GU10 بقدرة 5 W / 8 W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MR 418"
+  ]
+ },
+ "{code}, GU10 ampul yuvasıyla 460–670 lümenlik bir vurgu ışığı sağlar; dekorasyon ve konut aydınlatmasında kullanılır. Elektrostatik toz boyalı alüminyum gövdesi siyah, beyaz veya RAL renginde hazırlanır.": {
+  "text": "بفضل حامل مصباح GU10 يوفّر {code} ضوء إبراز بين 460 و670 لومن، ويُستخدم في الإضاءة الزخرفية والسكنية. يتوفر الهيكل الألومنيومي المطلي بالبودرة بالأسود أو الأبيض أو RAL.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MR 418"
+  ]
+ },
+ "{code}: Nora ailesinden GU10'lu LED ray spot (5–8 W)": {
+  "text": "{code}: سبوت ريل LED بمصباح GU10 من عائلة Nora ‏(5–8 W)",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MR 418-1"
+  ]
+ },
+ "Nora tasarımının bu varyantı, enjeksiyon kafalı alüminyum gövde ve yüksek saflıkta reflektörle GU10 ampulün ışığını toplar. Elektronik balastla soketli ya da rozanslı uygulanır; 2700 K'den 6500 K'e renk sıcaklığı seçilebilir.": {
+  "text": "يركّز هذا الطراز من تصميم Nora ضوء مصباح GU10 بهيكل ورأس من الألومنيوم المصبوب وعاكس عالي النقاء. يُركّب بمقبس أو قاعدة سقفية مع كابح إلكتروني، وتتوفر درجات حرارة لون من 2700 K إلى 6500 K.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MR 418-1"
+  ]
+ },
+ "Nora {code} LED ray spot · GU10, 5 W veya 8 W": {
+  "text": "سبوت ريل LED طراز Nora {code} · ‏GU10 بقدرة 5 W أو 8 W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MR 418-2"
+  ]
+ },
+ "Mağaza ve süpermarket raylarında kullanılan {code}, GU10 ampulle 460 ile 670 lm arasında ışık verir. Gövde alüminyum enjeksiyondur, yüzeyi elektrostatik toz boyayla kaplanır.": {
+  "text": "يُستخدم {code} على مسارات المتاجر والسوبرماركت ويعطي بين 460 و670 lm بمصباح GU10. الهيكل من الألومنيوم المصبوب والسطح مطلي بالبودرة الكهروستاتيكية.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MR 418-2"
+  ]
+ },
+ "GU10'lu Nora modeli {code} — 5–8 W LED ray spot": {
+  "text": "{code}، طراز Nora بمصباح GU10 — سبوت ريل LED بقدرة 5–8 W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MR 421"
+  ]
+ },
+ "{code}, Nora serisinin çizgisini GU10 ampulle birleştirir; 5 W ya da 8 W seçenekte 460–670 lümen üretir. Yüksek saflıkta alüminyum reflektörü ışığı yönlendirir, gövde rengi siyah, beyaz ya da RAL olabilir.": {
+  "text": "يجمع {code} تصميم Nora مع مصباح GU10، فينتج 460–670 لومن بقدرة 5 W أو 8 W. يوجّه عاكسه من الألومنيوم عالي النقاء الضوء، ويمكن أن يكون لون الهيكل أسود أو أبيض أو RAL.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MR 421"
+  ]
+ },
+ "Nora serisi {code}: GU10 ampullü LED ray spot armatür": {
+  "text": "{code} من سلسلة Nora: وحدة سبوت ريل LED بمصباح GU10",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MR 423"
+  ]
+ },
+ "Ev ve dekoratif uygulamalar için {code}, 5–8 W aralığında 460 ile 670 lm ışık verir. Alüminyum enjeksiyon gövdesi elektronik balastla soket ya da rozans üzerine monte edilir.": {
+  "text": "للمنازل والتطبيقات الزخرفية يعطي {code} بين 460 و670 lm ضمن نطاق 5–8 W. يُركّب هيكله من الألومنيوم المصبوب على مقبس أو قاعدة سقفية مع كابح إلكتروني.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MR 423"
+  ]
+ },
+ "Rotella {code} — 20 W veya 27 W LED ray spot": {
+  "text": "Rotella {code} — سبوت ريل LED بقدرة 20 W أو 27 W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MR 425-100"
+  ]
+ },
+ "Rotella'nın 100'lük modeli, 500–925 mA sürücü akımıyla 2380–3150 lm ışık üretir ve mağaza aydınlatmasında ürünü belirginleştirir. Mid Power LED kaynağı, alüminyum enjeksiyon gövde ve toz boya yüzeyle birlikte gelir.": {
+  "text": "ينتج طراز Rotella مقاس 100 ‏2380–3150 lm بتيار مشغّل 500–925 mA ويُبرز المنتجات في إضاءة المتاجر. يأتي بمصدر Mid Power LED وهيكل من الألومنيوم المصبوب وسطح مطلي بالبودرة.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MR 425-100"
+  ]
+ },
+ "Rotella serisi {code}: 20 / 27 / 38 W LED ray spot": {
+  "text": "{code} من سلسلة Rotella: سبوت ريل LED بقدرة 20 / 27 / 38 W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MR 425-118"
+  ]
+ },
+ "Üç güç kademesiyle {code}, 4150 lümene kadar ışık verir. Sürücü akımı 800–925 mA arasındadır; yüksek saflıkta alüminyum reflektör ışığı hedefe toplar.": {
+  "text": "بثلاث مستويات قدرة يعطي {code} حتى 4150 لومن. يتراوح تيار المشغّل بين 800 و925 mA، ويركّز عاكس الألومنيوم عالي النقاء الضوء على الهدف.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MR 425-118"
+  ]
+ },
+ "Kompakt Rotella: {code} LED ray spot, 15–20 W": {
+  "text": "Rotella المدمج: سبوت ريل LED طراز {code} بقدرة 15–20 W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MR 425-85"
+  ]
+ },
+ "{code}, 1615 ya da 2380 lümenlik ışığıyla mağaza, süpermarket ve konut aydınlatmasında vurgu verir. Elektronik balastla soketli veya rozanslı kurulur; gövde siyah, beyaz ya da RAL renginde sunulur.": {
+  "text": "بضوء 1615 أو 2380 لومن يوفّر {code} إضاءة إبراز في المتاجر والسوبرماركت والمنازل. يُركّب بمقبس أو قاعدة سقفية مع كابح إلكتروني، ويُقدَّم الهيكل بالأسود أو الأبيض أو RAL.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MR 425-85"
+  ]
+ },
+ "Saturn serisi {code}: LED ray spot, 20 W / 27 W": {
+  "text": "{code} من سلسلة Saturn: سبوت ريل LED بقدرة 20 W / 27 W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MR 501"
+  ]
+ },
+ "{code}, 500–800 mA sürücü akımıyla 2380–3150 lm ışık verir; mağaza ve süpermarketlerde ürün sergilemeye yönelik bir ray spotudur. Alüminyum enjeksiyon gövde ve kafa, elektrostatik toz boyayla tamamlanır.": {
+  "text": "يعطي {code} ‏2380–3150 lm بتيار مشغّل 500–800 mA، وهو سبوت ريل لعرض المنتجات في المتاجر والسوبرماركت. يُشطَّب الهيكل والرأس من الألومنيوم المصبوب بطلاء بودرة كهروستاتيكي.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MR 501"
+  ]
+ },
+ "{code} — Saturn ailesinin LED ray spotu (20 ya da 27 W)": {
+  "text": "{code} — سبوت ريل LED من عائلة Saturn ‏(20 أو 27 W)",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MR 502"
+  ]
+ },
+ "Saturn tasarımının ikinci modeli {code}, Mid Power LED kaynağı ve yüksek saflıkta alüminyum reflektörüyle dekoratif ve ticari raylarda kullanılır. 2700, 3000, 4000 ve 6500 K renk sıcaklığı seçenekleri vardır.": {
+  "text": "يُستخدم {code}، الطراز الثاني من تصميم Saturn، على المسارات الزخرفية والتجارية بمصدر Mid Power LED وعاكس من الألومنيوم عالي النقاء. خيارات درجة حرارة اللون: 2700 و3000 و4000 و6500 K.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MR 502"
+  ]
+ },
+ "Renardo {code} ray spot · LED, 20–27 W": {
+  "text": "سبوت ريل Renardo {code} · ‏LED بقدرة 20–27 W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MR 601-100"
+  ]
+ },
+ "Renardo serisinin 100'lük gövdesi, 2380 ile 3150 lümen arasında ışık vererek dekorasyon ve mağaza aydınlatmasını üstlenir. Armatür elektronik balastla soketli ya da rozanslı bağlanır; gövdesi alüminyum enjeksiyondur.": {
+  "text": "يعطي هيكل 100 من سلسلة Renardo بين 2380 و3150 لومن للإضاءة الزخرفية وإضاءة المتاجر. تُوصل الوحدة بمقبس أو قاعدة سقفية مع كابح إلكتروني، وهيكلها من الألومنيوم المصبوب.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MR 601-100"
+  ]
+ },
+ "Renardo serisi {code}: 20, 27 veya 38 W LED ray spot": {
+  "text": "{code} من سلسلة Renardo: سبوت ريل LED بقدرة 20 أو 27 أو 38 W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MR 601-118"
+  ]
+ },
+ "{code}, 800–925 mA sürücü akımı seçenekleriyle 4150 lümene kadar çıkar; mağaza ve süpermarket projelerinde üç güç kademesi sunar. Toz boyalı gövde siyah, beyaz ya da RAL renginde üretilir.": {
+  "text": "بخيارات تيار مشغّل 800–925 mA يصل {code} إلى 4150 لومن، ويوفّر ثلاث مستويات قدرة لمشاريع المتاجر والسوبرماركت. يُصنع الهيكل المطلي بالبودرة بالأسود أو الأبيض أو RAL.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MR 601-118"
+  ]
+ },
+ "Renardo ailesinden {code} — LED ray spot, 20 W / 27 W": {
+  "text": "{code} من عائلة Renardo — سبوت ريل LED بقدرة 20 W / 27 W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MR 602-100"
+  ]
+ },
+ "{code}, yüksek saflıkta alüminyum reflektörü ve Mid Power LED kaynağıyla 2380–3150 lm ışık verir. Mağaza, süpermarket ve konut raylarına soket ya da rozans ile, elektronik balastla takılır.": {
+  "text": "بعاكس من الألومنيوم عالي النقاء ومصدر Mid Power LED يعطي {code} ‏2380–3150 lm. يُركّب على مسارات المتاجر والسوبرماركت والمنازل بمقبس أو قاعدة سقفية مع كابح إلكتروني.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MR 602-100"
+  ]
+ },
+ "Luciano serisi {code} LED ray spot (20–27 W)": {
+  "text": "سبوت ريل LED من سلسلة Luciano طراز {code} ‏(20–27 W)",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MR 701-100"
+  ]
+ },
+ "Luciano'nun 100'lük modeli, enjeksiyon kafalı alüminyum gövdesiyle 500–800 mA sürücü akımında çalışır ve 3150 lümene kadar ışık verir. Elektrostatik toz boya yüzeyi siyah, beyaz veya RAL renginde hazırlanır.": {
+  "text": "يعمل طراز Luciano مقاس 100 بتيار مشغّل 500–800 mA مع هيكل ورأس من الألومنيوم المصبوب، ويعطي حتى 3150 لومن. يُجهَّز السطح المطلي بالبودرة الكهروستاتيكية بالأسود أو الأبيض أو RAL.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MR 701-100"
+  ]
+ },
+ "{code}: Luciano'nun 15 W / 20 W LED ray spotu": {
+  "text": "{code}: سبوت ريل LED من Luciano بقدرة 15 W / 20 W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MR 701-85"
+  ]
+ },
+ "{code}, 1615–2380 lm ışık akısıyla mağaza ve konutlarda kullanılan bir vurgu armatürüdür. Yüksek saflıkta alüminyum reflektör kullanır; montajı soketli ya da rozanslıdır.": {
+  "text": "بتدفق ضوئي 1615–2380 lm يُعد {code} وحدة إبراز تُستخدم في المتاجر والمنازل. يستخدم عاكساً من الألومنيوم عالي النقاء، ويكون التركيب بمقبس أو قاعدة سقفية.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MR 701-85"
+  ]
+ },
+ "Nena {code} — LED ray spot, 20 W ya da 27 W": {
+  "text": "Nena {code} — سبوت ريل LED بقدرة 20 W أو 27 W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MR 801-100"
+  ]
+ },
+ "Nena serisinin büyük gövdesi {code}, mağaza ve süpermarket aydınlatmasında 2380 ile 3150 lümen arasında çalışır. Alüminyum enjeksiyon gövde, elektronik balast ve dört renk sıcaklığı seçeneğiyle gelir.": {
+  "text": "يعمل {code}، الهيكل الأكبر من سلسلة Nena، بين 2380 و3150 لومن في إضاءة المتاجر والسوبرماركت. يأتي بهيكل من الألومنيوم المصبوب وكابح إلكتروني وأربعة خيارات لدرجة حرارة اللون.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MR 801-100"
+  ]
+ },
+ "Nena ailesinin orta ölçüsü: {code}, 15–20 W LED ray spot": {
+  "text": "المقاس المتوسط من عائلة Nena: ‏{code}، سبوت ريل LED بقدرة 15–20 W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MR 801-85"
+  ]
+ },
+ "{code}, 500 mA sürücü akımıyla 1615 ya da 2380 lümen verir; mağaza ve süpermarketlerde ölçülü bir vurgu sağlar. Gövdesi elektrostatik toz boyalı alüminyumdur, reflektörü yüksek saflıktadır.": {
+  "text": "بتيار مشغّل 500 mA يعطي {code} ‏1615 أو 2380 لومن، ويوفّر إبرازاً معتدلاً في المتاجر والسوبرماركت. هيكله من الألومنيوم المطلي بالبودرة الكهروستاتيكية وعاكسه عالي النقاء.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MR 801-85"
+  ]
+ },
+ "{code} · Nena serisi LED ray spot, iki güç kademesi": {
+  "text": "{code} · سبوت ريل LED من سلسلة Nena بمستويي قدرة",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MR 802-100"
+  ]
+ },
+ "20 W ve 27 W seçenekleriyle {code}, 3150 lümene kadar ışığını Mid Power LED kaynaktan alır. Dekorasyon, mağaza ve konut raylarında soketli ya da rozanslı kullanılır; renk seçenekleri siyah, beyaz ve RAL'dir.": {
+  "text": "بخياري 20 W و27 W يستمد {code} ضوءه البالغ حتى 3150 لومن من مصدر Mid Power LED. يُستخدم على مسارات الديكور والمتاجر والمنازل بمقبس أو قاعدة سقفية؛ الألوان: أسود وأبيض وRAL.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MR 802-100"
+  ]
+ },
+ "Nena {code}: 15 W veya 20 W LED ray spot": {
+  "text": "Nena {code}: سبوت ريل LED بقدرة 15 W أو 20 W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MR 802-85"
+  ]
+ },
+ "{code}, kompakt gövdesinde 1615–2380 lm ışık akısı ve 2700–6500 K renk sıcaklığı seçenekleri sunar. Enjeksiyon kafalı alüminyum gövde ve yüksek saflıkta reflektör, elektronik balastla birlikte çalışır.": {
+  "text": "يقدّم {code} في هيكله المدمج تدفقاً ضوئياً 1615–2380 lm وخيارات درجة حرارة لون 2700–6500 K. يعمل الهيكل والرأس من الألومنيوم المصبوب والعاكس عالي النقاء مع كابح إلكتروني.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MR 802-85"
+  ]
+ },
+ "Nora {code} — sıva üstü ya da sarkıt uygulanan 32 W lineer armatür": {
+  "text": "Nora {code} — وحدة إضاءة خطية بقدرة 32 W للتركيب السطحي أو المعلّق",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MS 503-400"
+  ]
+ },
+ "{code}, 2100 lümenlik ışığıyla mağaza, süpermarket ve konutlarda hem tavana sıva üstü hem de sarkıt olarak kullanılabilir. Metal sıvama gövdesi elektrostatik toz boyalıdır, elektronik balastla çalışır.": {
+  "text": "بضوء 2100 لومن يمكن استخدام {code} في المتاجر والسوبرماركت والمنازل مثبتاً على سطح السقف أو معلّقاً. هيكله المعدني مطلي بالبودرة الكهروستاتيكية ويعمل بكابح إلكتروني.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MS 503-400"
+  ]
+ },
+ "Nora serisi {code}: 57 W sıva üstü / sarkıt lineer": {
+  "text": "{code} من سلسلة Nora: وحدة خطية سطحية / معلّقة بقدرة 57 W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MS 503-500"
+  ]
+ },
+ "{code}, 3700 lm ışık veren ve tavana doğrudan ya da askıyla monte edilen bir lineer armatürdür. Metal gövdesi siyah, beyaz veya RAL renginde toz boyayla bitirilir.": {
+  "text": "{code} وحدة إضاءة خطية تعطي 3700 lm وتُركّب مباشرة على السقف أو بحبال تعليق. يُشطَّب هيكلها المعدني بطلاء بودرة بالأسود أو الأبيض أو RAL.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MS 503-500"
+  ]
+ },
+ "{code} · Nora lineer armatür, 74 W": {
+  "text": "{code} · وحدة خطية من Nora بقدرة 74 W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MS 503-600"
+  ]
+ },
+ "{code}, 4925 lümenlik ışığıyla mağaza ve süpermarketlerde sürekli bir ışık çizgisi oluşturur. Sıva üstü ya da sarkıt uygulanır; 2700 K'den 6500 K'e dört renk sıcaklığı seçeneği vardır.": {
+  "text": "بضوء 4925 لومن يشكّل {code} خط ضوء متصلاً في المتاجر والسوبرماركت. يُركّب سطحياً أو معلّقاً، ويتوفر بأربع درجات حرارة لون من 2700 K إلى 6500 K.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MS 503-600"
+  ]
+ },
+ "Nora {code} — 32 W lineer, sıva üstü veya sarkıt": {
+  "text": "Nora {code} — وحدة خطية بقدرة 32 W، سطحية أو معلّقة",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MS 504-500"
+  ]
+ },
+ "{code}, 2100 lm ışık akısıyla mağazadan konuta sade bir lineer çözüm sunar. Metal sıvama gövde elektronik balastla çalışır, yüzeyi elektrostatik toz boyayla kaplanır.": {
+  "text": "بتدفق ضوئي 2100 lm يقدّم {code} حلاً خطياً بسيطاً من المتاجر إلى المنازل. يعمل الهيكل المعدني بكابح إلكتروني وسطحه مطلي بالبودرة الكهروستاتيكية.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MS 504-500"
+  ]
+ },
+ "Nora ailesinden {code}: 37 W sıva üstü / sarkıt lineer": {
+  "text": "{code} من عائلة Nora: وحدة خطية سطحية / معلّقة بقدرة 37 W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MS 504-600"
+  ]
+ },
+ "37 W güç ve 2550 lümenle {code}, mağaza, süpermarket ve dekoratif uygulamalarda dengeli bir ışık hattı kurar. Gövde rengi siyah, beyaz ya da RAL olarak seçilebilir.": {
+  "text": "بقدرة 37 W و2550 لومن يشكّل {code} خط ضوء متوازناً في تطبيقات المتاجر والسوبرماركت والديكور. يمكن اختيار لون الهيكل أسود أو أبيض أو RAL.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MS 504-600"
+  ]
+ },
+ "{code} — Nora serisinin 57 W lineer armatürü": {
+  "text": "{code} — وحدة الإضاءة الخطية بقدرة 57 W من سلسلة Nora",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MS 504-700"
+  ]
+ },
+ "{code}, 3700 lm ışık verir ve tavana sıva üstü ya da sarkıt olarak bağlanır. Metal sıvama gövdesi toz boyalıdır; elektronik balastla beslenir.": {
+  "text": "يعطي {code} ‏3700 lm ويُثبّت على السقف سطحياً أو معلّقاً. هيكله المعدني مطلي بالبودرة ويُغذّى بكابح إلكتروني.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MS 504-700"
+  ]
+ },
+ "Nora {code} lineer: 33 W, sıva üstü ya da sarkıt": {
+  "text": "وحدة Nora الخطية {code}: بقدرة 33 W، سطحية أو معلّقة",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MS 619"
+  ]
+ },
+ "{code}, 2750 lümenlik ışığıyla mağaza, süpermarket ve ev uygulamalarında hem tavan yüzeyinde hem askıda kullanılabilen bir lineer armatürdür. Metal sıvama gövde ve elektrostatik toz boya ile üretilir.": {
+  "text": "بضوء 2750 لومن يُعد {code} وحدة خطية تُستخدم على سطح السقف أو معلّقة في المتاجر والسوبرماركت والمنازل. يُصنع بهيكل معدني وطلاء بودرة كهروستاتيكي.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MS 619"
+  ]
+ },
+ "Nora serisi {code} — 32 W sıva üstü lineer armatür": {
+  "text": "{code} من سلسلة Nora — وحدة خطية مثبتة على السطح بقدرة 32 W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MS 620"
+  ]
+ },
+ "1000 mm uzunluğundaki {code}, alüminyum enjeksiyon gövdesi ve mat ya da opal pleksiglas seçenekleriyle 2517 lm ışık verir. Mid Power LED kaynağı elektronik balastla çalışır; koruma sınıfı IP20'dir.": {
+  "text": "بطول 1000 mm يعطي {code} ‏2517 lm بهيكله من الألومنيوم المصبوب وخيارات الأكريليك المطفأ أو الأوبال. يعمل مصدر Mid Power LED بكابح إلكتروني، ودرجة الحماية IP20.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MS 620"
+  ]
+ },
+ "{code}: Nora ailesinin 1000 mm'lik sıva üstü lineeri, 32 W": {
+  "text": "{code}: الوحدة الخطية السطحية بطول 1000 mm من عائلة Nora بقدرة 32 W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MS 621"
+  ]
+ },
+ "{code}, mat veya opal pleksiglas seçenekli yüzeyiyle 2450 lümenlik yumuşak bir ışık dağıtır. Alüminyum enjeksiyon gövdesi elektrostatik toz boyalıdır; siyah, beyaz ya da RAL renk ve IP20 koruma sınıfıyla sunulur.": {
+  "text": "بخيارات الأكريليك المطفأ أو الأوبال ينشر {code} ضوءاً ناعماً بقوة 2450 لومن. هيكله من الألومنيوم المصبوب مطلي بالبودرة الكهروستاتيكية ويُقدَّم بالأسود أو الأبيض أو RAL بدرجة حماية IP20.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MS 621"
+  ]
+ },
+ "Nora {code} — 76 W güçte sıva üstü / sarkıt lineer": {
+  "text": "Nora {code} — وحدة خطية سطحية / معلّقة بقدرة 76 W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MS 622"
+  ]
+ },
+ "{code}, 76 W güçte 4750 lümenlik ışık veren, sıva üstü ya da sarkıt uygulanan bir lineer armatürdür. Metal sıvama gövde elektronik balastla çalışır; dört renk sıcaklığı seçeneği vardır.": {
+  "text": "{code} وحدة إضاءة خطية بقدرة 76 W تعطي 4750 لومن، وتُركّب سطحياً أو معلّقة. يعمل هيكلها المعدني بكابح إلكتروني، وتتوفر أربعة خيارات لدرجة حرارة اللون.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MS 622"
+  ]
+ },
+ "{code} · Nora serisi lineer armatür, 32 W": {
+  "text": "{code} · وحدة خطية من سلسلة Nora بقدرة 32 W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MS 623"
+  ]
+ },
+ "{code}, 3500 lm ışık akısına sahip, tavana doğrudan ya da sarkıt olarak takılabilen bir lineer armatürdür. Elektrostatik toz boyalı metal gövdesi siyah, beyaz veya RAL renginde üretilir.": {
+  "text": "{code} وحدة إضاءة خطية بتدفق ضوئي 3500 lm يمكن تثبيتها على السقف مباشرة أو تعليقها. يُصنع هيكلها المعدني المطلي بالبودرة بالأسود أو الأبيض أو RAL.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MS 623"
+  ]
+ },
+ "Nora ailesinden {code}: 30 W sıva üstü ve sarkıt lineer": {
+  "text": "{code} من عائلة Nora: وحدة خطية سطحية ومعلّقة بقدرة 30 W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MS 660"
+  ]
+ },
+ "30 W gücüyle 2050 lümen veren {code}, dekoratif ve ticari tavanlarda sade bir ışık çizgisi oluşturur. Metal sıvama gövde, elektronik balast ve toz boya yüzeyle gelir.": {
+  "text": "يعطي {code} ‏2050 لومن بقدرة 30 W ويشكّل خط ضوء بسيطاً على الأسقف الزخرفية والتجارية. يأتي بهيكل معدني وكابح إلكتروني وسطح مطلي بالبودرة.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MS 660"
+  ]
+ },
+ "Nora {code} — 30 W lineer, tavana ya da askıya": {
+  "text": "Nora {code} — وحدة خطية بقدرة 30 W على السقف أو معلّقة",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MS 670"
+  ]
+ },
+ "{code}, 2050 lm ışığıyla konut ve ticari mekânlarda sıva üstü veya sarkıt olarak kullanılır. 2700, 3000, 4000 ve 6500 K renk sıcaklıklarından biri seçilir; gövde metal sıvama ve toz boyalıdır.": {
+  "text": "بضوء 2050 lm يُستخدم {code} سطحياً أو معلّقاً في المساحات السكنية والتجارية. تُختار إحدى درجات حرارة اللون 2700 أو 3000 أو 4000 أو 6500 K، والهيكل معدني مطلي بالبودرة.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MS 670"
+  ]
+ },
+ "Magnet serisi {code} — 24° reflektörlü manyetik ray spot, 12 W": {
+  "text": "{code} من سلسلة Magnet — سبوت مسار مغناطيسي بعاكس 24° وقدرة 12 W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MRM 100"
+  ]
+ },
+ "{code}, 48 V DC manyetik raya takılan ve 957 lümen veren bir spottur; 24° reflektörü ışığı dar bir noktada toplar. Metal gövdesi elektrostatik toz boyalıdır, renk sadakati CRI > 90, koruma sınıfı IP20'dir.": {
+  "text": "{code} سبوت يُركّب على مسار مغناطيسي 48 V DC ويعطي 957 لومن، ويركّز عاكسه بزاوية 24° الضوء على نقطة ضيقة. هيكله المعدني مطلي بالبودرة الكهروستاتيكية، ومؤشر تجسيد اللون CRI > 90 ودرجة الحماية IP20.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MRM 100"
+  ]
+ },
+ "{code}: 24° optik lensli magnet spot, 10 W": {
+  "text": "{code}: سبوت مغناطيسي بعدسة بصرية 24° وقدرة 10 W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MRM 101"
+  ]
+ },
+ "Optik lensiyle 24° huzme veren {code}, 656 lm ışığı 48 V DC manyetik ray üzerinden alır. Siyah, beyaz ya da RAL renginde metal gövde ve CRI > 90 renk sadakatiyle dekorasyon ve mağaza aydınlatmasında kullanılır.": {
+  "text": "يعطي {code} حزمة ضوئية 24° بعدسته البصرية ويستمد 656 lm من مسار مغناطيسي 48 V DC. بهيكل معدني بالأسود أو الأبيض أو RAL ومؤشر CRI > 90 يُستخدم في إضاءة الديكور والمتاجر.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MRM 101"
+  ]
+ },
+ "Magnet {code} — 5 W'lık manyetik ray spot": {
+  "text": "Magnet {code} — سبوت مسار مغناطيسي بقدرة 5 W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MRM 102-1"
+  ]
+ },
+ "{code}, magnet ray sisteminde 5 W güçte 162 lümen veren bir vurgu spotudur. 48 V DC ile çalışan metal gövdesi toz boyalıdır; IP20 koruma sınıfı ve CRI > 90 değerine sahiptir.": {
+  "text": "{code} سبوت إبراز في نظام المسار المغناطيسي يعطي 162 لومن بقدرة 5 W. هيكله المعدني الذي يعمل على 48 V DC مطلي بالبودرة، بدرجة حماية IP20 ومؤشر CRI > 90.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MRM 102-1"
+  ]
+ },
+ "{code} · Magnet serisi, 8,5 W manyetik ray spot": {
+  "text": "{code} · سلسلة Magnet، سبوت مسار مغناطيسي بقدرة 8.5 W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MRM 102-2"
+  ]
+ },
+ "Raya mıknatısla tutunan {code}, 8,5 W güçte 303 lm ışık verir. Elektrostatik toz boyalı metal gövdesi siyah, beyaz veya RAL renginde, 2700–6500 K renk sıcaklığı seçenekleriyle sunulur.": {
+  "text": "يثبت {code} على المسار بالمغناطيس ويعطي 303 lm بقدرة 8.5 W. يأتي هيكله المعدني المطلي بالبودرة بالأسود أو الأبيض أو RAL مع درجات حرارة لون 2700–6500 K.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MRM 102-2"
+  ]
+ },
+ "Magnet ailesinden {code}: 13,5 W manyetik spot": {
+  "text": "{code} من عائلة Magnet: سبوت مغناطيسي بقدرة 13.5 W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MRM 102-3"
+  ]
+ },
+ "{code}, 48 V DC manyetik rayda 475 lümenlik ışık üretir; dekorasyon, mağaza ve konut uygulamalarında esnek yerleşim sağlar. Metal gövde, IP20 koruma ve CRI > 90 renk sadakatiyle gelir.": {
+  "text": "ينتج {code} ‏475 لومن على مسار مغناطيسي 48 V DC ويتيح توزيعاً مرناً في تطبيقات الديكور والمتاجر والمنازل. يأتي بهيكل معدني وحماية IP20 ومؤشر تجسيد لون CRI > 90.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MRM 102-3"
+  ]
+ },
+ "{code} — 17 W magnet ray spot": {
+  "text": "{code} — سبوت مسار مغناطيسي بقدرة 17 W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MRM 102-4"
+  ]
+ },
+ "17 W güçteki {code}, 648 lm ışığını manyetik ray üzerinden alır ve ray boyunca istenen noktaya taşınabilir. Elektrostatik toz boyalı metal gövdesi IP20 sınıfındadır.": {
+  "text": "بقدرة 17 W يستمد {code} ضوءه البالغ 648 lm من المسار المغناطيسي، ويمكن نقله إلى أي نقطة على امتداده. هيكله المعدني المطلي بالبودرة بدرجة حماية IP20.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MRM 102-4"
+  ]
+ },
+ "Magnet serisi {code}: 24 W manyetik ray spot": {
+  "text": "{code} من سلسلة Magnet: سبوت مسار مغناطيسي بقدرة 24 W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MRM 102-5"
+  ]
+ },
+ "{code}, 954 lümenlik ışığı 48 V DC ile çalışan metal gövdede üretir. Renk sadakati CRI > 90'dır, gövde siyah, beyaz veya RAL renginde seçilir.": {
+  "text": "ينتج {code} ‏954 لومن داخل هيكل معدني يعمل على 48 V DC. مؤشر تجسيد اللون CRI > 90، ويُختار الهيكل بالأسود أو الأبيض أو RAL.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MRM 102-5"
+  ]
+ },
+ "{code} · 25 W manyetik ray spot, 2248 lm": {
+  "text": "{code} · سبوت مسار مغناطيسي بقدرة 25 W و2248 lm",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MRM 103-3"
+  ]
+ },
+ "{code}, 25 W güçte 2248 lümen verir. Manyetik raya takılan metal gövdesi elektrostatik toz boyalıdır; 2700, 3000, 4000 ve 6500 K seçenekleri vardır.": {
+  "text": "يعطي {code} ‏2248 لومن بقدرة 25 W. هيكله المعدني المركّب على المسار المغناطيسي مطلي بالبودرة الكهروستاتيكية، وتتوفر خيارات 2700 و3000 و4000 و6500 K.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MRM 103-3"
+  ]
+ },
+ "Magnet serisi {code} — 32 W manyetik ray spot": {
+  "text": "{code} من سلسلة Magnet — سبوت مسار مغناطيسي بقدرة 32 W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MRM 103-4"
+  ]
+ },
+ "{code}, 3008 lümenlik ışığıyla manyetik ray sisteminde güçlü bir vurgu sağlar. 48 V DC ile beslenir; IP20 koruma sınıfı ve CRI > 90 renk sadakatine sahiptir.": {
+  "text": "بضوء 3008 لومن يوفّر {code} إبرازاً قوياً في نظام المسار المغناطيسي. يُغذّى بـ 48 V DC، بدرجة حماية IP20 ومؤشر تجسيد لون CRI > 90.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MRM 103-4"
+  ]
+ },
+ "{code} magnet ray spot: 9 W, 282 lm": {
+  "text": "سبوت مسار مغناطيسي {code}: ‏9 W و282 lm",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MRM 104"
+  ]
+ },
+ "{code}, manyetik raya mıknatısla tutunan 9 W'lık bir spottur. Metal gövdesi elektrostatik toz boyalıdır; siyah, beyaz ya da RAL renk seçenekleri sunulur.": {
+  "text": "{code} سبوت بقدرة 9 W يثبت على المسار المغناطيسي بالمغناطيس. هيكله المعدني مطلي بالبودرة الكهروستاتيكية، ويُقدَّم بالأسود أو الأبيض أو RAL.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MRM 104"
+  ]
+ },
+ "Magnet {code} — 9 W, 709 lümen manyetik spot": {
+  "text": "Magnet {code} — سبوت مغناطيسي بقدرة 9 W و709 لومن",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MRM 105"
+  ]
+ },
+ "{code}, 9 W güçte 709 lm verir. 48 V DC manyetik rayda çalışan metal gövdesi IP20 sınıfındadır, renk sadakati CRI > 90'dır.": {
+  "text": "يعطي {code} ‏709 lm بقدرة 9 W. هيكله المعدني الذي يعمل على مسار مغناطيسي 48 V DC بدرجة حماية IP20 ومؤشر تجسيد لون CRI > 90.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MRM 105"
+  ]
+ },
+ "{code}: 12 W manyetik ray spot, 1057 lm": {
+  "text": "{code}: سبوت مسار مغناطيسي بقدرة 12 W و1057 lm",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MRM 106"
+  ]
+ },
+ "{code}, 12 W güçte 1057 lümen üreterek mağaza ve konut raylarında güçlü bir vurgu sağlar. Toz boyalı metal gövde 2700–6500 K arası dört renk sıcaklığıyla sipariş edilebilir.": {
+  "text": "ينتج {code} ‏1057 لومن بقدرة 12 W ويوفّر إبرازاً قوياً على مسارات المتاجر والمنازل. يمكن طلب الهيكل المعدني المطلي بالبودرة بأربع درجات حرارة لون بين 2700 و6500 K.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MRM 106"
+  ]
+ },
+ "Magnet serisi {code} — 120° reflektörlü manyetik ray sarkıt, 12 W": {
+  "text": "{code} من سلسلة Magnet — وحدة معلّقة على مسار مغناطيسي بعاكس 120° وقدرة 12 W",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MRM 107"
+  ]
+ },
+ "{code}, manyetik raydan sarkıt olarak asılan ve 120° reflektörüyle ışığı geniş bir alana yayan bir armatürdür. 48 V DC ile 1057 lm ışık verir; metal gövdesi elektrostatik toz boyalıdır, CRI > 90'dır.": {
+  "text": "{code} وحدة تُعلّق من المسار المغناطيسي وتنشر الضوء على مساحة واسعة بعاكسها بزاوية 120°. تعطي 1057 lm على 48 V DC، وهيكلها المعدني مطلي بالبودرة الكهروستاتيكية مع CRI > 90.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MRM 107"
+  ]
+ },
+ "{code} manyetik ray sarkıt: 4,5 W, 15°–60° reflektör seçenekleri": {
+  "text": "{code} وحدة معلّقة على مسار مغناطيسي: ‏4.5 W وخيارات عاكس 15°–60°",
+  "status": "machine",
+  "field": "subtitle",
+  "codes": [
+   "MRM 109"
+  ]
+ },
+ "{code}, manyetik raya sarkıt olarak bağlanan 4,5 W'lık bir armatürdür. 15°, 30°, 45° ve 60° reflektör seçenekleri, metal gövde, IP20 koruma ve CRI > 90 renk sadakatiyle gelir.": {
+  "text": "{code} وحدة بقدرة 4.5 W تُوصل بالمسار المغناطيسي كوحدة معلّقة. تأتي بخيارات عاكس 15° و30° و45° و60° وهيكل معدني وحماية IP20 ومؤشر تجسيد لون CRI > 90.",
+  "status": "machine",
+  "field": "description",
+  "codes": [
+   "MRM 109"
+  ]
  }
 }
