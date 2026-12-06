@@ -68,8 +68,8 @@ kaydından alıyordu; o takma ad kaldırıldığı için artık CRI satırı yok
 
 | Konu | Durum |
 | --- | --- |
-| **MD 601-1-100** | Katalog adı ve görsel dosya adı "LORA SERİSİ MD 160-1-100"; ayrı bir MD 160-1-100 ürünü de var. Kod büyük olasılıkla yazım hatası (mükerrer kayıt). Veri MD 160-1-100'ünki olarak kaldı; denetimde bilinen istisna. Öneri: ürünü kaldırıp MD 160-1-100'e 301 |
-| **MPS 300-30** | Katalog adı "MP 300-30", görselleri MP 300-30 ile aynı klasörde; büyük olasılıkla mükerrer. Denetimde bilinen istisna |
+| **MD 601-1-100** | **Çözüldü (sahip kararı 2026-12-06):** ürün kaldırıldı, tr / en / ar adresleri MD 160-1-100'e 301, sitemap'ten çıktı |
+| **MPS 300-30** | **Çözüldü (sahip kararı 2026-12-06):** ürün kaldırıldı, tr / en / ar adresleri MP 300-30'a 301, sitemap'ten çıktı |
 | MO 248 ↔ kaynak MO 248-1 | Kaynakta MO 248-1 / -2 / -3 var; sitede MO 248, MO 248-2, MO 248-3. MO 248, MO 248-1'in kaydından dolduruldu (alt başlık, IP, renk aynı aile) |
 | MO 248 / 249 / 250 adı | Katalog adı "DIŞ MEKAN LAMBADER", kaynak "Dış Mekan Bahçe Armatür". Alt başlık kaynağa göre; ad değişmedi |
 | MO 227 | Sitede 7,5 W; kaynak kayıtta 4,5 W ve 7,5 W iki satır var (dış mekân güç değerleri `detailMap`'te, bu işte değiştirilmedi) |

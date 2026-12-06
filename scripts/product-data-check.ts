@@ -33,12 +33,8 @@ function familiesIn(text: string): string[] {
   return out;
 }
 
-/**
- * Bilinen, bilinçli istisnalar (docs/seo/data-fixes.md › Sahip kararı bekleyenler):
- * md-601-1-100 — katalog adı ve görsel dosya adı "LORA SERİSİ MD 160-1-100"; kod MD 601-1-100 büyük olasılıkla yazım hatası.
- * mps-300-30   — katalog adı "MP 300-30", görselleri mp-300-30 ile aynı klasörde; büyük olasılıkla mükerrer kayıt.
- */
-const ALLOW_OTHER_CODE = new Set(["recessed/md-601-1-100", "industrial-lighting/mps-300-30"]);
+/** Bilinen, bilinçli istisnalar (yok). Mükerrer MD 601-1-100 ve MPS 300-30 kaldırıldı, 301 ile yönlendirildi. */
+const ALLOW_OTHER_CODE = new Set<string>([]);
 
 // Lambader ve bahçe armatürü aynı aile (kaynak Dorika serisinde "Bahçe Armatür", katalog adında "Lambader")
 const OUTDOOR_TYPES: [string, RegExp][] = [
